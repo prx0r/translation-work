@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p39-v951
-kāmeśvarī-manuṃ (mantra of Kameshvari) ca-eva (and indeed) paṃca-vidyā-manu (five vidya mantras) anusmaret (should remember)
+[kāmeśvarī-manu](kāmeśvarīmanuṃ) [ca-eva](caiva) [paṃca-vidyā-anu-smaret](paṃcavidyāmanusmaret)
 
 ## mukta-m0-p39-v952
-anena-api (by this) ca (and) yogena (by yoga) yadi (if) sā (she) na hi (not indeed) vidravet (melts)
+[anena-api](anenāpi) [ca](ca) [yogena](yogena) [yadi](yadi) [sā](sā) [na](na) [hi](hi) [vidravet](vidravet)
 
 ## mukta-m0-p39-v953
-prāyuṃjīta (should use) vidhānena (by method) japan (reciting) amṛta-nāyikām (nectar heroine)
+[prāyuṃjīta](prāyuṃjīta) [vidhānena](vidhānena) [japan](japannamṛtanāyikām) [amṛta-nāyikām](japannamṛtanāyikām)
 
 ## mukta-m0-p39-v954
-ghaṭṭa-ālī-lakayā (by striking play) mātaḥ (mother) kṣobhayet (should agitate) madana-ālayam (abode of desire)
+[ghaṭṭā-līla-kayā](ghaṭṭālīlakayāmātaḥ) [mātaḥ](ghaṭṭālīlakayāmātaḥ) [kṣobhaye](kṣobhayenmadanālayam) [madana-ālayam](kṣobhayenmadanālayam)
 
 ## mukta-m0-p39-v955
-tena (by that) dratyati (??) cīra (cloth) dravā (flowing) caṃdra-kalā (moon crescent) sirā (vein)
+[tena](tena) [dratyatī-cīra](dratyatīcīra) [dravā-caṃdra-kalā-sirā](dravācaṃdrakalāsirā)
 
 ## mukta-m0-p39-v956
-ati-gupta-mahā-vidyā (very secret great vidya) svarūpāḥ (forms) śaila-naṃdinī (daughter of mountain)
+[atigupta-mahā-vidyā](atiguptamahāvidyā) [svarūpāḥ](svarūpāḥ) [śailanaṃdinī](śailanaṃdinī)
 
 ## mukta-m0-p39-v957
-yadi (if) satyaṃ (true) jagat-dhātā (world sustainer) paṃca-kṛtya-dharaḥ (bearer of five acts) śivaḥ (Shiva)
+[yadi](yadi) [satyaṃ](satyaṃ) [jagat-dhātā](jagaddhātā) [paṃca-kṛtya-dharaḥ](paṃcakṛtyadharaḥ) [śivaḥ](śivaḥ)
 
 ## mukta-m0-p39-v958
-yadi (if) satyaṃ (true) samastānām (of all) śāstrāṇām (scriptures) gatiḥ (goal) ātma-dṛk (self-seer)
+[yadi](yadi) [satyaṃ](satyaṃ) [samastānāṃ](samastānāṃ) [śāstrāṇāṃ](śāstrāṇāṃ) [gatiḥ](gatirātmadṛk) [ātma-dṛk](gatirātmadṛk)
 
 ## mukta-m0-p39-v959
-yadi (if) satyaṃ (true) ratiḥ (Rati) kāmaḥ (Kama) vijayeta (would conquer) tvayā (by you) jagat (world)
+[yadi](yadi) [satyaṃ](satyaṃ) [ratiḥ](ratiḥ) [kāmaḥ](kāmo) [vijayeta](vijayetetvayā) [tvayā](vijayetetvayā) [jagat](jagat)
 
 ## mukta-m0-p39-v960
-yadi (if) satyaṃ (true) deha-bhājām (of embodied) sarveṣām (all) sukha-daḥ (giver of pleasure) smaraḥ (Kama)
+[yadi](yadi) [satyaṃ](satyaṃ) [deha-bhājāṃ](dehabhājāṃ) [sarveṣāṃ](sarveṣāṃ) [sukha-daḥ](sukhadaḥsmaraḥ) [smaraḥ](sukhadaḥsmaraḥ)
 
 ## mukta-m0-p39-v961
-yadi (if) satyaṃ (true) su-dātvam (good giving) ca (and) parama-ānanda (supreme bliss) dāyake (giver)
+[yadi](yadi) [satyaṃ](satyaṃ) [su-dātvaṃ](sudātvaṃ) [ca](ca) [parama-ānanda](paramānaṃda) [dāyake](dāyake)
 
 ## mukta-m0-p39-v962
-yadi (if) satyaṃ (true) sarva-pūjyā (worshipped by all) siṃhāsana (lion throne) maheśvarī (Maheshvari)
+[yadi](yadi) [satyaṃ](satyaṃ) [sarva-pūjyā](sarvapūjyā) [siṃhāsana](siṃhāsana) [maheśvarī](maheśvarī)
 
 ## mukta-m0-p39-v963
-yadi (if) satyaṃ (true) guror-ājñā (guru's command) sarvatra (everywhere) askhalita (unfailing) udayā (rise)
+[yadi](yadi) [satyaṃ](satyaṃ) [guroḥ-ājñā](gurorājñā) [sarvatra](sarvatrāskhalitodayā) [askhalita-udayā](sarvatrāskhalitodayā)
 
 ## mukta-m0-p39-v964
-iti (thus) aṣṭaka-ārikā-pāṭha (eight-verse recitation) samanantaram (immediately) eva (indeed) sā (she)
+[ityaṣṭaka-ārikā-pāṭha](ityaṣṭakārikāpāṭha) [samanaṃtaram](samanaṃtarameva) [eva](samanaṃtarameva) [sā](sā)
 
 ## mukta-m0-p39-v965
-tena (by that) amṛtena (nectar) śuddhena (pure) śītalena (cool) laghīyasā (light)
+[tena](tena) [amṛtena](amṛtena) [śuddhena](śuddhena) [śītalena](śītalena) [laghīyasā](laghīyasā)
 
 ## mukta-m0-p39-v966
-gaṃgā-udaka-svarūpeṇa (in form of Ganga water) tarpayet (should satisfy) liṃga-pāvakam (linga fire)
+[gaṃgā-udaka-svarūpeṇa](gaṃgodakasvarūpeṇa) [tarpayet](tarpayelliṃgapāvakam) [liṃga-pāvakam](tarpayelliṃgapāvakam)
 
 ## mukta-m0-p39-v967
-idaṃ (this) yajña (sacrifice) pradāna (offering) aṃga (limb) īyaṃ (this) kaivalya-paddhatiḥ (path to liberation)
+[idaṃ](idaṃ) [yajña](yajña) [pradānāṃgam](pradānāṃgamīyaṃ) [īyaṃ](pradānāṃgamīyaṃ) [kaivalya-paddhatiḥ](kaivalyapaddhatiḥ)
 
 ## mukta-m0-p39-v968
-ātma-vidyā-phalam (fruit of self-knowledge) ca (and) etat (this) ātma-vidyā-phalam (fruit of self-knowledge) tu (indeed) idam (this)
+[ātma-vidyā-phalaṃ](ātmavidyāphalaṃ) [ca](caitadātmavidyāphalaṃ) [etad](caitadātmavidyāphalaṃ) [ātma-vidyā-phalaṃ](caitadātmavidyāphalaṃ) [tu](tvidam) [idam](tvidam)
 
 ## mukta-m0-p39-v969
-tena (by that) saṃpūjitaḥ (worshipped) ca (and) asau (that one) bhīmatvam (fierceness) tasya (his) yacchati (gives)
+[tena](tena) [saṃpūjitaḥ](saṃpūjitaścāsau) [ca](saṃpūjitaścāsau) [asau](saṃpūjitaścāsau) [bhīmatvaṃ](bhīmatvaṃ) [tasya](tasya) [yacchati](yacchati)
 
 ## mukta-m0-p39-v970
-sa-bhaktaḥ (with devotee) parama-ākāśa (supreme space) rūpa (form) nirmala-tām (purity) gataḥ (attained)
+[sa-bhaktaḥ](sabhaktaḥ) [parama-ākāśa](paramākāśa) [rūpa-nirmala-tāṃ-gataḥ](rūponirmalatāṃgataḥ)
 
 ## mukta-m0-p39-v971
-bhūmi-ādi (earth etc.) sarva-bhūtānām (of all beings) avakāśa (space) pradā (giving) svayam (oneself)
+[bhūmyādi](bhūmyādi) [sarva-bhūtānām](sarvabhūtānāmavakāśa) [avakāśa](sarvabhūtānāmavakāśa) [prada-svayam](pradasvayam)
 
 ## mukta-m0-p39-v972
-na (not) puṇyaiḥ (by merits) na ca (nor) pāpaiḥ (by sins) ca (and) na (not) dharma-adharma-bhaṅgibhiḥ (by breaking dharma/adharma)
+[na](na) [puṇyaiḥ](puṇyairnna) [na](na) [ca](ca) [pāpaiḥ](pāpaiśca) [na](na) [dharma-adharma-bhaṅgibhiḥ](dharmādharmabhaṅgibhiḥ)
 
 ## mukta-m0-p39-v973
-nāpakāra-upakāraiḥ (by harm/benefit) ca (and) na (not) dāridrya-vibhūtibhiḥ (by poverty/prosperity)
+[na](na) [apakāra-upakāraiḥ](apakāropakāraiśca) [ca](ca) [na](na) [dāridrya-vibhūtibhiḥ](dāridryavibhūtibhiḥ)
 
 ## mukta-m0-p39-v974
-na ca (nor) bandha-vimokṣābhyām (by bondage/liberation) aspṛṣṭaḥ (untouched) cit-sudhā-mayaḥ (made of consciousness-nectar)
+[na](na) [ca](ca) [baṃdha-vimokṣābhyāṃ](baṃdhavimokṣābhyāṃ) [aspṛṣṭaḥ](aspṛṣṭaścitsudhāmayaḥ) [cit-sudhā-mayaḥ](aspṛṣṭaścitsudhāmayaḥ)
 
 ## mukta-m0-p39-v975
-gaṃdharva-nagara-ākāram (like gandharva city) api (also) ca (and) anubhavati (experiences) ataḥ (therefore)
+[gaṃdharva-nagara-ākāram](gaṃdharvanagarākāramapi) [api](gaṃdharvanagarākāramapi) [ca](ca) [anubhavati](anubhavatyataḥ) [ataḥ](anubhavatyataḥ)

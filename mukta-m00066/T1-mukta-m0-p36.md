@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-na (not) kiṃcid-api (anything-at-all) jānāmi (I-know) nātha-bodhaya (lord-awaken) bodhaya (awaken)
+[not](na) [anything](kiṃcid) [also](api) [I-know](jānāmi) [lord](nātha) [awaken](bodhaya) [awaken](bodhaya)
 
 ## mukta-m0-p36-v877
-etat (this) saukhya-nidānāya (for-cause-of-happiness) svasti-liṃgāya (for-auspicious-linga) śaṃbhave (to-Shambhu)
+[for-this](etat) [bliss-cause](saukhyani) [dānāya?](nidānāya) [well-being](svasti) [mark](liṃgāya) [to-śambhu](śaṃbhave)
 
 ## mukta-m0-p36-v878
-śiva-arpaṇam (offering-to-Shiva) idam (this) bhūyāt (may-be) punar (again) astu (let-be) śiva-arpaṇam (offering-to-Shiva)
+[śiva-offering](śivārpaṇam) [this](idaṃ) [may-be](bhūyāt) [again](punar) [be](astu) [śiva-offering](śivārpaṇam)
 
 ## mukta-m0-p36-v879
-mlānā (withered) padma-mṛṇālī (lotus-stalk) iva (like) mālikā (garland) eva (indeed) asya (his) vakṣasi (on-chest)
+[withered](mlānā) [lotus-stalk](padmamṛṇālī) [iva](va) [garland-like](mālikevāsya) [on-chest](vakṣasi)
 
 ## mukta-m0-p36-v880
-līna-līna-akṣaram (absorbed-absorbed-syllable) paścāt (afterwards) maṃda-maṃda-akṣaram (slow-slow-syllable) punaḥ (again)
+[absorbed](līna) [absorbed](līnā) [syllable](akṣaraṃ) [afterwards](paścān) [slow](maṃda) [slow](maṃda) [syllable](akṣaraṃ) [again](punaḥ)
 
 ## mukta-m0-p36-v881
-evam-ādi-guṇa (such-etc-quality) dūtyāḥ (of-messenger) ṣaḍ-āhuti (six-offerings) mahotsave (at-great-festival)
+[thus-etc](evamādi) [qualities](guṇā) [messenger](dūtyāḥ) [sixth-offering](ṣaḍāhuti) [great-festival](mahotsave)
 
 ## mukta-m0-p36-v882
-ṣaṣṭhi (sixth) ṣaḍ-rasa (six-tastes) saṃpannā (endowed) bahu-bhojana (much-food) dāyinī (giving)
+[sixth](ṣaṣṭhi) [six-tastes](ṣaḍrasa) [endowed](saṃpanna) [much-food](bahubhojana) [giving](dāyinī)
 
 ## mukta-m0-p36-v883
-ṣaḍ-aṃga (six-limbs) devatā (deity) rūpā (form) sarva-dā (always) kriyatām (let-be-done) budhaiḥ (by-wise)
+[six-limbs](ṣaḍaṃga) [deity](devatā) [form](rūpā) [by-all](sarvadā) [kriyatām](kriyatāṃ) [budhaiḥ](budhaiḥ)
 
 ## mukta-m0-p36-v884
-nāyikāyāḥ (of-heroine) ca (and) vidṛtyā (by-opening) sukha-śrāṃtiḥ (comfort-rest) pravartate (proceeds)
+[of-heroine](nāyikāyāḥ) [ca](ca) [vidṛtyā](vidṛtyā) [comfort-rest](sukhaśrāṃtiḥ) [proceeds](pravartate)
 
 ## mukta-m0-p36-v885
-śarkarā (sugar) amṛta (nectar) saṃmiśram (mixed) śuddhi (purification) yūṣa (soup) sanādhitam (well-prepared)
+[sugar-nectar-mixed](śarkarāmṛtasaṃmiśraṃ) [pure-soup](śuddhiyūṣa) [sanādhitam](sanādhitam)
 
 ## mukta-m0-p36-v886
-svayam (oneself) tat (that) avaśiṣṭam (remainder) ca (and) pibet (should-drink) bhakti (devotion) bhara (full) ānataḥ (bowed)
+[self](svayaṃ) [that](tad) [remaining](avaśiṣṭaṃ) [ca](ca) [drink](pibed) [devotion](bhakti) [bharānataḥ](bharānataḥ)
 
 ## mukta-m0-p36-v887
-maṃtram (mantra) ca (and) ānanda-devasya (of-bliss-god) śataśaḥ (hundreds) vā (or) sahasraśaḥ (thousands)
+[mantra](maṃtraṃ) [ca](ca) [ānandadevasya](ānaṃdadevasya) [hundred-times](śataśo) [or-thousand-times](vāsahasraśaḥ)
 
 ## mukta-m0-p36-v888
-ayukta-yantraḥ (improper-instrument) prajaped (should-recite) devatā (deity) śāpam (curse) āpnuyāt (would-obtain)
+[unfit](ayukta) [yantra](yaṃtraḥ) [should-chant](prajaped) [deity-curse](devatāśāpam) [obtain](āpnuyāt)
 
 ## mukta-m0-p36-v889
-evam (thus) japte (when-recited) para-ānanda-rūpī (supreme-bliss-formed) liṃga (linga) maheśvaraḥ (great-lord)
+[thus](evaṃ) [chanted](japte) [supreme-bliss-form](parānaṃdarūpi) [liṅga-maheśvara](liṃgamaheśvaraḥ)
 
 ## mukta-m0-p36-v890
-yāvat (as-long-as) japati (recites) vīraḥ (hero) ayam (this) dūti (messenger) viśrāṃti (rest) hetave (for-cause)
+[as-long-as](yāvat) [chants](japati) [hero](vīra) [this](yaṃ) [messenger-rest](dūtiviśrāṃti) [cause](hetave)
 
 ## mukta-m0-p36-v891
-iththam (thus) krameṇa (by-order) viśrāṃtim (rest) gatāyām (having-gone) dūtikā (messenger) tanau (in-body)
+[thus](iththaṃ) [by-stages](krameṇa) [rest](viśrāṃtiṃ) [having-gone](gatāyāṃ) [messenger-body](dūtikātanau)
 
 ## mukta-m0-p36-v892
-caṃdra-rekhā (moon-crescent) arthām (for-purpose) gulinā (by-gula) pronnatā (raised) caṃdra-caṃdrikā (moon-moonlight)
+[moon-ray](caṃdrarekhā) [for](arthāṃ) [gulinā](gulinā) [raised](pronnatā) [moon-moonlight](caṃdracaṃdrikā)
 
 ## mukta-m0-p36-v893
-atasī (flax) puṣpa (flower) saṃkāśā (resembling) trikoṇa (triangle) ākāratām (form-ness) gatā (gone)
+[atasī](atasī) [flower-like](puṣpasaṃkāśā) [triangular-form](trikoṇākāratāṃ) [gone](gatā)
 
 ## mukta-m0-p36-v894
-ciradravā (long-flowing) api (also) nātha (lord) eka (one) kluptaiḥ (arranged) aṃguṣṭha (thumb) cuṃbanaiḥ (by-kisses)
+[long-flowing](ciradravā) [api](api) [lord](nātha) [eka](eka) [arranged](kluptaiḥ) [thumb](aṃguṣṭha) [kisses](cuṃbanaiḥ)
 
 ## mukta-m0-p36-v895
-nābhau (on-navel) capeṭa (slap) patanaiḥ (by-fallings) nitaṃbe (on-buttocks) hasta (hand) mardanaiḥ (by-rubbings)
+[navel](nābhau) [slap](capeṭa) [falling](patanaiḥ) [buttocks](nitaṃbe) [hand-massage](hastamardanaiḥ)
 
 ## mukta-m0-p36-v896
-nijam (own) rasam (juice) sravantī (flowing) eva (indeed) nāyikā (heroine) caṃdra (moon) caṃdrikā (moonlight)
+[own](nijaṃ) [rasa](rasaṃ) [flowing](sravaṃtyeva) [heroine](nāyikā) [moon-moonlight](caṃdracaṃdrikā)
 
 ## mukta-m0-p36-v897
-paiṣṭi (flour) madya (wine) samāmodam (fragrance) bāṇa (arrow) puṣpa (flower) ulbaṇa (abundant) dyuti (radiance)
+[peya-madhu](paiṣṭimadya) [same-fragrance](samāmodaṃ) [arrow-flower](bāṇapuṣpa) [ulbaṇa-radiance](ulbaṇadyuti)
 
 ## mukta-m0-p36-v898
-prāpti (attainment) siddhi (perfection) prajananam (procreation) sarva (all) aiśvarya (sovereignty) ākhya (named) vāṅmayam (speech)
+[attainment](prāpti) [siddhi](siddhi) [procreation](prajananaṃ) [all-powers](sarvaiśvarya) [named-speech](ākhyavāṅmayam)
 
 ## mukta-m0-p36-v899
-samasta (all) vyādhi (disease) śamanam (pacifying) laghu (light) śītala (cool) nirmalam (pure)
+[all-diseases](samastavyādhi) [pacifying](śamanaṃ) [light](laghu) [cool](śītala) [pure](nirmalam)
 
 ## mukta-m0-p36-v900
-tadā (then) japeditam (recited) maṃtram (mantra) ca (and) palāmbā (Palamba) adhi (over) daivatam (deity)
+[then](tadā) [japet](japeditaṃ) [mantra](maṃtraṃ) [ca](ca) [palāmbā](palāṃbā) [presiding-deity](adhidaivatam)
