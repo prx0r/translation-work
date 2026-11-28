@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-of-sinners-here-conduct like all-despised
+[pāpiṣṭhānām](pāpiṣṭhānām) [iha](iha) [ācāraḥ](ācāro) [yathā](yathā) [sarva-jugupsitam](sarvajugupsitam)
 
 ## mukta-m0-p07-v152
-does so after-death-too supreme-bliss-happiness may-be
+[karoti](karoti) [tadvat](tadvat) [pretya](pretyāpi) [api](pretyāpi) [parānanda-sukham](parānaṃdasukhaṃ) [bhavet](bhavet)
 
 ## mukta-m0-p07-v153
-of-happiness origin-not-other path-by lotus-eyed
+[sukhasya](sukhasya) [saṃbhavaḥ](saṃbhavonānya) [na](saṃbhavonānya) [anya](saṃbhavonānya) [vartmanā](vartmanā) [padma-locane](padmalocane)
 
 ## mukta-m0-p07-v154
-that indeed path-nonpath another declared
+[sa](sa) [eva](eva) [mārgaḥ](mārgodumārgo) [udumārgaḥ](mārgodumārgo) [aparaḥ](aparaḥ) [parikīrtitaḥ](parikīrtitaḥ)
 
 ## mukta-m0-p07-v155
-in-them everywhere equality linga-bliss proceeds
+[teṣu](teṣu) [sarvatra](sarvatra) [sāmyena](sāmyena) [liṅga-ānandaḥ](liṃgānaṃdaḥ) [pravartate](pravartate)
 
 ## mukta-m0-p07-v156
-not indeed caste without-corrupt other-castes exists
+[na](na) [vai](vai) [jātim](jātiṃ) [vinā](vināduṣṭāmanyajātiṣu) [duṣṭām](vināduṣṭāmanyajātiṣu) [anya-jātiṣu](vināduṣṭāmanyajātiṣu) [vidyate](vidyate)
 
 ## mukta-m0-p07-v157
-false-pride-arrogance-blind false-fault-at suspicious
+[mithyā-abhimāna-darpa-andhā](mithyābhimānadarpāndhāmithyādoṣāti) [mithyā-doṣa-ati-śaṃkinī](mithyābhimānadarpāndhāmithyādoṣāti)
 
 ## mukta-m0-p07-v158
-animals-birds-beasts-etc not-such-order origin
+[paśu-pakṣi-mṛga-ādyeṣu](paśupakṣimṛgādyeṣu) [na](naitādṛkkrama) [etādṛk-krama](naitādṛkkrama) [saṃbhavaḥ](saṃbhavaḥ)
 
 ## mukta-m0-p07-v159
-not excluded all-caste existing dependent
+[na](na) [ravarjā](ravarjā) [sarva-jātiḥ](sarvajātirvarta) [varta-māna-avalambinī](mānāvalaṃbinī)
 
 ## mukta-m0-p07-v160
-not spoken-speaker-form scripture-discussion demoness
+[na](na) [vācya-vācaka-ākāra](vācyavācakākāra) [śāstra-carcā](śāstracarcā) [piśācikā](piśācikā)
 
 ## mukta-m0-p07-v161
-not crookedness and mind not malice not pride
+[na](na) [kauṭilyam](kauṭilyaṃ) [ca](ca) [manasaḥ](manaso) [na](na) [drohaḥ](droho) [na](na) [abhimānatā](nābhimānatā)
 
 ## mukta-m0-p07-v162
-in-sleep-desire supreme sleep not-other any mind-fever
+[suṣupsāyām](suṣupsāyāṃ) [param](paraṃ) [nidrā](nidrā) [na](nānyaḥ) [anyaḥ](nānyaḥ) [kaḥ](ko'pi) [api](ko'pi) [manojvaraḥ](manojvaraḥ)
 
 ## mukta-m0-p07-v163
-various-path-made-ascent somewhere firm-support
+[nānā-mārga-kṛta-ārohaḥ](nānāmārgakṛtārohaḥ) [kutrāpi](kutrāpya) [dṛḍha-lambanaḥ](dṛdalaṃbanaḥ)
 
 ## mukta-m0-p07-v164
-therefore all castes even unbroken valor
+[ataḥ](ataḥ) [sarvāsu](sarvāsu) [jātiṣu](jātiṣvapyakhaṃḍita) [api](jātiṣvapyakhaṃḍita) [akhaṇḍita](jātiṣvapyakhaṃḍita) [parākramam](parākramam)
 
 ## mukta-m0-p07-v165
-bliss-lord lord not find evil-minded
+[ānanda-nātham](ānaṃdanāthamīśānaṃ) [īśānam](ānaṃdanāthamīśānaṃ) [na](na) [vindanti](viṃdaṃtidurāśayāḥ) [durāśayāḥ](viṃdaṃtidurāśayāḥ)
 
 ## mukta-m0-p07-v166
-thus bliss-tantra fourth chapter
+[iti](ityānaṃdatantre) [ānanda-tantre](ityānaṃdatantre) [caturthaḥ](caturthaḥ) [paṭalaḥ](paṭalaḥ)
 
 ## mukta-m0-p07-v167
-mantra-bliss goddess and hear hero-served
+[mantra-mānanda](maṃtramānaṃda) [devyāḥ](devyāśca) [ca](devyāśca) [śruṇu](śruṇuvīraniṣevite) [vīra-niṣevite](śruṇuvīraniṣevite)
 
 ## mukta-m0-p07-v168
-all-siddhi-causing dense-bliss great-rise
+[samasta-siddhi-janaka](samastasiddhijanakasāṃdrānaṃda) [sāṃdra-ānanda](samastasiddhijanakasāṃdrānaṃda) [mahodayaḥ](mahodayaḥ)
 
 ## mukta-m0-p07-v169
-lord-thus word after say speak nine-souled
+[nāthāya](nāthāyeti) [iti](nāthāyeti) [padam](padaṃ) [paścāt](paścāt) [procyabrūyām](procyabrūyāṃ) [navātmikām](navātmikām)
 
 ## mukta-m0-p07-v170
-om-beginning great-mantra declared twenty letters
+[praṇava-ādi](praṇavādirmahāmaṃtraḥ) [mahāmantraḥ](praṇavādirmahāmaṃtraḥ) [proktaḥ](prokto) [viṃśati](viṃśati) [varṇavān](varṇavān)
 
 ## mukta-m0-p07-v171
-nine-soul-couple-named and great-bliss-art-souled
+[navātma-mithuna-ākhyā](navātmamithunākhyā) [ca](ca) [mahānanda-kalā-ātmikā](mahānaṃdakalātmikā)
 
 ## mukta-m0-p07-v172
-by-this-similar mantra and by-this-similar austerity
+[anayā](anayāsadṛśo) [sadṛśaḥ](anayāsadṛśo) [mantraḥ](maṃtrastvanayāsadṛśaṃ) [tu](maṃtrastvanayāsadṛśaṃ) [anayā](maṃtrastvanayāsadṛśaṃ) [sadṛśam](maṃtrastvanayāsadṛśaṃ) [tapaḥ](tapaḥ)
 
 ## mukta-m0-p07-v173
-linga-yoni always-union by-action constantly by-me
+[liṅga-yoni](liṃgayoni) [sadā-saṃgā](sadāsaṃgā) [kāreṇa](kāreṇasatataṃ) [satatam](kāreṇasatataṃ) [mayā](mayā)
 
 ## mukta-m0-p07-v174
-me without-not-know vidya-this great-rise
+[mām](māṃ) [vinā](vinānaivajānaṃti) [na](vinānaivajānaṃti) [eva](vinānaivajānaṃti) [jānanti](vinānaivajānaṃti) [vidyām](vidyāmetāṃ) [etām](vidyāmetāṃ) [mahodayām](mahodayām)
 
 ## mukta-m0-p07-v175
-taught by-me before this she [kh: not] to murari-enemy
+[upadiṣṭam](upadiṣṭaṃ) [mayā](mayā) [pūrvam](pūrvameṣā) [eṣā](pūrvameṣā) [sā](sā) [ca](ca) [muradviṣe](muradviṣe)
