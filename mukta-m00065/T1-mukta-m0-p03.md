@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-[great-jewel](mahāratnaṃ) [great-value](mahāmūlyaṃ) [quality-endowed](guṇayuktaṃ) [should-worship](yajet) [always](sadā)
+[great-jewel](mahāratnaṃ) [great-valuable](mahāmūlyaṃ) [virtue-endowed](guṇa+yuktaṃ) [worship-always](yajet+sadā)
 
 ## mukta-m0-p03-v52
-[well-radiant](supratāpo) [fame](yaśaś) [and](ca) [life](āyuḥ) [would-become](bhaveyuḥ) [of-king](nṛpateḥ) [long](ciram)
+[well-radiant](supratāpo) [fame-and-life-become-king's-long](yaśaścāyurbhaveyurnṛpateściram)
 
 ## mukta-m0-p03-v53
-[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [and](ca) [api](api) [auspicious](śastaṃ) [jewel](ratnam) [unmade](anirmitam)
+[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [and](ca) [auspicious](api+śastaṃ) [jewel](ratnam) [unmade](anirmitam)
 
 ## mukta-m0-p03-v54
-[conch-crystal-like](śaṅkhasphaṭikasaṃkāśaṃ) [java-red-glow](javārambhādaladyuti)
+[conch-crystal-like](śaṅkha+sphaṭika+saṃkāśaṃ) [java-red-dawn-radiance](javārambhādaladyuti)
 
 ## mukta-m0-p03-v55
-[washed-mouth-like](dhautāsyābho) [of-twice-born](dvijātīnāṃ) [king-worthy](nṛpārhau) [yellow-red](pītaraktakau)
+[washed-mouth-like](dhauta+āsya+ābho) [twice-born](dvijātīnāṃ) [king-worthy](nṛpārhau) [yellow-red](pīta+raktakau)
 
 ## mukta-m0-p03-v56
-[that-mark](talliṅgam) [for-life-increase](āyuṣo+vṛddhayai) [all-disease-destroying](sarvarogavināśakam)
+[that-mark](talliṅgam) [life-increase](āyuṣo+vṛddhayai) [all-disease-destroying](sarva+roga+vināśakam)
 
 ## mukta-m0-p03-v57
-[indra-fire-friend-born](śakrāgni(gnī)+casamitroye) [fourfold](caturdhā) [that-sometimes-opinion](tatkvacinmatam)
+[indra-fire-friend-born](śakrāgni+casamitroye) [fourfold](caturdhā) [that-sometimes-opinion](tat+kvacit+matam)
 
 ## mukta-m0-p03-v58
-[autumn-water-like](śaradambunibhaṃ) [clear](svacchaṃ) [smooth](snigdhaṃ) [and](ca) [crystal](sphāṭikaṃ) [beneficial](hitam)
+[autumn-water-like](śarad+ambu+nibhaṃ) [clear](svacchaṃ) [smooth](snigdhaṃ) [crystal](ca+sphāṭikaṃ) [beneficial](hitam)
 
 ## mukta-m0-p03-v59
-[with-garbha-wave-joined](sagarbhamūrmisaṃyuktaṃ) [luminous-pearl-dense](jyotirmuktaghanaṃ) [reject](tyajet)
+[with-garbha-wave-joined](sagarbha+mūrmi+saṃyuktaṃ) [light-pearl-dense](jyotir+mukta+ghanaṃ) [abandon](tyajet)
 
 ## mukta-m0-p03-v60
-[thick](sthūlaṃ) [long](dīrgha) [kuśa](kuśaṃ) [short](hrasvaṃ) [middle-etc-in](madhyādyanteṣu) [or](vā) [thin](kṛśam)
+[thick](sthūlaṃ) [long](dīrgha) [grass-like](kuśaṃ) [short](hrasvaṃ) [middle-etc-at-end-thin](madhyādyanteṣu+vā+kṛśam)
 
 ## mukta-m0-p03-v61
-[other-born-adhering](anyajātivilagnaṃ) [and](ca) [pierced](viddhaṃ) [fear-causing](bhītikaraṃ) [reject](tyajet)
+[other-born-attached](anya+jāti+vilagnaṃ) [and](ca) [pierced](viddhaṃ) [fear-causing](bhīti+karaṃ) [abandon](tyajet)
 
 ## mukta-m0-p03-v62
-[crystal](sphāṭikaṃ) [mark](liṅgam) [desired-object](iṣṭārthaṃ) [death-conquering](mṛtyujit) [desire-giving](kāmadaṃ) [worship](yajet)
+[crystal](sphāṭikaṃ) [mark](liṅgam) [desired-aim](iṣṭa+arthaṃ) [death-conquering](mṛtyu+jit) [desire-giving](kāma+daṃ) [worship](yajet)
 
 ## mukta-m0-p03-v63
-[mark](liṅgaṃ) [always-fire-sacrifice-like](sadāgnihotrābhaṃ) [worship](pūjya) [no](no) [fault-causing](doṣakṛt) [of-men](nṛṇām)
+[mark](liṅgaṃ) [always-fire-sacrifice-like](sadā+agni+hotra+ābhaṃ) [worship](pūjya) [no](no) [fault-causing](doṣa+kṛt) [men](nṛṇām)
 
 ## mukta-m0-p03-v64
-[always](sadā) [by-low](nimnena) [success](siddhiḥ) [would-be](syāt) [by-high](ucce) [tu](tu) [high](uccā) [by-even](same) [even](samā)
+[always](sadā) [low](nimnena) [success](siddhiḥ) [be](syāt) [high](ucce) [high](tu+uccā) [equal](same) [equal](samā)
 
 ## mukta-m0-p03-v65
-[jewel-mark](ratnaliṅgaṃ) [twofold-called](dvidhākhyātaṃ) [with-own-pedestal](svapīṭhaṃ) [metal-pedestal-born](dhātupīṭhajam)
+[jewel-mark](ratna+liṅgaṃ) [twofold](dvidhā+ākhyātaṃ) [own-pedestal](sva+pīṭhaṃ) [metal-pedestal-born](dhātu+pīṭha+jam)
 
 ## mukta-m0-p03-v66
-[moving-mark](calaliṅgaṃ) [twofold-made](dvidhākāryaṃ) [metal-jewel](dhāturatnamayaṃ) [auspicious](śubham)
+[moving-mark](cala+liṅgaṃ) [twofold](dvidhā+kāryaṃ) [metal-jewel](dhātu+ratna+mayaṃ) [auspicious](śubham)
 
 ## mukta-m0-p03-v67
-[small-jewel-born](kṣudraratnottham) [also-thus](apyevaṃ) [own-measure](svamānā) [two-jewel-born](dvararatnajam)
+[small-jewel-born](kṣudra+ratna+uttham) [also](api+evaṃ) [own-measure](sva+mānā) [two-jewel-born](dvara+ratna+jam)
 
 ## mukta-m0-p03-v68
-[of-vaiśyas](vaiśyānāṃ) [until-love-end](manmathāntaṃ) [would-be](syāt) [of-śūdras](śūdrāṇāṃ) [twelve-limit](dvādaśāvadhiḥ)
+[vaishya's](vaiśyānāṃ) [cupid-end](manmatha+antaṃ) [be](syāt) [shudra's](śūdrāṇāṃ) [twelve-limit](dvādaśa+avadhiḥ)
 
 ## mukta-m0-p03-v69
-[moving](calaṃ) [that-above](tadūrdhvaṃ) [of-gods](devānāṃ) [twenty-three-angula](trayoviṃśatikāṅgulam)
+[moving](calaṃ) [that-above](tad+ūrdhvaṃ) [gods'](devānāṃ) [twenty-three-angled](trayo+viṃśati+kāṅgulam)
 
 ## mukta-m0-p03-v70
-[immovable](acalaṃ) [khadrū-based](khadrūbhasthāyi) [hand-nine-sāma](karādanavasāmakam)
+[immovable](acalaṃ) [lead-based](khadrūbha+sthāyi) [hand-nine-measure](karāda+navasāmakam)
 
 ## mukta-m0-p03-v71
-[six-cubits](saḍḍhataṃ) [mixed](miśrakaṃ) [mark](liṅgaṃ) [not-above](nordhvaṃ) [and](ca) [firm-desired](sthiramiṣyate)
+[six-cubit](saḍḍhataṃ) [mixed](miśrakaṃ) [mark](liṅgaṃ) [not](na) [above](ūrdhvaṃ) [and](ca) [firm](sthiraṃ) [desired](iṣyate)
 
 ## mukta-m0-p03-v72
-[six-cubits-not-exceeding](ṣaḍḍhastānnādhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [mountain-like](śailavatsadā)
+[six-cubits-not-exceeding](ṣaḍḍhastān+nādhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [mountain-like](śaila+vat) [always](sadā)
 
 ## mukta-m0-p03-v73
-[yakṣa-rākṣasa-asura-serpent](yakṣarakṣo'suravyāla) [gandharva-apsaras](gandharvāpsarasāṃ) [sometimes](kvacit)
+[yaksha-rakshasa-asura-serpent](yakṣa+rakṣo+asura+vyāla) [gandharva-apsaras](gandharva+apsarasāṃ) [sometimes](kvacit)
 
 ## mukta-m0-p03-v74
-[circumference-height-by](pariṇāhocchrayābhyāṃ) [and](ca) [of-gods](devānām) [twenty-one](ekaviṃśatiḥ)
+[circumference-height](pariṇāha+ucchrayābhyāṃ) [and](ca) [gods'](devānām) [twenty-one](ekaviṃśatiḥ)
 
 ## mukta-m0-p03-v75
-[five-angula](pañcāṅgulaṃ) [tu](tu) [pastry-etc-first](paiṣṭyādyaṃ) [fruit-born](phalajaṃ) [own-measure](svapramāṇataḥ)
+[five-finger](pañcāṅgulaṃ) [tu](tu) [paste-born](paiṣṭya+ādyaṃ) [fruit-born](phalajaṃ) [own-measure](sva+pramāṇataḥ)
