@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p10-v226
-[hundred-thousand-times](lakṣamātraṃ) [should-chant-mantra](japenmantraṃ) [then](tataḥ) [accomplished](siddho) [becomes-man](bhavennaraḥ)
+hundred-thousand-quantity (lakṣamātraṃ) should-chant (japet) mantra (mantraṃ) then (tataḥ) accomplished (siddhaḥ) becomes (bhavet) man (naraḥ)
 
 ## mukta-m0-p10-v227
-[that-tenth-part](taddaśāṃśaṃ) [and](ca) [musk](kastūrī) [with-camphor](karpūrābhyāṃ) [well-perfumed](suvāsitaiḥ)
+that-tenth-part (taddaśāṃśaṃ) and (ca) musk (kastūrī) camphor-with (karpūrābhyāṃ) well-perfumed (suvāsitaiḥ)
 
 ## mukta-m0-p10-v228
-[that-tenth-part](taddaśāṃśaṃ) [O-great-goddess](mahādevi) [brahmins](brāhmaṇān) [should-feed](bhojayet) [beloved](priye)
+that-tenth-part (taddaśāṃśaṃ) O-great-goddess (mahādevi) brahmins (brāhmaṇān) should-feed (bhojayet) dear-one (priye)
 
 ## mukta-m0-p10-v229
-[pleasing](hṛdyaiḥ) [rice-pudding](pāyasa) [cakes-etc](pūpādyaiḥ) [with-juices](rasaiścaiva) [and-rejuvenatives](rasāyanaiḥ)
+delicious (hṛdyaiḥ) rice-pudding (pāyasa) cakes-etc (pūpādyaiḥ) juices-and-also (rasaiścaiva) elixirs (rasāyanaiḥ)
 
 ## mukta-m0-p10-v230
-[with-liquors](madyairmāṃsaiśca) [with-meats](māṃsaiśca) [and-fishes](matsyaiśca) [various-substances-increased](nānāvastūpabṛṃhitaiḥ)
+wines (madyaiḥ) meats-and (māṃsaiśca) fishes-and (matsyaiśca) various-things-filled (nānāvastūpabṛṃhitaiḥ)
 
 ## mukta-m0-p10-v231
-[should-worship](arcayed) [yoginis](yoginī) [heroes](vīrān) [tenth-part](daśāṃśaṃ) [mantra-practitioner](maṃtrasādhakaḥ)
+should-worship (arcayet) yogini (yoginī) heroes (vīrān) tenth-part (daśāṃśaṃ) mantra-practitioner (maṃtrasādhakaḥ)
 
 ## mukta-m0-p10-v232
-[bliss-enjoyments](ānaṃdabhogān) [enjoying](bhugjānaḥ) [on-earth](kṣoṇyāṃ) [plays](khelati) [embodied](kāyavat)
+bliss-enjoyments (ānaṃdabhogān) enjoying (bhugjānaḥ) on-earth (kṣoṇyāṃ) plays (khelati) body-like (kāyavat)
 
 ## mukta-m0-p10-v233
-[extreme-secrecy](atiguhyātva) [to-be-protected](yā) [rakṣyā] [not-to-be-given](na) [to-anyone](deyā) [yasyakasyacit]
+extreme-secrecy (atiguhyatva) which (yā) to-be-protected (rakṣyā) not (na) to-be-given (deyā) to-anyone (yasyakasyacit)
 
 ## mukta-m0-p10-v234
-[not-fallacious](akutarka) [skilled](pravīṇāya) [truth-devoted](tattvaniṣṭhāyadhīmate)
+without-fallacious-reasoning (akutarka) skilled (pravīṇāya) truth-devoted (tattvaniṣṭhāya) wise (dhīmate)
 
 ## mukta-m0-p10-v235
-[this-knowledge](eṣā) [vidyā] [should-be-given](pradātavyā) [truth](satyaṃ) [truth](satyaṃ) [I-speak](vadāmyaham)
+this (eṣā) knowledge (vidyā) to-be-given (pradātavyā) truth (satyaṃ) truth (satyaṃ) I-say (vadāmyaham)
 
 ## mukta-m0-p10-v236
-[this](etad) [knowledge-equal](vidyāsamaṃ) [none](nāsti) [not-was](na) [bhūtaṃ] [not-will-be](na) [bhaviṣyati]
+this (etad) knowledge-equal (vidyāsamaṃ) is-not (nāsti) not (na) past (bhūtaṃ) not (na) future (bhaviṣyati)
 
 ## mukta-m0-p10-v237
-[this](imāmabhyasyataḥ) [practicing](abhyasyataḥ) [of-man](puṃso) [liberation-path](mokṣamārgaḥ) [in-hand](karasthitaḥ)
+this (imām) practicing (abhyasyataḥ) man's (puṃso) liberation-path (mokṣamārgaḥ) in-hand (karasthitaḥ)
 
 ## mukta-m0-p10-v238
-[thus](ityānaṃdataṃtre) [in-ananda-tantra](ānaṃdataṃtre) [fifth](paṃcamaḥ) [chapter](paṭalaḥ)
+thus (ity) in-Ananda-tantra (ānaṃdataṃtre) fifth (paṃcamaḥ) chapter (paṭalaḥ)
 
 ## mukta-m0-p10-v239
-[sacrifice-king-rite](yāgarājakramaḥ) [all-purusharthas](sarvapuruṣārthaṃ) [great-fruit](mahāphalam)
+sacrifice-king-sequence (yāgarājakramaḥ) for-all-human-aims (sarvapuruṣārthaṃ) great-fruit (mahāphalam)
 
 ## mukta-m0-p10-v240
-[boon-fear-yoked](varābhayayutaṃ) [peaceful](śāṃtaṃ) [shakti-embraced](śaktyāśliṣṭaṃ) [mind-charming](manoharam)
+boon-fear-endowed (varābhayayutaṃ) peaceful (śāṃtaṃ) with-shakti-united (śaktyāśliṣṭaṃ) mind-charming (manoharam)
 
 ## mukta-m0-p10-v241
-[plunged-body](āplāvita) [śarīraḥ] [with-inner-meditation](sannaṃtardhyāyen) [great-goddess](maheśvarīm)
+bathed (āplāvita) body (śarīraḥ) well (san) inwardly-meditate (antardhyāyet) great-goddess (maheśvarīm)
 
 ## mukta-m0-p10-v242
-[pierced-six-lotuses](vibhinna) [ṣaṭsarojanma] [manifest](prakāśa) [own-form](nijavigrahām)
+pierced (vibhinna) six-lotus-born (ṣaṭsarojanma) manifest (prakāśa) own-form (nijavigrahām)
 
 ## mukta-m0-p10-v243
-[tripura-sundari](tripurasuṃdarīm)
+Tripura-Sundari (tripurasuṃdarīm)
 
 ## mukta-m0-p10-v244
-[going-out](nirgamya) [and](ca) [outside-village](bahirgrāmānmuktamūtramalavyathaḥ) [free-from-urine-feces-pain](muktamūtramalavyathaḥ)
+having-gone-out (nirgamya) and (ca) outside-village (bahirgrāmāt) freed-from-urine-feces-pain (muktamūtramalavyathaḥ)
 
 ## mukta-m0-p10-v245
-[well-scented-oil-anointed](sugaṃdhatailaliptasya) [paste-rubbed](piṣṭikodvarti) [his](tasya) [and](ca)
+fragrant-oil-anointed (sugaṃdhatailaliptasya) paste-rubbed (piṣṭikodvarti) his (tasya) and (ca)
 
 ## mukta-m0-p10-v246
-[ever](kadāpi) [kaulika](kauliko) [from-delusion](mohānna) [not](na) [rough-bath](rūkṣasnānamācaret)
+ever (kadāpi) kaula (kauliko) from-delusion (mohāt) not (na) dry-bath (rūkṣasnānam) should-do (ācaret)
 
 ## mukta-m0-p10-v247
-[head](mūrdhnitvā) [root-mantra](mūlamaṃtra) [with-japa](jāpenāṃ) [three-water-offerings](bhoṃjalitrayam)
+having-poured (mūrdhnitvā) root-mantra (mūlamaṃtra) with-chanting (jāpena) water-triple (aṃbhojalitrayam)
 
 ## mukta-m0-p10-v248
-[with-kusha](sakuśe) [with-flowers](sahapuṣpe) [with-sandal](sagaṃdhe) [copper-vessel](tāmrabhājane)
+with-kusha (sakuśe) with-flowers (sahapuṣpe) and (ca) with-fragrance (sagaṃdhe) copper-vessel (tāmrabhājane)
 
 ## mukta-m0-p10-v249
-[copper-silver-gold](tāmrarūpya) [suvarṇaistu] [made](racitaṃ) [that-praised](tatpraśasyate)
+copper-silver-gold (tāmrarūpyasuvarṇaiḥ) tu (tu) made (racitaṃ) that (tat) praised (praśasyate)
 
 ## mukta-m0-p10-v250
-[according-to-ability](yathā) [śakti] [and](ca) [satisfying](saṃtarpya) [should-enter-worship-shrine](praviśedyāgamaṃdiram)
+according-to-ability (yathāśakti) and (ca) having-satisfied (saṃtarpya) should-enter (praviśet) sacrifice-temple (yāgamaṃdiram)
