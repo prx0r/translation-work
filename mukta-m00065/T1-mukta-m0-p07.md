@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-[gloss](dīkṣāyogāt) [gloss](tathā) [gloss](īśasya) [gloss](śūdrādiḥ) [gloss](śivatām) [gloss](vrajet)
+[by-initiation-yoga](dīkṣāyogāt) [then](tathā) [of-īśa](īśasya) [śūdra-etc](śūdrādiḥ) [to-śivahood](śivatāṃ) [may-go](vrajet)
 
 ## mukta-m0-p07-v152
-[gloss](yathā) [gloss](kulālacakrasthaḥ) [gloss](avicchinnam) [gloss](bhramate) [gloss](ghaṭaḥ)
+[like](yathā) [potter-wheel-situated](kulālacakrasthaḥ) [uninterrupted](avicchinnam) [revolves](bhramate) [pot](ghaṭaḥ)
 
 ## mukta-m0-p07-v153
-[gloss](malam) [gloss](viṣamadam) [gloss](yadvat) [gloss](hanti) [gloss](vai) [gloss](mantratejasā)
+[impurity](malaṃ) [poison-giving](viṣamadam) [just-as](yadvat) [destroy](hanti) [indeed](vai) [by-mantra-tejas](mantratejasā)
 
 ## mukta-m0-p07-v154
-[gloss](syāt) [gloss](katakaphalaiḥ) [gloss](yogāt) [gloss](tadvat) [gloss](mantraiḥ) [gloss](tu) [gloss](mānavaḥ)
+[may-be](syāt) [katakaphala](katakaphalaiḥ) [by-yoga](yogāt) [so](tadvat) [by-mantras](mantraiḥ) [but](tu) [man](mānavaḥ)
 
 ## mukta-m0-p07-v155
-[gloss](tathaiva) [gloss](mantrasāmarthyāt) [gloss](malam) [gloss](hatvā) [gloss](śivī) [gloss](bhavet)
+[thus](tathaiva) [by-mantra-power](mantrasāmarthyāt) [impurity](malaṃ) [having-killed](hatvā) [śiva](śivī) [becomes](bhavet)
 
 ## mukta-m0-p07-v156
-[gloss](tathā) [gloss](īśa-mantra-saṃparkāt) [gloss](śivatvam) [gloss](jāyate) [gloss](paśoḥ)
+[thus](tathā) [īśa-mantra-contact](īśamantrasaṃparkāt) [śivahood](śivatvam) [arises](jāyate) [of-paśu](paśoḥ)
 
 ## mukta-m0-p07-v157
-[gloss](śaivācāryāḥ) [gloss](prayacchanti) [gloss](śivatvam) [gloss](sa) [gloss](carācare)
+[śaiva-teachers](śaivācāryāḥ) [bestow](prayacchanti) [śivahood](śivatvam) [in](sa) [movable-immovable](carācare)
 
 ## mukta-m0-p07-v158
-[gloss](ācāryaḥ) [gloss](api) [gloss](tathaiva) [gloss](atra) [gloss](śivatvam) [gloss](yāti) [gloss](mantravit)
+[teacher](ācāryaḥ) [also](api) [thus](tathā) [here](atra) [śivahood](śivatvam) [goes](yāti) [mantra-knower](mantravit)
 
 ## mukta-m0-p07-v159
-[gloss](saṃskriyante) [gloss](hi) [gloss](mantraiḥ) [gloss](ca) [gloss](deva-ācārya-tapasvinaḥ)
+[are-purified](saṃskriyante) [indeed](hi) [by-mantras](mantraiḥ) [and](ca) [gods-teachers-ascetics](devācāryatapasvinaḥ)
 
 ## mukta-m0-p07-v160
-[gloss](yathā) [gloss](pūjya-veda-jñaḥ) [gloss](tathā) [gloss](śūdraḥ) [gloss](api) [gloss](daiśikaḥ)
+[as](yathā) [venerable-veda-knower](pūjyavedajñaḥ) [so](tathā) [śūdra](śudraḥ) [also](api) [teacher](daiśikaḥ)
 
 ## mukta-m0-p07-v161
-[gloss](sa) [gloss](śivaḥ) [gloss](svayam) [gloss](eva) [gloss](syāt) [gloss](na) [gloss](anya-rūpaḥ) [gloss](kadācana)
+[he](sa) [śiva](śivaḥ) [himself](svayam) [indeed](eva) [is](syāt) [not-other-form](nānyarūpaḥ) [ever](kadācana)
 
 ## mukta-m0-p07-v162
-[gloss](mantrayogāt) [gloss](vibudhyante) [gloss](naṣṭa) [gloss](aniṣṭam) [gloss](tathā) [gloss](śive)
+[by-mantra-yoga](mantrayogāt) [awaken](vibudhyante) [destroyed](naṣṭa) [un-desired](aniṣṭam) [thus](tathā) [in-śiva](śive)
 
 ## mukta-m0-p07-v163
-[gloss](śaivācāryaḥ) [gloss](param) [gloss](sthānam) [gloss](tadvat) [gloss](tām) [gloss](mantranaukayā)
+[śaiva-teacher](śaivācāryaḥ) [supreme](param) [place](sthānam) [so](tadvat) [by-mantra-boat](mantranaukayā)
 
 ## mukta-m0-p07-v164
-[gloss](śeṣe) [gloss](tu) [gloss](ekaika-hāniḥ) [gloss](syāt) [gloss](sahasre) [gloss](ca) [gloss](śata-kramāt)
+[in-remainder](śeṣe) [but](tu) [one-by-one-loss](ekaikahāniḥ) [may-be](syāt) [in-thousand](sahasre) [and](ca) [hundred-order](śatakramāt)
 
 ## mukta-m0-p07-v165
-[gloss](pitāmaha-śatam) [gloss](yāvat) [gloss](viṣṇoḥ) [gloss](mānam) [gloss](vidhīyate)
+[grandfather-hundred](pitāmahaśatam) [until](yāvat) [of-viṣṇu](viṣṇoḥ) [measure](mānam) [is-prescribed](vidhīyate)
 
 ## mukta-m0-p07-v166
-[gloss](vinaśyanti) [gloss](tathā) [gloss](upendrāḥ) [gloss](asaṃkhyātāḥ) [gloss](pitāmahāḥ)
+[perish](vinaśyanti) [thus](tathā) [upendra](upendrāḥ) [countless](asaṃkhyātāḥ) [grandfathers](pitāmahāḥ)
 
 ## mukta-m0-p07-v167
-[gloss](sādākhya-nimiṣeṇa) [gloss](īśaḥ) [gloss](layam) [gloss](yāti) [gloss](na) [gloss](saṃśayaḥ)
+[in-sādākhya-blink](sādākhyanimiṣeṇa) [īśa](īśaḥ) [dissolution](layam) [goes](yāti) [no](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p07-v168
-[gloss](śivāt) [gloss](parataram) [gloss](na) [gloss](asti) [gloss](iti) [gloss](śāstreṣu) [gloss](niścayaḥ)
+[than-śiva](śivāt) [higher](parataram) [not-is](nāsti) [thus](iti) [in-scriptures](śāstreṣu) [certainty](niścayaḥ)
 
 ## mukta-m0-p07-v169
-[gloss](tasmāt) [gloss](śivaditaḥ) [gloss](mantraḥ) [gloss](siddhi-mukti-phala-pradaḥ)
+[therefore](tasmāt) [than-śiva](śivāt) [mantra](mantraḥ) [siddhi-liberation-fruit-giving](siddhimuktiphalapradaḥ)
 
 ## mukta-m0-p07-v170
-[gloss](mantraiḥ) [gloss](śivādhvare) [gloss](jātaḥ) [gloss](sa) [gloss](śūdraḥ) [gloss](syāt) [gloss](katham) [gloss](punaḥ)
+[by-mantras](mantraiḥ) [in-śiva-sacrifice](śivādhvare) [born](jātaḥ) [he](sa) [śūdra](śūdraḥ) [may-be](syāt) [how](katham) [again](punaḥ)
 
 ## mukta-m0-p07-v171
-[gloss](tathaiva) [gloss](pāpa-hānam) [gloss](ca) [gloss](prākṛtāḥ) [gloss](tu) [gloss](prajāyate)
+[thus](tathaiva) [sin-destruction](pāpahānam) [and](ca) [natural](prākṛtāḥ) [but](tu) [are-born](prajāyate)
 
 ## mukta-m0-p07-v172
-[gloss](lakṣyāḥ) [gloss](vipra-ādi-kācārāt) [gloss](nārakīṇaḥ) [gloss](na) [gloss](tārakāḥ)
+[seen](lakṣyāḥ) [brahmin-etc-practices](viprādikācārān) [hellish](nārakīṇaḥ) [not](na) [liberators](tārakāḥ)
 
 ## mukta-m0-p07-v173
-[gloss](na) [gloss](bhaveyuḥ) [gloss](tadā) [gloss](nūnam) [gloss](dvijāḥ) [gloss](deva-ādi-daiśikāḥ)
+[not](na) [may-be](bhaveyuḥ) [then](tadā) [certainly](nūnam) [twice-born](dvijāḥ) [gods-etc-teachers](devādidaiśikāḥ)
 
 ## mukta-m0-p07-v174
-[gloss](viṣa-bhūta-graha-ādyāḥ) [gloss](ca) [gloss](nigṛhyante) [gloss](hi) [gloss](mantrataḥ)
+[poison-spirits-planets-etc](viṣabhūtagrahādyāḥ) [and](ca) [are-restrained](nigṛhyante) [indeed](hi) [by-mantra](mantrataḥ)
 
 ## mukta-m0-p07-v175
-[gloss](carācaram) [gloss](prapadyeta) [gloss](śivatvam) [gloss](tatkṣaṇāt) [gloss](dhruvam)
+[movable-immovable](carācaram) [attains](prapadyeta) [śivahood](śivatvam) [at-that-moment](tatkṣaṇāt) [certainly](dhruvam)
