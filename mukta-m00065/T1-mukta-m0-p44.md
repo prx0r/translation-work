@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-rakṣaḥ-dvitaya-kumbhīra sarpacakra-āsyakaṃ ca bham
-
+[gloss](rakṣodvitayakumbhīra) [gloss](sarpacakrāsyakaṃ) [gloss](ca) [gloss](bham)
 ## mukta-m0-p44-v1077
-aśvinau ca yamaḥ vahniḥ prajā-indra-indu-haraḥ aditiḥ
-
+[gloss](aśvinau) [gloss](ca) [gloss](yamo) [gloss](vahniḥ) [gloss](prajendrenduharo'ditiḥ)
 ## mukta-m0-p44-v1078
-tvaṣṭā vāyuḥ sura-indraḥ agniḥ mitra-indrau yāvat-pām-patiḥ
-
+[gloss](tvaṣṭā) [gloss](vāyuḥ) [gloss](surendro'gnirmitrendrau) [gloss](yāvatpāmpatiḥ)
 ## mukta-m0-p44-v1079
-viṣṇuḥ vasuḥ aja-eka-ādi-pādaḥ ahi-budhna pūṣa-kāḥ
-
+[gloss](viṣṇurvasurajaikādipādahirbudhna) [gloss](pūṣakāḥ)
 ## mukta-m0-p44-v1080
-pumān gadī sa-vīṇā ca yoṣit na mithunaṃ dhanuḥ
-
+[gloss](pumān) [gloss](gadī) [gloss](savīṇā) [gloss](ca) [gloss](yoṣitta) [gloss](nmithunaṃ) [gloss](dhanuḥ)
 ## mukta-m0-p44-v1081
-strī nauḥ sthūla-ulkā-asi-bhṛt kanyā tulā-dhāraḥ naraḥ tulā
-
+[gloss](strī) [gloss](naustholkāsibhṛtkanyā) [gloss](tulādhāro) [gloss](narastulā)
 ## mukta-m0-p44-v1082
-meṣa-ādyāḥ pañca ca eva anye sva-nāma-tulya-rūpakāḥ
-
+[gloss](meṣādyāḥ) [gloss](pañca) [gloss](caivānye) [gloss](svanāmatulyarūpakāḥ)
 ## mukta-m0-p44-v1083
-hema-ābhaḥ sa-kirīṭaḥ ca deva-rājaḥ sura-āvṛtaḥ
-
+[gloss](hemābhaḥ) [gloss](sakirīṭaśca) [gloss](devarājaḥ) [gloss](surāvṛtaḥ)
 ## mukta-m0-p44-v1084
-chāga-sthaḥ sākṣa-sūtra-ugraḥ sapta-arcis śakti-dhārakaḥ
-
+[gloss](chāgasthaḥ) [gloss](sākṣasūtrograḥ) [gloss](saptārciḥ) [gloss](śaktidhārakaḥ)
 ## mukta-m0-p44-v1085
-rakta-hṛt-pāśa-bhṛt kṛṣṇaḥ mahiṣa-sthaḥ ugra-dūtavān
-
+[gloss](raktahṛkpāśabhṛtkṛṣṇo) [gloss](mahiṣasthogradūtavān)
 ## mukta-m0-p44-v1086
-puṃ-sthita khaḍga-hastaḥ ca nīla-ābhaḥ rākṣasa-āvṛtaḥ
-
+[gloss](puṃsthita) [gloss](khaḍgahastaśca) [gloss](nīlābho) [gloss](rākṣasāvṛtaḥ)
 ## mukta-m0-p44-v1087
-sarva-ābharaṇa-saṃyuktaḥ varuṇaḥ pīta-vastra-bhṛt
-
+[gloss](sarvābharaṇasaṃyukto) [gloss](varūṇaḥ) [gloss](pītavastrabhṛt)
 ## mukta-m0-p44-v1088
-rakta-akṣaḥ rakta-vāsaḥ ca mṛga-sthaḥ caṅkuśī dhvajī
-
+[gloss](raktakṣo) [gloss](raktavāsaśca) [gloss](mṛgasthaścaṅkuśī) [gloss](dhvajī)
 ## mukta-m0-p44-v1089
-dhaneśaḥ vara-daḥ kāryaḥ nānā-ābharaṇa-maṇḍitaḥ
-
+[gloss](dhaneśo) [gloss](varadaḥ) [gloss](kāryo) [gloss](nānābharaṇamaṇḍitaḥ)
 ## mukta-m0-p44-v1090
-īśānaḥ ahi-indu-bhṛt ca ete loka-pālāḥ dvi-bāhavaḥ
-
+[gloss](īśāno'hīndubhṛccaite) [gloss](lokapālā) [gloss](dvibāhavaḥ)
 ## mukta-m0-p44-v1091
-viśvakarmā sadā gauraḥ jñāna-mudrā-akṣa-sūtra-bhṛt
-
+[gloss](viśvakarmā) [gloss](sadā) [gloss](gauro) [gloss](jñānamudrākṣasūtrabhṛt)
 ## mukta-m0-p44-v1092
-ālīḍha-karaṇa-āsaktaṃ mahā-kāyaṃ su-bhīṣaṇam
-
+[gloss](ālīḍhakaraṇāsaktaṃ) [gloss](mahākāyaṃ) [gloss](subhīṣaṇam)
 ## mukta-m0-p44-v1093
-pīta-dhvaja-dharaṃ vāme tarjanīṃ vā hṛt-agrataḥ
-
+[gloss](pītadhvajadharaṃ) [gloss](vāme) [gloss](tarjanīṃ) [gloss](vā) [gloss](hṛdagrataḥ)
 ## mukta-m0-p44-v1094
-saṃpīḍya rākasān padbhyāṃ muñcan nādaṃ marut-sutam
-
+[gloss](saṃpīḍya) [gloss](rākasān) [gloss](padbhyāṃ) [gloss](muñcannādaṃmarutsutam)
 ## mukta-m0-p44-v1095
-skandha-yakṣa-anvitā nityaṃ kartavyā yoṣit-anvitāḥ
-
+[gloss](skandhayakṣānvitā) [gloss](nityaṃ) [gloss](kartavyā) [gloss](yoṣidanvitāḥ)
 ## mukta-m0-p44-v1096
-mālā-bhṛtaḥ athavā hṛṣṭāḥ kha-sthā vidyādharāḥ sadā
-
+[gloss](mālābhṛto'thavā) [gloss](hṛṣṭāḥ) [gloss](khasthā) [gloss](vidyādharāḥ) [gloss](sadā)
 ## mukta-m0-p44-v1097
-piṅga-varvara-keśa-aśva vetālā vikṛta-ānanāḥ
-
+[gloss](piṅgavarvara) [gloss](keśāśva) [gloss](vetālā) [gloss](vikṛtānanāḥ)
 ## mukta-m0-p44-v1098
-kapāla-mālinaḥ śūla-dhāriṇaḥ kṣetra-pālakāḥ
-
+[gloss](kapālamālinaḥ) [gloss](śūladhārīṇaḥ) [gloss](kṣetrapālakāḥ)
 ## mukta-m0-p44-v1099
-kṛśāḥ mahodarāḥ pretā khalu-gallāḥ ca lomaśāḥ
-
+[gloss](kṛśā) [gloss](mahodarāḥ) [gloss](pretā) [gloss](khalva) [gloss](gallāśca) [gloss](lomaśāḥ)
 ## mukta-m0-p44-v1100
-sva-aṅga-varṇa-dharāḥ sarvāḥ yathā-uktaṃ brahma-yāmale
+[gloss](svāṅgavarṇadharāḥ) [gloss](sarvā) [gloss](yathoktaṃ) [gloss](brahmayāmale)
