@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "prāpya",
-"quick_gloss": "having-obtained"
+"quick_gloss": "having-reached"
 },
 {
 "surface": "tatra",
@@ -16,15 +16,15 @@
 },
 {
 "surface": "balasthānaṃ",
-"quick_gloss": "strength+place"
+"quick_gloss": "power-place"
 },
 {
 "surface": "dīptaratneṣu",
-"quick_gloss": "in+shining+jewels"
+"quick_gloss": "in-shining-jewels"
 },
 {
 "surface": "veśmasu",
-"quick_gloss": "in+houses"
+"quick_gloss": "in-houses"
 }
 ]
 },
@@ -45,15 +45,15 @@
 },
 {
 "surface": "mahāyāgaṃ",
-"quick_gloss": "great+sacrifice"
+"quick_gloss": "great-sacrifice"
 },
 {
 "surface": "durllabhaṃ",
-"quick_gloss": "difficult"
+"quick_gloss": "difficult-to-obtain"
 },
 {
 "surface": "marutāmapi",
-"quick_gloss": "even+of-gods"
+"quick_gloss": "even-of-winds"
 }
 ]
 },
@@ -65,12 +65,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "anyathā",
-"quick_gloss": "otherwise"
-},
-{
-"surface": "karaṇād",
-"quick_gloss": "by-doing"
+"surface": "anyathākaraṇād",
+"quick_gloss": "by-doing-otherwise"
 },
 {
 "surface": "devī",
@@ -94,12 +90,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "prāmāṇike",
-"quick_gloss": "on-this"
+"surface": "prāmāṇike'smin",
+"quick_gloss": "in-this-authoritative"
 },
 {
 "surface": "suśroṇi",
-"quick_gloss": "auspicious-hipped"
+"quick_gloss": "O-fair-hipped"
 },
 {
 "surface": "mārge",
@@ -107,7 +103,7 @@
 },
 {
 "surface": "jīvati",
-"quick_gloss": "living"
+"quick_gloss": "lives"
 },
 {
 "surface": "viśvasan",
@@ -131,7 +127,11 @@
 "quick_gloss": "in-mantra"
 },
 {
-"surface": "tu karttavye",
+"surface": "tu",
+"quick_gloss": "but"
+},
+{
+"surface": "karttavye",
 "quick_gloss": "to-be-done"
 },
 {
@@ -157,7 +157,7 @@
 "tokens": [
 {
 "surface": "vṛdhā",
-"quick_gloss": "old"
+"quick_gloss": "growth"
 }
 ]
 },
@@ -169,16 +169,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "paśya",
-"quick_gloss": "behold"
-},
-{
-"surface": "viśvāsamāhātmyaṃ",
-"quick_gloss": "faith+greatness"
+"surface": "paśyaviśvāsamāhātmyaṃ",
+"quick_gloss": "see-faith-greatness"
 },
 {
 "surface": "śilādārumṛdādikam",
-"quick_gloss": "stone+wood+earth+etc"
+"quick_gloss": "stone-wood-clay-etc"
 }
 ]
 },
@@ -195,7 +191,7 @@
 },
 {
 "surface": "jaḍadravyaṃ",
-"quick_gloss": "inert+substance"
+"quick_gloss": "inert-substance"
 },
 {
 "surface": "kena",
@@ -220,7 +216,7 @@
 "tokens": [
 {
 "surface": "karmaśraddhā",
-"quick_gloss": "work+faith"
+"quick_gloss": "action-faith"
 },
 {
 "surface": "saṃpradāyā",
@@ -228,11 +224,11 @@
 },
 {
 "surface": "vubhāvetau",
-"quick_gloss": "both"
+"quick_gloss": "both-these"
 },
 {
 "surface": "pravarttakau",
-"quick_gloss": "promoters"
+"quick_gloss": "activators"
 }
 ]
 },
@@ -245,11 +241,19 @@
 "tokens": [
 {
 "surface": "sadāmalīmasā",
-"quick_gloss": "always+stainless"
+"quick_gloss": "always-impure"
 },
 {
-"surface": "mūrkhāścaṃḍālādyāśca",
+"surface": "mūrkhāś",
 "quick_gloss": "fools"
+},
+{
+"surface": "caṃḍālādyāś",
+"quick_gloss": "caṇḍāla-etc"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "jātayaḥ",
@@ -269,20 +273,36 @@
 "quick_gloss": "no-conduct"
 },
 {
-"surface": "na ca",
-"quick_gloss": "nor"
+"surface": "na",
+"quick_gloss": "not"
 },
 {
-"surface": "vā śaucaṃ",
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "vā",
+"quick_gloss": "or"
+},
+{
+"surface": "śaucaṃ",
 "quick_gloss": "purity"
 },
 {
-"surface": "na vaiduṣyaṃ",
-"quick_gloss": "no-learning"
+"surface": "na",
+"quick_gloss": "not"
 },
 {
-"surface": "na dhīguṇāḥ",
-"quick_gloss": "no-intellect+qualities"
+"surface": "vaiduṣyaṃ",
+"quick_gloss": "learning"
+},
+{
+"surface": "na",
+"quick_gloss": "not"
+},
+{
+"surface": "dhīguṇāḥ",
+"quick_gloss": "intellect-qualities"
 }
 ]
 },
@@ -299,11 +319,15 @@
 },
 {
 "surface": "nāmamanaso",
-"quick_gloss": "named"
+"quick_gloss": "of-mind-named"
 },
 {
-"surface": "dṛḍhatāmaṃtrasādhane",
+"surface": "dṛḍhatā",
 "quick_gloss": "firmness"
+},
+{
+"surface": "maṃtrasādhane",
+"quick_gloss": "in-mantra-accomplishment"
 }
 ]
 },
@@ -320,11 +344,11 @@
 },
 {
 "surface": "viśvāsamāpannaḥ",
-"quick_gloss": "faith-obtained"
+"quick_gloss": "having-obtained-faith"
 },
 {
 "surface": "phalārthiphalavigrahaḥ",
-"quick_gloss": "fruit-desiring"
+"quick_gloss": "desiring-fruit-fruit-form"
 }
 ]
 },
@@ -336,12 +360,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "brāhmaṇakṣatriya viśā",
-"quick_gloss": "brahmin+kshatriya+vaishya"
+"surface": "brāhmaṇakṣatriya",
+"quick_gloss": "brahmin-kshatriya"
 },
 {
-"surface": "madhikāro'traśāsanam",
-"quick_gloss": "authority+here+rule"
+"surface": "viśāmadhikāro'traśāsanam",
+"quick_gloss": "merchant-authority-here-rule"
 }
 ]
 },
@@ -354,11 +378,15 @@
 "tokens": [
 {
 "surface": "vīraśuśrūṣaṇaṃ",
-"quick_gloss": "hero+service"
+"quick_gloss": "hero-service"
 },
 {
-"surface": "teṣāmabhiṣṭaphalasiddhayaḥ",
-"quick_gloss": "of-them"
+"surface": "teṣām",
+"quick_gloss": "their"
+},
+{
+"surface": "abhiṣṭaphalasiddhayaḥ",
+"quick_gloss": "desired-fruit-accomplishments"
 }
 ]
 },
@@ -375,11 +403,11 @@
 },
 {
 "surface": "paṇyalābhārdhaṃ",
-"quick_gloss": "trade+profit+half"
+"quick_gloss": "merchandise-profit-half"
 },
 {
 "surface": "sudrādernakadācana",
-"quick_gloss": "of-shudra+never"
+"quick_gloss": "shudra-never"
 }
 ]
 },
@@ -392,15 +420,15 @@
 "tokens": [
 {
 "surface": "ekaivajātirnārīti",
-"quick_gloss": "one+birth+woman"
+"quick_gloss": "one-only-caste-woman-thus"
 },
 {
 "surface": "grāhyā",
-"quick_gloss": "to-be-taken"
+"quick_gloss": "to-be-accepted"
 },
 {
 "surface": "lakṣaṇasaṃbhave",
-"quick_gloss": "when+marks+occur"
+"quick_gloss": "when-marks-present"
 }
 ]
 },
@@ -413,11 +441,11 @@
 "tokens": [
 {
 "surface": "pūjāsādhanametā",
-"quick_gloss": "worship+means"
+"quick_gloss": "worship-means-these"
 },
 {
 "surface": "mayāsṛṣṭā",
-"quick_gloss": "by-me+created"
+"quick_gloss": "by-me-created"
 },
 {
 "surface": "mṛgīdṛśaḥ",
@@ -434,15 +462,15 @@
 "tokens": [
 {
 "surface": "gāvastu",
-"quick_gloss": "cows"
+"quick_gloss": "cows-indeed"
 },
 {
 "surface": "pṛṣṭhatomedhyā",
-"quick_gloss": "back+pure"
+"quick_gloss": "pure-from-back"
 },
 {
 "surface": "medhyāvaktreṇa",
-"quick_gloss": "pure+by-mouth"
+"quick_gloss": "pure-by-mouth"
 },
 {
 "surface": "vādinaḥ",
@@ -459,15 +487,23 @@
 "tokens": [
 {
 "surface": "strīmukhaṃ",
-"quick_gloss": "woman+mouth"
+"quick_gloss": "woman-mouth"
 },
 {
-"surface": "tu sadā",
+"surface": "tu",
+"quick_gloss": "but"
+},
+{
+"surface": "sadā",
 "quick_gloss": "always"
 },
 {
-"surface": "śuddhirnocciṣṭaṃ",
+"surface": "śuddhir",
 "quick_gloss": "purity"
+},
+{
+"surface": "nocciṣṭaṃ",
+"quick_gloss": "no-leftover"
 },
 {
 "surface": "tatra",
@@ -475,7 +511,7 @@
 },
 {
 "surface": "vidyate",
-"quick_gloss": "is-known"
+"quick_gloss": "exists"
 }
 ]
 },
@@ -492,19 +528,19 @@
 },
 {
 "surface": "na",
-"quick_gloss": "no"
+"quick_gloss": "not"
 },
 {
 "surface": "yajño'sti",
-"quick_gloss": "sacrifice"
+"quick_gloss": "sacrifice-exists"
 },
 {
 "surface": "na",
-"quick_gloss": "no"
+"quick_gloss": "not"
 },
 {
 "surface": "tapo'stina",
-"quick_gloss": "austerity"
+"quick_gloss": "asceticism-exists-not"
 },
 {
 "surface": "vā",
@@ -525,11 +561,11 @@
 "tokens": [
 {
 "surface": "aṣṭāhutirmahāyāge",
-"quick_gloss": "eight+oblations"
+"quick_gloss": "eight-offering-great-sacrifice"
 },
 {
 "surface": "pradhānaṃ",
-"quick_gloss": "chief"
+"quick_gloss": "principal"
 },
 {
 "surface": "dūtikāḥ",
@@ -550,7 +586,7 @@
 "tokens": [
 {
 "surface": "ānīyaghaṭiyatyeṣā",
-"quick_gloss": "bringing+uniting"
+"quick_gloss": "bringing-unites-this"
 },
 {
 "surface": "tasmād",
@@ -578,12 +614,16 @@
 "quick_gloss": "messenger"
 },
 {
-"surface": "tena budhaiḥ",
+"surface": "tena",
+"quick_gloss": "by-that"
+},
+{
+"surface": "budhaiḥ",
 "quick_gloss": "by-wise"
 },
 {
 "surface": "proktā",
-"quick_gloss": "called"
+"quick_gloss": "spoken"
 },
 {
 "surface": "ciṃtā",
@@ -591,7 +631,7 @@
 },
 {
 "surface": "saṃtāparodhinī",
-"quick_gloss": "distress+removing"
+"quick_gloss": "sorrow-obstructing"
 }
 ]
 },
@@ -604,19 +644,19 @@
 "tokens": [
 {
 "surface": "bhoginībhogalakṣmīśca",
-"quick_gloss": "enjoyer+enjoyment+lakshmi"
+"quick_gloss": "enjoyer-enjoyment-prosperity-and"
 },
 {
 "surface": "tasyāḥ",
-"quick_gloss": "of-her"
+"quick_gloss": "her"
 },
 {
 "surface": "paryāya",
-"quick_gloss": "synonym"
+"quick_gloss": "synonyms"
 },
 {
 "surface": "sūktayaḥ",
-"quick_gloss": "hymns"
+"quick_gloss": "well-said"
 }
 ]
 }
