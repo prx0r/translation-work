@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p34-v826
-[gloss](hara) [gloss](ca) [gloss](bahurūpa) [gloss](ca) [gloss](tryambaka) [gloss](ca) [gloss](sureśvara)
+[hara](hara) [ca](ca) [bahu-rūpa](bahurūpa) [ca](ca) [tryambaka](tryambaka) [ca](ca) [sureśvara](sureśvaraḥ)
 
 ## mukta-m0-p34-v827
-[gloss](sadyaḥ) [gloss](prabhṛti) [gloss](jau) [gloss](dvau) [gloss](dvau) [gloss](tadvat) [gloss](kuḍya) [gloss](abja) [gloss](saṃyutāḥ)
+[sadya](sadyaḥ) [prabhṛti-jau](prabhṛtijau) [dvau](dvau) [dvau](dvau) [tadvat-kuḍya-abja-saṃyutāḥ](tadvatkuḍyabjasaṃyutāḥ)
 
 ## mukta-m0-p34-v828
-[gloss](vṛṣa) [gloss](sthā) [gloss](vara) [gloss](dāḥ) [gloss](kuṇḍī) [gloss](śūla) [gloss](paṅkaja) [gloss](pāṇayaḥ)
+[vṛṣa-sthā](vṛṣasthā) [vara-dāḥ](varadāḥ) [kuṇḍī-śūla-paṅkaja-pāṇayaḥ](kuṇḍīśūlapaṅkajapāṇayaḥ)
 
 ## mukta-m0-p34-v829
-[gloss](śaṅkha) [gloss](cakra) [gloss](bhṛtam) [gloss](vāme) [gloss](śeṣe) [gloss](śānti) [gloss](gadā) [gloss](bhṛtam)
+[śaṅkha-cakra-bhṛtam](śaṅkhacakrabhṛtaṃ) [vāme](vāme) [śeṣe](śeṣe) [śānti-gadā-bhṛtam](śāntigadābhṛtam)
 
 ## mukta-m0-p34-v830
-[gloss](śrīvatsa) [gloss](kaustubha) [gloss](uraskaṃ) [gloss](pīna) [gloss](aṅgaṃ) [gloss](pṛthu) [gloss](vakṣasam)
+[śrīvatsa-kaustubha-uraskam](śrīvatsakaustubhoraskaṃ) [pīna-aṅgam](pīnāṅgaṃ) [pṛthu-vakṣasam](pṛthuvakṣasam)
 
 ## mukta-m0-p34-v831
-[gloss](prasanna) [gloss](vadanaṃ) [gloss](saumyaṃ) [gloss](sarva) [gloss](ābharaṇa) [gloss](bhūṣitam)
+[prasanna-vadanam](prasannavadanaṃ) [saumyam](saumyaṃ) [sarva-ābharaṇa-bhūṣitam](sarvābharaṇabhūṣitam)
 
 ## mukta-m0-p34-v832
-[gloss](śaṅkha) [gloss](cakra) [gloss](dhare) [gloss](kārye) [gloss](tat) [gloss](saumya) [gloss](āgneya) [gloss](pārśvataḥ)
+[śaṅkha-cakra-dhare](śaṅkhacakradhare) [kārye](kārye) [tat-saumya-āgneya-pārśvataḥ](tatsaumyāgneyapārśvataḥ)
 
 ## mukta-m0-p34-v833
-[gloss](vāme) [gloss](abhaya) [gloss](pradaṃ) [gloss](śeṣe) [gloss](śaṅkha) [gloss](hastaṃ) [gloss](dvi) [gloss](bhāhukam)
+[vāme-abhaya-pradam](vāme'bhayapradaṃ) [śeṣe](śeṣe) [śaṅkha-hastam](śaṅkhahastaṃ) [dvi-bhāhukam](dvibhāhukam)
 
 ## mukta-m0-p34-v834
-[gloss](kruddha) [gloss](udyata) [gloss](hastaḥ) [gloss](ca) [gloss](prāsāda) [gloss](sthaḥ) [gloss](sadā) [gloss](mataḥ)
+[kruddha](kruddha) [udyata-hastaśca](udyatahastaśca) [prāsāda-sthaḥ](prāsādasthaḥ) [sadā](sadā) [mataḥ](mataḥ)
 
 ## mukta-m0-p34-v835
-[gloss](sandaṣṭa) [gloss](oṣṭha) [gloss](puṭaḥ) [gloss](kruddhaḥ) [gloss](viṣṇuḥ) [gloss](aṣṭa) [gloss](bhujaḥ) [gloss](mataḥ)
+[sandaṣṭa-oṣṭha-puṭaḥ](sandaṣṭauṣṭhapuṭaḥ) [kruddhaḥ](kruddho) [viṣṇu-raṣṭa-bhujaḥ](viṣṇuraṣṭabhujo) [mataḥ](mataḥ)
 
 ## mukta-m0-p34-v836
-[gloss](cakraṃ) [gloss](cāpaṃ) [gloss](ca) [gloss](khetaṃ) [gloss](ca) [gloss](śaṅkhaṃ) [gloss](vāma) [gloss](kare) [gloss](tathā)
+[cakram](cakraṃ) [cāpam](cāpaṃ) [ca](ca) [khetam](khetaṃ) [ca](ca) [śaṅkham](śaṅkhaṃ) [vāma-kare](vāmakare) [tathā](tathā)
 
 ## mukta-m0-p34-v837
-[gloss](eka) [gloss](āsyaḥ) [gloss](catur) [gloss](āsyaḥ) [gloss](ca) [gloss](tri) [gloss](mukhaḥ) [gloss](vā) [gloss](maye) [gloss](mate)
+[eka-āsyaśca](ekāsyaśca) [catur-āsyaśca](caturāsyaśca) [tri-mukhaḥ](trimukho) [vā](vā) [maye](maye) [mate](mate)
 
 ## mukta-m0-p34-v838
-[gloss](tat) [gloss](tri) [gloss](aṃśa) [gloss](vistaraṃ) [gloss](ca) [gloss](eva) [gloss](pucchaḥ) [gloss](adhaṃ) [gloss](sapta) [gloss](bhāgaśaḥ)
+[tat-tri-aṃśa-vistaram](tattryaṃśavistaraṃ) [caiva](caiva) [pucchaḥ-adham](puccho'dhaṃ) [sapta-bhāgaśaḥ](saptabhāgaśaḥ)
 
 ## mukta-m0-p34-v839
-[gloss](hastau) [gloss](kroḍa) [gloss](samīpa) [gloss](sthau) [gloss](pādau) [gloss](jaṭhara) [gloss](pārśvataḥ)
+[hastau](hastau) [kroḍa-samīpa-sthau](kroḍasamīpasthau) [pādau](pādau) [jaṭhara-pārśvataḥ](jaṭharapārśvataḥ)
 
 ## mukta-m0-p34-v840
-[gloss](ardha) [gloss](aṅgulaṃ) [gloss](tu) [gloss](tat) [gloss](netraṃ) [gloss](dvi) [gloss](sārdha) [gloss](eka) [gloss](ardha) [gloss](bhāgataḥ)
+[ardha-aṅgulam](ardhāṅgulaṃ) [tu](tu) [tat-netram](tannetraṃ) [dvi-sārdha-eka-ardha-bhāgataḥ](dvisārdhaikārdhabhāgataḥ)
 
 ## mukta-m0-p34-v841
-[gloss](śeṣaṃ) [gloss](rohita) [gloss](vat) [gloss](kuryāt) [gloss](matsya) [gloss](rūpa) [gloss](dhare) [gloss](vibhau)
+[śeṣam](śeṣaṃ) [rohita-vat-kuryāt](rohitavatkuryāt) [matsya-rūpa-dhare](matsyarūpadhare) [vibhau](vibhau)
 
 ## mukta-m0-p34-v842
-[gloss](tat) [gloss](dvi) [gloss](aṃśa) [gloss](madhyataḥ) [gloss](vṛttaṃ) [gloss](kalā) [gloss](hīnaṃ) [gloss](tu) [gloss](pārśvayoḥ)
+[tat-dvi-aṃśa-madhyataḥ](taddvyaṃśamadhyato) [vṛttam](vṛttaṃ) [kalā-hīnam](kalāhīnaṃ) [tu](tu) [pārśvayoḥ](pārśvayoḥ)
 
 ## mukta-m0-p34-v843
-[gloss](dvi) [gloss](guṇaṃ) [gloss](pādataḥ) [gloss](dairghyāt) [gloss](grīvāṃ) [gloss](mastaka) [gloss](saṃyutām)
+[dvi-guṇam](dviguṇaṃ) [pādataḥ](pādato) [dairghyāt-grīvām](dairghyādgrīvāṃ) [mastaka-saṃyutām](mastakasaṃyutām)
 
 ## mukta-m0-p34-v844
-[gloss](nāsā) [gloss](akṣi) [gloss](nakha) [gloss](karṇa) [gloss](ādi) [gloss](jñātvā) [gloss](kūrmaṃ) [gloss](vivartayet)
+[nāsā-akṣi-nakha-karṇa-ādi](nāsākṣinakhakarṇādi) [jñātvā](jñātvā) [kūrmam](kūrmaṃ) [vivartayet](vivartayet)
 
 ## mukta-m0-p34-v845
-[gloss](hanū) [gloss](tat) [gloss](vaktra) [gloss](bhāge) [gloss](ca) [gloss](dairghyāt) [gloss](sapta) [gloss](aṅgulau) [gloss](matau)
+[hanū](hanū) [tat-vaktra-bhāge](tadvaktrabhāge) [ca](ca) [dairghyāt-sapta-aṅgulau](dairghyātsaptāṅgulau) [matau](matau)
 
 ## mukta-m0-p34-v846
-[gloss](daṃṣṭre) [gloss](ca) [gloss](tri) [gloss](aṅgule) [gloss](vaktre) [gloss](sita) [gloss](ṛṣi) [gloss](kalikā) [gloss](upame)
+[daṃṣṭre](daṃṣṭre) [ca](ca) [tri-aṅgule](tryaṅgule) [vaktre](vaktre) [sita-ṛṣi-kalikā-upame](sitarṣikalikopame)
 
 ## mukta-m0-p34-v847
-[gloss](prāṅ) [gloss](māna) [gloss](ādi) [gloss](avahīnaṃ) [gloss](tu) [gloss](cakra) [gloss](gāruṇa) [gloss](locanam)
+[prāṅ-māna-ādi-avahīnam](prāṅmānādyavahīnaṃ) [tu](tu) [cakra-gāruṇa-locanam](cakragāruṇalocanam)
 
 ## mukta-m0-p34-v848
-[gloss](gadā) [gloss](cakra) [gloss](abja) [gloss](śaṅkha) [gloss](āḍhyam) [gloss](ālīḍha) [gloss](karaṇe) [gloss](sthitam)
+[gadā-cakra-abja-śaṅkha-āḍhyam](gadācakrābjaśaṅkhāḍhyam) [ālīḍha-karaṇe](ālīḍhakaraṇe) [sthitam](sthitam)
 
 ## mukta-m0-p34-v849
-[gloss](evaṃ) [gloss](varāha) [gloss](rūpaṃ) [gloss](syāt) [gloss](vana) [gloss](mālā) [gloss](vibhūṣitam)
+[evam](evaṃ) [varāha-rūpam](varāharūpaṃ) [syāt](syād) [vana-mālā-vibhūṣitam](vanamālāvibhūṣitam)
 
 ## mukta-m0-p34-v850
-[gloss](nara) [gloss](aṅgaṃ) [gloss](siṃha) [gloss](vaktraṃ) [gloss](ca) [gloss](vṛtta) [gloss](akṣaṃ) [gloss](bhrukuṭī) [gloss](yutam)
+[nara-aṅgam](narāṅgaṃ) [siṃha-vaktram](siṃhavaktraṃ) [ca](ca) [vṛtta-akṣam](vṛttākṣaṃ) [bhrukuṭī-yutam](bhrukuṭīyutam)

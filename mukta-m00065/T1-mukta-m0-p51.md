@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p51-v1251
-[therefore](tasmāt) [following+liṅga](liṅgānugaṃ) [pedestal](pīṭhaṃ) [to-be-made](kartavyaṃ) [in-maker's-life](kartṛjīvane)
+therefore(tasmāt) linga-following(liṅgānugaṃ) pedestal(pīṭhaṃ) should-be-made(kartavyaṃ) in-life-of-maker(kartṛjīvane)
 
 ## mukta-m0-p51-v1252
-[if](yadi) [be](syāt) [afflicted](pīḍyate) [by-diseases](rogaiḥ) [maker](kartā) [kingdom](rāṣṭraṃ) [guru](gurūḥ) [so](tathā)
+if(yadi) be(syāt) afflicted(pīḍyate) by-diseases(rogaiḥ) maker(kartā) kingdom(rāṣṭraṃ) guru(gurūḥ) likewise(tathā)
 
 ## mukta-m0-p51-v1253
-[by-height](ucchrayeṇa) [of-three-liṅgas](triliṅgānāṃ) [not](na) [less](nyūnaḥ) [not](na) [more](adhikaḥ) [of-Hari](hareḥ)
+by-height(ucchrayeṇa) of-three-lingas(triliṅgānāṃ) not(na) less(nyūnaḥ) not(na) greater(adhikaḥ) of-hari(hareḥ)
 
 ## mukta-m0-p51-v1254
-[by-sages-and-half-more](munisārdhādhikaiḥ) [Śambhu](śambhuṃ) [make](kuryāt) [wealthy](āḍhyaṃ) [wealthy-Hari](vasorharim)
+with-sages(munisārdhādhikaiḥ) shambhu(śambhuṃ) should-make(kuryāt) wealthy(āḍhyaṃ) wealth(vasor) hari(harim)
 
 ## mukta-m0-p51-v1255
-[one-fourth-eighth-part](pādonāṣṭāṃśato) [Brahmā](brahmā) [to-be-made](kāryaṃ) [non-wealthy](cānāḍhyakaṃ) [sometimes](kvacit)
+one-fourth(pāda) minus(ūna) eighth(aṣṭāṃśa) brahma(brahmā) should-be-made(kāryaṃ) sometimes(kvacin) not-wealthy(anāḍhyakaṃ)
 
 ## mukta-m0-p51-v1256
-[one](ekaṃ) [in-worshipped-liṅga](surārcite+liṅge) [Brahmā](brahmā) [in-seventh-part](saptāṃśake) [certainly](dhruvam)
+one(ekaṃ) in-god-worshipped(surārcite) linga(liṅge) brahma(brahmā) in-seventh(saptāṃśake) certainly(dhruvam)
 
 ## mukta-m0-p51-v1257
-[of-white-etc-colors](sitādivarṇāvarṇānāṃ) [pedestal-etc](pīṭhādyāḥ) [not](na) [of-bad-color](vivarṇajāḥ)
+white-etc(sitādivarṇa) colorless(varṇānāṃ) pedestal-etc(pīṭhādyāḥ) not-born-of-bad-color(na+vivarṇajāḥ)
 
 ## mukta-m0-p51-v1258
-[of-gems](ratnajāḥ) [or](vā) [by-metals](lohairvā) [especially](viśeṣāt) [for-glory](kīrtaye) [now](adhunā)
+gem-born(ratnajāḥ) or(vā) by-metals(lohairvā) especially(viśeṣāt) for-fame(kīrtaye) now(adhunā)
 
 ## mukta-m0-p51-v1259
-[of-vaiḍūrya-etc](vaiḍūryādyuttame) [always](nityaṃ) [golden](hemajā) [base](piṇḍikā) [best](varā)
+vaiḍūrya-etc(vaiḍūryādyuttame) always(nityaṃ) gold-born(hemajā) base(piṇḍikā) best(varā)
 
 ## mukta-m0-p51-v1260
-[greater-by-three-parts](bhāgadrayamathikaṃ) [or](vā) [place](vinyaset) [in-base-cavity](piṇḍikāvaṭau)
+three-parts(bhāgadrayam) more(athikaṃ) or(vā) should-place(vinyaset) in-base-pit(piṇḍikāvaṭau)
 
 ## mukta-m0-p51-v1261
-[of-girdle-etc-division](mekhalādivibhāgaḥ) [its](asyāḥ) [as-before](pūrvavat) [declared](samudāhṛtaḥ)
+girdle-etc(mekhalādivibhāgaḥ) of-it(asyāḥ) as-before(pūrvavat) declared(samudāhṛtaḥ)
 
 ## mukta-m0-p51-v1262
-[not](na) [less](nyūnaṃ) [not](na) [more](adhikaṃ) [than-measure](mānāt) [beautiful](śobhanaṃ) [pit](śvabhram) [is-said](iṣyate)
+not-less(na+nyūnaṃ) not-greater(na+adhikaṃ) than-measure(mānāt) beautiful(śobhanaṃ) pit(śvabhram) is-expected(iṣyate)
 
 ## mukta-m0-p51-v1263
-[from-pedestal-fault](pīṭhadoṣāt) [decay](kṣayaḥ) [of-woman](nāryāḥ) [maker](kāro) [to-make](kartuṃ) [always](sarvadā)
+from-pedestal-fault(pīṭhadoṣāt) destruction(kṣayaḥ) of-woman(nāryāḥ) maker(kāraḥ) to-do(kartuṃ) always(sarvadā)
 
 ## mukta-m0-p51-v1264
-[for-enjoyment-liberation-both-attainment](bhuktimuktyubhayaprāptyai) [other](anyaḥ) [for-desired](kāmyasya) [cause](hetave)
+for-both-enjoyment-liberation(bhuktimuktyubhayaprāptyai) other(anyas) for-desired(kāmyasya) cause(hetave)
 
 ## mukta-m0-p51-v1265
-[half-moon-number-named](padmārdhendugaṇākhyā) [ca](ca) [wish-giving](kāmadā) [auspicious-on-top](śubhamastake)
+half-moon-count(padma+ardha+indu+gaṇa+ākhyā) desire-giving(kāmadā) auspicious-head(śubhamastake)
 
 ## mukta-m0-p51-v1266
-[two-girdled](dvimekhalā) [ca](ca) [four-cornered](vedāsrā) [auspicious](bhadrā) [yoga-prosperity-giving](yogarddhidāyinī)
+two-girdle(dvimekhalā) and(ca) four-vedas(vedāsrā) auspicious(bhadrā) yoga-prosperity-giving(yogarddhidāyinī)
 
 ## mukta-m0-p51-v1267
-[six-cornered](ṣaḍasrā) [life-giving](āyuḥpradā) [vajrī](vajrī) [with-three-girdles](mekhalātritayānvitā)
+six-angled(ṣaḍasrā) life-giving(āyuḥ+pradā) vajra(vajrī) with-three-girdles(mekhalātritayānvitā)
 
 ## mukta-m0-p51-v1268
-[maṇḍala](maṇḍalā) [full-moon-like](pūrṇacandrābhā) [wealth-giving](arthadā) [five-girdled](pañcamekhalā)
+circle(maṇḍalā) full-moon-like(pūrṇacandrābhā) wealth-giving(arthadā) five-girdle(pañcamekhalā)
 
 ## mukta-m0-p51-v1269
-[moon-water-form-supreme](candrāmburuparāmai) [with-fire-portion-tithi-divided](kāgnidyaṃśaistithi+bhājitaiḥ)
+moon-water-form(candrāmburupa) etc(parāmai) with-fire-portion(kāgnidyaṃśaiḥ) tithi(tithi) divided(bhājitaiḥ)
 
 ## mukta-m0-p51-v1270
-[round](vṛttā) [lotus-cup-shaped](padmapuṭākārā) [karṇikā](karṇiko) [fear-kissed](bhayacumbitā)
+round(vṛttā) lotus-cup-like(padmapuṭākārā) karṇikā(karṇikā) fear-kissed(bhayacumbitā)
 
 ## mukta-m0-p51-v1271
-[eight-cornered](aṣṭakoṇā) [gaṇa-named](gaṇākhyātā) [liberation-giving](muktidā) [two-girdled](dvimekhalā)
+eight-cornered(aṣṭakoṇā) gaṇa-named(gaṇākhyātā) liberation-giving(muktidā) two-girdle(dvimekhalā)
 
 ## mukta-m0-p51-v1272
-[previously-said-girdle-cavity-stalk-etc-equipped](pūrvoktamekhalāgartanālakādisamanvitā)
+previously-said(pūrvokta) girdle-pit-stalk-etc(mekhalā+garta+nālaka+ādi+samanvitā)
 
 ## mukta-m0-p51-v1273
-[extent-height-stalk-etc](vistarokchrayanālādi) [all](sarbaṃ) [previously-said](pūrvoṃditaṃ) [in-order](kramāt)
+width-height-stalk-etc(vistarokchrayanālādi) all(sarbaṃ) previously-said(pūrvoṃditaṃ) in-order(kramāt)
 
 ## mukta-m0-p51-v1274
-[wrapping](saṃveṣṭya) [make-round](vartayet) [base](piṇḍīṃ) [maker's-desire-fulfilling](kartuḥ+kāmaprasādhikam)
+wrapping(saṃveṣṭya) make-round(vartayet) base(piṇḍīṃ) of-maker(kartuḥ) desire-fulfilling(kāmaprasādhikam)
 
 ## mukta-m0-p51-v1275
-[mārūtī](mārūtīṃ) [dhānadī](dhānadīṃ) [raudrī](raudrīṃ) [vaiṣṇavī](vaiṣṇāvīṃ) [brahmajā](brahmajāṃ) [always](sadā)
+mārūtī(mārūtīṃ) dhānadī(dhānadīṃ) raudrī(raudrīṃ) vaiṣṇavī(vaiṣṇāvīṃ) brahma-born(brahmajāṃ) always(sadā)

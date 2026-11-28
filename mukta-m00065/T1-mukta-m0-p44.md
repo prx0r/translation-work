@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-rakṣaḥ+dvitaya+kumbhīra [rakṣaḥ+dvitaya+kumbhīra](rakṣodvitayakumbhīra) sarpacakrāsyakaṃ [sarpa+cakra+āsyakaṃ](sarpacakrāsyakaṃ) ca [ca](ca) bham [bham](bham)
+[pada](rakṣodvitayakumbhīra) [pada](sarpacakrāsyakaṃ) [pada](ca) [pada](bham)
 
 ## mukta-m0-p44-v1077
-aśvinau [aśvinau](aśvinau) ca [ca](ca) yamaḥ [yamaḥ](yamaḥ) vahniḥ [vahniḥ](vahniḥ) prajā+indra+indu+haraḥ [prajā+indra+indu+haraḥ](prajendrenduharaḥ) aditiḥ [aditiḥ](aditiḥ)
+[pada](aśvinau) [pada](ca) [pada](yamo) [pada](vahniḥ) [pada](prajendrenduharo'ditiḥ)
 
 ## mukta-m0-p44-v1078
-tvaṣṭā [tvaṣṭā](tvaṣṭā) vāyuḥ [vāyuḥ](vāyuḥ) surendraḥ [surendraḥ](surendraḥ) agniḥ [agniḥ](agniḥ) mitra+indrau [mitra+indrau](mitrendrau) yāvat [yāvat](yāvat) pām+patiḥ [pām+patiḥ](pāmpatiḥ)
+[pada](tvaṣṭā) [pada](vāyuḥ) [pada](surendro'gnirmitrendrau) [pada](yāvatpāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-viṣṇuḥ [viṣṇuḥ](viṣṇuḥ) vasuḥ [vasuḥ](vasuḥ) aja+eka+ādi+pādaḥ [aja+eka+ādi+pādaḥ](ajaikādipādaḥ) ahiḥ [ahiḥ](ahiḥ) budhna [budhna](budhna) pūṣakāḥ [pūṣakāḥ](pūṣakāḥ)
+[pada](viṣṇurvasurajaikādipādahirbudhna) [pada](pūṣakāḥ)
 
 ## mukta-m0-p44-v1080
-pumān [pumān](pumān) gadī [gadī](gadī) sa+vīṇā [sa+vīṇā](savīṇā) ca [ca](ca) yoṣit [yoṣit](yoṣitta) nmithunaṃ [nmithunaṃ](nmithunaṃ) dhanuḥ [dhanuḥ](dhanuḥ)
+[pada](pumān) [pada](gadī) [pada](savīṇā) [pada](ca) [pada](yoṣitta) [pada](nmithunaṃ) [pada](dhanuḥ)
 
 ## mukta-m0-p44-v1081
-strī [strī](strī) nauḥ [nauḥ](naus) tholka [tholka](tholkā) asi+bhṛt [asi+bhṛt](asibhṛt) kanyā [kanyā](kanyā) tulā+dhāraḥ [tulā+dhāraḥ](tulādhāro) naraḥ [naraḥ](naras) tulā [tulā](tulā)
+[pada](strī) [pada](naustholkāsibhṛtkanyā) [pada](tulādhāro) [pada](narastulā)
 
 ## mukta-m0-p44-v1082
-meṣa+ādyāḥ [meṣa+ādyāḥ](meṣādyāḥ) pañca [pañca](pañca) ca [ca](ca) eva [eva](eva) anye [anye](anye) sva+nāma+tulya+rūpakāḥ [sva+nāma+tulya+rūpakāḥ](svanāmatulyarūpakāḥ)
+[pada](meṣādyāḥ) [pada](pañca) [pada](caivānye) [pada](svanāmatulyarūpakāḥ)
 
 ## mukta-m0-p44-v1083
-hema+ābhaḥ [hema+ābhaḥ](hemābhaḥ) sa+kirīṭaḥ [sa+kirīṭaḥ](sakirīṭaśca) ca [ca](ca) devarājaḥ [devarājaḥ](devarājaḥ) sura+āvṛtaḥ [sura+āvṛtaḥ](surāvṛtaḥ)
+[pada](hemābhaḥ) [pada](sakirīṭaśca) [pada](devarājaḥ) [pada](surāvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-chāga+sthaḥ [chāga+sthaḥ](chāgasthaḥ) sākṣa+sūtra+ugraḥ [sākṣa+sūtra+ugraḥ](sākṣasūtrograḥ) sapta+arcis [sapta+arcis](saptārciḥ) śakti+dhārakaḥ [śakti+dhārakaḥ](śaktidhārakaḥ)
+[pada](chāgasthaḥ) [pada](sākṣasūtrograḥ) [pada](saptārciḥ) [pada](śaktidhārakaḥ)
 
 ## mukta-m0-p44-v1085
-rakta+hṛd [rakta+hṛd](raktahṛd) pāśa+bhṛt [pāśa+bhṛt](pāśabhṛt) kṛṣṇaḥ [kṛṣṇaḥ](kṛṣṇo) mahiṣa+stha [mahiṣa+stha](mahiṣastha) ugra+dūtavān [ugra+dūtavān](ugradūtavān)
+[pada](raktahṛkpāśabhṛtkṛṣṇo) [pada](mahiṣasthogradūtavān)
 
 ## mukta-m0-p44-v1086
-puṃ+sthita [puṃ+sthita](puṃsthita) khaḍga+hastaḥ [khaḍga+hastaḥ](khaḍgahastaśca) ca [ca](ca) nīla+ābhaḥ [nīla+ābhaḥ](nīlābho) rākṣasa+āvṛtaḥ [rākṣasa+āvṛtaḥ](rākṣasāvṛtaḥ)
+[pada](puṃsthita) [pada](khaḍgahastaśca) [pada](nīlābho) [pada](rākṣasāvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-sarva+ābharaṇa+saṃyuktaḥ [sarva+ābharaṇa+saṃyuktaḥ](sarvābharaṇasaṃyukto) varūṇaḥ [varūṇaḥ](varūṇaḥ) pīta+vastra+bhṛt [pīta+vastra+bhṛt](pītavastrabhṛt)
+[pada](sarvābharaṇasaṃyukto) [pada](varūṇaḥ) [pada](pītavastrabhṛt)
 
 ## mukta-m0-p44-v1088
-rakta+akṣa [rakta+akṣa](raktakṣo) rakta+vāsaḥ [rakta+vāsaḥ](raktavāsaśca) ca [ca](ca) mṛga+sthaḥ [mṛga+sthaḥ](mṛgasthaśca) aṅkuśī [aṅkuśī](aṅkuśī) dhvajī [dhvajī](dhvajī)
+[pada](raktakṣo) [pada](raktavāsaśca) [pada](mṛgasthaścaṅkuśī) [pada](dhvajī)
 
 ## mukta-m0-p44-v1089
-dhaneśaḥ [dhaneśaḥ](dhaneśo) varadaḥ [varadaḥ](varadaḥ) kāryaḥ [kāryaḥ](kāryo) nānā+ābharaṇa+maṇḍitaḥ [nānā+ābharaṇa+maṇḍitaḥ](nānābharaṇamaṇḍitaḥ)
+[pada](dhaneśo) [pada](varadaḥ) [pada](kāryo) [pada](nānābharaṇamaṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-īśānaḥ [īśānaḥ](īśāno) ahi+indu+bhṛt [ahi+indu+bhṛt](ahīndubhṛt) ca [ca](ca) ete [ete](caite) lokapālāḥ [lokapālāḥ](lokapālā) dvi+bāhavaḥ [dvi+bāhavaḥ](dvibāhavaḥ)
+[pada](īśāno'hīndubhṛccaite) [pada](lokapālā) [pada](dvibāhavaḥ)
 
 ## mukta-m0-p44-v1091
-viśvakarmā [viśvakarmā](viśvakarmā) sadā [sadā](sadā) gauraḥ [gauraḥ](gauro) jñāna+mudrā+akṣa+sūtra+bhṛt [jñāna+mudrā+akṣa+sūtra+bhṛt](jñānamudrākṣasūtrabhṛt)
+[pada](viśvakarmā) [pada](sadā) [pada](gauro) [pada](jñānamudrākṣasūtrabhṛt)
 
 ## mukta-m0-p44-v1092
-ālīḍha+karaṇa+āsaktaṃ [ālīḍha+karaṇa+āsaktaṃ](ālīḍhakaraṇāsaktaṃ) mahā+kāyaṃ [mahā+kāyaṃ](mahākāyaṃ) su+bhīṣaṇam [su+bhīṣaṇam](subhīṣaṇam)
+[pada](ālīḍhakaraṇāsaktaṃ) [pada](mahākāyaṃ) [pada](subhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-pīta+dhvaja+dharaṃ [pīta+dhvaja+dharaṃ](pītadhvajadharaṃ) vāme [vāme](vāme) tarjanīṃ [tarjanīṃ](tarjanīṃ) vā [vā](vā) hṛd+agrataḥ [hṛd+agrataḥ](hṛdagrataḥ)
+[pada](pītadhvajadharaṃ) [pada](vāme) [pada](tarjanīṃ) [pada](vā) [pada](hṛdagrataḥ)
 
 ## mukta-m0-p44-v1094
-saṃpīḍya [saṃpīḍya](saṃpīḍya) rākasān [rākasān](rākasān) padbhyāṃ [padbhyāṃ](padbhyāṃ) muñcan [muñcan](muñcannādaṃ) nādaṃ [nādaṃ](nādaṃ) marut+sutam [marut+sutam](marutsutam)
+[pada](saṃpīḍya) [pada](rākasān) [pada](padbhyāṃ) [pada](muñcannādaṃmarutsutam)
 
 ## mukta-m0-p44-v1095
-skandha+yakṣa+anvitā [skandha+yakṣa+anvitā](skandhayakṣānvitā) nityaṃ [nityaṃ](nityaṃ) kartavyā [kartavyā](kartavyā) yoṣit+anvitāḥ [yoṣit+anvitāḥ](yoṣidanvitāḥ)
+[pada](skandhayakṣānvitā) [pada](nityaṃ) [pada](kartavyā) [pada](yoṣidanvitāḥ)
 
 ## mukta-m0-p44-v1096
-mālā+bhṛtaḥ [mālā+bhṛtaḥ](mālābhṛto) athavā [athavā](athavā) hṛṣṭāḥ [hṛṣṭāḥ](hṛṣṭāḥ) kha+sthā [kha+sthā](khasthā) vidyādharāḥ [vidyādharāḥ](vidyādharāḥ) sadā [sadā](sadā)
+[pada](mālābhṛto'thavā) [pada](hṛṣṭāḥ) [pada](khasthā) [pada](vidyādharāḥ) [pada](sadā)
 
 ## mukta-m0-p44-v1097
-piṅga+varvara+keśa+āśva [piṅga+varvara+keśa+āśva](piṅgavarvara) vetālāḥ [vetālāḥ](vetālā) vikṛta+ānanāḥ [vikṛta+ānanāḥ](vikṛtānanāḥ)
+[pada](piṅgavarvara) [pada](keśāśva) [pada](vetālā) [pada](vikṛtānanāḥ)
 
 ## mukta-m0-p44-v1098
-kapāla+mālinaḥ [kapāla+mālinaḥ](kapālamālinaḥ) śūla+dhārīṇaḥ [śūla+dhārīṇaḥ](śūladhārīṇaḥ) kṣetra+pālakāḥ [kṣetra+pālakāḥ](kṣetrapālakāḥ)
+[pada](kapālamālinaḥ) [pada](śūladhārīṇaḥ) [pada](kṣetrapālakāḥ)
 
 ## mukta-m0-p44-v1099
-kṛśāḥ [kṛśāḥ](kṛśā) mahā+udarāḥ [mahā+udarāḥ](mahodarāḥ) pretāḥ [pretāḥ](pretā) khalu [khalu](khalva) gallāḥ [gallāḥ](gallāśca) ca [ca](ca) lomaśāḥ [lomaśāḥ](lomaśāḥ)
+[pada](kṛśā) [pada](mahodarāḥ) [pada](pretā) [pada](khalva) [pada](gallāśca) [pada](lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-sva+aṅga+varṇa+dharāḥ [sva+aṅga+varṇa+dharāḥ](svāṅgavarṇadharāḥ) sarvāḥ [sarvāḥ](sarvā) yathā+uktaṃ [yathā+uktaṃ](yathoktaṃ) brahma+yāmale [brahma+yāmale](brahmayāmale)
+[pada](svāṅgavarṇadharāḥ) [pada](sarvā) [pada](yathoktaṃ) [pada](brahmayāmale)
