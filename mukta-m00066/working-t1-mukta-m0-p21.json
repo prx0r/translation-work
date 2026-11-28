@@ -7,12 +7,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "rogāṇi",
+"surface": "rogāṇi+avaśyaṃ",
 "quick_gloss": "diseases"
-},
-{
-"surface": "avaśyaṃ",
-"quick_gloss": "surely"
 },
 {
 "surface": "nighnaṃti",
@@ -23,8 +19,16 @@
 "quick_gloss": "nature"
 },
 {
-"surface": "vāsya-vastunaḥ",
-"quick_gloss": "of-thing"
+"surface": "vā",
+"quick_gloss": "or"
+},
+{
+"surface": "asya",
+"quick_gloss": "of-this"
+},
+{
+"surface": "vastunaḥ",
+"quick_gloss": "thing"
 }
 ]
 },
@@ -37,7 +41,7 @@
 "tokens": [
 {
 "surface": "saḥ",
-"quick_gloss": "he"
+"quick_gloss": "that"
 },
 {
 "surface": "vīrabhadraḥ",
@@ -45,7 +49,7 @@
 },
 {
 "surface": "suśroṇi",
-"quick_gloss": "fair-hipped"
+"quick_gloss": "beautiful-hipped"
 },
 {
 "surface": "sākṣāt",
@@ -94,12 +98,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tamanu",
-"quick_gloss": "by-him"
+"surface": "tān",
+"quick_gloss": "those"
 },
 {
-"surface": "proddhitāḥ",
-"quick_gloss": "provoked"
+"surface": "anuproddhitāḥ",
+"quick_gloss": "sprung-forth"
 },
 {
 "surface": "sarve",
@@ -111,7 +115,7 @@
 },
 {
 "surface": "vividhakramāḥ",
-"quick_gloss": "various-orders"
+"quick_gloss": "various-ways"
 }
 ]
 },
@@ -128,7 +132,7 @@
 },
 {
 "surface": "urvārāḥ",
-"quick_gloss": "invincible"
+"quick_gloss": "irresistible"
 },
 {
 "surface": "prajvalaṃtaḥ",
@@ -152,12 +156,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tam",
-"quick_gloss": "him"
-},
-{
-"surface": "āśritya",
-"quick_gloss": "resorting"
+"surface": "tamāśritya",
+"quick_gloss": "having-resorted-to"
 },
 {
 "surface": "mahāsatvaṃ",
@@ -169,7 +169,7 @@
 },
 {
 "surface": "mahodayam",
-"quick_gloss": "great-glory"
+"quick_gloss": "great-rise"
 }
 ]
 },
@@ -202,8 +202,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "āgama",
-"quick_gloss": "scripture"
+"surface": "āgamaḥ",
+"quick_gloss": "āgama"
 },
 {
 "surface": "drohiṇaḥ",
@@ -211,7 +211,7 @@
 },
 {
 "surface": "pāpān",
-"quick_gloss": "sinners"
+"quick_gloss": "sinful"
 },
 {
 "surface": "vṛthākalahakāriṇaḥ",
@@ -270,7 +270,7 @@
 "tokens": [
 {
 "surface": "marmabheda",
-"quick_gloss": "vital-point-piercing"
+"quick_gloss": "marrow-piercing"
 },
 {
 "surface": "karālāpāṃ",
@@ -278,7 +278,7 @@
 },
 {
 "surface": "dhārmikācāra",
-"quick_gloss": "righteous-conduct"
+"quick_gloss": "dharma-conduct"
 },
 {
 "surface": "niṃdakān",
@@ -307,7 +307,7 @@
 },
 {
 "surface": "tatsaṃgāt",
-"quick_gloss": "by-his-contact"
+"quick_gloss": "from-that-association"
 },
 {
 "surface": "aparānapi",
@@ -374,7 +374,7 @@
 "tokens": [
 {
 "surface": "saḥ",
-"quick_gloss": "he"
+"quick_gloss": "that"
 },
 {
 "surface": "biṃdu",
@@ -440,7 +440,7 @@
 },
 {
 "surface": "vīrut",
-"quick_gloss": "plants"
+"quick_gloss": "creepers"
 },
 {
 "surface": "sujāgartti",
@@ -472,7 +472,7 @@
 "quick_gloss": "tu"
 },
 {
-"surface": "jvarādīnāṃ-vinuttaye",
+"surface": "jvarādīnāṃ+vinuttaye",
 "quick_gloss": "for-fever-etc-removal"
 }
 ]
@@ -552,7 +552,7 @@
 },
 {
 "surface": "jīve",
-"quick_gloss": "in-soul"
+"quick_gloss": "in-living-being"
 },
 {
 "surface": "gadāḥ",
@@ -585,7 +585,11 @@
 "tokens": [
 {
 "surface": "nirvedaḥ",
-"quick_gloss": "despair"
+"quick_gloss": "disgust"
+},
+{
+"surface": "ca",
+"quick_gloss": "ca"
 },
 {
 "surface": "paritrāsaḥ",
@@ -597,7 +601,7 @@
 },
 {
 "surface": "kutsitaciṃtanam",
-"quick_gloss": "contemptuous-thought"
+"quick_gloss": "contemptible-thought"
 }
 ]
 },
@@ -610,7 +614,7 @@
 "tokens": [
 {
 "surface": "vikaṃpatvaṃ",
-"quick_gloss": "boastfulness"
+"quick_gloss": "variability"
 },
 {
 "surface": "vimūḍhatvaṃ",
@@ -634,24 +638,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sarvasya",
-"quick_gloss": "of-all"
-},
-{
-"surface": "kutsā",
-"quick_gloss": "contempt"
+"surface": "sarvasyakutsā",
+"quick_gloss": "of-all-contempt"
 },
 {
 "surface": "śīlatvaṃ",
 "quick_gloss": "habit"
 },
 {
-"surface": "sarvatra",
+"surface": "sarvatrāpi",
 "quick_gloss": "everywhere"
 },
 {
 "surface": "jugupsanam",
-"quick_gloss": "disgust"
+"quick_gloss": "aversion"
 }
 ]
 },
