@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[from-movement](calanāt) [of-delusion-form](moharūpasya) [by-progression](kramaṇāt) [of-supreme-consciousness](parasaṃvidaḥ)
+motion delusion-form progression supreme-consciousness
 
 ## mukta-m0-p15-v352
-[transcendence-of-illumination](uddyotātikramaḥ) [and](ca) [also](api) [by-duality](dvaividhyena) [established](vyavasthitaḥ)
+illumination-transcendence and also twofold established
 
 ## mukta-m0-p15-v353
-[one](ekaḥ) [that-transcendence-self-other](tadvyukramātmānyaḥ) [established-in-supreme-space](parākāśapratiṣṭhitaḥ)
+one that-transcendence-self other supreme-space-established
 
 ## mukta-m0-p15-v354
-[kāma-association](kāmasaṃsargataḥ) [of-that](tasya) [by-return](pratyāvṛttyā) [all-around](samantataḥ)
+desire-contact its return all-around
 
 ## mukta-m0-p15-v355
-[object-enjoyment-knowledge-free-from-conceptualization](viṣayābhoganirjñātanirvikalpe) [even](api) [what](yat) [clear](sphuṭam)
+object-enjoyment-known-nondual even that clear
 
 ## mukta-m0-p15-v356
-[inwardness](antarmukhatve) [but](tu) [from-illumination](uddyotāt) [from-act-of-reflecting-on-being](bhāvāmarśakriyātmakāt)
+inwardness but illumination being-reflection-action-nature
 
 ## mukta-m0-p15-v357
-[thus](evaṃ) [at-time-of-absence-of-outwardness](bahirmukhābhāvāvasare) [indeed](hi) [rising-etc](udayādikam)
+thus outwardness-absence-occasion indeed rising-etc
 
 ## mukta-m0-p15-v358
-[that](tad) [external-universe](bahirviśvam) [resorting-to](āśritya) [then](tha) [of-action-nature](kriyātmanaḥ)
+that external-universe-relying ... action-self
 
 ## mukta-m0-p15-v359
-[resorting-to](samāśritya) [formerly](pūrvaṃ) [by-seat-progression-nature](pīṭhakramātmanā)
+... resorting first seat-progression-self
 
 ## mukta-m0-p15-v360
-[then](tato) [of-universe](viśvasya) [establishment](saṃsthānam) [from-root](āmūlāt) [demonstrated](pratipāditam)
+then universe establishment from-root explained
 
 ## mukta-m0-p15-v361
-[now](idānīṃ) [by-which](yena) [form](rūpeṇa) [all-forms](sarvākāraṃ) [dissolves](vilīyate)
+now by-which form all-form dissolves
 
 ## mukta-m0-p15-v362
-[in-harmony](sāmarasye) [having-proceeded](pravṛtte) [even](api) [characterized-by-knowledge-melting](jñānamelāpalakṣaṇe)
+harmony arisen even knowledge-union-characteristic
 
 ## mukta-m0-p15-v363
-[therefore](ataḥ) [without-action](kriyāṃ vinā) [of-them](teṣāṃ) [indeed](hi) [removal](nirharaṇaṃ) [would-be](bhavet)
+therefore action without their indeed removal would-be
 
 ## mukta-m0-p15-v364
-[enough](alaṃ) [by-devouring-proceeding](grāsapravṛttena) [by-action-immersion](kriyāveśena) [in-truth](tattvataḥ)
+enough swallowing-proceeding action-immersion in-truth
 
 ## mukta-m0-p15-v365
-[consisting-of-Raudreśvarī](raudreśvarīmayaḥ) [expansion](sphāraḥ) [stage-of-supreme-grace](parānugrahabhūmikaḥ)
+raudreshvari-made sphere supreme-grace-stage
 
 ## mukta-m0-p15-v366
-[free-from-impressions](nissaṃskāra) [desire-nature](prakāmātmā) [supreme-power](parāśaktiḥ) [proceeds](pravartate)
+without-impression-desire-self supreme-power operates
 
 ## mukta-m0-p15-v367
-[unveiledness](nirāvaraṇatā) [because](yasmāt) [from-that](ataḥ) [arises](sañjāyate) [clearly](sphuṭam)
+unobstructedness because therefore arises clearly
 
 ## mukta-m0-p15-v368
-[by-staircase-progression-form](sopānakramarūpeṇa) [sixty-four](catuṣṣaṣṭiḥ) [determined](nirūpitāḥ)
+step-progression-form sixty-four determined
 
 ## mukta-m0-p15-v369
-[by-consciousness-reflection-nature](cidvimarśasvarūpeṇa) [by-forceful-cooking](haṭhapākena) [melting](gālanam)
+consciousness-reflection-nature forceful-cooking melting
 
 ## mukta-m0-p15-v370
-[there](tatra) [Raudreśvarī-form](raudreśvarīrūpaṃ) [first](prathamaṃ) [of-sixteen-nature](ṣoḍaśātmanaḥ)
+there raudreshvari-form first sixteen-self
 
 ## mukta-m0-p15-v371
-[to-lead-to-unveiledness](nirāvaraṇatāṃ netuṃ) [proceeded](pravṛttaṃ) [from-consciousness-reflection](cidvimarśataḥ)
+unobstructedness to-lead arisen consciousness-reflection
 
 ## mukta-m0-p15-v372
-[by-ego](ahaṅkāreṇa) [accomplishment](siddhatvaṃ) [having-resorted](śritvā) [of-that-rays](tattanmarīcinām)
+ego perfection resorting those-rays
 
 ## mukta-m0-p15-v373
-[entering](āviśya) [circle-of-object-impressions](meyasaṃskāracakraṃ) [there](tatra) [dissolves](pralīyate)
+entering object-impression-wheel there dissolves
 
 ## mukta-m0-p15-v374
-[of-mind-impression-circle](mānasaṃskāracakrasya) [by-return-progression-nature](pratyāvṛttikramātmanaḥ)
+mental-impression-wheel return-progression-self
 
 ## mukta-m0-p15-v375
-[by-manana-and-trāṇa-dharmas](mananatrāṇadharmābhyāṃ) [mantra-accomplishment-nature](mantrasiddhamayātmatām)
+thinking-protection-dharmas mantra-perfected-made-selfhood
