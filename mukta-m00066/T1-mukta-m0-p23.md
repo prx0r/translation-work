@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p23-v551
-[joy-tantra-in-this](ānaṃdataṃtre) [and-in-this](caivāsmin) [four](catvāraḥ) [supreme-declared](paramīritāḥ)
+[bliss+tantra](ānaṃdataṃtre) [and+in+this](caivāsmin) [four](catvāraḥ) [supremely+declared](paramīritāḥ)
 
 ## mukta-m0-p23-v552
-[therefore-four](tasmāccatvāra) [delights](ullāsā) [here](iha) [declared](proktā) [great-lady](maheśvari)
+[therefore+four](tasmāccatvāra) [delights](ullāsā) [here](iha) [declared](proktā) [O+great+lady](maheśvari)
 
 ## mukta-m0-p23-v553
-[therefore-joy](tasmādānaṃda) [worship-of](pūjāyā) [garlanded](mālaṃvyaṃte) [not](tu) [three](na trayaḥ)
+[therefore+bliss](tasmādānaṃda) [of+worship](pūjāyā) [are+garlanded?](mālaṃvyaṃte) [but](tu) [not](na) [three](trayaḥ)
 
 ## mukta-m0-p23-v554
-[thus-thus](tathā tathā) [supreme-joy](parānaṃda) [lord-knowledge](nāthavidyāṃ) [reflect](parāmṛśet)
+[thus+thus](tathā) [supreme+bliss](parānaṃda) [lord+knowledge](nāthavidyāṃ) [should+touch](parāmṛśet)
 
 ## mukta-m0-p23-v555
-[messenger](dūtyā) [kindled](saṃdhukṣita) [own-self](svātmā) [joy-form](naṃdamūrttiṃ) [guru](guruṃ) [remember](smaret)
+[by+messenger](dūtyā) [kindled](saṃdhukṣita) [own+self](svātmā) [bliss+form](naṃdamūrttiṃ) [guru](guruṃ) [remember](smaret)
 
 ## mukta-m0-p23-v556
-[twelve-end](dvādaśāṃtagate) [red-white-foot](raktaśuklapāde) [deposit](vinikṣipet)
+[twelve+ended](dvādaśāṃtagate) [red+white+foot](raktaśuklapāde) [should+place](vinikṣipet)
 
 ## mukta-m0-p23-v557
-[shiva-sovereignty](śivatvasāmrājya) [foot-abhisheka](padābhiṣiktaṃ) [own-think](svaṃviciṃtayet)
+[of+Shiva+sovereignty](śivatvasāmrājya) [with+foot+anointed](padābhiṣiktaṃ) [own+self](svaṃ) [should+contemplate](viciṃtayet)
 
 ## mukta-m0-p23-v558
-[seeing](paśyan) [each-limb](pratyaṃgamaṃ) [bud-teeth](kūradanaṃ) [guru-mind](gottuṃgamānasaḥ)
+[seeing](paśyan) [limb+sprout](pratyaṃgamaṃkūradanaṃ) [to+swallow](gottuṃgamānasaḥ)
 
 ## mukta-m0-p23-v559
-[as](yathā) [youth-delight](yauvanamullāsaṃ) [obtains](saṃprāpnotyaṃba) [messenger](dūtikā)
+[as](yathā) [youthful+delight](yauvanamullāsaṃ) [obtains](saṃprāpnoti) [O+mother](aṃba) [messenger](dūtikā)
 
 ## mukta-m0-p23-v560
-[beholding-attachment](ālokaneratiḥ) [direct](sākṣāt) [smile](smite) [awakens](jāgarti) [ganges](jāhnavī)
+[by+gazing+desire](ālokaneratiḥ) [directly](sākṣāt) [at+smile](smite) [awakens](jāgarti) [Ganga](jāhnavī)
 
 ## mukta-m0-p23-v561
-[ashvins](aśvinau) [nose-part](nāsikābhāge) [and-lip](tvoṣṭhe) [supreme-nectar](ca paramāmṛtam)
+[Ashvins](aśvinau) [at+nose+region](nāsikābhāge) [and](tvoṣṭhe) [supreme+nectar](paramāmṛtam)
 
 ## mukta-m0-p23-v562
-[sweat](svede) [and](ca) [varuni-goddess](vāruṇī devī) [desire-lord](kāmanāthastvahaṃ) [made](kṛtau)
+[in+sweat](svede) [Varuni+goddess](vāruṇī) [desire+lord](kāmanāthaḥ) [I+am](tvahaṃ) [made](kṛtau)
 
 ## mukta-m0-p23-v563
-[breast-two](stanadvaye) [meru-mountain](merugirirnniḥ) [silent](śabdaṃ) [brahma-middle](brahmamadhyame)
+[on+two+breasts](stanadvaye) [Meru+mountain](merugirirnniḥ) [silent](śabdaṃ) [in+Brahma+middle](brahmamadhyame)
 
 ## mukta-m0-p23-v564
-[three-folds](valitraye) [and](ca) [three-worlds](trailokyaṃ) [navel-womb](nābhigarbhe) [cave-mother](guhāṃbikā)
+[in+three+folds](valitraye) [three+worlds](trailokyaṃ) [in+navel+womb](nābhigarbhe) [cave+mother](guhāṃbikā)
 
 ## mukta-m0-p23-v565
-[nails](nakheṣu) [cool](śītāṃ) [kalas](śu kalādormmūleṃkuśadevatāḥ)
+[in+nails](nakheṣu) [cool](śītāṃ) [kalas](śu) [kalā+arm+root+hook+deities](kalādormmūleṃkuśadevatāḥ)
 
 ## mukta-m0-p23-v566
-[kaveri](kāverī) [and](caiva) [exhale](niśvāse) [godasi](godāsītkāra) [action](karmaṇi)
+[Kaveri](kāverī) [and](caiva) [in+exhalation](niśvāse) [Godasi](godāsītkāra) [action](karmaṇi)
 
 ## mukta-m0-p23-v567
-[pure-lip-action](amalālāpakṛtyeṣu) [mind-rest](cittaviśrāṃti) [leader](nāyakā)
+[in+pure+acts](amalālāpakṛtyeṣu) [mind+rest](cittaviśrāṃti) [leader](nāyakā)
 
 ## mukta-m0-p23-v568
-[speech-lord](vākptiḥ) [pleasure-hum](sukhahuṃkāre) [speech-lord-sound](gīṣpatīkākukādhvanau)
+[speech+lordship](vākptiḥ) [pleasant+hum](sukhahuṃkāre) [speech+lord+sound](gīṣpatīkākukādhvanau)
 
 ## mukta-m0-p23-v569
-[indra](iṃdraścittasamunnatyāmagnirvastu) [grasping-light](grasītviṣi)
+[Indra](iṃdraś) [mind+elevation](cittasamunnatyām) [fire](agnirvastu) [grasps+light](grasītviṣi)
 
 ## mukta-m0-p23-v570
-[hand-etc-movement](hastādicālane) [sacrifice](yajñastvāśleṣe) [sacrifice-person](yajñapūruṣaḥ)
+[by+hand+movement](hastādicālane) [sacrifice](yajñastvāśleṣe) [sacrifice+person](yajñapūruṣaḥ)
 
 ## mukta-m0-p23-v571
-[dance](lāsyaṃ) [and](ca) [tandava](tāṃḍavaṃ) [goddess](devi) [her](tasyā) [body-etc](dehādi) [whirling](ghūrṇane)
+[dance](lāsyaṃ) [and](ca) [tandava](tāṃḍavaṃ) [goddess](devi) [of+her+body+etc+whirling](tasyā+dehādi+ghūrṇane)
 
 ## mukta-m0-p23-v572
-[those-all](tānisarvāṇi) [occur](varttate) [her](tasyāgaṃḍūṣavastuni)
+[those+all](tānisarvāṇi) [occur](varttate) [in+her+cheek+mouth+substance](tasyāgaṃḍūṣavastuni)
 
 ## mukta-m0-p23-v573
-[that-fruit](tatphalaṃ) [obtains](labhate) [messenger](dūtī) [nectar-gandusha](sudhāgaṃḍūṣa) [use](sevanāt)
+[that+fruit](tatphalaṃ) [obtains](labhate) [messenger](dūtī) [nectar+mouthful](sudhāgaṃḍūṣa) [by+consuming](sevanāt)
 
 ## mukta-m0-p23-v574
-[gandusha-first](gaṃḍūṣamādiraṃ) [goddess](devī) [hero-joy-increase](vīrasyānaṃda varddhanam)
+[mouthful+first](gaṃḍūṣamādiraṃ) [goddess](devī) [of+hero+bliss+increasing](vīrasyānaṃda+varddhanam)
 
 ## mukta-m0-p23-v575
-[always-wet-nectar](nityaklinnāsudhā) [goddess](devī) [pleasure-delight](rati prītiśca) [her-part](tadbhage)
+[ever+wet+nectar](nityaklinnāsudhā) [goddess](devī) [desire+delight](rati+prītiśca) [in+that+part](tadbhage)

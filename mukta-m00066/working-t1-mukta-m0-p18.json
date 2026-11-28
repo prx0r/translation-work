@@ -7,8 +7,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "anaṃgaśaktayoṣṭau",
-"quick_gloss": "anaṃga-śakti+aṣṭau"
+"surface": "anaṃgaśaktayo",
+"quick_gloss": "anaṃga-śakti"
+},
+{
+"surface": "aṣṭau",
+"quick_gloss": "aṣṭau"
 },
 {
 "surface": "tu",
@@ -91,7 +95,7 @@
 },
 {
 "surface": "kolāhalavivarddhanam",
-"quick_gloss": "kolāhala-vivarddhana"
+"quick_gloss": "kolāhala-vivarddhanam"
 }
 ]
 },
@@ -124,20 +128,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "anaṃgaśakti",
+"surface": "anaṃgaśaktisaṃkṣobhāṃ",
 "quick_gloss": "anaṃga-śakti-saṃkṣobha"
 },
 {
-"surface": "saṃkṣobhāṃ",
-"quick_gloss": "saṃkṣobhāṃ"
-},
-{
-"surface": "nāḍībhyo",
-"quick_gloss": "nāḍībhyaḥ"
-},
-{
-"surface": "galitaṃ",
-"quick_gloss": "galita"
+"surface": "nāḍībhyogalitaṃ",
+"quick_gloss": "nāḍībhyaḥ-galita"
 },
 {
 "surface": "navam",
@@ -162,7 +158,7 @@
 },
 {
 "surface": "kurāruṇam",
-"quick_gloss": "kurāruṇam"
+"quick_gloss": "kura-aruṇam"
 }
 ]
 },
@@ -174,12 +170,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "manmathadrava",
+"surface": "manmathadravasaṃdoha",
 "quick_gloss": "manmatha-drava-saṃdoha"
-},
-{
-"surface": "saṃdoha",
-"quick_gloss": "saṃdoha"
 },
 {
 "surface": "juṣṭam",
@@ -187,7 +179,7 @@
 },
 {
 "surface": "arthaprabhedanaiḥ",
-"quick_gloss": "artha-prabhedana"
+"quick_gloss": "artha-prabhedanaiḥ"
 }
 ]
 },
@@ -440,7 +432,7 @@
 "quick_gloss": "tat"
 },
 {
-"surface": "mukhot",
+"surface": "mukhotghāṭanaṃ",
 "quick_gloss": "mukha-udghāṭana"
 },
 {
@@ -453,7 +445,7 @@
 },
 {
 "surface": "parameśvari",
-"quick_gloss": "parameśvari"
+"quick_gloss": "parameśvarī"
 }
 ]
 },
@@ -503,7 +495,7 @@
 },
 {
 "surface": "liṃgesvarāseka",
-"quick_gloss": "liṃga-īśvara-āseka"
+"quick_gloss": "liṃga-īśvara-aseka"
 },
 {
 "surface": "sakṛt",
@@ -532,11 +524,15 @@
 "tokens": [
 {
 "surface": "anirvācyasya",
-"quick_gloss": "anirvācya"
+"quick_gloss": "anirvācyasya"
 },
 {
-"surface": "nirvāṇapadavī",
-"quick_gloss": "nirvāṇa-padavī"
+"surface": "nirvāṇa",
+"quick_gloss": "nirvāṇa"
+},
+{
+"surface": "padavī",
+"quick_gloss": "padavī"
 },
 {
 "surface": "nadaviyasī",
@@ -553,15 +549,15 @@
 "tokens": [
 {
 "surface": "samayasya",
-"quick_gloss": "samaya"
+"quick_gloss": "samayasya"
 },
 {
 "surface": "parijñānāt",
-"quick_gloss": "parijñāna"
+"quick_gloss": "parijñānāt"
 },
 {
 "surface": "upacārasya",
-"quick_gloss": "upacāra"
+"quick_gloss": "upacārasya"
 },
 {
 "surface": "kalpanāt",
@@ -590,7 +586,7 @@
 },
 {
 "surface": "mukhodghāṭanalakṣaṇam",
-"quick_gloss": "mukha-udghāṭana-lakṣaṇa"
+"quick_gloss": "mukha-udghāṭana-lakṣaṇam"
 }
 ]
 },
@@ -603,11 +599,11 @@
 "tokens": [
 {
 "surface": "tadarthānyevaśāstrāṇi",
-"quick_gloss": "tat-artha"
+"quick_gloss": "tat"
 },
 {
-"surface": "eva",
-"quick_gloss": "eva"
+"surface": "artha",
+"quick_gloss": "artha"
 },
 {
 "surface": "śāstrāṇi",
@@ -615,7 +611,11 @@
 },
 {
 "surface": "tadarthāśca",
-"quick_gloss": "tat-artha"
+"quick_gloss": "tat"
+},
+{
+"surface": "artha",
+"quick_gloss": "artha"
 },
 {
 "surface": "pravṛttayaḥ",

@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p78-v1926
-[in-the-kingdom](rāṣṭre) [abundance-and-health](subhikṣamārogyaṃ) [he-should-make](kuryāt) [thieves-and-enemies](caurādi) [destruction](nāśanan)
-
+in-kingdom abundant-food-health make thieves-etc destruction
 ## mukta-m0-p78-v1927
-[for-the-founder](sthāpakasya) [always](sadā) [increase](vṛddhiḥ) [and-those](ye) [there](tatra) [living](upajīvinaḥ)
-
+of-installer always growth those and there-living
 ## mukta-m0-p78-v1928
-[artisans](śilpinaḥ) [workers](karmakartāraḥ) [all](sarve) [go](yānti) [to-śiva-temple](śivālayam)
-
+artisans work-doers all go shiva-temple
 ## mukta-m0-p78-v1929
-[enjoyment-and-liberation-giving](bhuktimuktipradaṃ) [to-be-known](jñeyam) [otherwise](anyathā) [but](tu) [the-opposite](viparyayaḥ)
-
+enjoyment-liberation-giving known otherwise reversal
 ## mukta-m0-p78-v1930
-[then](tataḥ) [caṇḍeśvara](caṇḍeśvaraṃ) [god](devaṃ) [should-be-established](sthāpayet) [by-rite](vidhinā) [guru](guruḥ)
-
+then candesvara god install by-rite guru
 ## mukta-m0-p78-v1931
-[with-rocanā](rocanayā) [eye-disease-destroying](akṣirogaghnaḥ) [with-phala-ijyā](phalijyāṃ) [and](ca) [pleasing](priyaṅkaraḥ)
-
+with-rocanā eye-disease-destroying fruit-offering and pleasing
 ## mukta-m0-p78-v1932
-[nāgapuṣpa](nāgapuṣpaṃ) [for-abundance](subhikṣāya) [for-seven-days](saptāhaṃ) [and](ca) [fruit](phalaṃ) [in-order](kramāt)
-
+naga-flower for-abundance seven-days and fruit in-order
 ## mukta-m0-p78-v1933
-[sandalwood-agaru-camphor-saffron-etc](candanāgurukapūrakuṅkumādyaiḥ) [and](ca) [anointing](lepanam)
-
+sandal-aloes-camphor-saffron-etc and anointing
 ## mukta-m0-p78-v1934
-[with-goat](ajena) [rocanā](rocanāṃ) [and](ca) [eva](eva) [mirror](darpaṇaṃ) [with-man](puruṣeṇa) [tu](tu)
-
+with-goat rocanā and mirror by-man
 ## mukta-m0-p78-v1935
-[bracelet](kaṭakaṃ) [waist-cord](kaṭisūtraṃ) [and](ca) [silk-band](paṭṭabandhaṃ) [and](ca) [whatever](yad) [bhavet](bhavet)
-
+bracelet waist-cord and silk-band and whatever-be
 ## mukta-m0-p78-v1936
-[sometimes](kvacit) [by-that](tena) [eva](eva) [with-secrets](guhyaiḥ) [vā](vā) [all](sarvāṇi) [these](etāni) [should-be-given](dāyayet)
-
+sometimes by-that or secret all these cause-give
 ## mukta-m0-p78-v1937
-[having-bowed](praṇamya) [like-a-staff](daṇḍavad) [bhamau](bhamau) [slowly](śanaiḥ) [should-go](gacchet) [circumambulating](pradakṣiṇam)
-
+bowing staff-like slowly go circumambulation
 ## mukta-m0-p78-v1938
-[good-deed](sukṛtaṃ) [bad-deed](duṣkṛtaṃ) [vā](vā) [api](api) [from-ignorance](ajñānāt) [from-knowledge](jñānataḥ) [done](kṛtam)
-
+good-deed bad-deed or ignorance knowledge done
 ## mukta-m0-p78-v1939
-[at-that-time](tasminkāle) [should-be-given](pradātavyā) [fee](dakṣiṇā) [to-śiva-yogin](śivayogine)
-
+at-that-time to-be-given fee shiva-yogin
 ## mukta-m0-p78-v1940
-[to-sons-and-daughters](putrakāyārdhato) [should-be-given](deyā) [to-initiates](samayibhyaḥ) [and](ca) [quarter](pādikā)
-
+to-son-half given initiates and foot-fee
 ## mukta-m0-p78-v1941
-[according-to-ability](yathāśakti) [to-twice-born](dvijātibhyaḥ) [should-give](dadyāt) [gift](dānaṃ) [according-to-rite](yathāvidhi)
-
+according-ability to-twice-born give gift according-rite
 ## mukta-m0-p78-v1942
-[musicians](tauryikān) [singers](gāyakān) [dancers](nartṛn) [with-sound](nādyena) [tu](tu) [should-please](toṣayet)
-
+musicians singers dancers with-sound please
 ## mukta-m0-p78-v1943
-[one-night](ekarātraṃ) [three-nights](trirātraṃ) [vā](vā) [seven-nights](saptarātram) [athāpi](athāpi) [vā](vā)
-
+one-night three-nights or seven-nights also
 ## mukta-m0-p78-v1944
-[from-men-etc](pumādibhyaḥ) [day-purity](divāśuddhiṃ) [knowledge-etc](vidyādi) [that-hundredfold](tacchatāvṛtam)
-
+from-men etc day-purity knowledge etc hundred-fold
 ## mukta-m0-p78-v1945
-[firm](sthirā)
-
+firm
 ## mukta-m0-p78-v1946
-[age-portions](yugabhāgāḥ) [in-four-directions](caturdikṣu) [having-removed](luptvā) [one-by-one](ekaikaṃ) [tu](tu) [from-corner](koṇataḥ)
-
+yuga-parts in-four-directions omitting one-by-one from-corner
 ## mukta-m0-p78-v1947
-[should-be-established](sthāpyāni) [in-them](teṣu) [liṅgas](liṅgāni) [with-their-union](tatsaṅgayā) [by-rite](bhirvidhānataḥ)
-
+to-be-placed in-them lingas with-association by-rite
 ## mukta-m0-p78-v1948
-[of-the-inferior](hīnānāṃ) [tu](tu) [rite](vidhiḥ) [svāyaṃ](svāyaṃ) [of-the-superior](jyeṣṭhānāṃ) [establishment-first](sthitipūrvakam)
-
+of-inferior but rite thus of-superior established-first
 ## mukta-m0-p78-v1949
-[there](tatra) [should-bring](ānayet) [great-liṅga](mahāliṅgaṃ) [by-yantra-yoga](yantrayogena) [wise](buddhimān)
-
+there bring great-linga by-yantra-yoga wise
 ## mukta-m0-p78-v1950
-[in-the-middle](madhye) [with-eight-rasas](cāṣṭārasaṃyuktaṃ) [with-firm-wood](dṛḍhakāṣṭhena) [adorned](maṇḍitam)
+in-middle and eight-spokes-joined firm-wood decorated
