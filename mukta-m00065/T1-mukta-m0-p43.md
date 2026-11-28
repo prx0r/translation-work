@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[veda-part-falling](vedāṃśapātanāt) [corner](koṇa) [mortal-lords](marṭāśaiḥ) [then](atha) [blanket](kambalam)
+[veda](vedāṃśa) [pātana](pātanāt) [koṇa](koṇa) [marṭa](marṭāśaiḥ) [atha](atha) [kambala](kambalam)
 
 ## mukta-m0-p43-v1052
-[three-part-entering](tryaṃśapraveśanāt) [throat](kaṇṭhāt) [one-by-one-exit](ekaikanirgamaṃ) [hoof](khuram)
+[tri-aṃśa](tryaṃśa) [praveśana](praveśanāt) [kaṇṭha](kaṇṭhāt) [ekaika](ekaika) [nirgama](nirgamaṃ) [khura](khuram)
 
 ## mukta-m0-p43-v1053
-[bell](ghaṇṭāṃ) [and](ca) [girdle](mekhalāṃ) [and](ca) [indeed](eva) [should-make](kuryāt) [horns](śṛṅgāṇi) [from-corner](koṇataḥ)
+[ghaṇṭā](ghaṇṭāṃ) [ca](ca) [mekhalā](mekhalāṃ) [ca](ca) [eva](eva) [kuryāt](kuryāt) [śṛṅga](śṛṅgāṇi) [koṇa](koṇataḥ)
 
 ## mukta-m0-p43-v1054
-[pendant-attached](prālambyāsakta) [revanta](revanta) [umbrella-holder-etc](śchatradhārādibhiḥ) [joined](yutaḥ)
+[prālambya](prālambyāsakta) [revanta](revanta) [chatra](chatra) [dhārā](dhārā) [ādi](ādibhiḥ) [yuta](yutaḥ)
 
 ## mukta-m0-p43-v1055
-[various-gem-beautiful-wealthy](nānāratnasuveśāḍhyāḥ) [fierce-radiance](caṇḍatejāḥ) [natural-born](svabhāvajāḥ)
+[nānā](nānā) [ratna](ratna) [su-veśa](suveśāḍhyā) [caṇḍa](caṇḍa) [tejas](tejāḥ) [svabhāva](svabhāvajāḥ)
 
 ## mukta-m0-p43-v1056
-[moon](somaṃ) [gentle](saumyaṃ) [and](tathā) [white](śvetaṃ) [water-pot-prayer-garlanded](kuṇḍikājāpyamālinam)
+[soma](somaṃ) [saumya](saumyaṃ) [tathā](tathā) [śveta](śvetaṃ) [kuṇḍikā](kuṇḍikā) [jāpya](jāpya) [mālin](mālinam)
 
 ## mukta-m0-p43-v1057
-[mercury](budhaṃ) [dark](śyāmaṃ) [youthful](yuvānaṃ) [and](ca) [formed](rūpiṇaṃ) [bow-handed](cāpapāṇinam)
+[budha](budhaṃ) [śyāma](śyāmaṃ) [yuvan](yuvānaṃ) [ca](ca) [rūpin](rūpiṇaṃ) [cāpa](cāpa) [pāṇi](pāṇinam)
 
 ## mukta-m0-p43-v1058
-[south-one-eyed](yāmyekākṣaṃ) [white](sitaṃ) [venus](śukraṃ) [water-pot-mantra-garlanded](kuṇḍikāmantramālikam)
+[yāmya](yāmya) [eka-akṣa](ekākṣaṃ) [sita](sitaṃ) [śukra](śukraṃ) [kuṇḍikā](kuṇḍikā) [mantra](mantra) [mālikā](mālikam)
 
 ## mukta-m0-p43-v1059
-[turned-face](vyāvṛttāsyaṃ) [with-smile](sahāsyaṃ) [and](ca) [tawny-brow-hair-eye](piṅgabhrūśmaśrulocanam)
+[vyāvṛtta](vyāvṛttāsyaṃ) [saha-āsya](sahāsyaṃ) [ca](ca) [piṅga](piṅga) [bhrū](bhrū) [śmaśru](śmaśru) [locana](locanam)
 
 ## mukta-m0-p43-v1060
-[three-hooded](triphalaṃ) [smoke-colored](dhūmravarṇābhaṃ) [man-serpent-half-formed](naranāgārdharūpiṇam)
+[tri-phaṇa](triphalaṃ) [dhūmra](dhūmravarṇābhaṃ) [nara-nāga](naranāgārdharūpiṇam)
 
 ## mukta-m0-p43-v1061
-[these](etāṃs) [two-armed-all](tu+dvibhujānsarvān) [ornament-garment-joined](bhūṣaṇāmbarasaṃyutān)
+[etān](etāṃstu) [tu](tu) [dvi-bhuja](dvibhujān) [sarva](sarvān) [bhūṣaṇa](bhūṣaṇa) [ambara](ambara) [saṃyuta](saṃyutān)
 
 ## mukta-m0-p43-v1062
-[cart](śakaṭaṃ) [sacrificial-post](medham) [of-these](eteṣām) [below](adhaḥ) [vehicle](yānaṃ) [in-order-always](kramātsadā)
+[śakaṭa](śakaṭaṃ) [medha](medham) [eteṣām](eteṣām) [adhas](adho) [yāna](yānaṃ) [krama](kramāt) [sadā](sadā)
 
 ## mukta-m0-p43-v1063
-[white](sitaḥ) [thousand-hooded](sahasrabhogaḥ) [lord](īśvaraḥ) [blue-lotus-possessed](kuvalayānvitaḥ)
+[sita](sitaḥ) [sahasra-bhoga](sahasrabhogo) [hīśvara](hīśvaraḥ) [kuvalaya](kuvalayānvitaḥ)
 
 ## mukta-m0-p43-v1064
-[black](kṛṣṇaḥ) [karkotaka](karkoṭakaḥ) [throat](kaṇṭhe) [three-stripe-marked](śulkarekhātrayānvitaḥ)
+[kṛṣṇa](kṛṣṇaḥ) [karkoṭaka](karkoṭakaḥ) [kaṇṭha](kaṇṭhe) [śulka](śulka) [rekhā](rekhā) [traya](trayānvitaḥ)
 
 ## mukta-m0-p43-v1065
-[conch-colored](śaṅkhavarṇaḥ) [great-lotus](mahāpadmaḥ) [on-head](mastake) [black-trident-holder](kṛṣṇaśūladhṛk)
+[śaṅkha-varṇa](śaṅkhavarṇo) [mahāpadma](mahāpadmo) [mastaka](mastake) [kṛṣṇa](kṛṣṇa) [śūla](śūla) [dhṛk](dhṛk)
 
 ## mukta-m0-p43-v1066
-[kulika](kulikaḥ) [red-bodied](raktadehaḥ) [tu](tu) [half-moon](candrārdha) [made-head](kṛtamastakaḥ)
+[kulika](kuliko) [rakta](rakta) [deha](dehastu) [candra-ardha](candrārdha) [kṛta](kṛta) [mastaka](mastakaḥ)
 
 ## mukta-m0-p43-v1067
-[rosary-holders](akṣasūtradharāḥ) [all](sarve) [water-pot-tail-joined](kuṇḍikāpucchasaṃyutāḥ)
+[akṣa-sūtra](akṣasūtra) [dhara](dharaḥ) [sarve](sarve) [kuṇḍikā](kuṇḍikā) [puccha](puccha) [saṃyuta](saṃyutāḥ)
 
 ## mukta-m0-p43-v1068
-[servants](bhṛtyāḥ) [and](ca) [single-hooded](ekaphaṇāḥ) [should-be-made](kāryāḥ) [that-formed](tadrūpā) [gem-devoid](maṇivarjitāḥ)
+[bhṛtya](bhṛtyāśca) [eka-phaṇa](ekaphaṇāḥ) [kārya](kāryāstadrūpā) [maṇi](maṇi) [varjita](varjitāḥ)
 
 ## mukta-m0-p43-v1069
-[garland-earring-armlet](hārakuṇḍalakeyūraiḥ) [always-ornamented](sadābharaṇabhūṣitā)
+[hāra](hāra) [kuṇḍala](kuṇḍala) [keyūra](keyūraiḥ) [sadā](sadā) [bharaṇa](bharaṇa) [bhūṣita](bhūṣitā)
 
 ## mukta-m0-p43-v1070
-[thus](īdṛśī) [by-mind](manasā) [should-be-made](kāryā) [sri-kantha-mind-born](śrīkaṇṭhamanasambhavā)
+[īdṛśī](īdṛśī) [manasā](manasā) [kāryā](kāryā) [śrīkaṇṭha](śrīkaṇṭha) [manas](manas) [bhava](bhavā)
 
 ## mukta-m0-p43-v1071
-[yoga-band-covered](yogapaṭṭāvṛtaḥ) [lotus-seated](abjasthaḥ) [water-pot](kuṇḍikā) [and](ca) [rosary-holder](akṣasūtrabhṛt)
+[yoga-paṭṭa](yogapaṭṭāvṛto) [abja](abja) [stha](sthaḥ) [kuṇḍikā](kuṇḍikā) [ca](ca) [akṣa-sūtra](akṣasūtra) [bhṛt](bhṛt)
 
 ## mukta-m0-p43-v1072
-[various-ornament-joined](nānālaṅkārasaṃyuktāv) [lotus-gem-holder-hands](utpalamaṇibhṛtkarau)
+[nānā](nānā) [alaṅkāra](alaṅkāra) [saṃyukta](saṃyuktāvutpala) [maṇi](maṇi) [bhṛt](bhṛt) [karau](karau)
 
 ## mukta-m0-p43-v1073
-[well-seen](sudṛṣṭā) [speaking](jalpamānā) [and](ca) [own-lap](svotsaṅge) [son-bearing](putradhāriṇī)
+[su-dṛṣṭā](sudṛṣṭā) [jalpa](jalpamānā) [ca](ca) [sva-utsaṅga](svotsaṅge) [putra](putra) [dhāriṇī](dhāriṇī)
 
 ## mukta-m0-p43-v1074
-[lotus](padmā) [nandana-lotus-seated](nandanapadmastha) [own-limb-goddess](svāṅgādevī) [declared](prakīrtitā)
+[padmā](padmā) [nandana](nandanapadmastha) [sva-aṅga](svāṅgādevī) [prakīrtitā](prakīrtitā)
 
 ## mukta-m0-p43-v1075
-[basukoka-kapi-two-snake](basukokakapidvikṣa) [tiger-tiger-faced](vyāghravyāghrāsyakaṃ) [in-order](kramāt)
+[basu](basu) [koka](koka) [kapi](kapi) [dvikṣa](dvikṣa) [vyāghra](vyāghra) [vyāghra-āsya](vyāghrāsyakaṃ) [kramāt](kramāt)

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p18-v426
-[love-powers](anaṃga+śaktayaḥ) [eight](aṣṭau) [indeed](tu) [to-be-worshipped](pūjanīyā) [by-wise-ones](manīṣibhiḥ)
+[pada](anaṃgaśaktayoṣṭau) [pada](tu) [pada](pūjanīyāmanīṣibhiḥ)
 
 ## mukta-m0-p18-v427
-[love](anaṃga) [madana](madana) [love](anaṃga) [with-madana-afflicted-one](madanāturayā) [with](saha)
+[pada](anaṃgamadanānaṃga) [pada](madanāturayā) [pada](saha)
 
 ## mukta-m0-p18-v428
-[love-garlanded-one](anaṃga+mālinī) [and](ca) [eight](aṣṭau) [to-be-worshipped](pūjanīyā) [according-to-rite](vidhānataḥ)
+[pada](anaṃgamālinī) [pada](cāṣṭau) [pada](pūjanīyā) [pada](vidhānataḥ)
 
 ## mukta-m0-p18-v429
-[bliss-wheel](ānaṃda+cakra) [bliss](ānaṃda) [tumult](kolāhala) [increasing](vivarddhanam)
+[pada](ānaṃdacakramānaṃda) [pada](kolāhalavivarddhanam)
 
 ## mukta-m0-p18-v430
-[lightning-radiance](taṭit+prabhā) [shining](samullāsa) [golden](piṃjaraiḥ) [with-love-rays](kāma+raśmibhiḥ)
+[pada](taṭitprabhā) [pada](samullāsapiṃjaraiḥ) [pada](kāmaraśmibhiḥ)
 
 ## mukta-m0-p18-v431
-[love-power](anaṃga+śakti) [agitation](saṃkṣobhāṃ) [from-channels](nāḍībhyaḥ) [flowing](galitaṃ) [new](navam)
+[pada](anaṃgaśakti) [pada](saṃkṣobhāṃ) [pada](nāḍībhyogalitaṃ) [pada](navam)
 
 ## mukta-m0-p18-v432
-[erotic-flow](śṛṃgāra+vāhinī) [full](pūra) [full-of-passion](pūrṇa+rāgāṃ) [reddish](kurāruṇam)
+[pada](śṛṃgāravāhinīpūra) [pada](pūrṇarāgāṃ) [pada](kurāruṇam)
 
 ## mukta-m0-p18-v433
-[love-fluid](manmatha+drava) [abundance](saṃdoha) [endowed-with](juṣṭam) [meaning-differentiation](artha+prabhedanaiḥ)
+[pada](manmathadrava) [pada](saṃdoha) [pada](juṣṭamarthaprabhedanaiḥ)
 
 ## mukta-m0-p18-v434
-[who](keyaṃ) [moon-digit](caṃdra+kalā) [named](nāma) [where](kutra) [stands](tiṣṭhati) [śaṃkara](śaṃkara)
+[pada](keyaṃ) [pada](caṃdrakalānāma) [pada](kutra) [pada](tiṣṭhati) [pada](śaṃkara)
 
 ## mukta-m0-p18-v435
-[listen](śṛṇu) [love-digit](kāma+kalā) [named](nāma) [channel-enjoyment](nāḍī+bhoga) [water-carrying](aṃbu+vāhinī)
+[pada](śṛṇukāmakalānāma) [pada](nāḍībhogāṃbuvāhinī)
 
 ## mukta-m0-p18-v436
-[channel-wheel](nāḍī+cakraṃ) [all](samastaṃ) [ca](ca) [by-her](tayā) [pervaded](vyāptaṃ) [fair-faced-one](varānane)
+[pada](nāḍīcakraṃ) [pada](samastaṃ) [pada](ca) [pada](tayā) [pada](vyāptaṃ) [pada](varānane)
 
 ## mukta-m0-p18-v437
-[some](kāścid) [bliss-carrying](ānaṃda+vāhinya) [one](eka) [thus](evam) [impurity-carrying](malavāhinī)
+[pada](kāścidānaṃdavāhinya) [pada](ekaivamalavāhinī)
 
 ## mukta-m0-p18-v438
-[eight](aṣṭau) [enjoyment-water-carrying](bhoga+aṃbu+vāhinyaḥ) [in-them](tāsu) [moon-digit](caṃdra+kalā) [supreme](parā)
+[pada](aṣṭaubhogāṃbuvāhinyaḥ) [pada](tāsu) [pada](caṃdrakalā) [pada](parā)
 
 ## mukta-m0-p18-v439
-[moon-streak](caṃdra+rekhā) [moon-like](caṃdravatī) [thus](tathā) [moon-rising](caṃdra+mahodayā)
+[pada](caṃdrarekhā) [pada](caṃdravatī) [pada](tathā) [pada](caṃdramahodayā)
 
 ## mukta-m0-p18-v440
-[these](etā) [enjoyment-water-carrying](bhoga+aṃbu+vāhinya) [by-own-parts](svāṃśaiḥ) [moon-digit](caṃdra+kalā) [resorted](āśritāḥ)
+[pada](etābhogāṃbuvāhinya) [pada](svāṃśaiścaṃdrakalāśritāḥ)
 
 ## mukta-m0-p18-v441
-[principal](pradhāna+bhūtā) [shining](vilasad) [lightning-garland](vidyut+dāma) [equal-radiance](sama+prabhā)
+[pada](pradhānabhūtā) [pada](vilasadvidyuddāma) [pada](samaprabhā)
 
 ## mukta-m0-p18-v442
-[all-channels-root](sarva+nāḍī+mūla+bhūtaṃ) [navel-wheel](nābhi+cakraṃ) [resorted](samāśritā)
+[pada](sarvanāḍīmūlabhūtaṃ) [pada](nābhicakraṃ) [pada](samāśritā)
 
 ## mukta-m0-p18-v443
-[its](tan) [mouth](mukha) [opening](udghāṭanaṃ) [in-world](loke) [rare](durlabhaṃ) [supreme-goddess](parameśvari)
+[pada](tanmukhot) [pada](ghāṭanaṃ) [pada](loke) [pada](durlabhaṃ) [pada](parameśvari)
 
 ## mukta-m0-p18-v444
-[of-two-or-three](dvitrāṇām) [indeed](eva) [becomes](jāyeta) [among-thousands](sahasreṣu) [then](atha) [of-kaulikas](kauliṣu)
+[pada](dvitrāṇāmeva) [pada](jāyeta) [pada](sahasreṣvathakauliṣu)
 
 ## mukta-m0-p18-v445
-[whose](yasya) [liṅga-lord](liṃga+īśvara) [union](āseka) [once](sakṛt) [or](vā) [in-birth](janmani)
+[pada](yasya) [pada](liṃgesvarāseka) [pada](sakṛdvāpīhajanmani)
 
 ## mukta-m0-p18-v446
-[of-ineffable](anirvācyasya) [liberation](nirvāṇa) [path](padavī) [unobstructed](nadaviyasī)
+[pada](anirvācyasya) [pada](nirvāṇa) [pada](padavīnadaviyasī)
 
 ## mukta-m0-p18-v447
-[of-convention](samayasya) [knowledge](parijñānāt) [of-worship](upacārasya) [conception](kalpanāt)
+[pada](samayasya) [pada](parijñānādupacārasya) [pada](kalpanāt)
 
 ## mukta-m0-p18-v448
-[sometimes](kadācit) [somewhere](kvacid) [manifestation](unmeṣaṃ) [mouth-opening-mark](mukhodghāṭana+lakṣaṇam)
+[pada](kadācit) [pada](kvacidunmeṣaṃ) [pada](mukhodghāṭanalakṣaṇam)
 
 ## mukta-m0-p18-v449
-[for-that](tadartha) [indeed](eva) [scriptures](śāstrāṇi) [for-that](tadartha) [indeed](eva) [activities](pravṛttayaḥ)
+[pada](tadarthānyevaśāstrāṇi) [pada](tadarthāśca) [pada](pravṛttayaḥ)
 
 ## mukta-m0-p18-v450
-[therefore](tasmāt) [moon-digit-channel](caṃdra+kalā+nāḍyāṃ) [enjoyment-nectar-ocean](bhoga+aṃṛta+mahodadhim)
+[pada](tasmāccaṃdrakalānāḍyāṃ) [pada](bhogāmṛtamahodadhim)
