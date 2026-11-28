@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p18-v426
-anaṃgaśakti (love-power) aṣṭau (eight) tu (indeed) pūjanīyā (worshipful) manīṣibhiḥ (by-wise)
+[eight](anaṃgaśaktayoṣṭau) [indeed](tu) [to-be-worshipped](pūjanīyā) [by-the-wise](manīṣibhiḥ)
 
 ## mukta-m0-p18-v427
-anaṃga (bodiless) madana (love) anaṃga (bodiless) madanāturayā (with-love-afflicted) saha (with)
+[love-god](anaṃga) [love-god](madana) [love-god](anaṃga) [with-love-sick-one](madanāturayā) [with](saha)
 
 ## mukta-m0-p18-v428
-anaṃgamālinī (love-garlanded) ca (and) aṣṭau (eight) pūjanīyā (worshipful) vidhānataḥ (by-rite)
+[love-garlanded-one](anaṃgamālinī) [and](ca) [eight](aṣṭau) [to-be-worshipped](pūjanīyā) [according-to-rite](vidhānataḥ)
 
 ## mukta-m0-p18-v429
-ānaṃdacakram (bliss-wheel) ānaṃda (bliss) kolāhala (uproar) vivarddhanam (increasing)
+[bliss-wheel](ānaṃdacakram) [bliss](ānaṃda) [uproar-increasing](kolāhalavivarddhanam)
 
 ## mukta-m0-p18-v430
-taṭitprabhā (lightning-radiance) samullāsa (delight) piṃjaraiḥ (cages) kāmaraśmibhiḥ (love-rays)
+[lightning-radiance](taṭitprabhā) [shining](samullāsa) [cage](piṃjaraiḥ) [with-love-rays](kāmaraśmibhiḥ)
 
 ## mukta-m0-p18-v431
-anaṃgaśakti (love-power) saṃkṣobhām (agitation) nāḍībhyaḥ (from-channels) galitam (flowed) navam (new)
+[love-power](anaṃgaśakti) [agitation](saṃkṣobhāṃ) [from-channels](nāḍībhyaḥ) [flowing](galitaṃ) [new](navam)
 
 ## mukta-m0-p18-v432
-śṛṃgāravāhinī (erotic-flow) pūra (flood) pūrṇarāgām (full-passion) kurāruṇam (reddish)
+[love-stream](śṛṃgāravāhinī) [flood](pūra) [full-passion](pūrṇarāgāṃ) [reddish](kurāruṇam)
 
 ## mukta-m0-p18-v433
-manmathadrava (love-liquid) saṃdoha (abundance) juṣṭam (endowed) arthaprabhedanaiḥ (with-meaning-distinctions)
+[love-fluid](manmathadrava) [abundance](saṃdoha) [enjoyed](juṣṭam) [with-meaning-differentiation](arthaprabhedanaiḥ)
 
 ## mukta-m0-p18-v434
-kā (who) iyam (this) caṃdrakalā (moon-digit) nāma (named) kutra (where) tiṣṭhati (stands) śaṃkara (Shankara)
+[who-is-this](keyaṃ) [moon-digit](caṃdrakalā) [name](nāma) [where](kutra) [stands](tiṣṭhati) [shankara](śaṃkara)
 
 ## mukta-m0-p18-v435
-śṛṇu (hear) kāmakalā (love-digit) nāma (named) nāḍī (channel) bhoga (enjoyment) ambu (water) vāhinī (carrying)
+[listen](śṛṇu) [love-digit](kāmakalā) [name](nāma) [channel-enjoyment](nāḍībhoga) [water-carrying](aṃbuvāhinī)
 
 ## mukta-m0-p18-v436
-nāḍīcakram (channel-wheel) samastam (all) ca (and) tayā (by-her) vyāptam (pervaded) varānane (fair-faced)
+[channel-wheel](nāḍīcakraṃ) [all](samastaṃ) [ca](ca) [by-her](tayā) [pervaded](vyāptaṃ) [fair-faced-one](varānane)
 
 ## mukta-m0-p18-v437
-kāścit (some) ānaṃdavāhinī (bliss-carrying) ekā (one) eva (only) malavāhinī (impurity-carrying)
+[some](kāścit) [bliss-carrying](ānaṃdavāhinya) [one](eka) [thus](evam) [impurity-carrying](malavāhinī)
 
 ## mukta-m0-p18-v438
-aṣṭau (eight) bhogāṃbuvāhinyaḥ (enjoyment-water-carrying) tāsu (among-them) caṃdrakalā (moon-digit) parā (supreme)
+[eight](aṣṭau) [enjoyment-water-carrying](bhogāṃbuvāhinyaḥ) [in-them](tāsu) [moon-digit](caṃdrakalā) [supreme](parā)
 
 ## mukta-m0-p18-v439
-caṃdrarekhā (moon-streak) caṃdravatī (moon-like) tathā (and) caṃdramahodayā (moon-great-rise)
+[moon-streak](caṃdrarekhā) [moon-possessing](caṃdravatī) [thus](tathā) [moon-rising](caṃdramahodayā)
 
 ## mukta-m0-p18-v440
-etāḥ (these) bhogāṃbuvāhinyaḥ (enjoyment-water-carrying) svāṃśaiḥ (by-own-parts) caṃdrakalā (moon-digit) āśritāḥ (supported)
+[these](etāḥ) [enjoyment-water-carrying](bhogāṃbuvāhinyaḥ) [by-own-parts](svāṃśaiḥ) [moon-digit](caṃdrakalā) [resorted](śritāḥ)
 
 ## mukta-m0-p18-v441
-pradhānabhūtā (principal) vilasad (shining) vidyut (lightning) dāma (garland) samaprabhā (equal-radiance)
+[principal](pradhānabhūtā) [shining](vilasad) [lightning-garland](vidyuddāma) [equal-radiance](samaprabhā)
 
 ## mukta-m0-p18-v442
-sarvanāḍī (all-channels) mūlabhūtam (rooted) nābhicakram (navel-wheel) samāśritā (resorted)
+[all-channels-root](sarvanāḍīmūlabhūtaṃ) [navel-wheel](nābhicakraṃ) [resorted](samāśritā)
 
 ## mukta-m0-p18-v443
-tat (that) mukha (mouth) udghāṭanam (opening) loke (in-world) durlabham (rare) parameśvari (supreme-goddess)
+[its](tan) [mouth](mukha) [opening](udghāṭanaṃ) [in-world](loke) [rare](durlabhaṃ) [supreme-goddess](parameśvari)
 
 ## mukta-m0-p18-v444
-dvitrāṇām (of-two-or-three) eva (only) jāyeta (arises) sahasreṣu (among-thousands) atha (then) kauliṣu (among-Kaulas)
+[of-two-or-three](dvitrāṇām) [indeed](eva) [would-be-born](jāyeta) [among-thousands](sahasreṣu) [then](atha) [kaulis](kauliṣu)
 
 ## mukta-m0-p18-v445
-yasya (whose) liṃga (phallus) īśvara (lord) āseka (secretion) sakṛt (once) vā (or) api (even) iha (here) janmani (in-birth)
+[whose](yasya) [linga-lord](liṃgesvara) [union](āseka) [once](sakṛt) [or](vā) [birth](janmani)
 
 ## mukta-m0-p18-v446
-anirvācyasya (of-ineffable) nirvāṇa (liberation) padavī (path) nadaviyasī (far-reaching)
+[of-ineffable](anirvācyasya) [liberation](nirvāṇa) [path](padavī) [unbounded](nadaviyasī)
 
 ## mukta-m0-p18-v447
-samayasya (of-convention) parijñānāt (from-knowledge) upacārasya (of-figurative) kalpanāt (from-imagination)
+[of-convention](samayasya) [knowledge](parijñānāt) [from-ritual](upacārasya) [conception](kalpanāt)
 
 ## mukta-m0-p18-v448
-kadācit (sometimes) kvacid (somewhere) unmeṣam (opening) mukhodghāṭana (mouth-opening) lakṣaṇam (sign)
+[sometimes](kadācit) [somewhere](kvacid) [manifestation](unmeṣaṃ) [mouth-opening-mark](mukhodghāṭanalakṣaṇam)
 
 ## mukta-m0-p18-v449
-tadarthāni (for-that-purpose) eva (only) śāstrāṇi (scriptures) tadarthāḥ (for-that-purpose) ca (and) pravṛttayaḥ (activities)
+[for-that](tadartha) [indeed](eva) [scriptures](śāstrāṇi) [for-that](tadartha) [indeed](ca) [activities](pravṛttayaḥ)
 
 ## mukta-m0-p18-v450
-tasmāt (therefore) caṃdrakalā (moon-digit) nāḍyām (in-channel) bhogāmṛta (enjoyment-nectar) mahodadhim (great-ocean)
+[therefore](tasmāt) [moon-digit-channel](caṃdrakalānāḍyāṃ) [enjoyment-nectar-ocean](bhogāmṛtamahodadhim)
