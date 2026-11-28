@@ -7,12 +7,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "rogāṇi",
-"quick_gloss": "diseases"
-},
-{
-"surface": "avaśyaṃ",
-"quick_gloss": "necessarily"
+"surface": "rogāṇyavaśyaṃ",
+"quick_gloss": "diseases+necessarily"
 },
 {
 "surface": "nighnaṃti",
@@ -23,16 +19,8 @@
 "quick_gloss": "nature"
 },
 {
-"surface": "vā",
-"quick_gloss": "or"
-},
-{
-"surface": "asya",
-"quick_gloss": "its"
-},
-{
 "surface": "vastunaḥ",
-"quick_gloss": "thing"
+"quick_gloss": "of-thing"
 }
 ]
 },
@@ -44,8 +32,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sa+vīrabhadraḥ",
-"quick_gloss": "he-is-virabhadra"
+"surface": "saḥ",
+"quick_gloss": "that"
+},
+{
+"surface": "vīrabhadraḥ",
+"quick_gloss": "vīrabhadra"
 },
 {
 "surface": "suśroṇi",
@@ -56,8 +48,12 @@
 "quick_gloss": "directly"
 },
 {
-"surface": "saṃhāra+bhairavaḥ",
-"quick_gloss": "destruction-bhairava"
+"surface": "saṃhāra",
+"quick_gloss": "destruction"
+},
+{
+"surface": "bhairavaḥ",
+"quick_gloss": "bhairava"
 }
 ]
 },
@@ -69,20 +65,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dakṣa+kopāt",
-"quick_gloss": "from-daksha's-anger"
+"surface": "dakṣakopāt",
+"quick_gloss": "from-dakṣa's-anger"
 },
 {
 "surface": "prajvalataḥ",
 "quick_gloss": "blazing"
 },
 {
-"surface": "tasya+aṃgāt",
-"quick_gloss": "from-his-limbs"
-},
-{
-"surface": "roma+kūpataḥ",
-"quick_gloss": "from-hair-pores"
+"surface": "tasyāṃgādromakūpataḥ",
+"quick_gloss": "from-his-limb-hair-pores"
 }
 ]
 },
@@ -94,12 +86,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tam",
-"quick_gloss": "by-him"
-},
-{
-"surface": "anuproddhitāḥ",
-"quick_gloss": "provoked"
+"surface": "tamanuproddhitāḥ",
+"quick_gloss": "those"
 },
 {
 "surface": "sarve",
@@ -110,7 +98,7 @@
 "quick_gloss": "diseases"
 },
 {
-"surface": "vividha+kramāḥ",
+"surface": "vividhakramāḥ",
 "quick_gloss": "various-orders"
 }
 ]
@@ -123,7 +111,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "atyaṃta+lola",
+"surface": "atyaṃtalolāḥ",
 "quick_gloss": "extremely-unsteady"
 },
 {
@@ -152,20 +140,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tam+āśritya",
-"quick_gloss": "him-refuge"
+"surface": "tamāśritya",
+"quick_gloss": "having-recourse-to"
 },
 {
-"surface": "mahā+satvam",
+"surface": "mahāsatvaṃ",
 "quick_gloss": "great-being"
 },
 {
-"surface": "vīrabhadram",
-"quick_gloss": "virabhadra"
+"surface": "vīrabhadraṃ",
+"quick_gloss": "vīrabhadra"
 },
 {
-"surface": "mahā+udayam",
-"quick_gloss": "great-rise"
+"surface": "mahodayam",
+"quick_gloss": "great-glory"
 }
 ]
 },
@@ -177,15 +165,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pāpa+śīlān",
+"surface": "pāpaśīlān",
 "quick_gloss": "sinful-natured"
 },
 {
-"surface": "dur+ācārān",
-"quick_gloss": "bad-conducted"
+"surface": "durācārān",
+"quick_gloss": "ill-conducted"
 },
 {
-"surface": "kanyā+vidveṣa+kāriṇaḥ",
+"surface": "kanyāvidveṣakāriṇaḥ",
 "quick_gloss": "girl-hating"
 }
 ]
@@ -198,15 +186,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "āgama+drohiṇaḥ",
+"surface": "āgama-drohiṇaḥ",
 "quick_gloss": "scripture-hostile"
 },
 {
 "surface": "pāpān",
-"quick_gloss": "sinful"
+"quick_gloss": "sinners"
 },
 {
-"surface": "vṛthā+kalahakāriṇaḥ",
+"surface": "vṛthākalahakāriṇaḥ",
 "quick_gloss": "vain-quarrel-makers"
 }
 ]
@@ -223,7 +211,7 @@
 "quick_gloss": "devour"
 },
 {
-"surface": "mahā+rogāḥ",
+"surface": "mahārogāḥ",
 "quick_gloss": "great-diseases"
 },
 {
@@ -231,7 +219,7 @@
 "quick_gloss": "drink"
 },
 {
-"surface": "rudhiram",
+"surface": "rudhiraṃ",
 "quick_gloss": "blood"
 },
 {
@@ -248,8 +236,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "vṛdhe",
-"quick_gloss": "verse-fragment"
+"surface": "vṛdhe-",
+"quick_gloss": "vṛdhe-"
 }
 ]
 },
@@ -262,14 +250,14 @@
 "tokens": [
 {
 "surface": "marmabheda",
-"quick_gloss": "vital-point-breaking"
+"quick_gloss": "heart-piercing"
 },
 {
-"surface": "karālāpām",
-"quick_gloss": "terrible-jawed"
+"surface": "karālāpāṃ",
+"quick_gloss": "terrible"
 },
 {
-"surface": "dhārmika+ācāra",
+"surface": "dhārmikācāra",
 "quick_gloss": "dharma-conduct"
 },
 {
@@ -299,10 +287,10 @@
 },
 {
 "surface": "tatsaṃgāt",
-"quick_gloss": "from-his-contact"
+"quick_gloss": "from-contact-with-him"
 },
 {
-"surface": "aparān+api",
+"surface": "aparānapi",
 "quick_gloss": "others-too"
 }
 ]
@@ -328,7 +316,7 @@
 },
 {
 "surface": "prārthitaḥ",
-"quick_gloss": "prayed"
+"quick_gloss": "sought"
 },
 {
 "surface": "purā",
@@ -348,12 +336,12 @@
 "quick_gloss": "supreme-brahman"
 },
 {
-"surface": "sāsvāda+mayam",
-"quick_gloss": "taste-filled"
+"surface": "sāsvādamayam",
+"quick_gloss": "taste-essence"
 },
 {
-"surface": "ānanda+dāyakam",
-"quick_gloss": "bliss-giving"
+"surface": "ānandadāyakam",
+"quick_gloss": "nectar-giving"
 }
 ]
 },
@@ -365,15 +353,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sa",
-"quick_gloss": "he"
+"surface": "saḥ",
+"quick_gloss": "that"
 },
 {
 "surface": "biṃdu",
 "quick_gloss": "drop"
 },
 {
-"surface": "śata+sāhasra",
+"surface": "śatasāhasra",
 "quick_gloss": "hundred-thousand"
 },
 {
@@ -381,8 +369,8 @@
 "quick_gloss": "flow"
 },
 {
-"surface": "pavana+āhatam",
-"quick_gloss": "wind-struck"
+"surface": "pavanāhatam",
+"quick_gloss": "wind-driven"
 }
 ]
 },
@@ -406,11 +394,11 @@
 "quick_gloss": "all"
 },
 {
-"surface": "soma+rūpaḥ",
+"surface": "somarūpaḥ",
 "quick_gloss": "moon-formed"
 },
 {
-"surface": "mahā+rasaḥ",
+"surface": "mahārasaḥ",
 "quick_gloss": "great-essence"
 }
 ]
@@ -439,7 +427,7 @@
 "quick_gloss": "awaken"
 },
 {
-"surface": "parama+amṛtam",
+"surface": "paramāmṛtam",
 "quick_gloss": "supreme-nectar"
 }
 ]
@@ -456,7 +444,7 @@
 "quick_gloss": "various"
 },
 {
-"surface": "vaidya+taṃtraṃ",
+"surface": "vaidyataṃtraṃ",
 "quick_gloss": "medical-treatise"
 },
 {
@@ -464,8 +452,12 @@
 "quick_gloss": "tu"
 },
 {
-"surface": "jvarādīnāṃ+vinuttaye",
-"quick_gloss": "for-fever-etc-removal"
+"surface": "vinuttaye",
+"quick_gloss": "for-removal"
+},
+{
+"surface": "jvarādīnāṃ",
+"quick_gloss": "of-fever-etc"
 }
 ]
 },
@@ -477,15 +469,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śārīra+vaidyake",
-"quick_gloss": "bodily-medicine"
+"surface": "śārīravaidyake",
+"quick_gloss": "in-body-medicine"
 },
 {
 "surface": "proktāḥ",
 "quick_gloss": "declared"
 },
 {
-"surface": "prakvātha+guṭikā+ādayaḥ",
+"surface": "prakvāthaghuṭikādayaḥ",
 "quick_gloss": "decoctions-pills-etc"
 }
 ]
@@ -555,11 +547,11 @@
 "quick_gloss": "declared"
 },
 {
-"surface": "krodha",
+"surface": "krodhaḥ",
 "quick_gloss": "anger"
 },
 {
-"surface": "udveṣa",
+"surface": "udveṣaḥ",
 "quick_gloss": "aversion"
 },
 {
@@ -577,7 +569,7 @@
 "tokens": [
 {
 "surface": "nirvedaḥ",
-"quick_gloss": "disgust"
+"quick_gloss": "despair"
 },
 {
 "surface": "ca",
@@ -592,7 +584,7 @@
 "quick_gloss": "doubt"
 },
 {
-"surface": "kutsita+ciṃtanam",
+"surface": "kutsitaciṃtanam",
 "quick_gloss": "contemptible-thought"
 }
 ]
@@ -606,14 +598,14 @@
 "tokens": [
 {
 "surface": "vikaṃpatvaṃ",
-"quick_gloss": "instability"
+"quick_gloss": "boastfulness"
 },
 {
 "surface": "vimūḍhatvaṃ",
 "quick_gloss": "delusion"
 },
 {
-"surface": "vidyā+loka",
+"surface": "vidyāloka",
 "quick_gloss": "knowledge-light"
 },
 {
@@ -634,11 +626,11 @@
 "quick_gloss": "of-all"
 },
 {
-"surface": "kutsā+śīlatvaṃ",
+"surface": "kutsāśīlatvaṃ",
 "quick_gloss": "blame-nature"
 },
 {
-"surface": "sarvatra+api",
+"surface": "sarvatrāpi",
 "quick_gloss": "everywhere"
 },
 {
@@ -663,7 +655,7 @@
 "quick_gloss": "seen"
 },
 {
-"surface": "aika+bhedāḥ",
+"surface": "aikabhedāḥ",
 "quick_gloss": "one-kind"
 },
 {
@@ -671,7 +663,7 @@
 "quick_gloss": "crores"
 },
 {
-"surface": "api+koṭayaḥ",
+"surface": "apikoṭayaḥ",
 "quick_gloss": "of-crores"
 }
 ]

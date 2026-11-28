@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-striking chief action cause tell lord
+[striking](tāḍana) [chief](pramukhaṃ) [action](karmataṃ) [cause](hetuṃ) [tell](kathaya) [lord](prabho)
 
 ## mukta-m0-p27-v652
-delusion moment moment-messenger enjoy playful-action
+[delusion](mohaṃ) [moment](kṣaṇe) [moment-messenger](kṣaṇedūtyā) [enjoy](bhajaṃte) [playful-action](narmakarmaṇi)
 
 ## mukta-m0-p27-v653
-therefore-laziness obtained not flow indeed messengers
+[therefore-laziness](tasmādalasatāṃ) [obtained](prāptā) [not](na) [flow-indeed](dravaṃtyeva) [messengers](dūtikāḥ)
 
 ## mukta-m0-p27-v654
-delays pleasure give that-delay happiness-where
+[delays](vilaṃbate) [pleasure](ratiṃ) [give](dātuṃ) [from-that-delay](tadvilaṃbāt) [pleasure-where](sukhaṃkutaḥ)
 
 ## mukta-m0-p27-v655
-they awakened enthusiasm begin pleasure-sacrifice
+[they](tāḥ) [awakened](prabuddhāḥ) [enthusiasm](samutsāha) [begin](mārabhaṃte) [pleasure-sacrifice](ratādhvare)
 
 ## mukta-m0-p27-v656
-messenger-runs much butter-like fire
+[messenger-flows](dūtyodravati) [like-butter-by-fire](bahuśonavanītamivāgninā)
 
 ## mukta-m0-p27-v657
-dissolution meaning-dissolution also then pot-dissolution beloved
+[dissolution](layam) [meaning-dissolution](arthalayaṃ) [and-also](cāpi) [then](tadā) [striking-dissolution](ghaṭṭalayaṃ) [beloved](priye)
 
 ## mukta-m0-p27-v658
-moving messenger-limb blissful-state lead
+[moving](acaran) [messenger](dūtikā) [body](gātram) [blissful-state](ānandamayatāṃ) [lead](nayet)
 
 ## mukta-m0-p27-v659
-oneself extremely steady self contemplating linga-key
+[oneself](svayam) [extremely](atyaṃta) [steadfast-self](dhīrātmā) [meditating](bhāvayan) [linga-key](liṃgakuṃcikām)
 
 ## mukta-m0-p27-v660
-eternal-blissful essence world-pervading contemplate
+[eternal-bliss](nityānaṃdamayaṃ) [essence](tatvaṃ) [world-pervading](jagadvyāptaṃ) [contemplate](viciṃtayat)
 
 ## mukta-m0-p27-v661
-this great-sacrifice austerity indeed supreme
+[this-indeed](ayameva) [great-sacrifice](mahāyajñaḥ) [austerity-and](tapaśca) [this](idam) [supreme](anuttamam)
 
 ## mukta-m0-p27-v662
-this vow great-meritorious bliss-nonduality giving
+[this](idaṃ) [vow](vrataṃ) [great-merit](mahāpuṇyam) [bliss-nonduality-giving](ānandādvaitadāyakaṃ)
 
 ## mukta-m0-p27-v663
-drop-emission named sacrifice-concluding-rite called
+[bindu-emission](biṃduvikṣaraṇaṃ) [named](nāma) [sacrifice-completion](yajñāvabhṛtha) [called](ucyate)
 
 ## mukta-m0-p27-v664
-as as time-length steadiness-bond more
+[as](yathā) [as](yathā) [time-length](kāladairghyaṃ) [steadiness-bond](dhairyabaṃdhena) [greatly](bhūyasā)
 
 ## mukta-m0-p27-v665
-fire mouth mercury-like not steadiness-follow
+[fire-mouth](agnirmukhe) [mercury-like](pāradavat) [not](na) [steadiness-follows](dhairyamanudhāvati)
 
 ## mukta-m0-p27-v666
-how becomes fierce-lord motionless white-limb
+[how](kathaṃ) [becomes](bhavati) [fierce-lord](caṇḍīśa) [stiff](prastabdhaṃ) [white-limb](śuklamaṃgake)
 
 ## mukta-m0-p27-v667
-extremely wonderful if white retention
+[extremely-wonder-causing](atyaṃtāścaryajanakaṃ) [if-white](yadiśuklasya) [retention](dhāraṇā)
 
 ## mukta-m0-p27-v668
-not even effort arises white-retention
+[not-small-even](natukenāpi) [effort](yatnena) [arises](jāyate) [white-retention](śukladhāraṇā)
 
 ## mukta-m0-p27-v669
-in-kama-tantras much by-enjoyers performed
+[in-kama-tantras](kāmataṃtreṣu) [much-by-enjoyers-performed](bahuśobhogibhiryadanuṣṭhitam)
 
 ## mukta-m0-p27-v670
-that say great-fortunate stopping essence-excellence
+[thus-say](tadvadāmi) [great-fortunate](mahābhāge) [stopping](staṃbhanaṃ) [nectar-abundance](rasasaṃpadām)
 
 ## mukta-m0-p27-v671
-how somehow matured one essence wise
+[?] (naṃdavyate) [how-even](kathamapi) [mature-one-nectar-wise](prauḍhamekorasobudhaiḥ)
 
 ## mukta-m0-p27-v672
-all elements goddess each-own-place established
+[all-even](sarvepi) [elements-goddess](dhātavodevī) [own-own-place](svasvasthāne) [made-refuge](kṛtāśrayāḥ)
 
 ## mukta-m0-p27-v673
-in-nadi-cakras all residing even essence-lord
+[in-nadi-chakras](nāḍīcakreṣu) [all](sarveṣu) [residing-even](vasannapi) [nectar-lord](raseśvaraḥ)
 
 ## mukta-m0-p27-v674
-some say brow-middle some heart-gem
+[some-say](kecidvadaṃti) [brow-middle](bhrūmadhye) [some-heart-jewel](keciddhṛdiparemaṇau)
 
 ## mukta-m0-p27-v675
-some navel-lord some hip-crest goddess
+[some-urva-thigh-goddess](decidūrvostaledevi) [some-hip-crest](decijjaghanasīmani)
