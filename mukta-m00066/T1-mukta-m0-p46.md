@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-vīreṇa(hero) tāsu(those) karttavyo(should-be-done) hetu(reason) raṃjana(pleasing) hetavaḥ(reasons)
+[by-hero](vīreṇa) [among-them](tāsu) [to-be-done](karttavyo) [cause-of-pleasing-causes](heturaṃjanahetavaḥ)
 
 ## mukta-m0-p46-v1127
-ācāryamāṇaiḥ(by-teachers) yaḥ(who) strīṇāṃ(women's) ananya(not-other) śaraṇaṃ(refuge) manaḥ(mind)
+[by-teachers-of-women](ācāryamāṇairyastrīṇāṃ) [not-other](ananya) [refuge](śaraṇaṃ) [mind](manaḥ)
 
 ## mukta-m0-p46-v1128
-skhalaneṣu(in-slips) titikṣā(patience) ca(and) doṣasya(fault's) punarīkṣaṇam(re-examination)
+[in-stumbles](skhalaneṣu) [patience](titikṣā) [and](ca) [of-fault](doṣasya) [re-examination](punarīkṣaṇam)
 
 ## mukta-m0-p46-v1129
-daṇḍanītiḥ(punishment-policy) na(not) tu(but) strīṣu(women) prapātayitum(to-ruin) arhati(is-fit)
+[penal-policy](daṇḍanītirnna) [not](tu) [in-women](strīṣu) [to-cause-fall](prapātayitu) [is-worthy](marhati)
 
 ## mukta-m0-p46-v1130
-paśya(see) sāhasam(boldness) etāsāṃ(these) svargate(gone-to-heaven) nija-own(bharttari)(husband)
+[behold](paśya) [rashness](sāhasa) [of-them](metāsāṃ) [gone-to-heaven](svargate) [own-husband](nijabharttari)
 
 ## mukta-m0-p46-v1131
-kheda(sorrow) tāḍana(beating) pāruṣyaiḥ(harshness) muṃcanti(release) eva(indeed) sva-jīvitam(own-life)
+[by-grief-beating-harshness](khedatāḍanapāruṣyairmuṃcantyeva) [they-release](muṃcantyeva) [own-life](svajīvitam)
 
 ## mukta-m0-p46-v1132
-ataḥ(therefore) ca(and) mārdavaṃ(gentleness) tāsu(those) prathamaṃ(first) citta-mind(raṃjanam)(pleasing)
+[therefore](ataścamārdavaṃtāsu) [gentleness](mārdavaṃ) [in-them](tāsu) [first](prathamaṃ) [mind-pleasing](cittaraṃjanam)
 
 ## mukta-m0-p46-v1133
-atyaṃtam(extreme) abhivṛddhiṃ(growth) ca(and) nayat(leading) cet(if) tāsu(those) sādhakaḥ(accomplisher)
+[extreme](atyaṃtamabhivṛddhiṃ) [growth](abhivṛddhiṃ) [and](ca) [leading](nayaccettāsusādhakaḥ) [accomplisher](sādhakaḥ)
 
 ## mukta-m0-p46-v1134
-madhyamena(middle) prakāreṇa(way) darśanaṃ(vision) pradiśet(should-indicate) budhaḥ(wise)
+[middle](madhyamena) [manner](prakāreṇa) [sight](darśanaṃ) [taught](pradiśidbudhaḥ) [wise](budhaḥ)
 
 ## mukta-m0-p46-v1135
-raktaḥ(attached) parebhavaṃ(humiliation) yāti(goes) paribhūtaḥ(disrespected) kathaṃ(how) priye(beloved)
+[attached](raktaḥ) [to-other's-becoming](parebhavaṃ) [goes](yāti) [despised](paribhūtaḥ) [how](kathaṃ) [dear](priye)
 
 ## mukta-m0-p46-v1136
-vṛṣasyantīṣu(in-heat) tāsu(those) amba(mother) na(not) vai(indeed) mukhyaṃ(principal) ca(and) cārayet(should-make-roam)
+[in-bulls](vṛṣasyaṃtīṣu) [in-them](tāsvaṃba) [mother](amba) [not](na) [indeed](vai) [chief](mukhyaṃ) [and](ca) [should-make-graze](cārayet)
 
 ## mukta-m0-p46-v1137
-grāsān(morsels) api(also) ca(and) vāsāṃsi(clothes) yathā(according-to) śakti(ability) nivedayet(should-offer)
+[mouthfuls](grāsānapi) [also](api) [and](ca) [clothes](vāsāṃsi) [according-to](yathā) [ability](śakti) [should-offer](nivedayet)
 
 ## mukta-m0-p46-v1138
-tasmāt(therefore) vīrajanādhīnā(dependent-on-heroic-men) dūtikā(messenger) prakṛti(nature) śive(auspicious)
+[therefore](tasmād) [dependent-on-heroic-men](vīrajanādhīnā) [female-messenger](dūtikā) [nature](prakṛti) [O-Śiva](śive)
 
 ## mukta-m0-p46-v1139
-daṃpatyoḥ(couple's) ghaṭanaṃ(union) brūyat(should-say) puruṣārtha(human-aim) eka(one) kāraṇam(cause)
+[of-couple](daṃpatyorghaṭanaṃ) [union](ghaṭanaṃ) [should-say](brūyat) [human-end-one-cause](puruṣārthaikakāraṇam)
 
 ## mukta-m0-p46-v1140
-anyonyam(mutual) anurāgeṇa(affection) mahat(great) saukhyaṃ(happiness) prajāyate(is-born)
+[mutual](anyonyamanurāgeṇa) [with-affection](manurāgeṇa) [great-happiness](mahatsaukhyaṃ) [is-born](prajāyate)
 
 ## mukta-m0-p46-v1141
-tasmāt(therefore) tadānukūlyāya(for-favor) svānukūlyaṃ(own-favor) prakāśayet(should-reveal)
+[therefore](tasmāt) [for-favor](tadānukūlyāya) [own-favor](svānukūlyaṃ) [should-reveal](prakāśayet)
 
 ## mukta-m0-p46-v1142
-āliṃgana(embrace) chalena(pretext) eva(indeed) sukhaṃ(pleasure) saṃvāhanaṃ(massage) caret(should-do)
+[by-embrace-pretext](āliṃganacchalenaiva) [indeed](eva) [pleasure](sukhaṃ) [massaging](saṃvāhanaṃ) [should-do](caret)
 
 ## mukta-m0-p46-v1143
-ādāya(taking) alimpec(caress) caraṇe(feet) dūtyāḥ(messenger's) sā(she) na(not) anyagā(other-going) bhavet(becomes)
+[taking](ādāyalimpeccaraṇe) [anoint](limpet) [on-foot](caraṇe) [of-messenger](dūtyāḥ) [she](sā) [not-other-goer](nānyagābhavet) [becomes](bhavet)
 
 ## mukta-m0-p46-v1144
-jugupsamānaḥ(disgusted) na(not) bhavet(becomes) vairāgyaṃ(detachment) tena(by-that) jāyate(is-born)
+[disgusted](jugupsamāno) [not](na) [becomes](bhavedvairāgyaṃ) [dispassion](vairāgyaṃ) [by-that](tena) [is-born](jāyate)
 
 ## mukta-m0-p46-v1145
-satilokeṣu(in-true-worlds) saṃcāram(movement) utsavaṃ(festival) ca(and) pade pade(step-by-step)
+[in-true-worlds](satilokeṣu) [movement](saṃcāramutsavaṃ) [festival](utsavaṃ) [and](ca) [step](pade) [step](pade)
 
 ## mukta-m0-p46-v1146
-vividaiḥ(various) sarasaiḥ(juicy) pakvaiḥ(ripe) phalaiḥ(fruits) puṣpaiḥ(flowers) sugaṃdhibhiḥ(fragrant)
+[various](vividaiḥ) [juicy](sarasaiḥ) [ripe](pakvaiḥ) [fruits](phalaiḥ) [flowers](puṣpaiḥ) [fragrant](sugaṃdhibhiḥ)
 
 ## mukta-m0-p46-v1147
-udvarttanaiḥ(massages) ca(and) tāṃbūlaiḥ(betel) aṃjanaiḥ(collyrium) mukha-vāsitaiḥ(mouth-perfumes)
+[with-unctions](udvarttanaiścatāṃbūlairaṃjanairmukhavāsitaiḥ) [betel](tāṃbūlaiḥ) [collyriums](aṃjanaiḥ) [mouth-perfumes](mukhavāsitaiḥ)
 
 ## mukta-m0-p46-v1148
-raṃjayet(should-please) ramaṇīṃ(beloved) dhīmān(wise) bhogaiḥ(enjoyments) dīptaiḥ(bright) ca(and) pārvati(Pārvatī)
+[should-please](raṃjayedramaṇīṃ) [beloved](ramaṇīṃ) [wise](dhīmānbhogairdīptaiśca) [with-enjoyments](bhogaiḥ) [bright](dīptaiḥ) [and](ca) [O-Pārvatī](pārvati)
 
 ## mukta-m0-p46-v1149
-tāvat(until) hira-manāḥ(golden-minded) eva(indeed) bhoga-enjoyment(bhedāḥ)(varieties) tu(but) pācaret(should-practice)
+[so-long](tāvaddhiramanā) [delighted](hiramanā) [indeed](eva) [variety-of-enjoyments](bhogabhedā) [but](tu) [should-practice](pācaret)
 
 ## mukta-m0-p46-v1150
-ślāghayā(praise) jāyate(is-born) tat(that) ca(and) sadarpāḥ(proud) aviphalāḥ(fruitless) striyaḥ(women)
+[by-praise](ślāghayājāyate) [is-born](jāyate) [that](tacca) [and](ca) [proud-fruitless-women](sadarpāviphalāstriyaḥ)
