@@ -7,28 +7,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ānaṃda",
-"quick_gloss": "bliss"
-},
-{
-"surface": "devatā",
-"quick_gloss": "deity"
-},
-{
-"surface": "sthānam",
-"quick_gloss": "abode"
-},
-{
-"surface": "asmin",
-"quick_gloss": "in-this"
+"surface": "ānaṃdadevatāsthānamasmin",
+"quick_gloss": "bliss-deity-abode"
 },
 {
 "surface": "liṃge",
-"quick_gloss": "linga"
+"quick_gloss": "in-this-linga"
 },
 {
 "surface": "maheśvari",
-"quick_gloss": "great-lady"
+"quick_gloss": "O-Maheshvari"
 }
 ]
 },
@@ -44,16 +32,8 @@
 "quick_gloss": "when"
 },
 {
-"surface": "sva",
-"quick_gloss": "own"
-},
-{
-"surface": "śakti",
-"quick_gloss": "power"
-},
-{
-"surface": "pātena",
-"quick_gloss": "descent"
+"surface": "svaśaktipātena",
+"quick_gloss": "by-own-power-descent"
 },
 {
 "surface": "prabuddhaḥ",
@@ -90,15 +70,15 @@
 },
 {
 "surface": "śaivyā",
-"quick_gloss": "of-śivā"
+"quick_gloss": "by-Shiva's"
 },
 {
 "surface": "dṛṣṭyā",
-"quick_gloss": "by-vision"
+"quick_gloss": "view"
 },
 {
 "surface": "tasya",
-"quick_gloss": "of-him"
+"quick_gloss": "of-that"
 },
 {
 "surface": "navātmanaḥ",
@@ -123,7 +103,7 @@
 },
 {
 "surface": "kaulikasya",
-"quick_gloss": "of-kaulika"
+"quick_gloss": "of-Kaulika"
 },
 {
 "surface": "mahātmanaḥ",
@@ -155,6 +135,10 @@
 "quick_gloss": "and"
 },
 {
+"surface": "aṣṭau",
+"quick_gloss": "eight"
+},
+{
 "surface": "pāśāḥ",
 "quick_gloss": "bonds"
 },
@@ -173,7 +157,7 @@
 "tokens": [
 {
 "surface": "tasya",
-"quick_gloss": "of-him"
+"quick_gloss": "of-that"
 },
 {
 "surface": "bhaktasya",
@@ -202,7 +186,7 @@
 "tokens": [
 {
 "surface": "śāktiḥ",
-"quick_gloss": "śākti"
+"quick_gloss": "Shakti"
 },
 {
 "surface": "śaktyunmīlanena",
@@ -252,7 +236,7 @@
 "tokens": [
 {
 "surface": "bodhaliṃgasvarūpo'sau",
-"quick_gloss": "knowledge-linga-form"
+"quick_gloss": "awakening-linga-form"
 },
 {
 "surface": "jāyate",
@@ -260,7 +244,7 @@
 },
 {
 "surface": "vāsanākṣayāt",
-"quick_gloss": "from-vasanā-destruction"
+"quick_gloss": "by-vasana-exhaustion"
 }
 ]
 },
@@ -273,7 +257,7 @@
 "tokens": [
 {
 "surface": "stridviṣṭaṃ",
-"quick_gloss": "women-hated"
+"quick_gloss": "woman-hated"
 },
 {
 "surface": "lokavidviṣṭamālasyaṃ",
@@ -306,11 +290,11 @@
 },
 {
 "surface": "paradrohasya",
-"quick_gloss": "enemy-harm-thought"
+"quick_gloss": "harm-to-others"
 },
 {
 "surface": "ciṃtanam",
-"quick_gloss": "reflection"
+"quick_gloss": "thinking"
 }
 ]
 },
@@ -323,7 +307,7 @@
 "tokens": [
 {
 "surface": "atiniṣṭuraśīlatvamatidainyamatigrahaḥ",
-"quick_gloss": "excessive-harshness"
+"quick_gloss": "extreme-harshness"
 }
 ]
 },
@@ -348,7 +332,7 @@
 },
 {
 "surface": "vīkṣaṇāt",
-"quick_gloss": "from-vision"
+"quick_gloss": "by-seeing"
 }
 ]
 },
@@ -368,10 +352,6 @@
 "quick_gloss": "knowledge"
 },
 {
-"surface": "ca",
-"quick_gloss": "and"
-},
-{
 "surface": "rāgaśca",
 "quick_gloss": "attachment"
 },
@@ -385,7 +365,7 @@
 },
 {
 "surface": "eva",
-"quick_gloss": "also"
+"quick_gloss": "indeed"
 },
 {
 "surface": "ca",
@@ -414,7 +394,7 @@
 },
 {
 "surface": "kañcukāṭamabhiḥ",
-"quick_gloss": "coats"
+"quick_gloss": "sheaths"
 }
 ]
 },
@@ -431,11 +411,11 @@
 },
 {
 "surface": "saṃsārīva",
-"quick_gloss": "like-samsarin"
+"quick_gloss": "bound-soul-like"
 },
 {
 "surface": "viceṣṭate",
-"quick_gloss": "struggles"
+"quick_gloss": "acts"
 }
 ]
 },
@@ -448,7 +428,7 @@
 "tokens": [
 {
 "surface": "itastato",
-"quick_gloss": "from-here-there"
+"quick_gloss": "hither-thither"
 },
 {
 "surface": "hṛtaṃ",
@@ -464,7 +444,7 @@
 },
 {
 "surface": "svamāmṛśan",
-"quick_gloss": "self-reflecting"
+"quick_gloss": "reflecting"
 }
 ]
 },
@@ -514,7 +494,7 @@
 },
 {
 "surface": "śivatāpattikāraṇā",
-"quick_gloss": "śiva-state-attainment-cause"
+"quick_gloss": "Shiva-state-attainment-cause"
 }
 ]
 },
@@ -531,7 +511,7 @@
 },
 {
 "surface": "malarāśirmahān",
-"quick_gloss": "great-impurity-mass"
+"quick_gloss": "impurity-mass"
 },
 {
 "surface": "yadi",
@@ -581,7 +561,7 @@
 },
 {
 "surface": "guruvīkṣaṇanirmalām",
-"quick_gloss": "guru-vision-pure"
+"quick_gloss": "guru-view-purified"
 }
 ]
 },
@@ -606,7 +586,7 @@
 },
 {
 "surface": "sarvadurmalakartanam",
-"quick_gloss": "all-impurity-destroyer"
+"quick_gloss": "all-impurity-destroying"
 }
 ]
 },
