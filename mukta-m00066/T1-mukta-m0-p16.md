@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p16-v376
-[untroubledness](akliṣṭatā) [nourishment](puṣṭatā) [and](ca) [chariot-wheel-rim-likeness](rathanemisamānatā)
+untroubledness plumpness wheel-rim-evenness
 
 ## mukta-m0-p16-v377
-[serpent-hood-likeness](phaṇiśīrṣasamānatvaṃ) [clarity](prasannadravatā) [and](tathā)
+snake-head-evenness clear-fluidity likewise
 
 ## mukta-m0-p16-v378
-[all-auspicious-marks](sarvalakṣaṇa) [possession](yuktatvaṃ) [bad-marks-absence](kulakṣaṇavihīnatā)
+all-marks-endowedness family-mark-absence
 
 ## mukta-m0-p16-v379
-[of-refinement](saṃskārasya) [greatness](mahimneva) [shine](bhāsaṃte) [those](te) [qualities](guṇāḥ) [beloved](priye)
+refinement's greatness-like shine those qualities beloved
 
 ## mukta-m0-p16-v380
-[refinement](saṃskāropi) [all](samastāni) [things](vastūninyāvasetpriye)
+refinement-even all things arranges beloved
 
 ## mukta-m0-p16-v381
-[all-auspiciousness-giving](sarvasaubhāgyajanakaṃ) [all-accomplishment-great-step](sarvasiddhimahāpadaṃ)
+all-auspiciousness-causing all-accomplishment-great-foot
 
 ## mukta-m0-p16-v382
-[bliss-bhairava](ānaṃda+bhairavasya) [worship](arcā) [means](sādhanaṃ) [world-enchanting](viśvamohanam)
+bliss bhairava's worship-means world-enchanting
 
 ## mukta-m0-p16-v383
-[very-beautiful](suśobhadakramagrāsī) [all-diseases-cutting](samastāpannikṛṃtanam)
+very-beautiful-step-devouring all-fever-cutting
 
 ## mukta-m0-p16-v384
-[of-house-moon-crescents](veśmacaṃdrakalānāṃ) [and](ca) [abode-auspiciousness-wealth](sadmasaubhāgyasaṃpadām)
+house-moon-crescents and abode-auspiciousness-prosperities
 
 ## mukta-m0-p16-v385
-[all-disease-causing](samastarogajanakaṃ) [misfortune-promoting](daurbhāgyasyapravartakam)
+all-disease-causing misfortune-promoting
 
 ## mukta-m0-p16-v386
-[people-reproach-causing](lokopakrośajanakaṃ) [world-contempt-giving](lokadhikkāradāyakam)
+people-reproach-causing people-contempt-giving
 
 ## mukta-m0-p16-v387
-[foamy](phelinaṃ) [destroyed](naṣṭam) [leftover](ucchiṣṭam) [inferior](apakṛṣṭaṃ) [rubbed](vicarcitam)
+foamy lost leftover degraded rubbed
 
 ## mukta-m0-p16-v388
-[inside](aṃtaḥ) [rough-skin-rich](karkkaśacarmāḍhyam) [inside](aṃtar) [cow-tongue-having](gojihvayānvitam)
+inside rough-skin-rich inside-cow-tongue-endowed
 
 ## mukta-m0-p16-v389
-[itch-scabies-abundant](pāmakaṇḍūpracuritaṃ) [most-sinful](pāpiṣṭaṃ) [called](kathitaṃ) [liquid](dravam)
+itch-scabies-abundant most-sinful said liquid
 
 ## mukta-m0-p16-v390
-[own](svakīya) [body](vapure) [indeed](vai) [that](tat) [worship-means](pūjāsādhanamiṣyate)
+own body indeed that worship-means intended
 
 ## mukta-m0-p16-v391
-[approaches](sannidhatte) [supreme](paraḥ) [directly](sākṣād) [bliss-nondual-form-bearing](ānaṃdādvaita+rūpadhṛt)
+approaches supreme-direct bliss-nondual form-bearing
 
 ## mukta-m0-p16-v392
-[messenger-mouth](dūtī+mukhasya) [refinement](saṃskāraḥ) [is-said](kathyate) [listen](śṛṇusaṃdari)
+messenger face's refinement told listen-beautiful
 
 ## mukta-m0-p16-v393
-[stimulation](uttejanaṃ) [and](ca) [by-instrument](śastreṇa) [purification](nirmalīkaraṇaṃ) [again](punaḥ)
+stimulation and by-weapon purification again
 
 ## mukta-m0-p16-v394
-[by-oil-gargle](tailagaṇḍuṣaṇāt) [beauty](kāṃtir) [of-teeth](daṃtānām) [arises](upajāyate)
+oil-gargling beauty of-teeth arises
 
 ## mukta-m0-p16-v395
-[three-pungents](trikaṭu) [three-fruits](triphalā) [meats](māṃsi) [jaggery](guḍa) [bark](tvak) [leaves](patra) [filaments](kesaraiḥ)
+three-pungents three-fruits flesh jaggery-bark-leaves-stamens
 
 ## mukta-m0-p16-v396
-[making](kṛtvā) [eye-sized](akṣa+sadṛśān) [lumps](piṇḍān) [then](taṃ) [first](pūrvaṃ) [messenger-swallow](dūtikāgilet)
+making eye like balls that first messenger-swallows
 
 ## mukta-m0-p16-v397
-[by-filth](malenaivāpa) [created](sṛṣṭānāṃ) [of-all](sarveṣāṃ) [pacification](śamanaṃ) [becomes](bhavet)
+by-filth-even created all pacification becomes
 
 ## mukta-m0-p16-v398
-[to-be-rubbed](mardaniyaṃ) [carefully](prayatnena) [pill](guṭikā) [make](kārayed) [wise](budhaḥ)
+rubbing effort pill-make wise
 
 ## mukta-m0-p16-v399
-[messenger](dūtikā) [fragrance](saurabhya) [saliva-mouth](śālivaktraṃ) [prepare](prakalpayet)
+messenger fragrance rice-mouth should-make
 
 ## mukta-m0-p16-v400
-[thus](itthaṃ) [body-refinement](śarīrasaṃskāro) [external-internal](bāhyābhyaṃtara) [declared](īritaḥ)
+thus body-refinement external-internal declared
