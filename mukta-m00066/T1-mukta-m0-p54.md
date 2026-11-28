@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p54-v1326
-then(atho) he(sa) indeed(eva) clay-lump(mṛt+piṇḍaṃ) potter-hand-turning(kulāla+kara+varttanaiḥ)
+[then](atho) [he](sa) [indeed](eva) [clay-lump](mṛtpiṇḍaṃ) [by-potter-hand-turnings](kulālakaravarttanaiḥ)
 
 ## mukta-m0-p54-v1327
-in-deep(gabhīrite) middle-region(madhyadeśe) there(tatra) indeed(eva) hollowed(kuharī+kṛtaḥ)
+[in-deep](gabhīrite) [middle-region](madhyadeśe) [there-indeed](tatraiva) [hollowed](kuharīkṛtaḥ)
 
 ## mukta-m0-p54-v1328
-pot(kuṃbha) thus(itya) of-this(asya) word(śabdasya) denotation(vācyatām) enters(avagāhate)
+[pot](kuṃbha) [thus](ityasya) [word](śabdasya) [meaning](vācyatām) [enters](avagāhate)
 
 ## mukta-m0-p54-v1329
-on-ground(bhūmau) broken(viśīrṇa) all-limbs(sarva+aṃgaḥ) potsherd-mass(kāpāla+ogha) -ness(tvam) desires(īhate)
+[on-ground](bhūmau) [shattered](viśīrṇa) [all-limbed](sarvāṃgaḥ) [potsherd-mass-ness](kāpālaugha) [desires](tvamīhate)
 
 ## mukta-m0-p54-v1330
-pounded(kuṭṭitaḥ) being(san) breaks(prabhajate) dust-word(dhūli+śabdasya) denotation(vācyatām)
+[pounded](kuṭṭitaḥ) [becoming](san) [breaks](prabhajate) [dust-word](dhūliśabdasya) [meaning](vācyatām)
 
 ## mukta-m0-p54-v1331
-broken-broken(śīrṇa+śīrṇaḥ) again(punar) by-force(vegāt) limb(tra) dust-ness(sareṇu+tvam) desires(icchati)
+[shattered-shattered](śīrṇaśīrṇaḥ) [again](punar) [by-speed](vegāt) [dust-ness](sareṇutvam) [desires](icchati)
 
 ## mukta-m0-p54-v1332
-extremely(atyanta) subtle-invisible(sūkṣma+durlakṣā) whirls(ghūrṇate) wind-orb(vāyu+maṇḍale)
+[extremely](atyaṃta) [subtle-hard-to-see](sūkṣmadurlakṣā) [whirls](ghūrṇate) [in-wind-circle](vāyumaṇḍale)
 
 ## mukta-m0-p54-v1333
-mutual-word-undenotable(anyonya+śabda+nirvācyāḥ) those(ta) superimpositions(āropāḥ) proclaimed(prakīrttitāḥ)
+[mutually-word-unspeakable](anyonyaśabdanirvācyāḥ) [those](te) [superimpositions](āropāḥ) [proclaimed](prakīrttitāḥ)
 
 ## mukta-m0-p54-v1334
-there-superimposed-form-ness(tatra+āropita+rūpatvam) pot-etc(ghaṭa+ādeḥ) causing(kārayan) wise(budhaḥ)
+[there-superimposed-form-ness](tatrāropitarūpatvaṃ) [of-pot-etc](ghaṭādeḥ) [causing](kārayan) [wise](budhaḥ)
 
 ## mukta-m0-p54-v1335
-quality-other-contact(guṇa+antara+samāsaṃga) measure-only(mātrādeva) how(katham) in-clay(mṛdi)
+[other-quality-union](guṇāntarasamāsaṃga) [measure-only](mātrādeva) [how](kathaṃ) [in-clay](mṛdi)
 
 ## mukta-m0-p54-v1336
-vain(vṛthā) his(tasya) superimposition(samāropam) vain(vṛthā) his(tasya) again(punar) dissolution(layaḥ)
+[vain](vṛthā) [his](tasya) [superimposition](samāropaṃ) [vain](vṛthā) [his](tasya) [dissolution](punarlayaḥ)
 
 ## mukta-m0-p54-v1337
-such(īdṛśāḥ) indeed(eva) in-dispute(kalahe) causes(hetavaḥ) established(pratipāditāḥ)
+[such](īdṛśā) [indeed](eva) [in-dispute](kalahe) [causes](hetavaḥ) [established](pratipāditāḥ)
 
 ## mukta-m0-p54-v1338
-sound-natured(varṇa+ātmakāḥ) but(tu) those(ye) words(śabdāḥ) there(tatra) eternality(nityatvam) one(ekakaḥ)
+[sound-natured](varṇātmakāḥ) [indeed](tu) [which](ye) [words](śabdāḥ) [there](tatra) [eternality](nityatvam) [one](ekakaḥ)
 
 ## mukta-m0-p54-v1339
-therefore(ataḥ) increased-enmity(pravṛddha+vairāṇām) of-disputants(vādinām) leaping(abhivalgatām)
+[therefore](ataḥ) [increased-hostility](pravṛddhavairāṇāṃ) [of-disputants](vādinām) [boasting](abhivalgatām)
 
 ## mukta-m0-p54-v1340
-abundant-pride(prabhūtataradarpā) blind(āndhāḥ) scholarship(pāṇḍitya) planet-grasped(graha+durdhiyām)
+[more-abundant-pride-blinded](prabhūtataradarpāṃdhāḥ) [scholarship](pāṇḍitya) [planet-bad-intelligence](grahadurdhiyām)
 
 ## mukta-m0-p54-v1341
-that-search-path(tad+gaveṣaṇa+mārgeṇa) that(tat) same(samāna) concentration(samādhinā)
+[that-search-path](tadgaveṣaṇamārgeṇa) [by](tat) [equal](samāna) [concentration](samādhinā)
 
 ## mukta-m0-p54-v1342
-contradictory-speech(viruddha+bhāṣaṇe) genus(jāti) refutation(nigraha) place-contrivance(sthāna+kalpanaiḥ)
+[contradictory-speech](viruddhabhāṣaṇe) [genus](jāti) [refutation](nigraha) [place-inventions](sthānakalpanaiḥ)
 
 ## mukta-m0-p54-v1343
-after-anger(paścāt+kope) being(sati) throat-drying-cause(galocchoṣa+kāraṇa) shouting(ghoṣaṇaiḥ)
+[afterward-anger](paścātkope) [being](sati) [throat-drying-cause](galoccoṣakāraṇa) [shouting](ghoṣaṇaiḥ)
 
 ## mukta-m0-p54-v1344
-again(punas) by-that(tena) manner(prakāreṇa) hair-pulling(keśākeśi) done(kṛte) battle(raṇe)
+[again](punar) [by-that](tena) [manner](prakāreṇa) [hair-pulling](keśākeśi) [done](kṛte) [battle](raṇe)
 
 ## mukta-m0-p54-v1345
-from-foot(pādāt) concealed-speed(saṃvṛta+vegānām) of-disputants(vādinām) hatred-houses(dveṣa+veśmasu)
+[from-foot](pādāt) [concealed-speed](saṃvṛtavegānāṃ) [of-disputants](vādinām) [hatred-houses](dveṣaveśmasu)
 
 ## mukta-m0-p54-v1346
-established(siddhāntitaiḥ) and(ca) own-mind(svamanaḥ) pure(śuddhaiḥ) others(anyaiḥ) and(ca) blamed(ninditaiḥ)
+[concluded-and](siddhāntitaiśca) [own-mind](svamanaḥ) [pure](śuddhaiḥ) [others-and](anyaiśca) [blamed](ninditaiḥ)
 
 ## mukta-m0-p54-v1347
-confused(vyāmūḍhān) making(kurvatām) this(eṣa) their(teṣām) path(panthāḥ) uncontrolled(iraṅkuśaḥ)
+[confused](vyāmūḍhān) [making](kurvatām) [this](eṣa) [their](teṣāṃ) [path-unrestrained](panthāniraṅkuśaḥ)
 
 ## mukta-m0-p54-v1348
-proof-blind(pramāṇa+āndhāḥ) sixteen(ṣoḍaśa) with-categories(padārthaiḥ) those(taiḥ) great-Kali(mahākālīḥ)
+[proof-blind](pramāṇāṃdhāḥ) [sixteen-there](ṣoḍaśāye) [categories](padārthaiḥ) [those](taiḥ) [great-Kali](mahākālīḥ)
 
 ## mukta-m0-p54-v1349
-dispute(kalahaḥ) only(kevalam) there(tatra) difficult-ending-autumn-hundreds(duḥsamāpa+śara+cchataiḥ)
+[dispute](kalahaḥ) [only](kevalaṃ) [there](tatra) [hard-to-end](duḥsamāpa) [arrow-hundreds](śaracchataiḥ)
 
 ## mukta-m0-p54-v1350
-arrival-form(saṃprāpti+rūpaḥ) will-be(bhavitā) then(tadā) by-left(vāmena) decision(nirṇayaḥ)
+[attainment-form](saṃprāptirūpo) [will-be](bhavitā) [then](tadā) [by-left](vāmena) [decision](nirṇayaḥ)

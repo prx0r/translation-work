@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[bowing-to](namaskṛtya) [great-goddess](maheśānīṃ) [great](mahā) [tripura](tripura) [beauty](suṃdarīm)
+[namaskṛtya](namaskṛtya) [maheśānīm](maheśānīṃ) [mahātripurasuṃdarīm](mahātripurasuṃdarīm)
 
 ## mukta-m0-p15-v352
-[circumambulation](pradakṣiṇa) [salutations](namaskārān) [having-done](kṛtvā) [devotion](bhakti) [bowed](parānataḥ)
+[pradakṣiṇa](pradakṣiṇa) [namaskārān](namaskārān) [kṛtvā](kṛtvā) [bhakti-parānataḥ](bhaktiparānataḥ)
 
 ## mukta-m0-p15-v353
-[with](maṃtreṇa) [this](anena) [at](tat) [feet](pāde) [casting](vikṣipan) [staff](daṃḍa) [like](vat) [bow](namet)
+[maṃtreṇa](maṃtreṇa) [anena](anena) [tat-pāde](tatpāde) [vikṣipan](vikṣipan) [daṃḍavat](daṃḍavat) [namet](namet)
 
 ## mukta-m0-p15-v354
-[delight](ānandaya) [scripture](āgama) [now](adhunā) [I-do](karomi) [bless](anugṛhāṇa) [me](mām)
+[ānaṃdaya](ānaṃdaya) [āgamadhunā](āgamadhunā) [karomi](karomy) [anugṛhāṇa](anugṛhāṇa) [mām](mām)
 
 ## mukta-m0-p15-v355
-[own](sva) [teacher](guruṃ) [teacher's](guru) [wife](patnīṃ) [and](ca) [at-end-of-six](dviṣaṭkiṃte) [thrice](triśaḥ) [worship](arcayet)
+[sva-guruṃ](svaguruṃ) [guru-patnīṃ](gurupatnīṃ) [ca](ca) [dvi-ṣaṭkāṃte](dviṣaṭkiṃte) [triśaḥ](triśo) [arcayet](arcayet)
 
 ## mukta-m0-p15-v356
-[kula](kula) [akula](akula) [eight](aṣṭaka) [etc](ādīni) [inviting](nimaṃtrya) [summoning](āhūya) [adorned](śobhitām)
+[kulākulāṣṭakādīni](kulākulāṣṭakādīni) [nimaṃtrya](nimaṃtrya) [āhūya](āhūya) [śobhitām](śobhitām)
 
 ## mukta-m0-p15-v357
-[worshipping](abhyarcya) [all](sarvam) [also](api) [limb](aṃgam) [wiping](avamṛjya) [wise](vicakṣaṇaḥ)
+[abhyarcya](abhyarcya) [sarvam](sarvam) [api](api) [aṃgam](aṃgam) [avamṛjya](avamṛjya) [vicakṣaṇaḥ](vicakṣaṇaḥ)
 
 ## mukta-m0-p15-v358
-[or](athavā) [picture](citram) [or](athavā) [leaf](patra) [cloth](ūrṇaṃ) [charming](sumanoharam)
+[athavā](athavā) [citram](citram) [athavā](athavā) [patrorṇaṃ](patrorṇaṃ) [sumanoharam](sumanoharam)
 
 ## mukta-m0-p15-v359
-[girdle](kāṃcī) [vine](latā) [balance](tulā) [crore](koṭi) [necklace](hāra) [single-strand](ekāvali) [ornaments](vālibhiḥ)
+[kāṃcī](kāṃcī) [latā](latā) [tulā](tulā) [koṭi](koṭi) [hāra](hāra) [ekāvali](ekāvali) [vālibhiḥ](vālibhiḥ)
 
 ## mukta-m0-p15-v360
-[with-other](anyaiḥ) [and](ca) [ornaments](bharaṇaiḥ) [her](tām) [tu](tu) [adorning](bhūṣayitvā) [wise](vicakṣaṇaḥ)
+[anyaiḥ](anyaiś) [ca](ca) [bharaṇaiḥ](bharaṇaiḥ) [tām](tāṃ) [tu](tu) [bhūṣayitvā](bhūṣayitvā) [vicakṣaṇaḥ](vicakṣaṇaḥ)
 
 ## mukta-m0-p15-v361
-[not](na) [detached](viraktā) [not](na) [very](atyanta) [attached](raktā) [not](na) [quarrel](kalaha) [loving](priyā)
+[na](na) [viraktā](viraktā) [na](na) [ati](ati) [aṃta](aṃta) [raktā](raktā) [na](na) [kalaha](kalaha) [priyā](priyā)
 
 ## mukta-m0-p15-v362
-[not](na) [other-attached](anyaraktā) [not](na) [too-plump](atipuṣṭā) [not](na) [too-short](atikharvā) [not](na) [too-thin](avākṛśā)
+[na](na) [anya-raktā](anyaraktā) [na](na) [ati](ati) [puṣṭā](puṣṭā) [na](na) [ati](ati) [kharvā](kharvā) [na](na) [a-kṛśā](akṛśā)
 
 ## mukta-m0-p15-v363
-[not](na) [rough-limbed](rūkṣāṃgī) [not](na) [crooked-eyed](jihmākṣī) [not](na) [ca](ca) [harsh](karkaśa) [bone](kīkasā)
+[na](na) [rūkṣa-aṃgī](rūkṣāṃgī) [na](na) [jihma-akṣī](jihmākṣī) [na](na) [ca](ca) [karkaśa](karkaśa) [kīkasā](kīkasā)
 
 ## mukta-m0-p15-v364
-[not](na) [bawd](kuṭṭanī) [conduct](samācārā) [not](na) [mockery-devoted](upahāsaparāyaṇā)
+[na](na) [kuṭṭanī](kuṭṭanī) [samācārā](samācārā) [na](na) [upahāsa-parāyaṇā](upahāsaparāyaṇā)
 
 ## mukta-m0-p15-v365
-[not](na) [bad-smelling](durgaṃdhā) [not](na) [bad-character](duḥśīlā) [not](na) [ca](ca) [ill-speaking](duṣparivādinī)
+[na](na) [durgaṃdhā](durgaṃdhā) [na](na) [duḥśīlā](duḥśīlā) [na](na) [ca](ca) [duṣparivādinī](duṣparivādinī)
 
 ## mukta-m0-p15-v366
-[not](na) [long-disease-afflicted-limbed](dīrgharogagrastāṃgī) [fit](yogyā) [becomes](bhavati) [messenger](dūtikā)
+[na](na) [dīrgha-roga-grasta-aṃgī](dīrgharogagrastāṃgī) [yogyā](yogyā) [bhavati](bhavati) [dūtikā](dūtikā)
 
 ## mukta-m0-p15-v367
-[bodily](śārīram) [and](atha) [of-life](jīvasya) [purification](saṃskāra) [twofold](dvitayaṃ) [certain](dhruve)
+[śārīram](śārīram) [atha](atha) [jīvasya](jīvasya) [saṃskāra-dvitayaṃ](saṃskāradvitayaṃ) [dhruve](dhruve)
 
 ## mukta-m0-p15-v368
-[anointing](abhyaṃga) [rubbing](udvartane) [and](ca) [eva](eva) [bathing](snānam) [anointing](ālepanaṃ) [then](tataḥ)
+[abhyaṃga](abhyaṃga) [udvartane](udvartane) [ca](ca) [eva](eva) [snānam](snānam) [ālepanaṃ](ālepanaṃ) [tataḥ](tataḥ)
 
 ## mukta-m0-p15-v369
-[soft-cloth-wearing](mradīyavastradharaṇaṃ) [barley-time](yavakālaṃ) [act](kṛtiḥ) [on-cloth](paṭe)
+[mradīya-vastra-dharaṇaṃ](mradīyavastradharaṇaṃ) [yavakālaṃ](yavakālaṃ) [kṛtiḥ](kṛtiḥ) [paṭe](paṭe)
 
 ## mukta-m0-p15-v370
-[hairiness](ālomaśatvaṃ) [cleanliness](svacchatvaṃ) [smoothness](ślakṣṇatvaṃ) [and](ca) [fragrance](sugaṃdhitā)
+[ālomaśatvaṃ](ālomaśaṃtvaṃ) [svacchatvaṃ](svacchatvaṃ) [ślakṣṇatvaṃ](ślakṣṇatvaṃ) [ca](ca) [sugaṃdhitā](sugaṃdhitā)
 
 ## mukta-m0-p15-v371
-[softness](sukomalatvaṃ) [purity](śuddhatvaṃ) [pleasant-touch](susparśatvaṃ) [and](ca) [Pārvatī](pārvati)
+[sukomalatvaṃ](sukomalatvaṃ) [śuddhatvaṃ](śuddhatvaṃ) [susparśatvaṃ](susparśatvaṃ) [ca](ca) [pārvati](pārvati)
 
 ## mukta-m0-p15-v372
-[natural](svabhāva) [tenderness](sukumāratvaṃ) [by-nature](svabhāvena) [fragrance](sugaṃdhitā)
+[svabhāva](svabhāva) [sukumāratvaṃ](sukumāratvaṃ) [svabhāvena](svabhāvena) [sugaṃdhitā](sugaṃdhitā)
 
 ## mukta-m0-p15-v373
-[excessive-largeness](ativaiśālya) [absence](rāhityam) [excessive-narrowness](atisaṃkoca) [deficiency](hīnatā)
+[ativaiśālya](ativaiśālya) [rāhityam](rāhityam) [ati](ati) [saṃkoca](saṃkoca) [hīnatā](hīnatā)
 
 ## mukta-m0-p15-v374
-[eight](aṣṭa) [enjoyments](bhoga) [suitability](upadheyatvaṃ) [enjoyment](bhoga) [impulse](vega) [endurance](sahiṣṇutā)
+[aṣṭa-bhoga-upadheyatvaṃ](aṣṭabhogopadheyatvaṃ) [bhoga-vega-sahiṣṇutā](bhogavegasahiṣṇutā)
 
 ## mukta-m0-p15-v375
-[extreme](atyanta) [fierce](caṇḍa) [itching](kaṇḍūyā) [absence](rahitatvaṃ) [and](ca) [Pārvatī](pārvati)
+[ati](ati) [aṃta](aṃta) [caṇḍa-kaṇḍūyā](caṇḍakaṇḍūyā) [rahitatvaṃ](rahitatvaṃ) [ca](ca) [pārvati](pārvati)
