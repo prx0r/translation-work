@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p26-v626
-[sometimes](kvacit) [particle](kaṇaṃ) [entry](praveśena) [marking](lāñchayitvā) [sword-striking](asiśātanam)
+[kvacit](sometimes) [kaṇaṃ](particle) [praveśena](by-entry) [lāñchayitvā](marking) [asi](sword) [śātanam](destruction)
 
 ## mukta-m0-p26-v627
-[in-middle](tanmadhye) [thread-confusion](sūtrasambhrānte) [Rudra](rudro) [becomes](bhavati) [round](vartulaḥ)
+[tanmadhye](in-middle) [sūtrasambhrānte](thread-confusion) [rudraḥ](rudra) [bhavati](becomes) [vartulaḥ](round)
 
 ## mukta-m0-p26-v628
-[throw-or](kṣipedvā) [void-fault-destroying](śūnyadoṣaghnaṃ) [from-hand-one-finger](hastādekāṅgulaṃ) [gradually](kramāt)
+[kṣipedvā](or-throw) [śūnyadoṣaghnaṃ](void-defect-destroying) [hastāt](from-hand) [ekāṅgulaṃ](one-finger) [kramāt](gradually)
 
 ## mukta-m0-p26-v629
-[sixteenth-part](ṣoḍaśāṃśa) [throw-first](kṣipedādye) [Veda-part](vedāṃśam) [immortal-worship](amarorcite)
+[ṣoḍaśāṃśa](sixteenth-part) [kṣiped](throw) [ādye](first) [vedāṃśam](veda-part) [amarorcite](god-worship)
 
 ## mukta-m0-p26-v630
-[Pingala's](piṅgalāyā) [opinion](mate) [declared](proktam) [first-immortal-worship-by](ādyāmarārcitena) [but](tu)
+[piṅgalāyāḥ](of-piṅgalā) [mate](opinion) [proktam](stated) [ādyā](first) [amarārcitena](god-worship) [tu](but)
 
 ## mukta-m0-p26-v631
-[become](bhaveyur) [increasing](vardhamānāni) [earth-six](vasudviṣaṭ) [hundreds](śatāni) [and](ca)
+[bhaveyuḥ](become) [vardhamānāni](increasing) [vasu](eight) [dviṣaṭ](twelve) [śatāni](hundreds) [ca](and)
 
 ## mukta-m0-p26-v632
-[Visvakarma's-opinion](viśvakarmamataṃ) [seeing](dṛṣṭvā) [to-be-said](vaktavyaṃ) [pedestal-rotation](pīṭhavartanam)
+[viśvakarmamataṃ](viśvakarma-opinion) [dṛṣṭvā](seeing) [vaktavyaṃ](to-be-said) [pīṭhavartanam](pedestal-rotation)
 
 ## mukta-m0-p26-v633
-[and-that](tacca) [equal](savasamaṃ) [linga](liṅgaṃ) [temple](prāsāde) [or](vā) [house](gṛhe) [suitable](hitam)
+[tacca](and-that) [samasamaṃ](equal) [liṅgaṃ](liṅga) [prāsāde](temple) [vā](or) [gṛhe](house) [hitam](suitable)
 
 ## mukta-m0-p26-v634
-[two](dvau) [feet](pādau) [to-knee](jānuparyantaṃ) [four-cornered-grandfather](caturasrepitāmahaḥ)
+[dvau](two) [pādau](feet) [jānu](knee) [paryantaṃ](up-to) [caturasra](square) [pitāmahaḥ](grandfather)
 
 ## mukta-m0-p26-v635
-[to-head](āmūrdhaṃ) [from-navel-upward](nābhitaścordhvaṃ) [round-part](vṛttabhāge) [Hara](haraḥ) [himself](svayam)
+[āmūrdhaṃ](to-head) [nābhitaḥ](from-navel) [ūrdhvaṃ](upward) [vṛttabhāge](round-part) [haraḥ](hara) [svayam](himself)
 
 ## mukta-m0-p26-v636
-[fivefold-manifest-lingas](pañcadhāvyaktaliṅgāni) [equal-pedestals](samapīṭhāni) [those](tāni) [and](ca)
+[pañcadhā](fivefold) [vyakta](manifest) [liṅgāni](liṅgas) [samapīṭhāni](equal-pedestals) [tāni](those) [ca](and)
 
 ## mukta-m0-p26-v637
-[five-linga-arrangement](pañcaliṅgavyavastheyaṃ) [head-rotating-thus-called](śirovartinyathocyate)
+[pañcaliṅga](five-liṅga) [vyavasthā](arrangement) [iyaṃ](this) [śirovartin](head-rotating) [atha](then) [ucyate](is-said)
 
 ## mukta-m0-p26-v638
-[of-each](ekaikasya) [four-varieties](caturbhedaiḥ) [desired-form-from](kāmyarūpāt) [result](phala) [declare](vadet)
+[ekaikasya](of-each) [caturbhedaiḥ](four-divisions) [kāmyarūpāt](desired-form) [phala](fruit) [vadet](should-say)
 
 ## mukta-m0-p26-v639
-[long-reign-giving](cirarājyaprada) [famous](khyātaṃ) [umbrella-varieties](chatrabhedāś) [fourfold](caturvidhāḥ)
+[cirarājyaprada](long-reign-giving) [khyātaṃ](famous) [chatra](umbrella) [bhedāḥ](divisions) [caturvidhāḥ](four-kinds)
 
 ## mukta-m0-p26-v640
-[honor-giving](mānada) [wing](pakṣa) [loss-and](lopācca) [vast](vipulaṃ) [fame-giving](khyātidaṃ) [becomes](bhavet)
+[mānada](measure-giving) [pakṣa](wing) [lopāt](loss) [ca](and) [vipulaṃ](large) [khyātidaṃ](fame-giving) [bhavet](becomes)
 
 ## mukta-m0-p26-v641
-[Shrivas](śrīvāsaṃ) [son-giving](putradaṃ) [Kurtu](kurtur) [Daksha-egg](dakṣāṇḍaṃ) [fourfold](syāccaturvidham)
+[śrīvāsaṃ](śrīvāsa) [putradaṃ](son-giving) [kurtu](kurtu) [dakṣāṇḍaṃ](dakṣa-egg) [syāt](is) [caturvidham](fourfold)
 
 ## mukta-m0-p26-v642
-[nourishing](puṣṭidaṃ) [from-two-decay](dvikṣayāt) [full](pūrṇaṃ) [great-delight-causing](mahāhlādakarasadā)
+[puṣṭidaṃ](nourishment-giving) [dvikṣayāt](from-two-decay) [pūrṇaṃ](full) [mahāhlādakara](great-joy-causing) [sadā](always)
 
 ## mukta-m0-p26-v643
-[weapon](āyudaṃ) [Kumuda](kumudaṃ) [to-be-known](jñeyaṃ) [moon](candaṃ) [fourfold](caturvidhaṃ) [opinion](matam)
+[āyudaṃ](weapon) [kumudaṃ](kumuda) [jñeyaṃ](to-be-known) [candaṃ](moon) [caturvidhaṃ](fourfold) [matam](opinion)
 
 ## mukta-m0-p26-v644
-[all-desires-giving](sarvakāmapradaṃ) [declared](proktaṃ) [destruction](vināśaṃ) [from-two-decay-for-prosperity](dvikṣayācchriye)
+[sarvakāmapradaṃ](all-desires-giving) [proktaṃ](stated) [vināśaṃ](destruction) [dvikṣayāt](from-two-decay) [śriye](for-prosperity)
 
 ## mukta-m0-p26-v645
-[belovedness-giving](ballabhatvaprada) [that](tacca) [fourfold](caturdhā) [lead](trapuṣaṃ) [becomes](bhavet)
+[ballabhatvaprada](ballabha-state-giving) [tacca](and-that) [caturdhā](fourfold) [trapuṣaṃ](tin) [bhavet](becomes)
 
 ## mukta-m0-p26-v646
-[do](kuryād) [for-Brahmin-etc-work](viprādikāryārtha) [one](ekaṃ) [or](vā) [cock-egg](kukkuṭāṇḍakam)
+[kuryāt](should-do) [viprādi](brahmin-etc) [kāryārthaṃ](for-work) [ekaṃ](one) [vā](or) [kukkuṭāṇḍakam](cock-egg)
 
 ## mukta-m0-p26-v647
-[long-life](dīrghāyuṣṭvam) [and-moon](atha cendoḥ) [from-partridge-egg](kṛkavākvaṇḍataḥ) [wisdom](prajñāḥ)
+[dīrghāyuṣṭvam](long-life) [atha](then) [cendoḥ](moon) [kṛkavāk](partridge) [aṇḍataḥ](from-egg) [prajñāḥ](wisdom)
 
 ## mukta-m0-p26-v648
-[twenty-Jina-tigers](jinaviṃśatiśārdūlair) [first](ādye) [Brahma-etc-enclosure](brahmādiveṣṭanam)
+[jinaviṃśati](twenty-jinas) [śārdūlaiḥ](tigers) [ādye](first) [brahmādi](brahma-etc) [veṣṭanam](enclosure)
 
 ## mukta-m0-p26-v649
-[by-change](vikāreṇa) [by-memory](smareṇa) [third-part-added](aṃśatṛtīyāṃśayutena) [and](ca)
+[vikāreṇa](by-modification) [smareṇa](by-memory) [aṃśa](part) [tṛtīya](third) [aṃśa](part) [yutena](joined) [ca](and)
 
 ## mukta-m0-p26-v650
-[by-third-part-of-share](bhāgatṛtīyabhāgena) [with-nail-moon](nakhacandrānvitena) [and](ca)
+[bhāga](part) [tṛtīya](third) [bhāgena](by-part) [nakha](nail) [candra](moon) [anvitena](accompanied) [ca](and)
