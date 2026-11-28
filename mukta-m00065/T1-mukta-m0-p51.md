@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p51-v1251
-therefore [tasmāt] liṅga-following [liṅgānugaṃ] pedestal [pīṭhaṃ] should-be-made [kartavyaṃ] in-maker's-life [kartṛ+jīvane]
+[therefore](tasmāt) [linga-following](liṅgānugaṃ) [pedestal](pīṭhaṃ) [should-be-made](kartavyaṃ) [in-maker's-life](kartṛjīvane)
 
 ## mukta-m0-p51-v1252
-if [yadi] be [syāt] afflicted [pīḍyate] by-diseases [rogaiḥ] maker [kartā] kingdom [rāṣṭraṃ] guru [gurūḥ] likewise [tathā]
+[if](yadi) [be](syāt) [is-afflicted](pīḍyate) [by-diseases](rogaiḥ) [maker](kartā) [kingdom](rāṣṭraṃ) [guru](gurūḥ) [then](tathā)
 
 ## mukta-m0-p51-v1253
-by-height [ucchrayeṇa] of-three-liṅgas [triliṅgānāṃ] not [na] less [nyūnaḥ] not [na] greater [adhikaḥ] of-Hari [hareḥ]
+[by-height](ucchrayeṇa) [of-three-lingas](triliṅgānāṃ) [not](na) [less](nyūnaḥ) [not](na) [more](adhikaḥ) [of-hari](hareḥ)
 
 ## mukta-m0-p51-v1254
-with-sages-and-half [munisārdhādhikaiḥ] Śambhu [śambhuṃ] should-make [kuryāt] wealthy [āḍhyaṃ] with-wealth [vasor] Hari [harim]
+[with-sages-plus-one](munisārdhādhikaiḥ) [shambhu](śambhuṃ) [should-make](kuryāt) [wealthy](āḍhyaṃ) [or-give](dādyaṃ) [of-vasu](vasoḥ) [hari](harim)
 
 ## mukta-m0-p51-v1255
-one-fourth-eighth-part [pādonāṣṭāṃśataḥ] Brahmā [brahmā] should-be-made [kāryaṃ] and [ca] non-wealthy [anāḍhyakaṃ] sometimes [kvacit]
+[one-fourth-eighth-part](pādonāṣṭāṃśataḥ) [brahma](brahmā) [should-be-made](kāryaṃ) [and](ca) [not-wealthy](anāḍhyakaṃ) [sometimes](kvacit)
 
 ## mukta-m0-p51-v1256
-one [ekaṃ] in-god-worshipped [surārcite] liṅga [liṅge] Brahmā [brahmā] in-seventh-part [saptāṃśake] certainly [dhruvam]
+[one](ekaṃ) [in-god-worshipped-linga](surārcite liṅge) [brahma](brahmā) [in-seventh-part](saptāṃśake) [certainly](dhruvam)
 
 ## mukta-m0-p51-v1257
-of-white-etc-colors [sitādi+varṇa] of-colorless [avarṇānāṃ] pedestal-etc [pīṭha+ādyāḥ] not [na] born-colorless [vivarṇajāḥ]
+[of-white-etc-colors](sitādivarṇāvarṇānāṃ) [pedestal-etc](pīṭhādyāḥ) [not](na) [of-bad-color-born](vivarṇajāḥ)
 
 ## mukta-m0-p51-v1258
-gem-born [ratnajāḥ] or [vā] with-metals [lohaiḥ+vā] especially [viśeṣāt] for-glory [kīrtaye] now [adhunā]
+[of-gems-born](ratnajāḥ) [or](vā) [by-metals](lohaiḥ) [especially](viśeṣāt) [for-glory](kīrtaye) [now](adhunā)
 
 ## mukta-m0-p51-v1259
-vaiḍūrya-etc [vaiḍūrya+ādi] in-best [uttame] always [nityaṃ] gold-born [hemajā] piṇḍikā [piṇḍikā] excellent [varā]
+[of-vaidurya-etc](vaiḍūryādyuttame) [always](nityaṃ) [of-gold-born](hemajā) [pedestal](piṇḍikā) [best](varā)
 
 ## mukta-m0-p51-v1260
-part-three-more [bhāgadrayam+athikaṃ] or [vā] should-place [vinyaset] in-piṇḍikā-pit [piṇḍikā+vaṭau]
+[three-parts-more](bhāgadrayamathikaṃ) [or](vā) [should-place](vinyaset) [in-pedestal-pit](piṇḍikāvaṭau)
 
 ## mukta-m0-p51-v1261
-girdle-etc-division [mekhalā+ādi+vibhāgaḥ] of-it [asyāḥ] as-before [pūrvavat] declared [samudāhṛtaḥ]
+[of-girdle-etc-division](mekhalādivibhāgaḥ) [of-it](asyāḥ) [as-before](pūrvavat) [declared](samudāhṛtaḥ)
 
 ## mukta-m0-p51-v1262
-not [na] less [nyūnaṃ] not [na] greater [adhikaṃ] than-measure [mānāt] beautiful [śobhanaṃ] pit [śvabhraṃ] is-said [iṣyate]
+[not](na) [less](nyūnaṃ) [not](na) [more](adhikaṃ) [than-measure](mānāt) [beautiful](śobhanaṃ) [pit](śvabhram) [is-said](iṣyate)
 
 ## mukta-m0-p51-v1263
-from-pedestal-fault [pīṭha+doṣāt] destruction [kṣayaḥ] of-woman [nāryāḥ] maker [kāraḥ] to-make [kartuṃ] and [ca] always [sarvadā]
+[from-pedestal-fault](pīṭhadoṣāt) [decay](kṣayaḥ) [of-woman](nāryāḥ) [maker](kāraḥ) [to-do](kartuṃ) [always](sarvadā)
 
 ## mukta-m0-p51-v1264
-for-enjoyment-liberation-both-attainment [bhukti+mukti+ubhaya+prāptyai] other [anyaḥ] for-desired [kāmyasya] cause [hetave]
+[for-both-enjoyment-liberation](bhuktimuktyubhayaprāptyai) [other](anyaḥ) [of-desired](kāmyasya) [cause](hetave)
 
 ## mukta-m0-p51-v1265
-lotus-half-moon-number-named [padma+ardha+indu+gaṇa+ākhyā] desire-giving [kāmadā] auspicious [śubhaṃ] on-head [mastake]
+[half-moon-number-named](padmārdhendugaṇākhyā) [ca](ca) [desire-giving](kāmadā) [on-auspicious-head](śubhamastake)
 
 ## mukta-m0-p51-v1266
-two-girdled [dvimekhalā] and [ca] four-vedas [vedāsra] auspicious [bhadrā] yoga-prosperity-giving [yoga+ṛddhi+dāyinī]
+[two-girdles](dvimekhalā) [ca](ca) [four-vedas](vedāsrā) [auspicious](bhadrā) [yoga-prosperity-giving](yogarddhidāyinī)
 
 ## mukta-m0-p51-v1267
-six-cornered [ṣaḍasrā] life-giving [āyuḥ+pradā] vajrī [vajrī] with-three-girdles [mekhalā+tritaya+anvitā]
+[six-angled](ṣaḍasrā) [life-giving](āyuḥ pradā) [vajra](vajrī) [with-three-girdles](mekhalātritayānvitā)
 
 ## mukta-m0-p51-v1268
-maṇḍala [maṇḍalā] full-moon-like [pūrṇa+candra+ābhā] wealth-giving [artha+dā] five-girdled [pañca+mekhalā]
+[mandala](maṇḍalā) [full-moon-like](pūrṇacandrābhā) [then](tad) [wealth-giving](arthadā) [five-girdles](pañcamekhalā)
 
 ## mukta-m0-p51-v1269
-moon-water-form-supreme [candra+ambu+rūpa+parāmai] with-fire-portion-tithi-divided [kāgni+dyamśaiḥ+tithi+bhājitaiḥ]
+[moon-water-form-supreme](candrāmburuparāmai) [with-fire-particle-fractions](kāgnidyaṃśaistithi) [divided](bhājitaiḥ)
 
 ## mukta-m0-p51-v1270
-round [vṛttā] lotus-cup-shaped [padma+puṭa+ākārā] karṇikā [karṇikā] fear-kissed [bhaya+cumbitā]
+[round](vṛttā) [lotus-cup-shaped](padmapuṭākārā) [pedestal-center](karṇikā) [fear-kissed](bhayacumbitā)
 
 ## mukta-m0-p51-v1271
-eight-cornered [aṣṭa+koṇā] gaṇa-named [gaṇa+ākhyātā] liberation-giving [mukti+dā] two-girdled [dvimekhalā]
+[eight-cornered](aṣṭakoṇā) [gana-named](gaṇākhyātā) [liberation-giving](muktidā) [two-girdles](dvimekhalā)
 
 ## mukta-m0-p51-v1272
-previously-said [pūrvokta] girdle-pit-stalk-etc [mekhalā+garta+nāla+ādi] endowed [samanvitā]
+[previously-said-girdle-pit-stalk-etc](pūrvoktamekhalāgartanālakādisamanvitā)
 
 ## mukta-m0-p51-v1273
-width-height-stalk-etc [vistara+ucchraya+nāla+ādi] all [sarvaṃ] previously-said [pūrva+uditaṃ] in-order [kramāt]
+[width-height-stalk-etc](vistarokchrayanālādi) [all](sarbaṃ) [previously-said](pūrvoṃditaṃ) [in-order](kramāt)
 
 ## mukta-m0-p51-v1274
-having-surrounded [saṃveṣṭya] should-make-piṇḍī [vartayet+piṇḍīṃ] of-maker [kartuḥ] desire-accomplishing [kāma+prasādhikam]
+[having-wrapped](saṃveṣṭya) [should-make-pedestal](vartayetpiṇḍīṃ) [of-maker](kartuḥ) [desire-fulfilling](kāmaprasādhikam)
 
 ## mukta-m0-p51-v1275
-Mārūtī [mārūtīṃ] Dhānadī [dhānadīṃ] Raudrī [raudrīṃ] Vaiṣṇavī [vaiṣṇāvīṃ] Brahmajā [brahmajāṃ] always [sadā]
+[of-maruti](mārūtīṃ) [of-dhani](dhānadīṃ) [of-rudra](raudrīṃ) [of-vaishnavi](vaiṣṇāvīṃ) [of-brahma-born](brahmajāṃ) [always](sadā)
