@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-[by-hero](vīreṇa) [in-them](tāsu) [to-be-done](karttavyo) [cause+pleasing+causes](heturaṃjanahetavaḥ)
+[pada](vīreṇa) [pada](tāsu) [pada](karttavyo) [pada](heturaṃjanahetavaḥ)
 
 ## mukta-m0-p46-v1127
-[by-teachers](ācāryamāṇair) [of-women](yastrīṇāṃ) [not-other-refuge](ananyaśaraṇaṃ) [mind](manaḥ)
+[pada](ācāryamāṇairyastrīṇāṃ) [pada](ananyaśaraṇaṃ) [pada](manaḥ)
 
 ## mukta-m0-p46-v1128
-[in-slips](skhalaneṣu) [patience](titikṣā) [of-fault](doṣasya) [re-examination](punarīkṣaṇam)
+[pada](skhalaneṣu) [pada](titikṣā) [pada](ca) [pada](doṣasya) [pada](punarīkṣaṇam)
 
 ## mukta-m0-p46-v1129
-[policy-of-punishment](daṇḍanītiḥ) [not](tu) [in-women](strīṣu) [to-cause-fall](prapātayitu) [should](marhati)
+[pada](daṇḍanītirnna) [pada](tu) [pada](strīṣu) [pada](prapātayitu) [pada](marhati)
 
 ## mukta-m0-p46-v1130
-[see](paśya) [violence-with](sāhasametāsāṃ) [in-heaven-gone](svargate) [own-husband](nijabharttari)
+[pada](paśyasāhasametāsāṃ) [pada](svargate) [pada](nijabharttari)
 
 ## mukta-m0-p46-v1131
-[by-grief+beating+harshness](khedatāḍanapāruṣyaiḥ) [release-indeed](muṃcantyeva) [own-life](svajīvitam)
+[pada](khedatāḍanapāruṣyairmuṃcantyeva) [pada](svajīvitam)
 
 ## mukta-m0-p46-v1132
-[therefore](ataḥ) [gentleness](mārdavaṃ) [in-them](tāsu) [first](prathamaṃ) [mind-pleasing](cittaraṃjanam)
+[pada](ataścamārdavaṃtāsu) [pada](prathamaṃ) [pada](cittaraṃjanam)
 
 ## mukta-m0-p46-v1133
-[extreme](atyaṃtam) [growth](abhivṛddhiṃ) [and](ca) [leading](nayat) [if](cet) [in-them](tāsu) [accomplisher](sādhakaḥ)
+[pada](atyaṃtamabhivṛddhiṃ) [pada](ca) [pada](nayaccettāsusādhakaḥ)
 
 ## mukta-m0-p46-v1134
-[middle](madhyamena) [manner](prakāreṇa) [sight](darśanaṃ) [declared](pradiśidbudhaḥ)
+[pada](madhyamena) [pada](prakāreṇa) [pada](darśanaṃ) [pada](pradiśidbudhaḥ)
 
 ## mukta-m0-p46-v1135
-[attached](raktaḥ) [to-other's-disgrace](parebhavaṃ) [goes](yāti) [disgraced](paribhūtaḥ) [how](kathaṃ) [dear](priye)
+[pada](raktaḥ) [pada](parebhavaṃ) [pada](yāti) [pada](paribhūtaḥ) [pada](kathaṃ) [pada](priye)
 
 ## mukta-m0-p46-v1136
-[of-bull](vṛṣasyaṃtīṣu) [in-them](tāsvaṃba) [not](na) [vai](vai) [main](mukhyaṃ) [ca](ca) [should-make-roam](cārayet)
+[pada](vṛṣasyaṃtīṣu) [pada](tāsvaṃba) [pada](na) [pada](vai) [pada](mukhyaṃ) [pada](ca) [pada](cārayet)
 
 ## mukta-m0-p46-v1137
-[morsels](grāsān) [also](api) [and](ca) [garments](vāsāṃsi) [as](yathā) [ability](śakti) [should-offer](nivedayet)
+[pada](grāsānapi) [pada](ca) [pada](vāsāṃsi) [pada](yathā) [pada](śakti) [pada](nivedayet)
 
 ## mukta-m0-p46-v1138
-[therefore](tasmād) [hero-dependent](vīrajanādhīnā) [female-messenger](dūtikā) [nature](prakṛti) [auspicious](śive)
+[pada](tasmād) [pada](vīrajanādhīnā) [pada](dūtikā) [pada](prakṛti) [pada](śive)
 
 ## mukta-m0-p46-v1139
-[of-couple](daṃpatyor) [union](ghaṭanaṃ) [should-say](brūyat) [human-aim](puruṣārtha) [single-cause](ekakāraṇam)
+[pada](daṃpatyorghaṭanaṃ) [pada](brūyat) [pada](puruṣārthaikakāraṇam)
 
 ## mukta-m0-p46-v1140
-[mutually](anyonyam) [with-affection](anurāgeṇa) [great](mahat) [happiness](saukhyaṃ) [arises](prajāyate)
+[pada](anyonyamanurāgeṇa) [pada](mahatsaukhyaṃ) [pada](prajāyate)
 
 ## mukta-m0-p46-v1141
-[therefore](tasmāt) [for-favor](tadānukūlyāya) [own-favor](svānukūlyaṃ) [should-show](prakāśayet)
+[pada](tasmāt) [pada](tadānukūlyāya) [pada](svānukūlyaṃ) [pada](prakāśayet)
 
 ## mukta-m0-p46-v1142
-[by-embrace-pretext](āliṃganacchalena) [indeed](eva) [pleasure](sukhaṃ) [massage](saṃvāhanaṃ) [should-do](caret)
+[pada](āliṃganacchalenaiva) [pada](sukhaṃ) [pada](saṃvāhanaṃ) [pada](caret)
 
 ## mukta-m0-p46-v1143
-[should-anoint](ādāyalimpec) [foot](caraṇe) [of-messenger](dūtyāḥ) [she](sā) [not-other-goer](nānyagā) [becomes](bhavet)
+[pada](ādāyalimpeccaraṇe) [pada](dūtyāḥ) [pada](sā) [pada](nānyagābhavet)
 
 ## mukta-m0-p46-v1144
-[disgusted](jugupsamāno) [not](na) [would-be](bhaved) [dispassion](vairāgyaṃ) [by-that](tena) [arises](jāyate)
+[pada](jugupsamāno) [pada](na) [pada](bhavedvairāgyaṃ) [pada](tena) [pada](jāyate)
 
 ## mukta-m0-p46-v1145
-[in-worlds](satilokeṣu) [movement](saṃcāram) [festival](utsavaṃ) [and](ca) [at](pade) [pade](pade)
+[pada](satilokeṣu) [pada](saṃcāramutsavaṃ) [pada](ca) [pada](pade) [pada](pade)
 
 ## mukta-m0-p46-v1146
-[various](vividaiḥ) [juicy](sarasaiḥ) [ripe](pakvaiḥ) [fruits](phalaiḥ) [flowers](puṣpaiḥ) [fragrant](sugaṃdhibhiḥ)
+[pada](vividaiḥ) [pada](sarasaiḥ) [pada](pakvaiḥ) [pada](phalaiḥ) [pada](puṣpaiḥ) [pada](sugaṃdhibhiḥ)
 
 ## mukta-m0-p46-v1147
-[with-unctions](udvarttanaiḥ) [betel](tāṃbūlaiḥ) [collyrium](aṃjanaiḥ) [mouth-perfumes](mukhavāsitaiḥ)
+[pada](udvarttanaiścatāṃbūlairaṃjanairmukhavāsitaiḥ)
 
 ## mukta-m0-p46-v1148
-[should-please](raṃjayed) [beloved](ramaṇīṃ) [wise](dhīmān) [with-enjoyments](bhogaiḥ) [bright](dīptaiḥ) [and](ca) [O-Parvati](pārvati)
+[pada](raṃjayedramaṇīṃ) [pada](dhīmānbhogairdīptaiśca) [pada](pārvati)
 
 ## mukta-m0-p46-v1149
-[so-long](tāvat) [pleased](hiramanā) [indeed](eva) [enjoyment-differences](bhogabhedā) [but](tu) [should-do](pācaret)
+[pada](tāvaddhiramanā) [pada](eva) [pada](bhogabhedā) [pada](tu) [pada](pācaret)
 
 ## mukta-m0-p46-v1150
-[by-praise](ślāghayā) [arises](jāyate) [that](tac) [ca](ca) [proud](sadarpā) [fruitless](aviphalā) [women](striyaḥ)
+[pada](ślāghayājāyate) [pada](tacca) [pada](sadarpāviphalāstriyaḥ)

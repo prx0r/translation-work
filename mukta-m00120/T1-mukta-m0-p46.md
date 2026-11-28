@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-worlds-auspicious-increase-giver-this-vessel-second-salutation
+[worlds'](lokānāṃ) [auspicious-increase-giving](śubhavṛddhidāyakam) [this](idaṃ) [vessel](pātraṃ) [second](dvitīyaṃ) [salutation](namaḥ)
+
 ## mukta-m0-p46-v1127
-protect-may-fifth-syllable-principle-accompanied-vessel-third-salutation
+[may-it-protect](pāyāt) [five-syllable-principle-including](pañcamakāratattvasahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [salutation](namaḥ)
+
 ## mukta-m0-p46-v1128
-that-vessel-and-all-merit-happiness-giving-vessel-fourth-salutation
+[that-vessel](tatpātrañca) [all-merit-happiness-giving](samastapuṇyasukhadaṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [salutation](namaḥ)
+
 ## mukta-m0-p46-v1129
-drunk-brahma-nectar-always-raised-hand-vessel-I-worship-fifth
+[yellow-brahma-essence](pītabrahmarasaṃ) [always-raised-hand](sadodyatakaraṃ) [vessel](pātraṃ) [I-worship](bhaje) [fivefold](pañcakam)
+
 ## mukta-m0-p46-v1130
-glorious-beautiful-satisfaction-liquid-nectar-vessel-and-sixth-I-worship
+[glorious](śrīmat) [beautiful](sundarī) [libation](tarpaṇaṃ) [liquid-essence](dravarasaṃ) [vessel](pātrañca) [sixth](ṣaṣṭhaṃ) [I-worship](bhaje)
+
 ## mukta-m0-p46-v1131
-vessel-seventh-filling-world-fear-joy-greater-may-protect-me
+[vessel](pātraṃ) [seventh-filling](saptamapūraṇe) [world-fear-joy](bhavabhayānando) [more]('dhikaḥ) [may-it-protect](pātu) [me](mām)
+
 ## mukta-m0-p46-v1132
-vessel-and-eighth-eight-siddhi-making-mature-serene-always
+[vessel](pātrañcāṣṭamam) [eight-siddhi-making](aṣṭasiddhikaraṇaṃ) [mature](prauḍha) [pleased](prasannaṃ) [always](sadā)
+
 ## mukta-m0-p46-v1133
-vessel-which-ninth-lord-power-accompanied-all-purpose-success-giving
+[vessel](pātraṃ) [which](yad) [nine-lord-power-including](navanāthaśaktisahitaṃ) [all-aims-accomplishing](sarvārthasiddhipradam)
+
 ## mukta-m0-p46-v1134
-thus-glorious-all-bliss-lord-composed-all-exuberance-thirty-five-chapter
+[thus](iti) [glorious-all-bliss-lord-composed](śrīsarvānandanāthaviracite) [all-excellence-thirty-five](sarvvollāsepañcatriṃśadullāsaḥ)
+
 ## mukta-m0-p46-v1135
-option-not-here-to-be-done-if-done-death-will-be
+[option](vikalpo) [not](nātra) [to-be-done](kartavyaḥ) [done](kṛte) [and](ca) [death](maraṇaṃ) [would-be](bhavet)
+
 ## mukta-m0-p46-v1136
-given-great-mantra-I-tell-listen-dear
+[given](dīyamānaṃ) [great-mantra](mahāmantraṃ) [I-tell](kathayāmi) [listen](śṛṇu) [beloved](priye)
+
 ## mukta-m0-p46-v1137
-accepting-auspicious-goddess-victory-give-again-again
+[having-accepted](svīkṛtya) [auspicious](subhage) [goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
+
 ## mukta-m0-p46-v1138
-own-vessel-cause-mixed-drink-bliss-cause
+[in-own-vessel](svapātre) [cause](kāraṇe) [mixed](miśraṃ) [let-one-drink](pived) [for-bliss](ānandahetave)
+
 ## mukta-m0-p46-v1139
-power-form-great-goddess-only-bliss-increasing
+[power-form](śaktirūpā) [great-goddess](mahādevī) [pure-bliss-increasing](kevalānandavarddhinī)
+
 ## mukta-m0-p46-v1140
-practitioner's-action-bliss-radiant-form-bearing
+[of-practitioner](sādhakasya) [action-bliss](kriyānande) [radiant](tejīyo) [form-bearing](rūpadhāriṇī)
+
 ## mukta-m0-p46-v1141
-thus-woman-man's-also-all-works-manifesting
+[thus](tathā) [woman](nārī) [of-man](narasyāpi) [all-works-revealing](sarvakāryaprakāśikā)
+
 ## mukta-m0-p46-v1142
-accepting-cause-goddess-after-works-accomplish
+[having-accepted](svīkṛtya) [cause](kāraṇaṃ) [goddess](devi) [afterward](paścāt) [works](kāryāṇi) [one-should-accomplish](sādhayet)
+
 ## mukta-m0-p46-v1143
-breath-control-third-and-fourth-mantra-recitation
+[breath-control](prāṇāyāmaṃ) [in-third](gṛtīye) [and](ca) [in-fourth](caturthe) [japa](japam) [one-should-take](āharet)
+
 ## mukta-m0-p46-v1144
-fifth-vessel-accompanied-circle-characteristic-O-Shiva
+[fifth](pañcamaṃ) [with-vessel](pātrasahitaṃ) [of-cakra](cakrasya) [characteristic](lakṣaṇaṃ) [O-Śiva](śive)
+
 ## mukta-m0-p46-v1145
-sexual-union-supreme-goddess-tenth-bliss-practice
+[sexual-union](maithunaṃ) [supreme-goddess](parameśāni) [tenth](daśam) [bliss](ānandam) [one-should-practice](ācaret)
+
 ## mukta-m0-p46-v1146
-sound-bindu-made-seat-swan-pair-manifested
+[sound-bindu-made](nādabindumayaṃ) [seat](pīṭhaṃ) [swan-pair](haṃsayugmaṃ) [manifested](prakāśitam)
+
 ## mukta-m0-p46-v1147
-heart-meditate-god-two-armed-power-united
+[in-heart](hṛdaye) [one-should-contemplate](cintayed) [god](devaṃ) [two-armed](dvibhujaṃ) [with-power](śaktisaṃyutam)
+
 ## mukta-m0-p46-v1148
-truth-consciousness-happiness-desired-boon-giving
+[true-consciousness-bliss-desired-boon-giving](saccit sukhābhīṣṭavarāpradānam)
+
 ## mukta-m0-p46-v1149
-gentle-smile-full-compassion-treasury
+[gentle-smile](mandasmitaṃ) [full-compassion-treasure](pūrṇakṛpānidhānam)
+
 ## mukta-m0-p46-v1150
-glorious-guru-always-I-salute
+[glorious-guru](śrīdguruṃ) [always](nityam) [I](ahaṃ) [I-bow](namāmi)
