@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p54-v1326
-[then](atho) [he](sa) [indeed](eva) [clay-lump](mṛtpiṇḍaṃ) [by-potter-hand-turning](kulāla+kara+varttanaiḥ)
+[then](atho) [he](sa) [indeed](eva) [clay+lump](mṛtpiṇḍaṃ) [potter+hand+turning+by](kulālakaravarttanaiḥ)
 
 ## mukta-m0-p54-v1327
-[deep-in](gabhīrite) [middle-region](madhya+deśe) [there-indeed](tatra+eva) [hollowed](kuharī+kṛtaḥ)
+[deep](gabhīrite) [middle+region](madhyadeśe) [there+indeed](tatraiva) [hollowed](kuharīkṛtaḥ)
 
 ## mukta-m0-p54-v1328
-[pot](kuṃbha) [thus](iti) [of-word](asya+śabdasya) [meaning](vācyatām) [enters](avagāhate)
+[pot](kuṃbha) [thus](iti) [of+this](asya) [word](śabdasya) [denotedness](vācyatām) [enters](avagāhate)
 
 ## mukta-m0-p54-v1329
-[on-ground](bhūmau) [broken](viśīrṇa) [all-limbs](sarva+aṃgaḥ) [potsherd-mass-ness](kāpāla+ogha+tvam) [desires](īhate)
+[on+ground](bhūmau) [shattered](viśīrṇa) [all+limbs](sarvāṃgaḥ) [potsherd+mass](kāpālaugha) [state](tvam) [desires](īhate)
 
 ## mukta-m0-p54-v1330
-[pounded](kuṭṭitaḥ) [becoming](san) [breaks](prabhajate) [dust-word](dhūli+śabdasya) [meaning](vācyatām)
+[broken](kuṭṭitaḥ) [being](san) [scatters](prabhajate) [dust+word](dhūliśabdasya) [denotedness](vācyatām)
 
 ## mukta-m0-p54-v1331
-[broken-broken](śīrṇa+śīrṇaḥ) [again](punar) [by-speed](vegāt) [dust-ness](sareṇu+tvam) [desires](icchati)
+[shattered+shattered](śīrṇaśīrṇaḥ) [again](punar) [by+force](vegāt) [dust+state](sareṇutvam) [desires](icchati)
 
 ## mukta-m0-p54-v1332
-[extremely](atyaṃta) [subtle-unseen](sūkṣma+durlakṣā) [whirls](ghūrṇate) [in-air-circle](vāyu+maṇḍale)
+[extremely](atyaṃta) [subtle](sūkṣma) [hard+to+see](durlakṣā) [revolves](ghūrṇate) [wind+orb](vāyumaṇḍale)
 
 ## mukta-m0-p54-v1333
-[mutually-word-unspeakable](anyonya+śabda+nirvācyāḥ) [those](te) [superimpositions](āropāḥ) [declared](prakīrttitāḥ)
+[mutually](anyonya) [word+unspeakable](śabdanirvācyāḥ) [those](te) [superimpositions](āropāḥ) [declared](prakīrttitāḥ)
 
 ## mukta-m0-p54-v1334
-[there-superimposed-form-ness](tatra+āropita+rūpa+tvaṃ) [of-pot-etc](ghaṭa+ādeḥ) [causing](kārayan) [wise](budhaḥ)
+[there](tatra) [superimposed+form+state](āropitarūpatvaṃ) [pot+etc](ghaṭādeḥ) [making](kārayan) [wise+one](budhaḥ)
 
 ## mukta-m0-p54-v1335
-[quality-other-union](guṇa+antara+samāsaṃga) [measure-only](mātrāt+eva) [how](kathaṃ) [in-clay](mṛdi)
+[quality+other+conjunction](guṇāntarasamāsaṃga) [measure+only](mātrādeva) [how](kathaṃ) [in+clay](mṛdi)
 
 ## mukta-m0-p54-v1336
-[vain](vṛthā) [its](tasya) [superimposition](samāropaṃ) [vain](vṛthā) [its](tasya) [dissolution](punar+layaḥ)
+[vain](vṛthā) [of+that](tasya) [superimposition](samāropaṃ) [vain](vṛthā) [of+that](tasya) [again](punar) [dissolution](layaḥ)
 
 ## mukta-m0-p54-v1337
-[such](īdṛśāḥ) [indeed](eva) [in-dispute](kalahe) [causes](hetavaḥ) [established](pratipāditāḥ)
+[such](īdṛśāḥ) [indeed](eva) [dispute](kalahe) [causes](hetavaḥ) [explained](pratipāditāḥ)
 
 ## mukta-m0-p54-v1338
-[sound-natured](varṇa+ātmakāḥ) [indeed](tu) [which](ye) [words](śabdāḥ) [there](tatra) [eternality](nityatvam) [one](ekakaḥ)
+[sound+formed](varṇātmakāḥ) [but](tu) [those](ye) [words](śabdāḥ) [there](tatra) [eternity](nityatvam) [one+only](ekakaḥ)
 
 ## mukta-m0-p54-v1339
-[therefore](ataḥ) [grown-enmity](pravṛddha+vairāṇāṃ) [of-disputants](vādinām) [of-boasting](abhivalgatām)
+[therefore](ataḥ) [grown+hostility](pravṛddhavairāṇāṃ) [disputants](vādinām) [boasting](abhivalgatām)
 
 ## mukta-m0-p54-v1340
-[abundant-pride-blinded](prabhūtatara+darpāṃdhāḥ) [scholarship](pāṇḍitya) [planet-evil-minded](graha+durdhiyām)
+[abundant+pride+blinded](prabhūtataradarpāṃdhāḥ) [scholarship](pāṇḍitya) [planet+evil+mind](grahadurdhiyām)
 
 ## mukta-m0-p54-v1341
-[that-search-path](tad+gaveṣaṇa+mārgeṇa) [by](tat) [equal](samāna) [concentration](samādhinā)
+[that](tad) [search+path](gaveṣaṇamārgeṇa) [that](tat) [same](samāna) [concentration](samādhinā)
 
 ## mukta-m0-p54-v1342
-[contradictory-speech](viruddha+bhāṣaṇe) [genus](jāti) [refutation](nigraha) [place-inventions](sthāna+kalpanaiḥ)
+[contradictory+speech](viruddhabhāṣaṇe) [genus](jāti) [refutation](nigraha) [place+invention](sthānakalpanaiḥ)
 
 ## mukta-m0-p54-v1343
-[after-anger](paścāt+kope) [being](sati) [throat-drying-cause](galocchoṣa+kāraṇa) [shouting](ghoṣaṇaiḥ)
+[afterwards](paścāt) [anger](kope) [being](sati) [throat+drying+cause](galoccoṣakāraṇa) [shouting](ghoṣaṇaiḥ)
 
 ## mukta-m0-p54-v1344
-[again](punar) [by-that](tena) [manner](prakāreṇa) [hair-pulling](keśākeśi) [done](kṛte) [battle](raṇe)
+[again](punar) [by+that](tena) [manner](prakāreṇa) [hair+hair](keśākeśi) [made](kṛte) [battle](raṇe)
 
 ## mukta-m0-p54-v1345
-[from-foot](pādāt) [covered-speed](saṃvṛta+vegānāṃ) [of-disputants](vādinām) [hatred-houses](dveṣa+veśmasu)
+[foot+from](pādāt) [covered+speed](saṃvṛtavegānāṃ) [disputants](vādinām) [hatred+houses](dveṣaveśmasu)
 
 ## mukta-m0-p54-v1346
-[concluded-and](siddhāntitaiḥ+ca) [own-mind](sva+manaḥ) [pure](śuddhaiḥ) [others-and](anyaiḥ+ca) [blamed](ninditaiḥ)
+[established+conclusion](siddhāntitaiḥ) [and](ca) [own+mind](svamanaḥ) [pure](śuddhaiḥ) [others](anyaiḥ) [and](ca) [blamed](ninditaiḥ)
 
 ## mukta-m0-p54-v1347
-[confused](vyāmūḍhān) [making](kurvatām) [this](eṣa) [their](teṣāṃ) [path](panthān) [unrestrained](iraṅkuśaḥ)
+[confused](vyāmūḍhān) [making](kurvatām) [this](eṣa) [their](teṣāṃ) [path](panthāniḥ) [unrestrained](raṅkuśaḥ)
 
 ## mukta-m0-p54-v1348
-[proof-blinded](pramāṇa+aṃdhāḥ) [sixteen-fold](ṣoḍaśāye) [categories](padārthaiḥ) [by-those](taiḥ) [great-Kali](mahā+kālīḥ)
+[proof+blinded](pramāṇāṃdhāḥ) [sixteen](ṣoḍaśa) [indeed](āye) [categories](padārthaiḥ) [those](taiḥ) [great+kali](mahākālīḥ)
 
 ## mukta-m0-p54-v1349
-[dispute](kalahaḥ) [only](kevalaṃ) [there](tatra) [difficult-end](duḥsamāpa) [autumn-hundreds](śarac+chataiḥ)
+[dispute](kalahaḥ) [only](kevalaṃ) [there](tatra) [hard+to+end+autumn+hundreds](duḥsamāpaśaracchataiḥ)
 
 ## mukta-m0-p54-v1350
-[attainment-form](saṃprāpti+rūpaḥ) [will-be](bhavitā) [then](tadā) [by-left](vāmena) [decision](nirṇayaḥ)
+[arrival+form](saṃprāptirūpo) [will+be](bhavitā) [then](tadā) [by+left](vāmena) [decision](nirṇayaḥ)
