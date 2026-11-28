@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-[mahā+ratnaṃ](mahāratnaṃ) [mahā+mūlyaṃ](mahāmūlyaṃ) [guṇa+yuktaṃ](guṇayuktaṃ) [yajet](yajet) [sadā](sadā)
+great-jewel great-value virtue-endowed worship-always
 
 ## mukta-m0-p03-v52
-[supratāpaḥ](supratāpo) [yaśaḥ](yaśaḥ) [ca](ca) [āyuḥ](āyuḥ) [bhavet](bhaveyur) [nṛpateḥ](nṛpateś) [ciram](ciram)
+well-shining fame-life-become king's long
 
 ## mukta-m0-p03-v53
-[nīlaṃ](nīlaṃ) [pītaṃ](pītaṃ) [sitaṃ](sitaṃ) [ca](ca) [api](api) [śastaṃ](śastaṃ) [ratnaṃ](ratnam) [anirmitam](anirmitam)
+blue yellow white also auspicious jewel-unmade
 
 ## mukta-m0-p03-v54
-[śaṅkha+sphaṭika+saṃkāśaṃ](śaṅkhasphaṭikasaṃkāśaṃ) [javā+ārambhāt+alaṃ+dyuti](javārambhādaladyuti)
+conch-crystal-resembling hibiscus-beginning-glow
 
 ## mukta-m0-p03-v55
-[dhauta+āsya+ābhaḥ](dhautāsyābho) [dvijātīnāṃ](dvijātīnāṃ) [nṛpa+arhau](nṛpārhau) [pīta+raktakau](pītaraktakau)
+washed-face-like brahmins king-worthy yellow-red
 
 ## mukta-m0-p03-v56
-[tat+liṅgaṃ](talliṅgam) [āyuṣaḥ](āyuṣo) [vṛddhyai](vṛddhayai) [sarva+roga+vināśakam](sarvarogavināśakam)
+that-lingam life increase all-disease-destroying
 
 ## mukta-m0-p03-v57
-[śakra+agni+ca+samitra+ye](śakrāgni(gnī) casamitroye) [caturdhā](caturdhā) [tat](tat) [kvacit](kvacin) [matam](matam)
+indra-fire-friend-origin fourfold sometimes-opinion
 
 ## mukta-m0-p03-v58
-[śarad+ambu+nibhaṃ](śaradambunibhaṃ) [svacchaṃ](svacchaṃ) [snigdhaṃ](snigdhaṃ) [ca](ca) [sphaṭikaṃ](sphāṭikaṃ) [hitaṃ](hitam)
+autumn-water-like pure smooth and crystal beneficial
 
 ## mukta-m0-p03-v59
-[sa+garbha+mūrmi+saṃyuktaṃ](sagarbhamūrmisaṃyuktaṃ) [jyotir+mukta+ghanaṃ](jyotirmuktaghanaṃ) [tyajet](tyajet)
+with-embryo-wave-associated light-pearl-dense abandon
 
 ## mukta-m0-p03-v60
-[sthūlaṃ](sthūlaṃ) [dīrghaṃ](dīrgha) [kuśaṃ](kuśaṃ) [hrasvaṃ](hrasvaṃ) [madhya+ādi+anteṣu](madhyādyanteṣu) [vā](vā) [kṛśam](kṛśam)
+thick long kusha short middle-beginning-end or thin
 
 ## mukta-m0-p03-v61
-[anya+jāti+vilagnaṃ](anyajātivilagnaṃ) [ca](ca) [viddhaṃ](viddhaṃ) [bhīti+karaṃ](bhītikaraṃ) [tyajet](tyajet)
+other-birth-attached and pierced fear-causing abandon
 
 ## mukta-m0-p03-v62
-[sphaṭikaṃ](sphāṭikaṃ) [liṅgaṃ](liṅgamiṣṭārthaṃ) [iṣṭa+arthaṃ](iṣṭārthaṃ) [mṛtyu+jit](mṛtyujit) [kāma+daṃ](kāmadaṃ) [yajet](yajet)
+crystal lingam desired-purpose death-conquering wish-giving worship
 
 ## mukta-m0-p03-v63
-[liṅgaṃ](liṅgaṃ) [sadā+agnihotra+ābhaṃ](sadāgnihotrābhaṃ) [pūjya](pūjya) [na](no) [doṣa+kṛt](doṣakṛt) [nṛṇām](nṛṇām)
+lingam always-fire-sacrifice-like worship no fault-causing men
 
 ## mukta-m0-p03-v64
-[sadā](sadā) [nimnena](nimnena) [siddhiḥ](siddhiḥ) [syāt](syāt) [ucce](ucce) [tu](tu) [uccā](uccā) [same](same) [samā](samā)
+always low success be high high equal equal
 
 ## mukta-m0-p03-v65
-[ratna+liṅgaṃ](ratnaliṅgaṃ) [dvidhā+ākhyātaṃ](dvidhākhyātaṃ) [sva+pīṭhaṃ](svapīṭhaṃ) [dhātu+pīṭha+jaṃ](dhātupīṭhajam)
+jewel-lingam twofold-called own-pedestal metal-pedestal-born
 
 ## mukta-m0-p03-v66
-[cala+liṅgaṃ](calaliṅgaṃ) [dvidhā+kāryaṃ](dvidhākāryaṃ) [dhātu+ratna+mayaṃ](dhāturatnamayaṃ) [śubham](śubham)
+movable-lingam twofold-made metal-jewel-made auspicious
 
 ## mukta-m0-p03-v67
-[kṣudra+ratna+utthaṃ](kṣudraratnottham) [api](apyevaṃ) [evaṃ](evaṃ) [sva+mānā](svamānā) [dvara+ratna+jaṃ](dvararatnajam)
+small-jewel-born also own-measure door-jewel-born
 
 ## mukta-m0-p03-v68
-[vaiśyānāṃ](vaiśyānāṃ) [manmatha+antaṃ](manmathāntaṃ) [syāt](syāt) [śūdrāṇāṃ](śūdrāṇāṃ) [dvādaśa+avadhiḥ](dvādaśāvadhiḥ)
+vaishyas love-end be shudras twelve-limit
 
 ## mukta-m0-p03-v69
-[calaṃ](calaṃ) [tat+ūrdhvaṃ](tadūrdhvaṃ) [devānāṃ](devānāṃ) [trayo+viṃśati+kāṅgulaṃ](trayoviṃśatikāṅgulam)
+movable that-above gods twenty-three-angula
 
 ## mukta-m0-p03-v70
-[acalaṃ](acalaṃ) [kha+drūbha+sthāyi](khadrūbhasthāyi) [karāt+anavasāma+kaṃ](karādanavasāmakam)
+immovable lead-place-staying hand-from-nine-saka
 
 ## mukta-m0-p03-v71
-[saḍḍhataṃ](saḍḍhataṃ) [miśrakaṃ](miśrakaṃ) [liṅgaṃ](liṅgaṃ) [na](nordhvaṃ) [ūrdhvaṃ](ūrdhvaṃ) [ca](ca) [sthiraṃ](sthiramiṣyate) [iṣyate](iṣyate)
+six-cubits mixed lingam not-above and firm-desired
 
 ## mukta-m0-p03-v72
-[ṣaḍḍhastān](ṣaḍḍhastān) [na](nādhikaṃ) [adhikaṃ](adhikaṃ) [vārkṣaṃ](vārkṣaṃ) [pārthivaṃ](pārthivaṃ) [śailavat](śailavatsadā) [sadā](sadā)
+six-cubits-not-exceeding wooden earthen mountain-like always
 
 ## mukta-m0-p03-v73
-[yakṣa+rakṣaḥ+asura+vyāla](yakṣarakṣo'suravyāla) [gandharva+apsarasāṃ](gandharvāpsarasāṃ) [kvacit](kvacit)
+yaksha-rakshasa-asura-serpent gandharva-apsaras sometimes
 
 ## mukta-m0-p03-v74
-[pariṇāha+ucchrayābhyāṃ](pariṇāhocchrayābhyāṃ) [ca](ca) [devānām](devānām) [eka+viṃśatiḥ](ekaviṃśatiḥ)
+circumference-height by and gods twenty-one
 
 ## mukta-m0-p03-v75
-[pañca+aṅgulaṃ](pañcāṅgulaṃ) [tu](tu) [paiṣṭyādyaṃ](paiṣṭyādyaṃ) [phala+jaṃ](phalajaṃ) [sva+pramāṇataḥ](svapramāṇataḥ)
+five-angula indeed flour-born fruit-born own-measure
