@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p11-v251
-skull-bowl garland-of-skulls and hook sword-roar
+[skull-bowl](karoṭaṃ) [garland-of-skulls](muṇḍamālaṃ) [and](ca) [serpent](kaṅkoṭaṃ) [sword-roar](khaḍgarāvaṇam)
+
 ## mukta-m0-p11-v252
-terrible-laugh-leftover growling evil-frightening
+[terrible-laugh-remainder](ghorāṭṭahāsamucchiṣṭaṃ) [growling](ghurghuraṃ) [evil-frightening](duṣṭatrāsakam)
+
 ## mukta-m0-p11-v253
-yama-bell and spirit-invocation poison-division-unborn-born
+[Yama-bell](yamaghaṇṭaṃ) [and](ca) [spirit-invocation](bhūtāhvaṃ) [poison-division](viṣabhedam) [unborn-born](ajātajam)
+
 ## mukta-m0-p11-v254
-again-hundred-thousand-division seized scripture-collection
+[again-hundred-thousand-division](punarlakṣavibhedana) [seized](grabhinnaḥ) [scripture-collection](śāstrasaṅgrahaḥ)
+
 ## mukta-m0-p11-v255
-from-sages humans disciples all-scripture-descenders
+[from-sages](ṛṣibhyo) [humans](mānuṣāḥ) [disciples](śiṣyāḥ) [all-scripture-descenders](sarvaśāstrāvatārakāḥ)
+
 ## mukta-m0-p11-v256
-thus conventional declared shambhu-naga-fivefold
+[thus](iti) [conventional](sāmayikaṃ) [spoken](proktaṃ) [Shiva-snake-five-group](śambhunāgamapañcakam)
+
 ## mukta-m0-p11-v257
-single-place-eating in-terrible left left-nectar likewise
+[single-place-eating](ekatrabhojanaṃ) [in-terrible](ghore) [in-left](vāme) [left-nectar](vāmāmṛtaṃ) [and](tathā)
+
 ## mukta-m0-p11-v258
-should-practice vows five who he teacher is-called
+[should-practice](ācaret) [vows](samayān) [five](pañca) [who](yaḥ) [he](sa) [teacher](ācārya) [is-called](ucyate)
+
 ## mukta-m0-p11-v259
-that-necessarily indeed to-be-done otherwise fall would-be
+[that-necessary](tadavaśyaṃ) [indeed](hi) [to-be-done](kartavyam) [otherwise](anyathā) [fall](patanaṃ) [would-be](bhavet)
+
 ## mukta-m0-p11-v260
-six-acts but to-be-done by-shiva-teacher not by-others
+[six-acts](ṣaṭkarmāṇi) [but](tu) [to-be-done](kāryāṇi) [by-Shiva-teacher](śivācāryeṇa) [not](no) [by-others](paraiḥ)
+
 ## mukta-m0-p11-v261
-initiation and installation and-so-forth six-acts always of-teacher
+[initiation](dīkṣāṃ) [and](ca) [installation](sthāpanaṃ) [and-so-forth](ceti) [six-acts](ṣaṭkarmāṇi) [always](sadā) [of-guru](guroḥ)
+
 ## mukta-m0-p11-v262
-krosas five abandoning by-teacher-command then-practice
+[krosas](krośān) [five](pañca) [abandoning](parityajya) [by-guru-command](gurvādeśāt) [then](tadā) [should-practice](caret)
+
 ## mukta-m0-p11-v263
-practitioner should-accomplish siddhi teacher should-initiate beasts
+[adept](sādhakaḥ) [should-accomplish](sādhayet) [perfection](siddhiḥ) [teacher](ācāryo) [should-initiate](dīkṣayet) [beasts](paśūn)
+
 ## mukta-m0-p11-v264
-installation-etc-rite of-him not from-recitation-first birth
+[installation-etc-rite](pratiṣṭhādikriyā) [his](tasya) [not](na) [from-recitation](pāṭhāt) [before](agra) [birth](janmanaḥ)
+
 ## mukta-m0-p11-v265
-reasoning is-indicated some which is-said in-parameshvara
+[method](yuktiḥ) [is-indicated](saṃsūcyate) [some](kācid) [which](yā) [spoken](coktā) [in-Parameshvara](pārameśvare)
+
 ## mukta-m0-p11-v266
-not-in-stone-etc shiva-ness there indeed in-ray far shiva
+[not](nā) [in-stone-etc](śmādau) [Shiva-ness](śivatā) [there](tatra) [indeed](hi) [in-ray](āṃśave) [far](dūrataḥ) [Shiva](śivaḥ)
+
 ## mukta-m0-p11-v267
-chandala that inedible-food sinner no here doubt
+[outcaste](cāṇḍālo) [that-one](asau) [uneatable-food](abhojyānnaḥ) [sinner](pātakī) [not](nātra) [doubt](saṃśayaḥ)
+
 ## mukta-m0-p11-v268
-other-gotra kusha fall hell-dweller would-be twice-born-lowest
+[in-other-gotra](anyagotre) [kusha](kuśā) [falling](pātān) [hell-dweller](nārakī) [would-be](syād) [lowest-twice-born](dvijādhamaḥ)
+
 ## mukta-m0-p11-v269
-linga-etc-installers who and they chandala-equal twice-born
+[linga-etc-installers](liṅgādisthāpakā) [who](ye) [and](ca) [they](te) [outcaste-like](cāṇḍālasamā) [twice-born](dvijāḥ)
+
 ## mukta-m0-p11-v270
-to-be-considered like-brahmin-shudra than-shudra-more-sinful indeed he
+[to-be-considered](mantavyo) [like-brahmin](vipravac) [shudra](chūdraḥ) [than-shudra](śūdrāt) [more-sinful](pāpatarastu) [he](saḥ)
+
 ## mukta-m0-p11-v271
-from-conduct siddhas vasishtha-etc by-vyasa-said and in-bharata
+[conduct](vṛttāt) [perfected](siddhā) [Vasishtha-etc](vasiṣṭhādyā) [by-Vyasa](vyāsenoktaṃ) [and](ca) [in-Bharata](bhārate)
+
 ## mukta-m0-p11-v272
-into-hell falls quickly doer with-own-ancestors
+[in-hell](narake) [falls](patati) [quickly](kṣipraṃ) [doer](kartā) [with-own-ancestors](svapitṛbhiḥ) [together](saha)
+
 ## mukta-m0-p11-v273
-own-brahminhood gone of-them brahmin-killing and established
+[own-brahminhood](svabrāhmaṇyaṃ) [gone](gataṃ) [their](teṣāṃ) [brahmin-killing](brahmahatyāṃ) [and](ca) [established](saṃsthitam)
+
 ## mukta-m0-p11-v274
-they cruel destroyers to-be-known sacrifice-decay-bringing
+[they](te) [cruel](krūrā) [destroyers](dhvaṃsakā) [to-be-known](jñeyā) [sacrificer-destruction-bringing](yajamānakṣayāvahāḥ)
+
 ## mukta-m0-p11-v275
-gift-worship-etc-unworthy would-be destroyed brahmin-woman as
+[gift-worship-etc](dānārcanādyanarhaḥ) [unworthy](syād) [destroyed](vinaṣṭā) [brahmin-woman](brāhmaṇī) [as](yathā)
