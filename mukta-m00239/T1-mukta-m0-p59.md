@@ -1,4 +1,4 @@
 # mukta-m00239 mukta-m0-p59
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
-I don't have access to the text "mukta-m00239 mukta-m0-p59" or its verses, so I can't produce accurate pada-glosses for it. I'd need the actual verse surfaces (with verse numbers) to gloss. Could you paste the verses?
+I don't have the source text for mukta-m00239 / mukta-m0-p59. Please paste the verses (with verse numbers and surfaces) and I'll produce the T1 pada-gloss blocks.
