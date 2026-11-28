@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[thus](iti) [of-these](eteṣām) [in-absence](abhāve) [but](tu) [mercury](rasendram) [diamond-joined](vajrasaṃyutam)
+[thus-these-absence](ityeteṣāmabhāve) [but](tu) [mercury](rasendraṃ) [diamond-joined](vajrasaṃyutam)
 
 ## mukta-m0-p05-v102
-[with-cow-gum](gavyasarjayutaiḥ) [and](ca) [indeed](eva) [to-be-smeared](lepyam) [for-color-nourishment](varṇakapuṣṭaye)
+[cow-gum-mixed](gavyasarjayutaiścaiva) [anointing](lepyaṃ) [color-nourishment](varṇakapuṣṭaye)
 
 ## mukta-m0-p05-v103
-[with-good-door-constellation-season](sadvārarkṣartuyuktena) [indeed](hi) [beautiful-lagna-endowed](cārulagnasamanvite)
+[good-door-constellation-season](sadvārarkṣartuyuktenhi) [beautiful-adhered](cārulagnasamanvite)
 
 ## mukta-m0-p05-v104
-[divine-celestial-terrestrial](divyāntarikṣabhaumāni) [for-auspicious-inauspicious-result](śubhāśubhaphalāptaye)
+[divine-atmospheric-terrestrial](divyāntarikṣabhaumāni) [auspicious-inauspicious-result](śubhāśubhaphalāptaye)
 
 ## mukta-m0-p05-v105
-[thus-etc](ityādi) [auspicious-doing-divine](śubhakṛddivyam) [therefore](ato) [inauspicious-doing](aśubhakaram) [but](tu) [this](idam)
+[thus-etc-auspicious-doer-divine](ityādi) [inauspicious-doer-this](śubhakṛddivyamato'śubhakaraṃ) [indeed](tvidam)
 
 ## mukta-m0-p05-v106
-[direction-burning](digdāhaḥ) [fierce-wind](tīvravātaḥ) [and](ca) [moon-sun-eclipse](candrasūryopamardanam)
+[dig-burning-intense-wind](digdāhastīvravātaśca) [moon-sun-eclipse](candrasūryopamardanam)
 
 ## mukta-m0-p05-v107
-[dwelling-tree-top-situated](vāsavṛkṣāgrasaṃsthāyi) [offering-eater](balibhuk) [sweet-sound](madhurārutiḥ)
+[tree-top-standing](vāsavṛkṣāgrasaṃsthāyi) [offering-sweet-sound](balibhuṅmadhurārutiḥ)
 
 ## mukta-m0-p05-v108
-[dust-blood-raining](pāṃśvasṛgvarṣaṇam) [terrible](ghoram) [celestial](āntarikṣam) [inauspicious](aśobhanam)
+[dust-blood-raining](pāṃśvasṛgvarṣaṇaṃ) [terrible-atmospheric-inauspicious](ghoramāntarikṣamaśobhanam)
 
 ## mukta-m0-p05-v109
-[curd-unbroken-rice-barley](dadhyakṣatayavā) [durva](dūrvā) [lamp](dīpaḥ) [gorocana](gorocanā) [banner](dhvajaḥ)
+[curd-akshata-barley](dadhyakṣatayavā) [durva-lamp-gorocana-banner](dūrvādīpogorocanādhvajaḥ)
 
 ## mukta-m0-p05-v110
-[cow-bull](govṛṣaḥ) [and](ca) [donkey](kharaḥ) [horse](vājī) [ash-eyed](bhasmākṣaḥ) [king](bhūpatiḥ) [elephant](dvipaḥ)
+[cow-bull-donkey-horse](govṛṣaścakharovājī) [ash-eye-king-elephant](bhasmākṣobhūpatirdvipaḥ)
 
 ## mukta-m0-p05-v111
-[Shiva](śivaḥ) [in-Shiva-water-pot-situated](śivodakuṃbhasthaḥ) [Kausika](kauśikaḥ) [left](vāmataḥ) [auspicious](śubhaḥ)
+[shiva-shiva-water-pot](śivaḥśivodakuṃbhasthaḥ) [kushika-left-auspicious](kauśikovāmataḥśubhaḥ)
 
 ## mukta-m0-p05-v112
-[loose-haired](muktakeśaḥ) [throwing](parākṣepaḥ) [alkali](kṣāraḥ) [charcoal](aṅgāraḥ) [and](ca) [wood](dāru) [and](ca)
+[loose-haired-throwing](muktakeśaḥparākṣepaḥ) [alkali-charcoal-wood](kṣāro'ṅgāraścadāruca)
 
 ## mukta-m0-p05-v113
-[cut-limbed](chinnāṅgaḥ) [eyeless](alocanaḥ) [sick](rogī) [skull-bearer](kapālī) [earth-tremor](bhūprakampanaḥ)
+[cut-limbed-eyeless](chinnāṅgo'locano) [diseased-skull-bearer](rogīkapālī) [earth-trembling](bhūprakampanaḥ)
 
 ## mukta-m0-p05-v114
-[hunger-emaciated-mad](kṣutkṣāmonmattakau) [thread](tantuḥ) [and](ca) [herb-desire-collection](auṣadhīṣaṇasañcayaḥ)
+[hunger-thirst-mad](kṣutkṣāmonmattakau) [thread-herb-collection](tantuścauṣadhīṣaṇasañcayaḥ)
 
 ## mukta-m0-p05-v115
-[half-half-fortnight](pakṣārdhārdham) [but](tu) [abandoning](saṃtyajya) [departure](prasthānam) [done](kriyate) [in-auspicious](śubhe)
+[half-fortnight-abandoning](pakṣārdhārdhaṃtu) [departure-done-auspicious](saṃtyajyaprasthānaṃkriyateśubhe)
 
 ## mukta-m0-p05-v116
-[for-Veda](vedase) [may-be](syāt) [two](vite) [travelers](yātā) [but](tu) [fire-staff-not-transgressing](agnidaṇḍānatikramāt)
+[veda-two](vedasesyādvite) [traveler-fire-staff-transgression](yātātvagnidaṇḍānatikramāt)
 
 ## mukta-m0-p05-v117
-[desired-beginning](iṣṭādau) [Shankara](śaṅkaram) [auspicious](śastam) [east-lord-moon-forest](prāgīśenduvanam) [should-go](vrajet)
+[desired-beginning](iṣṭādau) [shankara-auspicious](śaṅkaraṃśastaṃ) [east-indra-forest-go](prāgīśenduvanaṃvrajet)
 
 ## mukta-m0-p05-v118
-[Mercury-Sun-Moon-Venus](budhārkendusite) [Jupiter](jīve) [in-tree](vārkṣe) [east-north-situated](prāguttarasthite)
+[mercury-sun-moon-venus](budhārkendusite) [jupiter-tree-east-north-standing](jīvevārkṣeprāguttarasthite)
 
 ## mukta-m0-p05-v119
-[alternate](ekāntarāsu) [stars](tārāsu) [remainder](śeṣe) [and](ca) [inauspicious-action](aniṣṭakarmaṇi)
+[one-interval](ekāntarāsu) [stars-remainder-inauspicious-action](tārāsuśeṣecāniṣṭakarmaṇi)
 
 ## mukta-m0-p05-v120
-[Nishadha](niṣadhaḥ) [blue-scent-named](nīlagandhākhyaḥ) [Shankha-ketu](śaṅgīketuḥ) [mountain-lords](nagādhipāḥ)
+[nishadha-blue-sandal-named](niṣadhonīlagandhākhyaḥ) [shankha-banner-mountain-lords](śaṅgīketurnagādhipāḥ)
 
 ## mukta-m0-p05-v121
-[Nanda-named](nandākhyaḥ) [Malaya](malayaḥ) [Vindhya](vindhyaḥ) [Ujjayanta](ujjayantaḥ) [then](atha) [Rikshaka](ṛkṣakaḥ)
+[nanda-named-malaya-vindhya](nandākhyomalayovindhya) [ujjayanta-then-rishyaka](ujjayanto'thaṛkṣakaḥ)
 
 ## mukta-m0-p05-v122
-[yojanas](yojanāni) [ten](daśa) [of-these](eteṣām) [mountains](girīṇām) [near](nikaṭe) [forest](vanam)
+[yojanas-ten-mountains-near-forest](yojanānidaśaiteṣāṃgirīṇāṃnikaṭevanam)
 
 ## mukta-m0-p05-v123
-[this-field-born](etat-kṣetrotthitāḥ) [those](ye) [but](tu) [stones](pāṣāṇāḥ) [trees](taravaḥ) [auspicious](śubhāḥ)
+[this-field-born-which-stones-trees-auspicious](etatkṣetrotthitāyetupāṣāṇāstaravaḥśubhāḥ)
 
 ## mukta-m0-p05-v124
-[with-teacher](sācāryaḥ) [practitioner](sādhakaḥ) [artisan-people](śilpijanaiḥ) [surrounded](parivṛtaḥ) [auspicious](śubhaiḥ)
+[with-teacher-practitioner-artisan](sācāryaḥsādhakaḥśilpijanaiḥ) [surrounded-auspicious](parivataḥśubhaiḥ)
 
 ## mukta-m0-p05-v125
-[meditating](dhyātvā) [below](adhaḥ) [material-principle](prākṛtam) [principle](tattvam) [Shiva-principle-filled](śivatattvamayīm) [earth](mahīm)
+[meditating-below-primal-principle](dhyātvādhaḥprākṛtaṃtattvaṃ) [shiva-principle-earth](śivatattvamayīṃmahīm)
