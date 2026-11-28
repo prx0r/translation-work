@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "prāpya",
-"quick_gloss": "having-reached"
+"quick_gloss": "reaching"
 },
 {
 "surface": "tatra",
@@ -16,15 +16,15 @@
 },
 {
 "surface": "balasthānaṃ",
-"quick_gloss": "power-place"
+"quick_gloss": "strength-place"
 },
 {
 "surface": "dīptaratneṣu",
-"quick_gloss": "in-shining-jewel-houses"
+"quick_gloss": "in-jewel-houses"
 },
 {
 "surface": "veśmasu",
-"quick_gloss": "in-houses"
+"quick_gloss": "houses"
 }
 ]
 },
@@ -37,7 +37,7 @@
 "tokens": [
 {
 "surface": "tasmād",
-"quick_gloss": "therefore"
+"quick_gloss": "from-that"
 },
 {
 "surface": "idaṃ",
@@ -90,16 +90,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "prāmāṇike'smin",
-"quick_gloss": "on-this-authoritative"
+"surface": "prāmāṇike",
+"quick_gloss": "on-authoritative"
+},
+{
+"surface": "asmin",
+"quick_gloss": "this"
 },
 {
 "surface": "suśroṇi",
-"quick_gloss": "O-fair-hipped"
+"quick_gloss": "fair-hipped"
 },
 {
 "surface": "mārge",
-"quick_gloss": "on-path"
+"quick_gloss": "path"
 },
 {
 "surface": "jīvati",
@@ -131,10 +135,6 @@
 "quick_gloss": "to-be-done"
 },
 {
-"surface": "karttavye",
-"quick_gloss": "karttavye"
-},
-{
 "surface": "bheṣaje",
 "quick_gloss": "in-medicine"
 },
@@ -157,7 +157,7 @@
 "tokens": [
 {
 "surface": "vṛdhā",
-"quick_gloss": "old-age"
+"quick_gloss": "old"
 }
 ]
 },
@@ -178,7 +178,7 @@
 },
 {
 "surface": "śilādārumṛdādikam",
-"quick_gloss": "stone-wood-earth-etc"
+"quick_gloss": "stone-wood-clay-etc"
 }
 ]
 },
@@ -258,10 +258,6 @@
 {
 "surface": "ca",
 "quick_gloss": "castes"
-},
-{
-"surface": "jātayaḥ",
-"quick_gloss": "jātayaḥ"
 }
 ]
 },
@@ -278,7 +274,7 @@
 },
 {
 "surface": "na",
-"quick_gloss": "nor"
+"quick_gloss": "no"
 },
 {
 "surface": "ca",
@@ -289,24 +285,20 @@
 "quick_gloss": "purity"
 },
 {
-"surface": "śaucaṃ",
-"quick_gloss": "śaucaṃ"
-},
-{
 "surface": "na",
-"quick_gloss": "no-learning"
+"quick_gloss": "no"
 },
 {
 "surface": "vaiduṣyaṃ",
-"quick_gloss": "vaiduṣyaṃ"
+"quick_gloss": "learning"
 },
 {
 "surface": "na",
-"quick_gloss": "no-intellect-qualities"
+"quick_gloss": "no"
 },
 {
 "surface": "dhīguṇāḥ",
-"quick_gloss": "dhīguṇāḥ"
+"quick_gloss": "intellect-qualities"
 }
 ]
 },
@@ -352,11 +344,11 @@
 },
 {
 "surface": "viśvāsamāpannaḥ",
-"quick_gloss": "faith-attained"
+"quick_gloss": "faith-obtained"
 },
 {
 "surface": "phalārthi",
-"quick_gloss": "desiring-fruit"
+"quick_gloss": "fruit-desiring"
 },
 {
 "surface": "phalavigrahaḥ",
@@ -402,7 +394,7 @@
 },
 {
 "surface": "abhiṣṭaphalasiddhayaḥ",
-"quick_gloss": "desired-fruit-accomplishment"
+"quick_gloss": "desired-fruit-success"
 }
 ]
 },
@@ -422,8 +414,12 @@
 "quick_gloss": "merchandise-profit-half"
 },
 {
-"surface": "sudrādernakadācana",
-"quick_gloss": "of-shudra-never"
+"surface": "sudrāder",
+"quick_gloss": "of-shudra"
+},
+{
+"surface": "nakadācana",
+"quick_gloss": "never"
 }
 ]
 },
@@ -436,19 +432,19 @@
 "tokens": [
 {
 "surface": "ekaivajātir",
-"quick_gloss": "one-caste"
+"quick_gloss": "one-only-caste"
 },
 {
-"surface": "nārīti",
+"surface": "nārī",
 "quick_gloss": "woman"
 },
 {
-"surface": "grāhyā",
+"surface": "iti",
 "quick_gloss": "to-be-taken"
 },
 {
 "surface": "lakṣaṇasaṃbhave",
-"quick_gloss": "when-marks-occur"
+"quick_gloss": "when-marks-present"
 }
 ]
 },
@@ -497,8 +493,12 @@
 "quick_gloss": "back-pure"
 },
 {
-"surface": "medhyāvaktreṇa",
-"quick_gloss": "pure-mouthed"
+"surface": "medhyā",
+"quick_gloss": "pure"
+},
+{
+"surface": "vaktreṇa",
+"quick_gloss": "by-mouth"
 },
 {
 "surface": "vādinaḥ",
@@ -515,7 +515,7 @@
 "tokens": [
 {
 "surface": "strīmukhaṃ",
-"quick_gloss": "woman-face"
+"quick_gloss": "woman-mouth"
 },
 {
 "surface": "tu",
@@ -523,11 +523,7 @@
 },
 {
 "surface": "sadā",
-"quick_gloss": "purity"
-},
-{
-"surface": "śuddhir",
-"quick_gloss": "śuddhir"
+"quick_gloss": "pure"
 },
 {
 "surface": "nocciṣṭaṃ",
@@ -539,7 +535,7 @@
 },
 {
 "surface": "vidyate",
-"quick_gloss": "is-known"
+"quick_gloss": "exists"
 }
 ]
 },
@@ -552,7 +548,7 @@
 "tokens": [
 {
 "surface": "tābhirvinā",
-"quick_gloss": "without-them"
+"quick_gloss": "by-them-without"
 },
 {
 "surface": "na",
@@ -572,7 +568,7 @@
 },
 {
 "surface": "na",
-"quick_gloss": "na"
+"quick_gloss": "no"
 },
 {
 "surface": "vā",
@@ -597,7 +593,7 @@
 },
 {
 "surface": "mahāyāge",
-"quick_gloss": "in-great-sacrifice"
+"quick_gloss": "great-sacrifice"
 },
 {
 "surface": "pradhānaṃ",
@@ -626,7 +622,7 @@
 },
 {
 "surface": "ghaṭiyatyeṣā",
-"quick_gloss": "uniting"
+"quick_gloss": "ghaṭiyatyeṣā"
 },
 {
 "surface": "tasmād",
@@ -655,15 +651,11 @@
 },
 {
 "surface": "tena",
-"quick_gloss": "thus"
-},
-{
-"surface": "budhaiḥ",
 "quick_gloss": "by-wise"
 },
 {
 "surface": "proktā",
-"quick_gloss": "spoken"
+"quick_gloss": "said"
 },
 {
 "surface": "ciṃtā",

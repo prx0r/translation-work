@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p37-v901
-[in-mind](citte) [thus](iti) [word](padaṃ) [having-spoken](procya) [semen](reto) [releasing+twofold](muṃcadvayaṃ) [should-say](vadet)
+[citte](mind) [iti](thus) [padaṃ](word) [procya](having-spoken) [reto](semen) [muṃcadvayaṃ](two-emissions) [vadet](should-say)
 
 ## mukta-m0-p37-v902
-[thus](evaṃ) [mantra](maṃtraṃ) [while-chanting](japanneva) [linga-dance](liṃgatāṃḍavam) [should-perform](ācaret)
+[evaṃ](thus) [maṃtraṃ](mantra) [japanneva](while-reciting) [liṃgatāṃḍavam](linga-dance) [ācaret](should-perform)
 
 ## mukta-m0-p37-v903
-[flashing](sphurad) [secret-secret](gupigupit) [sound](kāraṃ) [releases](vimuṃcati) [supreme-nectar](parāmṛtam)
+[sphuradgupigupitkāraṃ](trembling-secret-sound) [vimuṃcati](releases) [parāmṛtam](supreme-nectar)
 
 ## mukta-m0-p37-v904
-[yamuna-waters](yamunāsalilair) [lords](īśāḥ) [bathing-fruit](saṃśekaphalam) [obtain](aśnute)
+[yamunāsalilairīśāḥ](lords-with-yamuna-waters) [saṃśekaphalamaśnute](obtains-sprinkling-fruit)
 
 ## mukta-m0-p37-v905
-[gives](datte) [paśupati-state](paśupatatvaṃ) [ca](ca) [sacrificer-abiding](yajamānamayīṃ) [state](sthitim)
+[datte](gives) [paśupatatvaṃ](paśupati-state) [ca](and) [yajamānamayīṃ](sacrificer-formed) [sthitim](state)
 
 ## mukta-m0-p37-v906
-[of-all](sarveṣām) [thus](evaṃ) [mantras](maṃtrāṇāṃ) [by-itself](svayameva) [shines](prakāśatā)
+[sarveṣāmevamaṃtrāṇāṃ](of-all-such-mantras) [svayameva](by-itself) [prakāśatā](manifestation)
 
 ## mukta-m0-p37-v907
-[of-poetry](kavitvasya) [supreme-limit](parākāṣṭhā) [rasa-fortune-possessing](rasasaubhāgyaśālinī)
+[kavitvasya](of-poetry) [parākāṣṭhā](highest-limit) [rasasaubhāgyaśālinī](endowed-with-rasa-fortune)
 
 ## mukta-m0-p37-v908
-[activity](pravṛttiṃ) [ca](ca) [cessation](nivṛttiṃ) [ca](ca) [of-beings](bhūtānām) [iva](iva) [wholly](sarvaśaḥ)
+[pravṛttiṃ](activity) [ca](and) [nivṛttiṃ](cessation) [ca](and) [bhūtānāmiva](like-beings) [sarvaśaḥ](in-every-way)
 
 ## mukta-m0-p37-v909
-[rasa-siddhi](rasasiddhiṃ) [of-sandal](pādukāyāḥ) [siddhi](siddhiṃ) [eye-salve](nidhyaṃjanaṃ) [tathā](tathā)
+[rasasiddhiṃ](rasa-accomplishment) [pādukāyāḥ](of-the-sandal) [siddhiṃ](accomplishment) [nidhyaṃjanaṃ](anointing) [tathā](and-so)
 
 ## mukta-m0-p37-v910
-[in-sky-going](ākāśagamane) [ca](ca) [eva](eva) [into-another-body](parakāya) [entering](praveśane)
+[ākāśagamane](in-sky-travel) [caiva](and-indeed) [parakāya](another-body) [praveśane](in-entering)
 
 ## mukta-m0-p37-v911
-[image-moving](pratimācalane) [ca](ca) [eva](eva) [spirit-vetala](bhūtavetāla) [seeing](vīkṣaṇe)
+[pratimācalane](in-moving-images) [caiva](and-indeed) [bhūtavetāla](spirit-vetala) [vīkṣaṇe](in-seeing)
 
 ## mukta-m0-p37-v912
-[skill](pāṭavaṃ) [supreme](paramaṃ) [obtains](ghatte) [seventh-offering](saptamāhuti) [sadhaka](sādhakaḥ)
+[pāṭavaṃ](skill) [paramaṃghatte](attains-supreme) [saptamāhuti](seventh-offering) [sādhakaḥ](practitioner)
 
 ## mukta-m0-p37-v913
-[great-linga](mahāliṃga) [great-lord](maheśāna) [own-rasas](svarasaiḥ) [moon-rays](cāṃdracaṃdrikaiḥ)
+[mahāliṃgamaheśāna](great-linga-great-lord) [svarasaiścāṃdracaṃdrikaiḥ](with-juices-and-moonlight)
 
 ## mukta-m0-p37-v914
-[seven-wells](saptakūpāra) [limit](paryaṃta) [pond-fame](vāpikīrti) [increasing](vivardhanī)
+[saptakūpāraparyaṃta](up-to-seven-wells) [vāpikīrti](well-glory) [vivardhanī](increasing)
 
 ## mukta-m0-p37-v915
-[at-this-offering-time](etadāhuti) [velāyāṃ](velāyāṃ) [messenger](dūtikā) [va](va) [state](sthitiṃ) [I-say](bruve)
+[etadāhuti](this-offering) [velāyāṃ](at-time) [dūtikā](messenger) [va](indeed) [sthitiṃ](state) [bruve](I-speak)
 
 ## mukta-m0-p37-v916
-[bliss](ānaṃda) [happiness-abundance](sukhasaṃbhārād) [ati](ati) [slowness](maṃtharatā) [in-body](tanau)
+[ānaṃda](bliss) [sukhasaṃbhārādati](with-abundance-of-joy) [maṃtharatātanau](slow-limbed-body)
 
 ## mukta-m0-p37-v917
-[great-bliss-ocean](mahānaṃdapayorāśau) [immersion](majjanaṃ) [tu](tu) [moment-moment](kṣaṇe-kṣaṇe)
+[mahānaṃdapayorāśau](in-ocean-of-great-bliss) [majjanaṃ](immersion) [tu](indeed) [kṣaṇe](moment) [kṣaṇe](moment)
 
 ## mukta-m0-p37-v918
-[of-lover](ramaṇasya) [arm-embrace](bhujāśleṣaṃ) [somewhat](kiṃcit) [loosening](ślathanatā) [tathā](tathā)
+[ramaṇasyabhujā](lover's-arm) [śleṣaṃ](embrace) [kiṃcit](somewhat) [chlathanatā](loosening) [tathā](and-so)
 
 ## mukta-m0-p37-v919
-[hip-orb](nitaṃbabiṃbakaṃ) [afterwards](paścāt) [desire-canopy](kāmacchatrasya) [dancing](narttanam)
+[nitaṃbabiṃbakaṃ](buttock-orb) [paścāt](afterwards) [kāmacchatrasya](of-desire-umbrella) [narttanam](dancing)
 
 ## mukta-m0-p37-v920
-[speech-interrupted](vacovicchinna) [interrupted](vicchinnapunaruktaṃ) [ca](ca) [again](bhūyasā)
+[vacovicchinna](broken-speech) [vicchinnapunaruktaṃ](repeated-interrupted) [ca](and) [bhūyasā](abundantly)
 
 ## mukta-m0-p37-v921
-[unconnected-meaning](asaṃbaṃdhārthanaṃ) [somewhat](kiṃcit) [somewhat-dry](kiṃcicchuṣkaṃ) [ca](ca) [weeping](rodanam)
+[asaṃbaṃdhārthanaṃ](meaningless-words) [kiṃcit](somewhat) [kiṃcicchuṣkaṃ](somewhat-dry) [ca](and) [rodanam](weeping)
 
 ## mukta-m0-p37-v922
-[enough](alaṃ) [lord](nātha) [salutation-to-you](namastubhyaṃ) [again](punar) [thus-jointed-palms](teracitoṃjaliḥ)
+[alaṃ](enough) [nātha](lord) [namastubhyaṃ](salutation-to-you) [punasteracitoṃjaliḥ](again-folded-hands)
 
 ## mukta-m0-p37-v923
-[not](na) [endure](sahe) [your](bhavato) [force](vegaṃ) [not](na) [endure](sahe) [your](bhavato) [desire](ratim)
+[na](not) [sahebhavato](I-endure-your) [vegaṃ](force) [na](not) [sahebhavatoratim](I-endure-your-passion)
 
 ## mukta-m0-p37-v924
-[why](kimarthaṃ) [me](māṃ) [rasa-vat](rasadroṇyāṃ) [immerse](majjayasya) [eva](eva) [cruel](nirghṛṇā)
+[kimarthaṃ](why) [māṃrasadroṇyāṃ](me-in-flesh-trough) [majjayasyevanirghṛṇā](you-drown-cruelly)
 
 ## mukta-m0-p37-v925
-[eat](khādāmi) [what](kiṃ) [your](te) [all-limbs](sarvāṃgaṃ) [release-me](muṃcamāṃ) [release-beloved](muṃcavallabha)
+[khādāmi](I-eat) [kiṃte](what-of-yours) [sarvāṃgaṃ](whole-body) [muṃcamāṃ](release-me) [muṃcavallabha](release-beloved)
