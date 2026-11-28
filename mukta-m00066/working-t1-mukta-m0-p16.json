@@ -12,7 +12,7 @@
 },
 {
 "surface": "puṣṭatā",
-"quick_gloss": "nourishment"
+"quick_gloss": "nourishedness"
 },
 {
 "surface": "ca",
@@ -20,7 +20,7 @@
 },
 {
 "surface": "rathanemisamānatā",
-"quick_gloss": "chariot-nave-likeness"
+"quick_gloss": "chariot-wheel-rim-evenness"
 }
 ]
 },
@@ -33,15 +33,15 @@
 "tokens": [
 {
 "surface": "phaṇiśīrṣasamānatvaṃ",
-"quick_gloss": "serpent-head-likeness"
+"quick_gloss": "cobra-head-evenness"
 },
 {
 "surface": "prasannadravatā",
-"quick_gloss": "clarity"
+"quick_gloss": "clear-fluidity"
 },
 {
 "surface": "tathā",
-"quick_gloss": "thus"
+"quick_gloss": "likewise"
 }
 ]
 },
@@ -62,7 +62,7 @@
 },
 {
 "surface": "kulakṣaṇavihīnatā",
-"quick_gloss": "bad-mark-absence"
+"quick_gloss": "devoid-of-bad-marks"
 }
 ]
 },
@@ -79,7 +79,7 @@
 },
 {
 "surface": "mahimneva",
-"quick_gloss": "greatness"
+"quick_gloss": "by-glory-indeed"
 },
 {
 "surface": "bhāsaṃte",
@@ -95,7 +95,7 @@
 },
 {
 "surface": "priye",
-"quick_gloss": "beloved"
+"quick_gloss": "dear"
 }
 ]
 },
@@ -108,7 +108,7 @@
 "tokens": [
 {
 "surface": "saṃskāropi",
-"quick_gloss": "refinement"
+"quick_gloss": "refinement-too"
 },
 {
 "surface": "samastāni",
@@ -133,7 +133,7 @@
 },
 {
 "surface": "sarvasiddhimahāpadaṃ",
-"quick_gloss": "all-accomplishment-great-foot"
+"quick_gloss": "all-accomplishment-great-step"
 }
 ]
 },
@@ -145,12 +145,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ānaṃda+bhairavasya",
-"quick_gloss": "bliss-bhairava"
-},
-{
-"surface": "arcāsādhanaṃ",
-"quick_gloss": "worship-means"
+"surface": "ānaṃda+bhairavasyārcāsādhanaṃ",
+"quick_gloss": "bliss-bhairava-worship-means"
 },
 {
 "surface": "viśvamohanam",
@@ -167,11 +163,11 @@
 "tokens": [
 {
 "surface": "suśobhadakramagrāsī",
-"quick_gloss": "well-beautiful-step-devouring"
+"quick_gloss": "very-beautiful-sequential-devourer"
 },
 {
 "surface": "samastāpannikṛṃtanam",
-"quick_gloss": "all-afflictions-cutting"
+"quick_gloss": "all-affliction-cutter"
 }
 ]
 },
@@ -184,7 +180,7 @@
 "tokens": [
 {
 "surface": "veśmacaṃdrakalānāṃ",
-"quick_gloss": "of-house-moon-calas"
+"quick_gloss": "of-house-moon-crescents"
 },
 {
 "surface": "ca",
@@ -192,7 +188,7 @@
 },
 {
 "surface": "sadmasaubhāgyasaṃpadām",
-"quick_gloss": "of-abode-auspiciousness-wealth"
+"quick_gloss": "of-abode-auspiciousness-prosperity"
 }
 ]
 },
@@ -209,7 +205,7 @@
 },
 {
 "surface": "daurbhāgyasyapravartakam",
-"quick_gloss": "of-misfortune-causing"
+"quick_gloss": "of-misfortune-promoter"
 }
 ]
 },
@@ -275,8 +271,12 @@
 "quick_gloss": "rough-skin-rich"
 },
 {
-"surface": "aṃtargojihvayānvitam",
-"quick_gloss": "inside-cow-tongue-having"
+"surface": "aṃtar",
+"quick_gloss": "inside"
+},
+{
+"surface": "gojihvayānvitam",
+"quick_gloss": "with-cow-tongue"
 }
 ]
 },
@@ -351,7 +351,7 @@
 },
 {
 "surface": "ānaṃdādvaita+rūpadhṛt",
-"quick_gloss": "bliss-nonduality-form-bearing"
+"quick_gloss": "bliss-nondual-form-bearing"
 }
 ]
 },
@@ -364,7 +364,7 @@
 "tokens": [
 {
 "surface": "dūtī+mukhasya",
-"quick_gloss": "of-messenger-face"
+"quick_gloss": "messenger-mouth"
 },
 {
 "surface": "saṃskāraḥ",
@@ -397,7 +397,7 @@
 },
 {
 "surface": "śastreṇa",
-"quick_gloss": "by-weapon"
+"quick_gloss": "by-instrument"
 },
 {
 "surface": "nirmalīkaraṇaṃ",
@@ -418,11 +418,19 @@
 "tokens": [
 {
 "surface": "tailagaṇḍuṣaṇāt",
-"quick_gloss": "by-oil-gargle"
+"quick_gloss": "by-oil-gargling"
 },
 {
-"surface": "kāṃtirdaṃtānāmupajāyate",
+"surface": "kāṃtir",
 "quick_gloss": "beauty"
+},
+{
+"surface": "daṃtānām",
+"quick_gloss": "of-teeth"
+},
+{
+"surface": "upajāyate",
+"quick_gloss": "arises"
 }
 ]
 },
@@ -438,12 +446,16 @@
 "quick_gloss": "three-pungents"
 },
 {
-"surface": "triphalāmāṃsi",
+"surface": "triphalā",
 "quick_gloss": "three-fruits"
 },
 {
+"surface": "māṃsi",
+"quick_gloss": "meats"
+},
+{
 "surface": "guḍatvakpatrakesaraiḥ",
-"quick_gloss": "with-jaggery-bark-filaments-saffron"
+"quick_gloss": "with-jaggery-bark-leaves-saffron"
 }
 ]
 },
@@ -455,16 +467,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kṛtvākṣa",
+"surface": "kṛtvā",
 "quick_gloss": "having-made"
 },
 {
-"surface": "sadṛśān",
-"quick_gloss": "mung-bean-like"
+"surface": "akṣa+sadṛśān",
+"quick_gloss": "mustard-seed-like"
 },
 {
 "surface": "piṇḍān",
-"quick_gloss": "balls"
+"quick_gloss": "pills"
 },
 {
 "surface": "taṃ",
@@ -476,7 +488,7 @@
 },
 {
 "surface": "dūtikāgilet",
-"quick_gloss": "messenger-should-swallow"
+"quick_gloss": "messenger-swallow"
 }
 ]
 },
@@ -489,11 +501,7 @@
 "tokens": [
 {
 "surface": "malenaivāpa",
-"quick_gloss": "by-filth-only"
-},
-{
-"surface": "sṛṣṭānāṃ",
-"quick_gloss": "produced"
+"quick_gloss": "by-filth-indeed-produced"
 },
 {
 "surface": "sarveṣāṃ",
@@ -525,8 +533,16 @@
 "quick_gloss": "with-effort"
 },
 {
-"surface": "guṭikākārayedbudhaḥ",
+"surface": "guṭikā",
 "quick_gloss": "pill"
+},
+{
+"surface": "kārayed",
+"quick_gloss": "make"
+},
+{
+"surface": "budhaḥ",
+"quick_gloss": "wise"
 }
 ]
 },
@@ -538,7 +554,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pūtikāmati",
+"surface": "dūtikā",
 "quick_gloss": "messenger"
 },
 {
@@ -551,7 +567,7 @@
 },
 {
 "surface": "prakalpayet",
-"quick_gloss": "should-make"
+"quick_gloss": "prepare"
 }
 ]
 },

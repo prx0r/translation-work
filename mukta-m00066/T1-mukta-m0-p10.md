@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p10-v226
-[hundred-thousand](lakṣamātraṃ) [recite](japet) [mantra](mantraṃ) [then](tataḥ) [accomplished](siddhaḥ) [becomes](bhavet) [man](naraḥ)
+[lakṣa-mātra](lakṣamātraṃ) [japa](japen) [mantra](mantraṃ) [tataḥ](tataḥ) [siddha](siddho) [bhavet](bhavennaraḥ)
 
 ## mukta-m0-p10-v227
-[that](tad) [tenth-part](daśāṃśaṃ) [and](ca) [musk](kastūrī) [camphor](karpūra) [with-fragrant](suvāsitaiḥ)
+[tad-daśāṃśa](taddaśāṃśaṃ) [ca](ca) [kastūrī](kastūrī) [karpūra](karpūrābhyāṃ) [su-vāsita](suvāsitaiḥ)
 
 ## mukta-m0-p10-v228
-[that](tad) [tenth-part](daśāṃśaṃ) [great-goddess](mahādevi) [brahmins](brāhmaṇān) [feed](bhojayet) [dear](priye)
+[tad-daśāṃśa](taddaśāṃśaṃ) [mahā-devī](mahādevi) [brāhmaṇa](brāhmaṇān) [bhojaya](bhojayet) [priye](priye)
 
 ## mukta-m0-p10-v229
-[pleasing](hṛdyaiḥ) [rice-pudding](pāyasa) [cakes](pūpa) [etc](ādyaiḥ) [juices](rasaiḥ) [and](ca) [eva](eva) [elixirs](rasāyanaiḥ)
+[hṛdya](hṛdyaiḥ) [pāyasa](pāyasa) [pūpa](pūpādyaiḥ) [rasa](rasaiścaiva) [rasāyana](rasāyanaiḥ)
 
 ## mukta-m0-p10-v230
-[liquors](madyaiḥ) [meats](māṃsaiḥ) [and](ca) [fish](matsyaiḥ) [ca](ca) [various](nānā) [things](vastu) [augmented](upabṛṃhitaiḥ)
+[madya](madyairmāṃsaiśca) [māṃsa](māṃsaiśca) [matsya](matsyaiśca) [nānā-vastu-upabṛṃhita](nānāvastūpabṛṃhitaiḥ)
 
 ## mukta-m0-p10-v231
-[worship](arcayet) [yoginis](yoginī) [heroes](vīrān) [tenth-part](daśāṃśaṃ) [mantra-practitioner](maṃtrasādhakaḥ)
+[arcaya](arcayed) [yoginī](yoginī) [vīra](vīrān) [daśāṃśa](daśāṃśaṃ) [mantra-sādhaka](maṃtrasādhakaḥ)
 
 ## mukta-m0-p10-v232
-[bliss-enjoyments](ānaṃdabhogān) [enjoying](bhugjānaḥ) [on-earth](kṣoṇyāṃ) [plays](khelati) [embodied](kāyavat)
+[ānanda-bhoga](ānaṃdabhogān) [bhuj](bhugjānaḥ) [kṣoṇī](kṣoṇyāṃ) [khelati](khelati) [kāyavat](kāyavat)
 
 ## mukta-m0-p10-v233
-[very-secret](atiguhyatva) [to-be-protected](yā) [rakṣyā](rakṣyā) [not](na) [given](deyā) [to-anyone](yasyakasyacit)
+[ati-guhya-tva](atiguhyātva) [yā](yā) [rakṣyā](rakṣyā) [na](na) [deyā](deyā) [yasya-kasyacit](yasyakasyacit)
 
 ## mukta-m0-p10-v234
-[not-arguing](akutarka) [skilled](pravīṇāya) [truth-devoted](tattvaniṣṭhāya) [wise](dhīmate)
+[a-kutarka](akutarka) [pravīṇa](pravīṇāya) [tattva-niṣṭha](tattvaniṣṭhāyadhīmate) [dhīmat](dhīmate)
 
 ## mukta-m0-p10-v235
-[this](eṣā) [knowledge](vidyā) [to-be-given](pradātavyā) [truth](satyaṃ) [truth](satyaṃ) [I-say](vadāmyaham)
+[eṣā](eṣā) [vidyā](vidyā) [pradātavyā](pradātavyā) [satyaṃ](satyaṃ) [satyaṃ](satyaṃ) [vadāmi](vadāmyaham) [aham](aham)
 
 ## mukta-m0-p10-v236
-[this](etad) [knowledge-equal](vidyāsamaṃ) [not](na) [exists](asti) [not](na) [was](bhūtaṃ) [not](na) [will-be](bhaviṣyati)
+[etad](etad) [vidyā-sama](vidyāsamaṃ) [na](na) [asti](nāsti) [na](na) [bhūta](bhūtaṃ) [na](na) [bhaviṣyati](bhaviṣyati)
 
 ## mukta-m0-p10-v237
-[this](imām) [practicing](abhyasyataḥ) [of-man](puṃsaḥ) [liberation-path](mokṣamārgaḥ) [in-hand](karasthitaḥ)
+[imām](imāmabhyasyataḥ) [abhyas](abhyasyataḥ) [puṃs](puṃso) [mokṣa-mārga](mokṣamārgaḥ) [kara-sthita](karasthitaḥ)
 
 ## mukta-m0-p10-v238
-[thus](iti) [in-ānanda-tantra](ānaṃdataṃtre) [fifth](paṃcamaḥ) [chapter](paṭalaḥ)
+[ity](ityānaṃdataṃtre) [ānanda-tantra](ānaṃdataṃtre) [pañcama](paṃcamaḥ) [paṭala](paṭalaḥ)
 
 ## mukta-m0-p10-v239
-[sacrifice-king-rite](yāgarājakramaḥ) [all-purusharthas](sarvapuruṣārthaṃ) [great-fruit](mahāphalam)
+[yāga-rāja-krama](yāgarājakramaḥ) [sarva-puruṣārtha](sarvapuruṣārthaṃ) [mahā-phala](mahāphalam)
 
 ## mukta-m0-p10-v240
-[boon-fear](varābhaya) [endowed](yutaṃ) [peaceful](śāṃtaṃ) [shakti-embraced](śaktyāśliṣṭaṃ) [charming](manoharam)
+[varābhaya-yuta](varābhayayutaṃ) [śānta](śāṃtaṃ) [śakti-āśliṣṭa](śaktyāśliṣṭaṃ) [manohara](manoharam)
 
 ## mukta-m0-p10-v241
-[bathed](āplāvita) [body](śarīraḥ) [san](sannaṃ) [meditate](dhyāyen) [great-goddess](maheśvarīm)
+[āplāvita](āplāvita) [śarīra](śarīraḥ) [san](sannaṃtardhyāyen) [antar-dhyāya](dhyāyen) [maheśvarī](maheśvarīm)
 
 ## mukta-m0-p10-v242
-[pierced](vibhinna) [six-lotuses](ṣaṭsarojanma) [manifest](prakāśa) [own-form](nijavigrahām)
+[vibhinna](vibhinna) [ṣaṭ-cakra](ṣaṭsarojanma) [prakāśa](prakāśa) [nija-vigraha](nijavigrahām)
 
 ## mukta-m0-p10-v243
-[tripurasundari](tripurasuṃdarīm)
+[tripura-sundarī](tripurasuṃdarīm)
 
 ## mukta-m0-p10-v244
-[going-out](nirgamya) [and](ca) [outside-village](bahirgrāmāt) [freed](muktam) [urine-feces-pain](mūtramalavyathaḥ)
+[nirgamya](nirgamya) [ca](ca) [bahir-grāma](bahirgrāmānmuktamūtramalavyathaḥ) [mukta-mūtra-mala-vyatha](muktamūtramalavyathaḥ)
 
 ## mukta-m0-p10-v245
-[fragrant-oil](sugaṃdhataila) [anointed](liptasya) [paste](piṣṭika) [rubbed](udvarti) [his](tasya) [and](ca)
+[su-gandha-taila-lipta](sugaṃdhatailaliptasya) [piṣṭika-udvarti](piṣṭikodvarti) [tasya](tasya) [ca](ca)
 
 ## mukta-m0-p10-v246
-[ever](kadāpi) [kaulika](kauliko) [from-delusion](mohāt) [not](na) [dry-bath](rūkṣasnānam) [should-do](ācaret)
+[kadāpi](kadāpi) [kaulika](kauliko) [moha](mohānna) [na](na) [rūkṣa-snāna](rūkṣasnānamācaret) [ācaret](ācaret)
 
 ## mukta-m0-p10-v247
-[head](mūrdhni) [tvā](tvā) [root-mantra](mūlamaṃtra) [japa](jāpena) [water-three](bhoṃjalitrayam)
+[mūrdhni-tvā](mūrdhnitvā) [mūla-mantra](mūlamaṃtra) [jāpa](jāpenāṃ) [bhoṃja-li-traya](bhoṃjalitrayam)
 
 ## mukta-m0-p10-v248
-[with-kusha](sakuśe) [with-flowers](sahapuṣpe) [ca](ca) [with-fragrance](sagaṃdhe) [copper-vessel](tāmrabhājane)
+[sa-kuśa](sakuśe) [sa-ha-puṣpa](sahapuṣpe) [ca](ca) [sa-gandha](sagaṃdhe) [tāmra-bhājana](tāmrabhājane)
 
 ## mukta-m0-p10-v249
-[copper](tāmra) [silver](rūpya) [gold](suvarṇaiḥ) [tu](tu) [made](racitaṃ) [that](tat) [praised](praśasyate)
+[tāmra-rūpya-suvarṇa](tāmrarūpya) [tu](tu) [racita](racitaṃ) [tat](tat) [praśasyate](praśasyate)
 
 ## mukta-m0-p10-v250
-[as-ability](yathā śakti) [ca](ca) [satisfying](saṃtarpya) [enter](praviśet) [sacrifice-temple](yāgamaṃdiram)
+[yathā-śakti](yathā śakti) [ca](ca) [saṃtarpya](saṃtarpya) [praviśet](praviśedyāgamaṃdiram) [yāga-maṃdira](yāgamaṃdiram)
