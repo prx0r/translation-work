@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p16-v376
-untroubledness plumpness wheel-rim-evenness
-
+[purity](akliṣṭatā) [nourishment](puṣṭatā) [ca](ca) [chariot-wheel-roundness](rathanemisamānatā)
 ## mukta-m0-p16-v377
-snake-head-evenness clear-fluidity likewise
-
+[serpent-head-roundness](phaṇiśīrṣasamānatvaṃ) [clarity](prasannadravatā) [tathā](tathā)
 ## mukta-m0-p16-v378
-all-marks-endowedness family-mark-absence
-
+[all-marks](sarvalakṣaṇa) [endowedness](yuktatvaṃ) [bad-mark-absence](kulakṣaṇavihīnatā)
 ## mukta-m0-p16-v379
-refinement's greatness-like shine those qualities beloved
-
+[refinement-glory](saṃskārasya+ mahimneva) [shine](bhāsaṃte) [they](te) [qualities](guṇāḥ) [beloved](priye)
 ## mukta-m0-p16-v380
-refinement-even all things arranges beloved
-
+[refinement](saṃskāropi) [all](samastāni) [things](vastūninyāvasetpriye)
 ## mukta-m0-p16-v381
-all-auspiciousness-causing all-accomplishment-great-foot
-
+[all-auspiciousness-giving](sarvasaubhāgyajanakaṃ) [all-siddhi-great-step](sarvasiddhimahāpadaṃ)
 ## mukta-m0-p16-v382
-bliss bhairava's worship-means world-enchanting
-
+[bliss-bhairava-worship-means](ānaṃda+bhairavasyārcāsādhanaṃ) [world-enchanting](viśvamohanam)
 ## mukta-m0-p16-v383
-very-beautiful-step-devouring all-fever-cutting
-
+[beautiful-step-devouring](suśobhadakramagrāsī) [all-pain-cutting](samastāpannikṛṃtanam)
 ## mukta-m0-p16-v384
-house-moon-crescents and abode-auspiciousness-prosperities
-
+[house-moon-crescents](veśmacaṃdrakalānāṃ) [ca](ca) [abode-auspiciousness-wealth](sadmasaubhāgyasaṃpadām)
 ## mukta-m0-p16-v385
-all-disease-causing misfortune-promoting
-
+[all-disease-causing](samastarogajanakaṃ) [misfortune-promoting](daurbhāgyasyapravartakam)
 ## mukta-m0-p16-v386
-people-reproach-causing people-contempt-giving
-
+[people-reproach-causing](lokopakrośajanakaṃ) [world-contempt-giving](lokadhikkāradāyakam)
 ## mukta-m0-p16-v387
-foamy lost leftover degraded rubbed
-
+[foamy](phelinaṃ) [lost](naṣṭam) [leftover](ucchiṣṭam) [degraded](apakṛṣṭaṃ) [rubbed](vicarcitam)
 ## mukta-m0-p16-v388
-inside rough-skin-rich inside-cow-tongue-endowed
-
+[inside-rough-skin-rich](aṃtaḥ+karkkaśacarmāḍhyam) [inside-cow-tongue-having](aṃtargojihvayānvitam)
 ## mukta-m0-p16-v389
-itch-scabies-abundant most-sinful said liquid
-
+[itch-scabies-abundant](pāmakaṇḍūpracuritaṃ) [sinful](pāpiṣṭaṃ) [called](kathitaṃ) [liquid](dravam)
 ## mukta-m0-p16-v390
-own body indeed that worship-means intended
-
+[own](svakīya) [body](vapure) [vai](vai) [tat](tat) [worship-means](pūjāsādhanamiṣyate)
 ## mukta-m0-p16-v391
-approaches supreme-direct bliss-nondual form-bearing
-
+[presence](sannidhatte) [supreme-direct](paraḥsākṣādānaṃdādvaita) [form-bearing](rūpadhṛt)
 ## mukta-m0-p16-v392
-messenger face's refinement told listen-beautiful
-
+[messenger-mouth-refinement](dūtī+mukhasya+saṃskāraḥ) [said](kathyate) [listen-beautiful](śṛṇusaṃdari)
 ## mukta-m0-p16-v393
-stimulation and by-weapon purification again
-
+[stimulation](uttejanaṃ) [ca](ca) [by-weapon](śastreṇa) [purification](nirmalīkaraṇaṃ) [again](punaḥ)
 ## mukta-m0-p16-v394
-oil-gargling beauty of-teeth arises
-
+[oil-gargling](tailagaṇḍuṣaṇāt) [beauty](kāṃtirdaṃtānāmupajāyate)
 ## mukta-m0-p16-v395
-three-pungents three-fruits flesh jaggery-bark-leaves-stamens
-
+[three-pungents](trikaṭu) [three-fruits](triphalāmāṃsi) [jaggery-bark-petals-stamens](guḍatvakpatrakesaraiḥ)
 ## mukta-m0-p16-v396
-making eye like balls that first messenger-swallows
-
+[making](kṛtvākṣa) [pea-sized-balls](sadṛśān+piṇḍān) [that](taṃ) [first](pūrvaṃ) [messenger-swallow](dūtikāgilet)
 ## mukta-m0-p16-v397
-by-filth-even created all pacification becomes
-
+[by-filth-created](malenaivāpa) [all](sarveṣāṃ) [pacification](śamanaṃ) [becomes](bhavet)
 ## mukta-m0-p16-v398
-rubbing effort pill-make wise
-
+[rubbing](mardaniyaṃ) [carefully](prayatnena) [pill-make](guṭikākārayedbudhaḥ)
 ## mukta-m0-p16-v399
-messenger fragrance rice-mouth should-make
-
+[messenger-fragrance](pūtikāmati) [saliva-mouth](saurabhya+śālivaktraṃ) [prepare](prakalpayet)
 ## mukta-m0-p16-v400
-thus body-refinement external-internal declared
+[thus](itthaṃ) [body-refinement](śarīrasaṃskāro) [external-internal](bāhyābhyaṃtara) [declared](īritaḥ)
