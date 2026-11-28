@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p26-v626
-[sometimes](kvacit) [particle](kaṇaṃ) [by-entry](praveśena) [having-marked](lāñchayitvā) [weapon](asi) [destruction](śātanam)
+[gloss](kvacit+kaṇaṃ+praveśena) [gloss](lāñchayitvā) [gloss](asi) [gloss](śātanam)
 
 ## mukta-m0-p26-v627
-[therein](tanmadhye) [thread-confusion](sūtrasambhrānte) [rudra](rudraḥ) [becomes](bhavati) [round](vartulaḥ)
+[gloss](tan+madhye) [gloss](sūtra+sambhrānte) [gloss](rudraḥ) [gloss](bhavati) [gloss](vartulaḥ)
 
 ## mukta-m0-p26-v628
-[should-throw](kṣiped) [or](vā) [void-fault-destroying](śūnyadoṣaghnaṃ) [from-hand](hastāt) [one-finger](ekāṅgulaṃ) [gradually](kramāt)
+[gloss](kṣipet+vā) [gloss](śūnya+doṣa+ghnam) [gloss](hastāt) [gloss](eka+aṅgulam) [gloss](kramāt)
 
 ## mukta-m0-p26-v629
-[sixteenth-part](ṣoḍaśāṃśa) [should-throw](kṣiped) [at-first](ādye) [veda-part](vedāṃśam) [god-worshipped](amarorcite)
+[gloss](ṣoḍaśa+aṃśam) [gloss](kṣipet+ādye) [gloss](veda+aṃśam) [gloss](amara+arcite)
 
 ## mukta-m0-p26-v630
-[piṅgalā](piṅgalāyāḥ) [opinion](mate) [declared](proktam) [first-god-worshipped](ādyāmarārcitena) [but](tu)
+[gloss](piṅgalāyāḥ) [gloss](mate) [gloss](proktam) [gloss](ādya+amara+arcitena) [gloss](tu)
 
 ## mukta-m0-p26-v631
-[become](bhaveyuḥ) [increasing](vardhamānāni) [hundreds](śatāni) [and](ca) [earth-six](vasudviṣaṭ)
+[gloss](bhaveyuḥ) [gloss](vardhamānāni) [gloss](vasu+dviṣaṭ) [gloss](śatāni) [gloss](ca)
 
 ## mukta-m0-p26-v632
-[viśvakarma-opinion](viśvakarmamataṃ) [having-seen](dṛṣṭvā) [should-speak](vaktavyaṃ) [pedestal-turning](pīṭhavartanam)
+[gloss](viśvakarma+mataṃ) [gloss](dṛṣṭvā) [gloss](vaktavyam) [gloss](pīṭha+vartanam)
 
 ## mukta-m0-p26-v633
-[that](tac) [ca](ca) [equal-linga](samasamaṃ) [liṅga](liṅgaṃ) [in-temple](prāsāde) [or](vā) [in-house](gṛhe) [beneficial](hitam)
+[gloss](tat+ca) [gloss](sava+samam) [gloss](liṅgam) [gloss](prāsāde) [gloss](vā) [gloss](gṛhe) [gloss](hitam)
 
 ## mukta-m0-p26-v634
-[two](dvau) [feet](pādau) [up-to-knee](jānuparyantaṃ) [four-cornered](caturasra) [pitāmaha](pitāmahaḥ)
+[gloss](dvau) [gloss](pādau) [gloss](jānu+paryantam) [gloss](caturasra) [gloss](pitāmahaḥ)
 
 ## mukta-m0-p26-v635
-[up-to-head](āmūrdhaṃ) [from-navel](nābhitaś) [upward](ūrdhvaṃ) [round-part](vṛttabhāge) [hara](haraḥ) [himself](svayam)
+[gloss](ā+mūrdham) [gloss](nābhi+taḥ+ca+ūrdhvam) [gloss](vṛtta+bhāge) [gloss](haraḥ) [gloss](svayam)
 
 ## mukta-m0-p26-v636
-[fivefold](pañcadhā) [manifest-lingas](vyaktaliṅgāni) [equal-pedestals](samapīṭhāni) [those](tāni) [and](ca)
+[gloss](pañcadhā) [gloss](vyakta+liṅgāni) [gloss](sama+pīṭhāni) [gloss](tāni) [gloss](ca)
 
 ## mukta-m0-p26-v637
-[five-linga-arrangement](pañcaliṅgavyavasthā) [this](iyam) [head-turning](śirovartini) [then](atha) [is-said](ucyate)
+[gloss](pañca+liṅga+vyavasthā) [gloss](iyam) [gloss](śiro+vartini) [gloss](atha) [gloss](ucyate)
 
 ## mukta-m0-p26-v638
-[one-by-one](ekaikasya) [four-divisions](caturbhedaiḥ) [desired-form](kāmyarūpāt) [fruit](phalaṃ) [would-say](vadet)
+[gloss](eka+ekasya) [gloss](catur+bhedaiḥ) [gloss](kāmya+rūpāt) [gloss](phalam) [gloss](vadet)
 
 ## mukta-m0-p26-v639
-[long-reign-giving](cirarājyaprada) [known](khyātaṃ) [umbrella-divisions](chatrabhedāḥ) [fourfold](caturvidhāḥ)
+[gloss](cira+rājya+prada) [gloss](khyātam) [gloss](chatra+bhedāḥ) [gloss](catur+vidhāḥ)
 
 ## mukta-m0-p26-v640
-[measure-giving](mānada) [wing](pakṣa) [by-loss](lopāt) [ca](ca) [vast](vipulaṃ) [fame-giving](khyātidaṃ) [becomes](bhavet)
+[gloss](mānada) [gloss](pakṣa) [gloss](lopāt+ca) [gloss](vipulam) [gloss](khyāti+dam) [gloss](bhavet)
 
 ## mukta-m0-p26-v641
-[śrīvāsa](śrīvāsaṃ) [son-giving](putradaṃ) [kurtu](kurtu) [dakṣa-egg](dakṣāṇḍaṃ) [becomes](syāt) [fourfold](caturvidham)
+[gloss](śrīvāsam) [gloss](putra+dam) [gloss](kuru) [gloss](dakṣa+aṇḍam) [gloss](syāt) [gloss](catur+vidham)
 
 ## mukta-m0-p26-v642
-[nourishment-giving](puṣṭidaṃ) [by-two-decay](dvikṣayāt) [full](pūrṇaṃ) [great-delight-causing](mahāhlādakara) [always](sadā)
+[gloss](puṣṭi+dam) [gloss](dvi+kṣayāt) [gloss](pūrṇam) [gloss](mahā+hlāda+kara+sadā)
 
 ## mukta-m0-p26-v643
-[weapon](āyudaṃ) [kumuda](kumudaṃ) [should-know](jñeyaṃ) [canda](candaṃ) [fourfold](caturvidhaṃ) [opinion](matam)
+[gloss](āyudam) [gloss](kumudam) [gloss](jñeyam) [gloss](candam) [gloss](catur+vidham) [gloss](matam)
 
 ## mukta-m0-p26-v644
-[all-desires-giving](sarvakāmapradaṃ) [declared](proktaṃ) [destruction](vināśaṃ) [by-two-decay](dvikṣayāt) [for-prosperity](śriye)
+[gloss](sarva+kāma+pradam) [gloss](proktam) [gloss](vināśam) [gloss](dvi+kṣayāt) [gloss](śriye)
 
 ## mukta-m0-p26-v645
-[ballabha-giving](ballabhatvaprada) [that](tac) [ca](ca) [fourfold](caturdhā) [lead](trapuṣaṃ) [becomes](bhavet)
+[gloss](ballabha+tva+pradam) [gloss](tat+ca) [gloss](caturdhā) [gloss](trapuṣam) [gloss](bhavet)
 
 ## mukta-m0-p26-v646
-[should-do](kuryāt) [for-brāhmaṇa-etc-work](viprādikāryārtham) [one](ekaṃ) [or](vā) [cock-egg](kukkuṭāṇḍakam)
+[gloss](kuryāt) [gloss](vipra+ādi+kārya+artham) [gloss](ekam) [gloss](vā) [gloss](kukkuṭa+aṇḍakam)
 
 ## mukta-m0-p26-v647
-[long-life](dīrghāyuṣṭvam) [then](atha) [moon](candra) [from-kṛkavāk-egg](kṛkavākvaṇḍataḥ) [wisdom](prajñāḥ)
+[gloss](dīrgha+āyuṣṭvam) [gloss](atha) [gloss](candra) [gloss](kṛkavāku+aṇḍataḥ) [gloss](prajñāḥ)
 
 ## mukta-m0-p26-v648
-[twenty-jina](jinaviṃśati) [tigers](śārdūlaiḥ) [at-first](ādye) [brahmā-etc-enclosure](brahmādiveṣṭanam)
+[gloss](jina+viṃśati+śārdūlaiḥ) [gloss](ādye) [gloss](brahma+ādi+veṣṭanam)
 
 ## mukta-m0-p26-v649
-[by-variation](vikāreṇa) [by-smara](smareṇa) [part-third-part](aṃśatṛtīyāṃśa) [with-added](yutena) [ca](ca)
+[gloss](vikāreṇa) [gloss](smareṇa) [gloss](aṃśa+tṛtīya+aṃśa+yutena) [gloss](ca)
 
 ## mukta-m0-p26-v650
-[part-third-part](bhāgatṛtīya) [by-part](bhāgena) [nail-moon-included](nakhacandrānvitena) [ca](ca)
+[gloss](bhāga+tṛtīya+bhāgena) [gloss](nakha+candra+anvitena) [gloss](ca)
