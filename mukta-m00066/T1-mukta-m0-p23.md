@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p23-v551
-[verse](ānaṃdataṃtre) [verse](caivāsmin) [verse](catvāraḥ) [verse](paramīritāḥ)
+[bliss-tantra](ānaṃdataṃtre) [and-in-this](caivāsmin) [four](catvāraḥ) [supreme-declared](paramīritāḥ)
 
 ## mukta-m0-p23-v552
-[verse](tasmāccatvāra) [verse](ullāsā) [verse](iha) [verse](proktā) [verse](maheśvari)
+[therefore-four](tasmāccatvāra) [illuminations](ullāsā) [here](iha) [spoken](proktā) [great-lady](maheśvari)
 
 ## mukta-m0-p23-v553
-[verse](tasmādānaṃda) [verse](pūjāyā) [verse](mālaṃvyaṃte) [verse](tu) [verse](na) [verse](trayaḥ)
+[therefore-bliss](tasmādānaṃda) [worship](pūjāyā) [not-three](mālaṃvyaṃte) [tu](tu) [na](na) [trayaḥ](trayaḥ)
 
 ## mukta-m0-p23-v554
-[verse](tathā) [verse](tathā) [verse](parānaṃda) [verse](nāthavidyāṃ) [verse](parāmṛśet)
+[thus-thus](tathā) [supreme-bliss](parānaṃda) [lord-knowledge](nāthavidyāṃ) [touch](parāmṛśet)
 
 ## mukta-m0-p23-v555
-[verse](dūtyā) [verse](saṃdhukṣita) [verse](svātmā) [verse](naṃdamūrttiṃ) [verse](guruṃ) [verse](smaret)
+[messenger](dūtyā) [kindled](saṃdhukṣita) [self](svātmā) [bliss-form](naṃdamūrttiṃ) [guru](guruṃ) [remember](smaret)
 
 ## mukta-m0-p23-v556
-[verse](dvādaśāṃtagate) [verse](raktaśuklapāde) [verse](vinikṣipet)
+[twelve-end](dvādaśāṃtagate) [red-white-foot](raktaśuklapāde) [place](vinikṣipet)
 
 ## mukta-m0-p23-v557
-[verse](śivatvasāmrājya) [verse](padābhiṣiktaṃ) [verse](svaṃviciṃtayet)
+[shiva-sovereignty](śivatvasāmrājya) [foot-anointed](padābhiṣiktaṃ) [own](svaṃ) [contemplate](viciṃtayet)
 
 ## mukta-m0-p23-v558
-[verse](paśyan) [verse](pratyaṃgamaṃkūradanaṃ) [verse](gottuṃgamānasaḥ)
+[seeing](paśyan) [limb-sprout](pratyaṃgamaṃkūradanaṃ) [gottuṃga-mind](gottuṃgamānasaḥ)
 
 ## mukta-m0-p23-v559
-[verse](yathā) [verse](yauvanamullāsaṃ) [verse](saṃprāpnotyaṃba) [verse](dūtikā)
+[as](yathā) [youth-illumination](yauvanamullāsaṃ) [obtains](saṃprāpnotyaṃba) [messenger](dūtikā)
 
 ## mukta-m0-p23-v560
-[verse](ālokaneratiḥ) [verse](sākṣāt) [verse](smite) [verse](jāgarti) [verse](jāhnavī)
+[looking-desire](ālokaneratiḥ) [direct](sākṣāt) [smile](smite) [awakens](jāgarti) [jahnavi](jāhnavī)
 
 ## mukta-m0-p23-v561
-[verse](aśvinau) [verse](nāsikābhāge) [verse](tvoṣṭhe) [verse](ca) [verse](paramāmṛtam)
+[ashvins](aśvinau) [nose-place](nāsikābhāge) [and-lip](tvoṣṭhe) [supreme-nectar](ca paramāmṛtam)
 
 ## mukta-m0-p23-v562
-[verse](svede) [verse](ca) [verse](vāruṇī) [verse](devī) [verse](kāmanāthastvahaṃ) [verse](kṛtau)
+[sweat](svede) [varuni-goddess](ca vāruṇī devī) [desire-lord](kāmanāthastvahaṃ) [made](kṛtau)
 
 ## mukta-m0-p23-v563
-[verse](stanadvaye) [verse](merugirirnniḥ) [verse](śabdaṃ) [verse](brahmamadhyame)
+[breast-two](stanadvaye) [meru-mountain](merugirirnniḥ) [silent](śabdaṃ) [brahma-middle](brahmamadhyame)
 
 ## mukta-m0-p23-v564
-[verse](valitraye) [verse](ca) [verse](trailokyaṃ) [verse](nābhigarbhe) [verse](guhāṃbikā)
+[three-folds](valitraye) [three-worlds](ca trailokyaṃ) [navel-womb](nābhigarbhe) [cave-mother](guhāṃbikā)
 
 ## mukta-m0-p23-v565
-[verse](nakheṣu) [verse](śītāṃ) [verse](śu) [verse](kalādormmūleṃkuśadevatāḥ)
+[nails](nakheṣu) [cool](śītāṃ) [kalas](śu kalādormmūleṃkuśadevatāḥ)
 
 ## mukta-m0-p23-v566
-[verse](kāverī) [verse](caiva) [verse](niśvāse) [verse](godāsītkāra) [verse](karmaṇi)
+[kaveri](kāverī) [and](caiva) [breath](niśvāse) [godasi](godāsītkāra) [action](karmaṇi)
 
 ## mukta-m0-p23-v567
-[verse](amalālāpakṛtyeṣu) [verse](cittaviśrāṃti) [verse](nāyakā)
+[pure-lala](amalālāpakṛtyeṣu) [mind-rest](cittaviśrāṃti) [leader](nāyakā)
 
 ## mukta-m0-p23-v568
-[verse](vākptiḥ) [verse](sukhahuṃkāre) [verse](gīṣpatīkākukādhvanau)
+[speech-lord](vākptiḥ) [happy-hum](sukhahuṃkāre) [gishpati](gīṣpatīkākukādhvanau)
 
 ## mukta-m0-p23-v569
-[verse](iṃdraścittasamunnatyāmagnirvastu) [verse](grasītviṣi)
+[indra](iṃdraścittasamunnatyāmagnirvastu) [grasitviṣi](grasītviṣi)
 
 ## mukta-m0-p23-v570
-[verse](hastādicālane) [verse](yajñastvāśleṣe) [verse](yajñapūruṣaḥ)
+[hand-motion](hastādicālane) [sacrifice](yajñastvāśleṣe) [sacrifice-person](yajñapūruṣaḥ)
 
 ## mukta-m0-p23-v571
-[verse](lāsyaṃ) [verse](ca) [verse](tāṃḍavaṃ) [verse](devi) [verse](tasyā) [verse](dehādi) [verse](ghūrṇane)
+[lasya](lāsyaṃ) [and](ca) [tandava](tāṃḍavaṃ) [goddess](devi) [her](tasyā) [body-etc](dehādi) [whirling](ghūrṇane)
 
 ## mukta-m0-p23-v572
-[verse](tānisarvāṇi) [verse](varttate) [verse](tasyāgaṃḍūṣavastuni)
+[those-all](tānisarvāṇi) [occurs](varttate) [her](tasyāgaṃḍūṣavastuni)
 
 ## mukta-m0-p23-v573
-[verse](tatphalaṃ) [verse](labhate) [verse](dūtī) [verse](sudhāgaṃḍūṣa) [verse](sevanāt)
+[that-fruit](tatphalaṃ) [obtains](labhate) [messenger](dūtī) [nectar-gandusha](sudhāgaṃḍūṣa) [use](sevanāt)
 
 ## mukta-m0-p23-v574
-[verse](gaṃḍūṣamādiraṃ) [verse](devī) [verse](vīrasyānaṃda) [verse](varddhanam)
+[gandusha-first](gaṃḍūṣamādiraṃ) [goddess](devī) [hero-bliss](vīrasyānaṃda) [increasing](varddhanam)
 
 ## mukta-m0-p23-v575
-[verse](nityaklinnāsudhā) [verse](devī) [verse](rati) [verse](prītiśca) [verse](tadbhage)
+[ever-wet](nityaklinnāsudhā) [goddess](devī) [love](rati) [delight](prītiśca) [that-place](tadbhage)
