@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-granthi-knot rūpa-form unnata-raised granthi-knot jaṭhara-belly āmaya-disease dāyaka-giving
+[knot](granthi)+[form](rūpa)+[raised](unnata)+[knot](granthi)+[belly](jaṭhara)+[disease](āmaya)+[giver](dāyaka)
 
 ## mukta-m0-p21-v502
-tuṣāra-frost tad-that vijānīyā-know putra-son śoka-grief ārti-pain dāyaka-giving
+[frost](tuṣāraṃ)+[that](tad)+[know](vijānīyā)+[son](putra)+[grief](śoka)+[pain](ārti)+[giver](dāyakam)
 
 ## mukta-m0-p21-v503
-hema-gold ghoṣa-sound āmaya-disease tāmra-copper tad-that duṣṭa-corrupt piṅgalāmate-in-piṅgalā's-opinion
+[gold](hema)+[sound](ghoṣa)+[disease](āmayaṃ)+[copper](tāmra)+[that](tad)+[bad](duṣṭaṃ)+[piṅgalā](piṅgalā)+[mind](mate)
 
 ## mukta-m0-p21-v504
-jana-people hanti-kills āyasa-iron ākrāntā-overcome śilā-stone tāmī-and-copper śilpinam-artisan
+[people](janaṃ)+[kills](hanty)+[iron](āyasa)+[afflicted](ākrāntā)+[stone](śilā)+[that](tām)+[also](ca)+[artisan](śilpinam)
 
 ## mukta-m0-p21-v505
-kṛṣṇa-black pīta-yellow aruṇa-red bindu-spot sa-that śoka-grief bhaya-fear roga-disease da-giving
+[black](kṛṣṇaḥ)+[yellow](pītaḥ)+[red](aruṇaḥ)+[dot](binduḥ)+[that](sa)+[grief](śoka)+[fear](bhaya)+[disease](roga)+[giver](daḥ)
 
 ## mukta-m0-p21-v506
-pīte-in-yellow dhanakṣaya-loss-of-wealth kartuḥ-of-maker kṛṣṇe-in-black bandha-bondage dvayoḥ-of-two dvidhā-twofold
+[yellow](pīte)+[wealth](dhana)+[loss](kṣayaḥ)+[maker](kartuḥ)+[black](kṛṣṇe)+[bondage](bandhaḥ)+[both](dvayoḥ)+[twofold](dvidhā)
 
 ## mukta-m0-p21-v507
-rekhā-line rekhā-line anubiddhā-pierced vā-or pārthivaṃ-earthly sā-that vināśayet-destroys
+[line](rekhā)+[line](rekhā)+[pierced](anubiddhā)+[or](vā)+[earthly](pārthivaṃ)+[that](sā)+[destroys](vināśayet)
 
 ## mukta-m0-p21-v508
-svāmidhnī-owning-property ca-and catuś-chinnā-cut-in-four bahucchinnā-much-cut kula-antakṛt-family-ender
+[self-lord](svāmidhnī)+[and](ca)+[four](catuḥ)+[cut](chinnā)+[many](bahu)+[cut](chinnā)+[lineage](kula)+[ender](antakṛt)
 
 ## mukta-m0-p21-v509
-makṣikā-fly makṣikā-ākārā-fly-shaped tayā-by-that kuṣṭha-leprosy su-dāruṇam-very-terrible
+[fly](makṣikā)+[fly-shaped](makṣikākārā)+[by-that](tayā)+[leprosy](kuṣṭhaṃ)+[very](su)+[terrible](dāruṇam)
 
 ## mukta-m0-p21-v510
-tadā-then nānā-various gadān-diseases kuryāt-makes kartuḥ-of-maker ca-and eva-indeed na-no saṃśayaḥ-doubt
+[then](tadā)+[various](nānā)+[diseases](gadān)+[makes](kuryāt)+[maker](kartuḥ)+[and](ca)+[indeed](eva)+[no](na)+[doubt](saṃśayaḥ)
 
 ## mukta-m0-p21-v511
-tyājyaṃ-abandonable tadā-then tridhā-threefold liṅgaṃ-mark nṛpa-king rāṣṭra-kingdom prajā-people arthinā-desiring
+[abandon](tyājyaṃ)+[then](tadā)+[threefold](tridhā)+[mark](liṅgaṃ)+[king](nṛpa)+[realm](rāṣṭra)+[subjects](prajā)+[seeker](arthinā)
 
 ## mukta-m0-p21-v512
-vāma-left pārśva-side āśritaḥ-situated kiṃcit-something hanyāt-kills rāṣṭraṃ-kingdom sa-rājakam-with-king
+[left](vāma)+[side](pārśva)+[seated](āśritaḥ)+[somewhat](kiṃcit)+[kills](hanyāt)+[realm](rāṣṭraṃ)+[with-king](sarājakam)
 
 ## mukta-m0-p21-v513
-sarva-all varṇā-colors bhṛśaṃ-intensely nūnaṃ-certainly prāṇa-life hṛt-taking kṛṣṇa-black hīrikā-disgrace
+[all](sarva)+[colors](varṇāḥ)+[greatly](bhṛśaṃ)+[indeed](nūnaṃ)+[life-taking](prāṇahṛt)+[black](kṛṣṇa)+[shame](hīrikā)
 
 ## mukta-m0-p21-v514
-unnataḥ-raised lakṣyate-is-seen yaḥ-which ca-and viḍāla-cat aṅghriḥ-foot sa-that doṣa-fault bhāk-having
+[raised](unnataḥ)+[is-seen](lakṣyate)+[who](yaḥ)+[ca](ca)+[cat-foot](viḍālāṅghriḥ)+[that](sa)+[fault-bearer](doṣabhāk)
 
 ## mukta-m0-p21-v515
-śilāyāḥ-of-stone rūpam-form ālakṣya-observing tyajet-abandon tām-that aśubha-inauspicious pradām-giving
+[of-stone](śilāyāḥ)+[form](rūpam)+[observing](ālakṣya)+[abandon](tyajet)+[that](tām)+[inauspicious](aśubha)+[giver](pradām)
 
 ## mukta-m0-p21-v516
-svalpa-small doṣān-faults prakṣyāmi-will-tell yathā-as śāstreṣu-in-texts bhāṣitān-spoken
+[small](svalpa)+[faults](doṣān)+[I-will-tell](prakṣyāmi)+[as](yathā)+[in-scriptures](śāstreṣu)+[spoken](bhāṣitān)
 
 ## mukta-m0-p21-v517
-valmīka-ant-hill uṣara-salt-soil cityutthā-risen-from koṣṇā-warm kṣāra-alkaline ambu-water madhya-middle gā-in
+[anthill](valmīka)+[rising](utthā)+[warm](koṣṇā)+[alkaline](kṣāra)+[water](ambu)+[middle](madhya)+[dwelling](gā)
 
 ## mukta-m0-p21-v518
-kudik-sthā-in-bad-place sūrya-sun santaptā-heated kadu-bitter utthā-risen methi-fenugreek adūṣitā-undefiled
+[bad-place](kudik)+[standing](sthā)+[sun](sūrya)+[heated](santaptā)+[bitter](kadu)+[rising](utthā)+[methya](methya)+[unpolluted](adūṣitā)
 
 ## mukta-m0-p21-v519
-duṣṭa-corrupt jīva-living svarā-voice yā-which ca-and yojitā-joined na-not anya-other karmaṇi-work
+[bad](duṣṭa)+[life](jīva)+[sound](svarā)+[which](yā)+[ca](ca)+[joined](yojitā)+[not](na)+[other](anya)+[work](karmaṇi)
 
 ## mukta-m0-p21-v520
-yā-which yopalā-stone anulagnā-attached sā-that sneha-affection vicchitti-cutting kārikā-causing
+[which](yā)+[which](yā)+[pebble](upalā)+[attached](anulagnā)+[that](sā)+[fat](sneha)+[cutting](vicchitti)+[maker](kārikāḥ)
 
 ## mukta-m0-p21-v521
-ūṣara-salt-soil sthā-situated artha-wealth hṛt-taking jñeyā-known citi-pyre sthā-situated duḥkha-sorrow dāyinī-giving
+[saline](ūṣara)+[standing](sthā)+[wealth](artha)+[heart](hṛt)+[known](jñeyā)+[citisthā](citisthā)+[pain](duḥkha)+[giver](dāyinī)
 
 ## mukta-m0-p21-v522
-pāṣaṇḍa-heretic puṇya-merit deśa-place sthā-situated vadhakṛt-killer bhilla-tribal sevitā-served
+[pāṣadā](pāṣadā)+[unmeritorious](apuṇya)+[place](deśa)+[standing](sthā)+[killer](vadhakṛt)+[bhilla](bhilla)+[served](sevitā)
 
 ## mukta-m0-p21-v523
-dāhaṃ-burning hāniṃ-loss ca-and śokaṃ-grief ca-and naiḥsvaṃ-poverty rogaṃ-disease tathā-so avahet-brings
+[burning](dāhaṃ)+[loss](hāniṃ)+[and](ca)+[grief](śokaṃ)+[ca](ca)+[poverty](naiḥsvaṃ)+[disease](rogaṃ)+[thus](tathā)+[brings](āvahet)
 
 ## mukta-m0-p21-v524
-surā-liquor pakṣi-bird vasā-fat gandhā-smell udvega-agitation jananī-causing śilā-stone
+[liquor](surā)+[wing](pakṣi)+[fat](vasā)+[smell](gandhā)+[agitation](udvega)+[producing](jananī)+[stone](śilā)
 
 ## mukta-m0-p21-v525
-vajra-diamond dagdhā-burnt agni-fire dagdhā-burnt ca-and rājñaḥ-of-king anala-fire bhaya-fear pradā-giving
+[diamond](vajra)+[burned](dagdhā)+[fire](agni)+[burned](dagdhā)+[ca](ca)+[king](rājñaḥ)+[fire](anala)+[fear](bhaya)+[giver](pradā)
