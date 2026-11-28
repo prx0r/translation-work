@@ -2,37 +2,37 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-great-jewel great-value virtue-endowed worship-always
+great-jewel great-valued virtue-endowed worship-always
 
 ## mukta-m0-p03-v52
-well-shining fame-life-become king's long
+well-radiant fame-and-life-become king's long
 
 ## mukta-m0-p03-v53
-blue yellow white also auspicious jewel-unmade
+blue yellow white and-auspicious jewel-unmade
 
 ## mukta-m0-p03-v54
-conch-crystal-resembling hibiscus-beginning-glow
+conch-crystal-resembling hibiscus-beginning-from-luster
 
 ## mukta-m0-p03-v55
-washed-face-like brahmins king-worthy yellow-red
+washed-face-like twice-borns king-worthy yellow-red
 
 ## mukta-m0-p03-v56
-that-lingam life increase all-disease-destroying
+that-lingam life's increase all-disease-destroying
 
 ## mukta-m0-p03-v57
-indra-fire-friend-origin fourfold sometimes-opinion
+indra-fire-and-friend-origin fourfold sometimes-opinion
 
 ## mukta-m0-p03-v58
 autumn-water-like pure smooth and crystal beneficial
 
 ## mukta-m0-p03-v59
-with-embryo-wave-associated light-pearl-dense abandon
+with-embryo-wave-joined light-pearl-dense reject
 
 ## mukta-m0-p03-v60
 thick long kusha short middle-beginning-end or thin
 
 ## mukta-m0-p03-v61
-other-birth-attached and pierced fear-causing abandon
+other-caste-attached and pierced fear-causing reject
 
 ## mukta-m0-p03-v62
 crystal lingam desired-purpose death-conquering wish-giving worship
@@ -50,7 +50,7 @@ jewel-lingam twofold-called own-pedestal metal-pedestal-born
 movable-lingam twofold-made metal-jewel-made auspicious
 
 ## mukta-m0-p03-v67
-small-jewel-born also own-measure door-jewel-born
+small-jewel-born-also thus own-measure door-jewel-born
 
 ## mukta-m0-p03-v68
 vaishyas love-end be shudras twelve-limit
@@ -59,7 +59,7 @@ vaishyas love-end be shudras twelve-limit
 movable that-above gods twenty-three-angula
 
 ## mukta-m0-p03-v70
-immovable lead-place-staying hand-from-nine-saka
+immovable lead-colored-staying hand-from-nine-samakam
 
 ## mukta-m0-p03-v71
 six-cubits mixed lingam not-above and firm-desired
@@ -74,4 +74,4 @@ yaksha-rakshasa-asura-serpent gandharva-apsaras sometimes
 circumference-height by and gods twenty-one
 
 ## mukta-m0-p03-v75
-five-angula indeed flour-born fruit-born own-measure
+five-angula but flour-etc fruit-born own-measure
