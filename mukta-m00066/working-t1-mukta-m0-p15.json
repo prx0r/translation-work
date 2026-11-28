@@ -8,23 +8,15 @@
 "tokens": [
 {
 "surface": "namaskṛtya",
-"quick_gloss": "saluting"
+"quick_gloss": "having-saluted"
 },
 {
 "surface": "maheśānīṃ",
 "quick_gloss": "great-goddess"
 },
 {
-"surface": "mahā",
-"quick_gloss": "great"
-},
-{
-"surface": "tripura",
-"quick_gloss": "tripura"
-},
-{
-"surface": "suṃdarīm",
-"quick_gloss": "beauty"
+"surface": "mahātripurasuṃdarīm",
+"quick_gloss": "great+tripura+beauty"
 }
 ]
 },
@@ -66,7 +58,7 @@
 },
 {
 "surface": "tatpāde",
-"quick_gloss": "at-feet"
+"quick_gloss": "that-foot"
 },
 {
 "surface": "vikṣipan",
@@ -74,7 +66,7 @@
 },
 {
 "surface": "daṃḍavannamet",
-"quick_gloss": "prostrate-salute"
+"quick_gloss": "staff-like-bow"
 }
 ]
 },
@@ -86,20 +78,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ānaṃdayā",
-"quick_gloss": "delight"
-},
-{
-"surface": "yaga",
-"quick_gloss": "sacrifice"
-},
-{
-"surface": "madhunā",
+"surface": "adhunā",
 "quick_gloss": "now"
 },
 {
+"surface": "ānaṃdayāgamadhunā",
+"quick_gloss": "delight"
+},
+{
 "surface": "karomyanugṛhāṇamām",
-"quick_gloss": "i-do-grace-me"
+"quick_gloss": "I-do"
 }
 ]
 },
@@ -148,16 +136,8 @@
 "quick_gloss": "kula-akula-eight-etc"
 },
 {
-"surface": "nimaṃtryā",
-"quick_gloss": "inviting"
-},
-{
-"surface": "hūya",
-"quick_gloss": "having-summoned"
-},
-{
-"surface": "śobhitām",
-"quick_gloss": "adorned"
+"surface": "nimaṃtryāhūyaśobhitām",
+"quick_gloss": "having-invited"
 }
 ]
 },
@@ -174,15 +154,11 @@
 },
 {
 "surface": "sarvamapyaṃgam",
-"quick_gloss": "all-limbs"
+"quick_gloss": "all-limb"
 },
 {
-"surface": "avamṛjya",
-"quick_gloss": "wiping"
-},
-{
-"surface": "vicakṣaṇaḥ",
-"quick_gloss": "expert"
+"surface": "avamṛjyavicakṣaṇaḥ",
+"quick_gloss": "having-wiped"
 }
 ]
 },
@@ -198,7 +174,7 @@
 "quick_gloss": "or"
 },
 {
-"surface": "citram",
+"surface": "citramathavā",
 "quick_gloss": "picture"
 },
 {
@@ -211,7 +187,7 @@
 },
 {
 "surface": "sumanoharam",
-"quick_gloss": "beautiful"
+"quick_gloss": "pleasing"
 }
 ]
 },
@@ -223,28 +199,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kāṃcī",
-"quick_gloss": "girdle"
-},
-{
-"surface": "latā",
-"quick_gloss": "creeper"
+"surface": "kāṃcīlatā",
+"quick_gloss": "girdle-creeper"
 },
 {
 "surface": "tulākoṭi",
-"quick_gloss": "balance-tip"
+"quick_gloss": "scale-peak"
 },
 {
 "surface": "hāraikāvali",
 "quick_gloss": "necklace-single-strand"
 },
 {
-"surface": "vā",
-"quick_gloss": "or"
-},
-{
-"surface": "libhiḥ",
-"quick_gloss": "ornaments"
+"surface": "vālibhiḥ",
+"quick_gloss": "or-with-ornaments"
 }
 ]
 },
@@ -257,11 +225,11 @@
 "tokens": [
 {
 "surface": "anyaiścā",
-"quick_gloss": "by-others"
+"quick_gloss": "with-others"
 },
 {
 "surface": "bharaṇaistāṃtu",
-"quick_gloss": "ornaments"
+"quick_gloss": "adornments"
 },
 {
 "surface": "bhūṣayitvā",
@@ -285,12 +253,8 @@
 "quick_gloss": "not-detached"
 },
 {
-"surface": "navātyaṃta",
-"quick_gloss": "not-excessively"
-},
-{
-"surface": "raktā",
-"quick_gloss": "attached"
+"surface": "navātyaṃta raktā",
+"quick_gloss": "not-extremely-attached"
 },
 {
 "surface": "na kalaha priyā",
@@ -339,20 +303,8 @@
 "quick_gloss": "not-crooked-eyed"
 },
 {
-"surface": "na",
-"quick_gloss": "not"
-},
-{
-"surface": "ca",
-"quick_gloss": "ca"
-},
-{
-"surface": "karkaśa",
-"quick_gloss": "harsh"
-},
-{
-"surface": "kīkasā",
-"quick_gloss": "ribbed"
+"surface": "na ca karkaśa kīkasā",
+"quick_gloss": "not-harsh-boned"
 }
 ]
 },
@@ -393,16 +345,8 @@
 "quick_gloss": "not-ill-natured"
 },
 {
-"surface": "na",
-"quick_gloss": "not"
-},
-{
-"surface": "ca",
-"quick_gloss": "ca"
-},
-{
-"surface": "duṣparivādinī",
-"quick_gloss": "evil-speaking"
+"surface": "na ca duṣparivādinī",
+"quick_gloss": "not-evil-speaking"
 }
 ]
 },
@@ -444,7 +388,7 @@
 },
 {
 "surface": "saṃskāradvitayaṃ",
-"quick_gloss": "purification-twofold"
+"quick_gloss": "two-purifications"
 },
 {
 "surface": "dhruve",
@@ -472,12 +416,8 @@
 "quick_gloss": "eva"
 },
 {
-"surface": "snānam",
+"surface": "snānamālepanaṃ",
 "quick_gloss": "bathing"
-},
-{
-"surface": "ālepanaṃ",
-"quick_gloss": "anointing"
 },
 {
 "surface": "tataḥ",
@@ -506,7 +446,7 @@
 },
 {
 "surface": "paṭe",
-"quick_gloss": "cloth"
+"quick_gloss": "on-cloth"
 }
 ]
 },
@@ -556,7 +496,7 @@
 },
 {
 "surface": "susparśatvaṃ",
-"quick_gloss": "good-touch"
+"quick_gloss": "pleasant-touch"
 },
 {
 "surface": "ca",
@@ -611,7 +551,7 @@
 "tokens": [
 {
 "surface": "aṣṭabhogopadheyatvaṃ",
-"quick_gloss": "eight-enjoyments-fitness"
+"quick_gloss": "eight-enjoyments-suitability"
 },
 {
 "surface": "bhogavegasahiṣṇutā",

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p68-v1676
-[ebhistu](ebhistu) [pañcabhiryuktaiḥ](pañcabhiryuktaiḥ) [snānam](snānam) [arcādiśodhanam](arcādiśodhanam)
+[ebhiḥ+tu](ebhistu) [pañcabhiḥ+yuktaiḥ](paṃcabhiryuktaiḥ) [snānam+arcā+ādi+śodhanam](snānamarcādiśodhanam)
 
 ## mukta-m0-p68-v1677
-[īśānavaktraghorāhvaguhyājātākhyamantritaiḥ](īśānavaktraghorāhvaguhyājātākhyamantritaiḥ)
+[īśāna+vaktra+ghora+āhvaguhyā+jāta+ākhya+mantritaiḥ](īśānavaktraghorāhvaguhyājātākhyamantritaiḥ)
 
 ## mukta-m0-p68-v1678
-[vṛṣaśṛṅgasamutkhātāḥ](vṛṣaśṛṅgasamutkhātāḥ) [pavakāśrayasambhavāḥ](pavakāśrayasambhavāḥ)
+[vṛṣa+śṛṅga+samutkhātāḥ](vṛṣaśṛṅgasamutkhātāḥ) [pavaka+āśraya+sambhavāḥ](pavakāśrayasambhavāḥ)
 
 ## mukta-m0-p68-v1679
-[ajena](ajena) [kṣālanātpṛthvīkramatastu](kṣālanātpṛthvīkramatastu) [kalāvatā](kalāvatā)
+[ajena](ajena) [kṣālanāt](kṣālanāt) [pṛthvī+kramataḥ+tu](pṛthvīkramatastu) [kalāvatā](kalāvatā)
 
 ## mukta-m0-p68-v1680
-[kavoṣṇaistu](kavoṣṇaistu) [tṛtīyena](tṛtīyena) [snānaṃ](snānaṃ) [ṭaṅkakṣatāpaham](ṭaṅkakṣatāpaham)
+[kavoṣṇaiḥ+tu](kavoṣṇaistu) [tṛtīyena](tṛtīyena) [snānam](snānaṃ) [ṭaṅka+kṣata+apaham](ṭaṅkakṣatāpaham)
 
 ## mukta-m0-p68-v1681
-[nidigdhikā](nidigdhikā) [balāmūlaiḥ](balāmūlaiḥ) [snānaṃ](snānaṃ) [guhyena](guhyena) [doṣahṛt](doṣahṛt)
+[nidigdhikā](nidigdhikā) [balā+mūlaiḥ](balāmūlaiḥ) [snānam](snānaṃ) [guhyena](guhyena) [doṣa+hṛt](doṣahṛt)
 
 ## mukta-m0-p68-v1682
-[dhātryā](dhātryā) [snānānmahītyakte](snānānmahītyakte) [sadyojātena](sadyojātena) [śuddhyati](śuddhyati)
+[dhātryā](dhātryā) [snānāt](snānāt) [mahī+tyakte](mahītyakte) [sadyojātena](sadyojātena) [śuddhyati](śuddhyati)
 
 ## mukta-m0-p68-v1683
-[samudvartya](samudvartya) [mahādevaṃ](mahādevaṃ) [tīrthotthaiḥ](tīrthotthaiḥ) [snāpayejjalaiḥ](snāpayejjalaiḥ)
+[samudvartya](samudvartya) [mahādevam](mahādevaṃ) [tīrtha+utthaiḥ](tīrthotthaiḥ) [snāpayet+jalaiḥ](snāpayejjalaiḥ)
 
 ## mukta-m0-p68-v1684
-[puṣkaraṃ](puṣkaraṃ) [naimiṣāraṇyaṃ](naimiṣāraṇyaṃ) [tīrthaṃ](tīrthaṃ) [ca](ca) [varūṇaṃ](varūṇaṃ) [tathā](tathā)
+[puṣkaram](puṣkaraṃ) [naimiṣa+araṇyam](naimiṣāraṇyaṃ) [tīrtham](tīrthaṃ) [ca](ca) [varūṇam](varūṇaṃ) [tathā](tathā)
 
 ## mukta-m0-p68-v1685
-[jāhnavī](jāhnavī) [yamunā](yamunā) [kauśī](kauśī) [sarayū](sarayū) [śoṇanarmadā](śoṇanarmadā)
+[jāhnavī](jāhnavī) [yamunā](yamunā) [kauśī](kauśī) [sarayū](sarayū) [śoṇa+narmadā](śoṇanarmadā)
 
 ## mukta-m0-p68-v1686
-[saptagodāvarītyetāḥ](saptagodāvarītyetāḥ) [puṇyanadyo](puṇyanadyo) [mahājalaiḥ](mahājalaiḥ)
+[sapta+godāvarī+iti+etāḥ](saptagodāvarītyetāḥ) [puṇya+nadyaḥ](puṇyanadyo) [mahā+jalaiḥ](mahājalaiḥ)
 
 ## mukta-m0-p68-v1687
-[kṣārakṣīradadhisnehekṣurasodasurodakāḥ](kṣārakṣīradadhisnehekṣurasodasurodakāḥ)
+[kṣāra+kṣīra+dadhi+sneha+ikṣu+rasa+uda+surodakāḥ](kṣārakṣīradadhisnehekṣurasodasurodakāḥ)
 
 ## mukta-m0-p68-v1688
-[sphāṭikaṃ](sphāṭikaṃ) [padyarāgaṃ](padyarāgaṃ) [ca](ca) [rājāvartaḥsuvidrumam](rājāvartaḥsuvidrumam)
+[sphāṭikam](sphāṭikaṃ) [padyarāgam](padyarāgaṃ) [ca](ca) [rājāvartaḥ+su+vidrumam](rājāvartaḥsuvidrumam)
 
 ## mukta-m0-p68-v1689
-[etadratnodakaiḥ](etadratnodakaiḥ) [snānaṃ](snānaṃ) [mahābhūtikaraṃ](mahābhūtikaraṃ) [param](param)
+[etad+ratna+udakaiḥ](etadratnodakaiḥ) [snānam](snānaṃ) [mahā+bhūti+karam](mahābhūtikaraṃ) [param](param)
 
 ## mukta-m0-p68-v1690
-[karpūrāgurukastūrīkāśmarīcandanādikaiḥ](karpūrāgurukastūrīkāśmarīcandanādikaiḥ)
+[karpūra+aguru+kastūrī+kāśmarī+candana+ādikaiḥ](karpūrāgurukastūrīkāśmarīcandanādikaiḥ)
 
 ## mukta-m0-p68-v1691
-[snāpayedgandhatoyena](snāpayedgandhatoyena) [ajātenābhimantritam](ajātenābhimantritam)
+[snāpayet+gandha+toyena](snāpayedgandhatoyena) [ajātena+abhimantritam](ajātenābhimantritam)
 
 ## mukta-m0-p68-v1692
-[puṇḍarīkābjamālūranīlaraktotpalārkajam](puṇḍarīkābjamālūranīlaraktotpalārkajam)
+[puṇḍarīka+abja+mālūra+nīla+rakta+utpala+arkajam](puṇḍarīkābjamālūranīlaraktotpalārkajam)
 
 ## mukta-m0-p68-v1693
-[sahakārāśvamāraṃ](sahakārāśvamāraṃ) [ca](ca) [punnāgabakulāni](punnāgabakulāni) [ca](ca)
+[sahakāra+aśvamāram](sahakārāśvamāraṃ) [ca](ca) [punnāga+bakulāni](punnāgabakulāni) [ca](ca)
 
 ## mukta-m0-p68-v1694
-[pāṭalādroṇanepālī](pāṭalādroṇanepālī) [kuśakiṃśukasiṃhikāḥ](kuśakiṃśukasiṃhikāḥ)
+[pāṭalā+droṇa+nepālī](pāṭalādroṇanepālī) [kuśa+kiṃśuka+siṃhikāḥ](kuśakiṃśukasiṃhikāḥ)
 
 ## mukta-m0-p68-v1695
-[mṛdukundābjapatrī](mṛdukundābjapatrī) [ca](ca) [vṛṣarṣibukapuṣpakam](vṛṣarṣibukapuṣpakam)
+[mṛdu+kunda+abja+patrī](mṛdukundābjapatrī) [ca](ca) [vṛṣa+ṛṣi+buka+puṣpakam](vṛṣarṣibukapuṣpakam)
 
 ## mukta-m0-p68-v1696
-[bilāmramocanāraṅga](bilāmramocanāraṅga) [panasaṃ](panasaṃ) [nālikerakam](nālikerakam)
+[bilāmra+mocana+āraṅga](bilāmramocanāraṅga) [panasam](panasaṃ) [nālikerakam](nālikerakam)
 
 ## mukta-m0-p68-v1697
-[vadarībījapūraṃ](vadarībījapūraṃ) [ca](ca) [kava](kava) [mardaṃ](mardaṃ) [satindukam](satindukam)
+[vadarī+bīja+pūram](vadarībījapūraṃ) [ca](ca) [kava+mardam](kavamardaṃ) [satindukam](satindukam)
 
 ## mukta-m0-p68-v1698
-[phalasnānamidaṃ](phalasnānamidaṃ) [pupyaṃ](pupyaṃ) [karturicchāphalapradam](karturicchāphalapradam)
+[phala+snānam+idam](phalasnānamidaṃ) [pupyaṃ](pupyaṃ) [kartuḥ+icchā+phala+pradam](karturicchāphalapradam)
 
 ## mukta-m0-p68-v1699
-[tilagodhumasugdādi](tilagodhumasugdādi) [yavadhānyapriyaṅgubhiḥ](yavadhānyapriyaṅgubhiḥ)
+[tila+godhuma+sugdā+ādi](tilagodhumasugdādi) [yava+dhānya+priyaṅgubhiḥ](yavadhānyapriyaṅgubhiḥ)
 
 ## mukta-m0-p68-v1700
-[pañcabrahmodbhavairmantrairmahāsnānaṃ](pañcabrahmodbhavairmantrairmahāsnānaṃ) [śubhapradam](śubhapradam)
+[pañca+brahma+udbhavaiḥ+mantraiḥ](pañcabrahmodbhavairmantrair) [mahā+snānam](mahāsnānaṃ) [śubha+pradam](śubhapradam)
