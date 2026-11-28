@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[calanāt](calanānmoharūpasya) [moharūpasya](moharūpasya) [kramaṇāt](kramaṇāt) [parasaṃvidaḥ](parasaṃvidaḥ)
+[calanāt](calanāt) [moha](moha)+[rūpasya](rūpasya) [kramaṇāt](kramaṇāt) [para](para)+[saṃvidaḥ](saṃvidaḥ)
 
 ## mukta-m0-p15-v352
-[uddyotātikramaḥ](uddyotātikramaścāpi) [cāpi](cāpi) [dvaividhyena](dvaividhyena) [vyavasthitaḥ](vyavasthitaḥ)
+[uddyota](uddyota)+[atikramaḥ](atikramaḥ)+[ca](ca)+[api](api) [dvaividhyena](dvaividhyena) [vyavasthitaḥ](vyavasthitaḥ)
 
 ## mukta-m0-p15-v353
-[ekaḥ](ekastadvyukramātmānyaḥ) [tadvyukramātmā](tadvyukramātmā) [anyaḥ](anyaḥ) [parākāśapratiṣṭhitaḥ](parākāśapratiṣṭhitaḥ)
+[ekaḥ](ekaḥ) [tad](tad)+[vyukrama](vyukrama)+[ātmā](ātmā)+[anyaḥ](anyaḥ) [parā](parā)+[ākāśa](ākāśa)+[pratiṣṭhitaḥ](pratiṣṭhitaḥ)
 
 ## mukta-m0-p15-v354
-[kāmasaṃsargataḥ](kāmasaṃsargatastasya) [tasya](tasya) [pratyāvṛttyā](pratyāvṛttyā) [samantataḥ](samantataḥ)
+[kāma](kāma)+[saṃsargataḥ](saṃsargataḥ) [tasya](tasya) [pratyāvṛttyā](pratyāvṛttyā) [samantataḥ](samantataḥ)
 
 ## mukta-m0-p15-v355
-[nirvikalpe'pi](nirvikalpe'pi) [yat](yat) [sphuṭam](sphuṭam) [viṣayābhoganirjñāta](viṣayābhoganirjñātanirvikalpe'pi)
+[viṣaya](viṣaya)+[bhoga](bhoga)+[nirjñāta](nirjñāta)+[nirvikalpe](nirvikalpe)+[api](api) [yat](yat) [sphuṭam](sphuṭam)
 
 ## mukta-m0-p15-v356
-[antarmukhatve](antarmukhatve) [tu](tūddyotād) [uddyotāt](uddyotād) [bhāvāmarśakriyātmakāt](bhāvāmarśakriyātmakāt)
+[antarmukhatve](antarmukhatve) [tu](tu) [uddyotāt](uddyotāt) [bhāva](bhāva)+[āmarśa](āmarśa)+[kriyā](kriyā)+[ātmakāt](ātmakāt)
 
 ## mukta-m0-p15-v357
-[evam](evaṃ) [bahirmukhābhāvāvasare](bahirmukhābhāvāvasare) [hi](hyudayādikam) [udayādikam](udayādikam)
+[evam](evam) [bahir](bahir)+[mukha](mukha)+[abhāva](abhāva)+[avasare](avasare) [hi](hi) [udaya](udaya)+[ādikam](ādikam)
 
 ## mukta-m0-p15-v358
-[tad](tad) [bahirviśvam](bahirviśvamāśrityā) [āśritya](āśrityā) [kriyātmanaḥ](kriyātmanaḥ)
+[tad](tad) [bahir](bahir)+[viśvam](viśvam)+[āśritya](āśritya) [kriyā](kriyā)+[ātmanaḥ](ātmanaḥ)
 
 ## mukta-m0-p15-v359
-[samāśritya](samāśritya) [pūrvam](pūrvaṃ) [pīṭhakramātmanā](pīṭhakramātmanā)
+[samāśritya](samāśritya) [pūrvam](pūrvam) [pīṭha](pīṭha)+[krama](krama)+[ātmanā](ātmanā)
 
 ## mukta-m0-p15-v360
-[tataḥ](tato) [viśvasya](viśvasya) [saṃsthānam](saṃsthānamāmūlāt) [āmūlāt](āmūlāt) [pratipāditam](pratipāditam)
+[tataḥ](tataḥ) [viśvasya](viśvasya) [saṃsthānam](saṃsthānam) [āmūlāt](āmūlāt) [pratipāditam](pratipāditam)
 
 ## mukta-m0-p15-v361
-[idānīm](idānīṃ) [yena](yena) [rūpeṇa](rūpeṇa) [sarvākāram](sarvākāraṃ) [vilīyate](vilīyate)
+[idānīm](idānīm) [yena](yena) [rūpeṇa](rūpeṇa) [sarva](sarva)+[ākāram](ākāram) [vilīyate](vilīyate)
 
 ## mukta-m0-p15-v362
-[sāmarasye](sāmarasye) [pravṛtte'pi](pravṛtte'pi) [jñānamelāpalakṣaṇe](jñānamelāpalakṣaṇe)
+[sāmarasye](sāmarasye) [pravṛtte](pravṛtte)+[api](api) [jñāna](jñāna)+[melāpa](melāpa)+[lakṣaṇe](lakṣaṇe)
 
 ## mukta-m0-p15-v363
-[ataḥ](ataḥ) [kriyāṃ vinā](kriyāṃ vinā) [teṣām](teṣāṃ) [hi](hi) [nirharaṇam](nirharaṇaṃ) [bhavet](bhavet)
+[ataḥ](ataḥ) [kriyām](kriyām) [vinā](vinā) [teṣām](teṣām) [hi](hi) [nirharaṇam](nirharaṇam) [bhavet](bhavet)
 
 ## mukta-m0-p15-v364
-[alam](alaṃ) [grāsapravṛttena](grāsapravṛttena) [kriyāveśena](kriyāveśena) [tattvataḥ](tattvataḥ)
+[alam](alam) [grāsa](grāsa)+[pravṛttena](pravṛttena) [kriyā](kriyā)+[veśena](veśena) [tattvataḥ](tattvataḥ)
 
 ## mukta-m0-p15-v365
-[raudreśvarīmayaḥ](raudreśvarīmayaḥ) [sphāraḥ](sphāraḥ) [parānugrahabhūmikaḥ](parānugrahabhūmikaḥ)
+[raudreśvarī](raudreśvarī)+[mayaḥ](mayaḥ) [sphāraḥ](sphāraḥ) [para](para)+[anugraha](anugraha)+[bhūmikaḥ](bhūmikaḥ)
 
 ## mukta-m0-p15-v366
-[nissaṃskāraprakāmātmā](nissaṃskāraprakāmātmā) [parāśaktiḥ](parāśaktiḥ) [pravartate](pravartate)
+[niḥ](niḥ)+[saṃskāra](saṃskāra)+[prakāma](prakāma)+[ātmā](ātmā) [parā](parā)+[śaktiḥ](śaktiḥ) [pravartate](pravartate)
 
 ## mukta-m0-p15-v367
-[nirāvaraṇatā](nirāvaraṇatā) [yasmāt](yasmādataḥ) [ataḥ](ataḥ) [sañjāyate](sañjāyate) [sphuṭam](sphuṭam)
+[nirāvaraṇatā](nirāvaraṇatā) [yasmāt](yasmāt) [ataḥ](ataḥ) [sañjāyate](sañjāyate) [sphuṭam](sphuṭam)
 
 ## mukta-m0-p15-v368
-[sopānakramarūpeṇa](sopānakramarūpeṇa) [catuṣṣaṣṭiḥ](catuṣṣaṣṭirnirūpitāḥ) [nirūpitāḥ](nirūpitāḥ)
+[sopāna](sopāna)+[krama](krama)+[rūpeṇa](rūpeṇa) [catuṣṣaṣṭiḥ](catuṣṣaṣṭiḥ) [nirūpitāḥ](nirūpitāḥ)
 
 ## mukta-m0-p15-v369
-[cidvimarśasvarūpeṇa](cidvimarśasvarūpeṇa) [haṭhapākena](haṭhapākena) [gālanam](gālanam)
+[cid](cid)+[vimarśa](vimarśa)+[svarūpeṇa](svarūpeṇa) [haṭha](haṭha)+[pākena](pākena) [gālanam](gālanam)
 
 ## mukta-m0-p15-v370
-[tatra](tatra) [raudreśvarīrūpam](raudreśvarīrūpaṃ) [prathamam](prathamaṃ) [ṣoḍaśātmanaḥ](ṣoḍaśātmanaḥ)
+[tatra](tatra) [raudreśvarī](raudreśvarī)+[rūpam](rūpam) [prathamam](prathamam) [ṣoḍaśa](ṣoḍaśa)+[ātmanaḥ](ātmanaḥ)
 
 ## mukta-m0-p15-v371
-[nirāvaraṇatām](nirāvaraṇatāṃ) [netum](netuṃ) [pravṛttam](pravṛttaṃ) [cidvimarśataḥ](cidvimarśataḥ)
+[nirāvaraṇatām](nirāvaraṇatām) [netum](netum) [pravṛttam](pravṛttam) [cid](cid)+[vimarśataḥ](vimarśataḥ)
 
 ## mukta-m0-p15-v372
-[ahaṅkāreṇa](ahaṅkāreṇa) [siddhatvam](siddhatvaṃ) [śritvā](śritvā) [tattanmarīcinām](tattanmarīcinām)
+[ahaṅkāreṇa](ahaṅkāreṇa) [siddhatvam](siddhatvam) [śritvā](śritvā) [tattat](tattat)+[marīcinām](marīcinām)
 
 ## mukta-m0-p15-v373
-[āviśya](āviśya) [meyasaṃskāracakram](meyasaṃskāracakraṃ) [tatra](tatra) [pralīyate](pralīyate)
+[āviśya](āviśya) [meya](meya)+[saṃskāra](saṃskāra)+[cakram](cakram) [tatra](tatra) [pralīyate](pralīyate)
 
 ## mukta-m0-p15-v374
-[mānasaṃskāracakrasya](mānasaṃskāracakrasya) [pratyāvṛttikramātmanaḥ](pratyāvṛttikramātmanaḥ)
+[māna](māna)+[saṃskāra](saṃskāra)+[cakrasya](cakrasya) [pratyāvṛtti](pratyāvṛtti)+[krama](krama)+[ātmanaḥ](ātmanaḥ)
 
 ## mukta-m0-p15-v375
-[mananatrāṇadharmābhyām](mananatrāṇadharmābhyāṃ) [mantrasiddhamayātmatām](mantrasiddhamayātmatām)
+[manana](manana)+[trāṇa](trāṇa)+[dharmābhyām](dharmābhyām) [mantra](mantra)+[siddha](siddha)+[maya](maya)+[ātmatām](ātmatām)
