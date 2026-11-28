@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p10-v226
-from-renunciation [prāvrājyāt] perishes [naśyate] first [pūrvaṃ] from-association-with-women [strīyogāt] later [aparaṃ] thus [tathā]
+[renunciation-destroys](prāvrājyānnaśyate) [first](pūrvaṃ) [by-woman-contact](strīyogādaparaṃ) [thus](tathā)
 
 ## mukta-m0-p10-v227
-three-eared-born [trikarṇotthāḥ] three-eared [trikarṇāḥ] and [ca] three-skulled-self [trikapānātma] ear-born [karṇakā]
+[three-ear-born](trikarṇotthāstrikarṇāśca) [three-skull-self](trikapānātma) [ear-born](karṇakā)
 
 ## mukta-m0-p10-v228
-ash-sprout [bhasmāṅkuraḥ] but [tu] boastful-lipped [katthosthaḥ] his-sons [tatsutāḥ] kauśika-etc [kauśikādayaḥ]
+[ash-sprout](bhasmāṅkurastu) [boastful-lip-born](katthosthastatsutāḥ) [kauśika-etc](kauśikādayaḥ)
 
 ## mukta-m0-p10-v229
-kingdom-destroying [rāṣṭrakṣayakarāḥ] indeed [hi] these [ete] and [ca] heretics [paṣāṇḍinaḥ] men [narāḥ]
+[kingdom-destruction-causing](rāṣṭrakṣayakarā) [these](hyete) [heretics](ye) [ca](ca) [paṣāṇḍino](paṣāṇḍino) [men](narāḥ)
 
 ## mukta-m0-p10-v230
-by-scripture-inspection [śāstrāvalokanāt] eva [eva] caṇḍeśa [caṇḍeśaḥ] his [tasya] ruler [śāsakaḥ]
+[by-scripture-viewing](śāstrāvalokanādeva) [caṇḍeśa](caṇḍeśastasya) [ruler](śāsakaḥ)
 
 ## mukta-m0-p10-v231
-he [sa] goes [yāti] hell [narakaṃ] immediately [sadyaḥ] with-sacrificers [yājñikaiḥ] with-teacher [saha] daiśika [daiśikaḥ]
+[he-goes](sa) [to-hell](yāti) [immediately](narakaṃ) [sadyo](sadyo) [with-sacrificers](yājñikaiḥ) [with-teacher](saha) [daiśikaḥ](daiśikaḥ)
 
 ## mukta-m0-p10-v232
-by-their-conduct [teṣāmācaraṇāt] always [nityam] teacher [ācāryaḥ] thus [iti] is-called [kīrtyate]
+[by-their-conduct](teṣāmācaraṇānnityamācārya) [iti](iti) [is-called](kīrtyate)
 
 ## mukta-m0-p10-v233
-therefore [tasmāt] not [na] human [mānavīṃ] intellect [buddhiṃ] make [kārayet] toward-teacher [daiśikaṃ] prati [prati]
+[therefore](tasmānna) [human](mānavīṃ) [mind](buddhiṃ) [do-not-make](kārayeddaiśikaṃ) [towards-teacher](prati)
 
 ## mukta-m0-p10-v234
-five-faces [pañcavaktrāṇi] of-god [devasya] for-five-āgamas-growth [pañcāgamavivṛddhaye]
+[five-faces](pañcavaktrāṇi) [of-god](devasya) [for-five-āgama-growth](pañcāgamavivṛddhaye)
 
 ## mukta-m0-p10-v235
-blazing [dīptaṃ] subtle [sūkṣmaṃ] ca [ca] thousand-rayed [sāhasram] aṃśuma [aṃśuma] well-radiant [suprabhaṃ] ten [daśa]
+[blazing](dīptaṃ) [subtle](sūkṣmaṃ) [ca](ca) [thousand-rayed](sāhasramaṃśuma) [very-radiant](tsuprabhaṃ) [ten](daśa)
 
 ## mukta-m0-p10-v236
-victory [vijayaṃ] supreme-lordship [pāramaiśvaryaṃ] niśvāsa-udgīta-named [niśvāsodgītasaṃjñakam]
+[victory](vijayaṃ) [supreme-lordship](pāramaiśvaryaṃ) [breath-song-named](niśvāsodgītasaṃjñakam)
 
 ## mukta-m0-p10-v237
-narasiṃha [narasiṃhaṃ] candrahāsa [candrahāsaṃ] vīra [vīraṃ] svāyambhu [svāyambhu] aurava [auravam]
+[narasiṃha](narasiṃhaṃ) [moon-laugh](candrahāsaṃ) [hero](vīraṃ) [svāyambhu](svāyambhurauravam)
 
 ## mukta-m0-p10-v238
-rudra-divisions [rudrabhedāḥ] are-declared [samākhyātāḥ] ten-eighteen [daśāṣṭādaśa] or-upward [cordhvagāḥ]
+[rudra-divisions](rudrabhedāḥ) [declared](samākhyātā) [eighteen-upward](daśāṣṭādaśa) [cordhvagāḥ](cordhvagāḥ)
 
 ## mukta-m0-p10-v239
-five-elements [pañcabhūta] division [vibhāgaṃ] ca [ca] void-division [śūnyabheda] determination [vinirṇayam]
+[five-element](pañcabhūta) [division](vibhāgaṃ) [ca](ca) [void-division](śūnyabheda) [determination](vinirṇayam)
 
 ## mukta-m0-p10-v240
-kamboja [kambojaṃ] kambala [kambalaṃ] kaṅka [kaṅkaṃ] kālakuṇḍa [kālakuṇḍaṃ] kaṭāhaka [kaṭāhakam]
+[kamboja](kambojaṃ) [kambala](kambalaṃ) [kaṅka](kaṅkaṃ) [kālakuṇḍa](kālakuṇḍaṃ) [kaṭāhaka](kaṭāhakam)
 
 ## mukta-m0-p10-v241
-of-gāruḍa [gāruḍasya] indeed [tu] these [ime] divisions [bhedāḥ] twenty-eight [aṣṭāviṃśatiḥ] declared [īritāḥ]
+[of-gāruḍa](gāruḍasya) [these](tvime) [divisions](bhedā) [twenty-eight](aṣṭāviṃśatirīritāḥ)
 
 ## mukta-m0-p10-v242
-asitāṅga [asitāṅgaṃ] ruru [ruruṃ] ca [ca] eva [eva] kapālīśa [kapālīśaṃ] aggregate [samuccayam]
+[asitāṅga](asitāṅgaṃ) [ruru](ruruṃ) [ca](ca) [eva](eva) [kapālīśa](kapālīśaṃ) [collection](samuccayam)
 
 ## mukta-m0-p10-v243
-bhīmāṅga [bhīmāṅgaṃ] ḍāmarārāva [ḍāmarārāvaṃ] bhīma [bhīmaṃ] vetālamardaka [vetālamardakam]
+[bhīmāṅga](bhīmāṅgaṃ) [ḍāmarārāva](ḍāmarārāvaṃ) [bhīma](bhīmaṃ) [vetāla-crusher](vetālamardakam)
 
 ## mukta-m0-p10-v244
-triśira [triśiraṃ] ca [ca] ekapāda [ekapādaṃ] tu [tu] siddhayogeśvarī-mata [siddhayogeśvarīmatam]
+[three-headed](triśiraṃ) [ca](ca) [one-footed](ekapādaṃ) [tu](tu) [siddhayogeśvarī-opinion](siddhayogeśvarīmatam)
 
 ## mukta-m0-p10-v245
-viśvarikaṇṭha [viśvarikaṇṭha] saṅkoca [saṅkocaṃ] tilakodyāna-bhairava [tilakodyānabhairavam]
+[all-pervading-throat](viśvarikaṇṭha) [contraction](saṅkocaṃ) [tilaka-garden-bhairava](tilakodyānabhairavam)
 
 ## mukta-m0-p10-v246
-sixty-four [catuḥṣaṣṭi] measure [pramāṇāni] from-southern-face [dakṣiṇāsyāt] born [bhavāni] ca [ca]
+[sixty-four](catuḥ) [ṣaṣṭipramāṇāni](ṣaṣṭipramāṇāni) [from-south-face](dakṣiṇāsyādbhavāni) [ca](ca)
 
 ## mukta-m0-p10-v247
-hand-worship-rite [karapūjāvidhānaṃ] tu [tu] vīṇā-tantra [vīṇātantraṃ] that-after [taduttaram]
+[hand-worship-rite](karapūjāvidhānaṃ) [tu](tu) [vīṇā-tantra](vīṇātantraṃ) [thereafter](taduttaram)
 
 ## mukta-m0-p10-v248
-siddha-nitya-udaya [siddhanityodayaṃ] jyeṣṭha [jyeṣṭhaṃ] cintāmaṇi-mahodaya [cintāmaṇimahodayam]
+[siddha-daily-rise](siddhanityodayaṃ) [jyeṣṭha](jyeṣṭhaṃ) [cintāmaṇi-great-rise](cintāmaṇimahodayam)
 
 ## mukta-m0-p10-v249
-ānanda-rudra-bhadra-named [ānandarudrabhadrākhyaṃ] kiṅkara [kiṅkaraṃ] kiṅkara-follower [kiṅkarānugam]
+[ānanda-rudra-bhadra-named](ānandarudrabhadrākhyaṃ) [kiṅkara](kiṅkaraṃ) [kiṅkara-follower](kiṅkarānugam)
 
 ## mukta-m0-p10-v250
-vāmada [vāmadaṃ] vāmadeva-spoken [vāmadevoktaṃ] twenty-four-division-born [caturviṃśatibhedagam]
+[vāmada](vāmadaṃ) [vāmadeva-spoken](vāmadevoktaṃ) [twenty-four-division-born](caturviṃśatibhedagam)
