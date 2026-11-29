@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-of-the-most-sinful here-conduct as by-all-despised
+[of-sinners](pāpiṣṭhānām) [here](iha) [conduct](ācāraḥ) [as](yathā) [all-despised](sarvajugupsitam)
 
 ## mukta-m0-p07-v152
-does so after-death too supreme-bliss-happiness may-be
+[does](karoti) [so](tadvat) [after-death](pretya) [too](api) [supreme-bliss-happiness](parānandasukham) [may-be](bhavet)
 
 ## mukta-m0-p07-v153
-of-happiness origin not-other by-path O-lotus-eyed
+[of-happiness](sukhasya) [origin](saṃbhavaḥ) [no-other](nānya) [path](vartmanā) [O-lotus-eyed](padmalocane)
 
 ## mukta-m0-p07-v154
-that indeed path bad-path another proclaimed
+[that](saḥ) [indeed](eva) [path-bad-path](mārgodurmārgaḥ) [another](aparaḥ) [proclaimed](parikīrtitaḥ)
 
 ## mukta-m0-p07-v155
-in-them everywhere by-equality linga-bliss proceeds
+[in-them](teṣu) [everywhere](sarvatra) [equality](sāmyena) [linga-bliss](liṅgānandaḥ) [proceeds](pravartate)
 
 ## mukta-m0-p07-v156
-not indeed caste without corrupted in-other-castes is-found
+[not](na) [indeed](vai) [caste](jātim) [without-corrupt](vināduṣṭām) [other-castes](anyajātiṣu) [exists](vidyate)
 
 ## mukta-m0-p07-v157
-false-pride-arrogance-blind false-faults-at suspicious
+[false-pride-arrogance-blind](mithyābhimānadarpāndhā) [false-fault-at](mithyādoṣāti) [suspecting](śaṃkinī)
 
 ## mukta-m0-p07-v158
-in-animals-birds-beasts-etc not-such-sequence origin
+[animals-birds-beasts-etc](paśupakṣimṛgādyeṣu) [not-such-order](naitādṛkkrama) [origin](saṃbhavaḥ)
 
 ## mukta-m0-p07-v159
-not excluded all-caste existing dependent
+[not](na) [all-caste](sarvajātiḥ) [existing](vartamānā) [dependent](avalambinī)
 
 ## mukta-m0-p07-v160
-not word-meaning-form scripture-discussion demonic
+[not](na) [word-speaker-form](vācyavācakākāra) [scripture-discussion](śāstracarcā) [demoness](piśācikā)
 
 ## mukta-m0-p07-v161
-not crookedness and of-mind not treachery not pride
+[not](na) [crookedness](kauṭilyam) [and](ca) [mind](manasaḥ) [not](na) [malice](drohaḥ) [not](na) [pride](abhimānatā)
 
 ## mukta-m0-p07-v162
-in-sleepiness supreme sleep not-other any mind-fever
+[in-sleep-desire](suṣupsāyām) [supreme](param) [sleep](nidrā) [not-other](nānyaḥ) [any](ko'pi) [mind-fever](manojvaraḥ)
 
 ## mukta-m0-p07-v163
-various-paths-made-ascent somewhere firm-support
+[various-paths-made-ascent](nānāmārgakṛtārohaḥ) [somewhere](kutrāpi) [firm-support](dṛḍhalambanaḥ)
 
 ## mukta-m0-p07-v164
-therefore in-all castes unbroken valor
+[therefore](ataḥ) [all](sarvāsu) [castes](jātiṣu) [even](api) [unbroken](akhaṇḍita) [valor](parākramam)
 
 ## mukta-m0-p07-v165
-bliss-lord ruler not find evil-minded
+[bliss-lord](ānandanātham) [Ishana](īśānam) [not](na) [find](vindanti) [evil-minded](durāśayāḥ)
 
 ## mukta-m0-p07-v166
-thus-bliss-tantra fourth chapter
+[thus](iti) [bliss-tantra](ānandatantram) [fourth](caturthaḥ) [chapter](paṭalaḥ)
 
 ## mukta-m0-p07-v167
-mantra-bliss of-goddess and hear O-hero-served
+[mantra-bliss](mantramānanda) [goddess](devyāḥ) [and](ca) [hear](śṛṇu) [hero-served](vīraniṣevite)
 
 ## mukta-m0-p07-v168
-all-accomplishments-causing dense-bliss great-rise
+[all-accomplishment-causing](samastasiddhijanaka) [dense-bliss](sāndrānanda) [great-rise](mahodayaḥ)
 
 ## mukta-m0-p07-v169
-lord-thus word after say I-will-speak nine-souled
+[lord-thus](nāthāyeti) [word](padam) [after](paścāt) [proclaim](procya) [speak](brūyām) [nine-souled](navātmikām)
 
 ## mukta-m0-p07-v170
-om-beginning great-mantra proclaimed twenty letters-having
+[om-beginning](praṇavādi) [great-mantra](mahāmantraḥ) [proclaimed](proktaḥ) [twenty](viṃśatim) [letters-having](varṇavān)
 
 ## mukta-m0-p07-v171
-nine-soul-couple-named and great-bliss-art-souled
+[nine-soul-couple-named](navātmamithunākhyā) [and](ca) [great-bliss-digit-souled](mahānandakalātmikā)
 
 ## mukta-m0-p07-v172
-by-this-similar mantra and by-this-similar austerity
+[by-this-like](anayāsadṛśaḥ) [mantra](mantraḥ) [and](tu) [by-this-like](anayāsadṛśam) [austerity](tapaḥ)
 
 ## mukta-m0-p07-v173
-linga-yoni always-union by-action constantly by-me
+[linga-yoni](liṅgayoni) [always-union](sadāsaṅgā) [by-action](kāreṇa) [constantly](satatam) [by-me](mayā)
 
 ## mukta-m0-p07-v174
-me without not-indeed know this-knowledge great-rise
+[me](mām) [without](vinā) [not-know](naiva jānanti) [knowledge](vidyām) [this](etām) [great-rise](mahodayām)
 
 ## mukta-m0-p07-v175
-taught by-me before this she and to-Murari-enemy
+[taught](upadiṣṭam) [by-me](mayā) [before](pūrvam) [this](eṣā) [not](nā) [and](ca) [Murari-to](muradviṣe)
