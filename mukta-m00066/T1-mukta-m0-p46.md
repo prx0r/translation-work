@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-by-hero(vīreṇa) in-them(tāsu) to-be-done(karttavyo) cause(hetuḥ) coloring-cause(raṃjanahetavaḥ)
+by-hero(vīreṇa) among-them(tāsu) to-be-done(karttavyo) cause(hetuḥ) coloring-causes(raṃjanahetavaḥ)
 
 ## mukta-m0-p46-v1127
-by-teachers(ācāryamāṇaiḥ) of-women(strīṇām) not-other-refuge(ananyaśaraṇam) mind(manaḥ)
+teachers(ācāryamāṇaiḥ) of-women(strīṇāṃ) not-other-refuge(ananyaśaraṇaṃ) mind(manaḥ)
 
 ## mukta-m0-p46-v1128
-in-slips(skhalaneṣu) patience(titikṣā) and(ca) of-fault(doṣasya) re-examination(punarīkṣaṇam)
+in-stumbles(skhalaneṣu) patience(titikṣā) and(ca) of-fault(doṣasya) re-examination(punarīkṣaṇam)
 
 ## mukta-m0-p46-v1129
-policy(daṇḍanītiḥ) not(na) tu(tu) in-women(strīṣu) to-ruin(prapātayitum) deserves(arhati)
+policy(daṇḍanītiḥ) not(na) tu(tu) toward-women(strīṣu) to-cast-down(prapātayitum) should(arhati)
 
 ## mukta-m0-p46-v1130
-see(paśya) violence(sāhasam) with-them(etāsām) heaven-gone(svargate) own-husband(nijabharttari)
+see(paśya) violence(sāhasam) with-them(etāsāṃ) heaven-gone(svargate) own-husband(nijabharttari)
 
 ## mukta-m0-p46-v1131
 by-grief(khedena) beating(tāḍanena) harshness(pāruṣyaiḥ) release(muṃcanti) indeed(eva) own-life(svajīvitam)
 
 ## mukta-m0-p46-v1132
-therefore(ataḥ) softness(mārdavam) in-them(tāsu) first(prathamam) mind-coloring(cittaraṃjanam)
+therefore(ataḥ) ca(ca) gentleness(mārdavaṃ) toward-them(tāsu) first(prathamaṃ) mind-coloring(cittaraṃjanam)
 
 ## mukta-m0-p46-v1133
-extreme(atyaṃtam) growth(abhivṛddhim) and(ca) lead(nayat) if(cet) in-them(tāsu) accomplisher(sādhakaḥ)
+extreme(atyaṃtam) growth(abhivṛddhiṃ) ca(ca) leading(nayat) if(cet) among-them(tāsu) accomplisher(sādhakaḥ)
 
 ## mukta-m0-p46-v1134
-middle(madhyamena) manner(prakāreṇa) seeing(darśanam) taught(pradiśati) wise(budhaḥ)
+middle(madhyamena) manner(prakāreṇa) seeing(darśanaṃ) instructed(pradiśat) wise(budhaḥ)
 
 ## mukta-m0-p46-v1135
-attached(raktaḥ) other-disrespect(parebhavam) goes(yāti) disrespected(paribhūtaḥ) how(katham) dear(priye)
+attached(raktaḥ) other-disgrace(parebhavaṃ) goes(yāti) disgraced(paribhūtaḥ) how(kathaṃ) dear(priye)
 
 ## mukta-m0-p46-v1136
-in-bull-cows(vṛṣasyantīṣu) in-them(tāsu) mother(amba) not(na) vai(vai) chief(mukhyam) ca(ca) should-drive(cārayet)
+in-bull-cows(vṛṣasyantīṣu) them(tāsu) mother(amba) not(na) vai(vai) chief(mukhyaṃ) ca(ca) make-wander(cārayet)
 
 ## mukta-m0-p46-v1137
-morsels(grāsān) also(api) ca(ca) garments(vāsāṃsi) as(yathā) ability(śakti) offer(nivedayet)
+morsels(grāsān) api(api) ca(ca) garments(vāsāṃsi) as(yathā) ability(śakti) offer(nivedayet)
 
 ## mukta-m0-p46-v1138
 therefore(tasmāt) hero-dependent(vīrajanādhīnā) messenger(dūtikā) nature(prakṛtiḥ) śiva(śive)
 
 ## mukta-m0-p46-v1139
-of-couple(daṃpatyoḥ) joining(ghaṭanam) say(brūyat) human-aim(puruṣārtha) sole-cause(ekakāraṇam)
+of-couple(daṃpatyoḥ) union(ghaṭanaṃ) say(brūyat) human-aim(puruṣārtha) one-cause(ekakāraṇam)
 
 ## mukta-m0-p46-v1140
-mutual(ananyonyam) with-affection(anurāgeṇa) great(mahat) happiness(saukhyaṃ) arises(prajāyate)
+mutually(anyonyam) with-affection(anurāgeṇa) great(mahat) happiness(saukhyaṃ) arises(prajāyate)
 
 ## mukta-m0-p46-v1141
-therefore(tasmāt) for-favor(tadanukūlyāya) own-favor(svānukūlyam) show(prakāśayet)
+therefore(tasmāt) for-favor(tadanukūlyāya) own-favor(svānukūlyaṃ) reveal(prakāśayet)
 
 ## mukta-m0-p46-v1142
-by-embrace-chance(āliṃganacchalena) indeed(eva) pleasure(sukham) massage(saṃvāhanam) do(caret)
+by-embrace(āliṃganacchalena) eva(eva) pleasure(sukhaṃ) massage(saṃvāhanaṃ) perform(caret)
 
 ## mukta-m0-p46-v1143
-take(ādāya) anoint(limpet) foot(caraṇe) of-messenger(dūtyāḥ) she(sā) not-other-gone(nānyagābhavet)
+anoint(ādāya) limb(limpat) foot(caraṇe) of-messenger(dūtyāḥ) she(sā) not-other-gone(nānyagābhavet)
 
 ## mukta-m0-p46-v1144
-disgusted(jugupsamānaḥ) not(na) becomes(bhavet) dispassion(vairāgyam) by-that(tena) arises(jāyate)
+disgusted(jugupsamānaḥ) not(na) becomes(bhavet) dispassion(vairāgyaṃ) by-that(tena) arises(jāyate)
 
 ## mukta-m0-p46-v1145
-in-worlds(satilokeṣu) movement(saṃcāram) festival(utsavam) and(ca) step-by-step(pade pade)
+in-worlds(satilokeṣu) movement(saṃcāram) festival(utsavaṃ) ca(ca) step-by-step(pade pade)
 
 ## mukta-m0-p46-v1146
-various(vividaiḥ) juicy(sarasaiḥ) ripe(pakvaiḥ) fruits(phalaiḥ) flowers(puṣpaiḥ) fragrant(sugaṃdhibhiḥ)
+with-various(vividaiḥ) juicy(sarasaiḥ) ripe(pakvaiḥ) fruits(phalaiḥ) flowers(puṣpaiḥ) fragrant(sugaṃdhibhiḥ)
 
 ## mukta-m0-p46-v1147
-massages(udvarttanaiḥ) betel(catāṃbūlaiḥ) collyrium(aṃjanaiḥ) mouth-perfumes(mukhavāsitaiḥ)
+with-massages(udvarttanaiḥ) betel(catāṃbūlaiḥ) collyrium(aṃjanaiḥ) mouth-perfumes(mukhavāsitaiḥ)
 
 ## mukta-m0-p46-v1148
-color(raṃjayet) beloved(ramaṇīm) wise(dhīmān) enjoyments(bhogaiḥ) bright(dīptaiḥ) ca(ca) pārvati(pārvati)
+color(ramaṇīṃ) wise(dhīmān) pleasures(bhogaiḥ) bright(dīptaiḥ) ca(ca) pārvati(pārvati)
 
 ## mukta-m0-p46-v1149
-so-long(tāvat) pleased(hiramānaḥ) eva(eva) enjoyment-difference(bhogabhedā) tu(tu) should-do(pācaret)
+so-long(tāvat) cheerful(ramanāḥ) eva(eva) pleasure-difference(bhogabhedāḥ) tu(nu) perform(pācaret)
 
 ## mukta-m0-p46-v1150
-by-praise(ślāghayā) arises(jāyate) that(tat) ca(ca) proud-disrespected(sadarpāviphalāḥ) women(striyaḥ)
+by-praise(ślāghayā) arises(jāyate) that(tat) ca(ca) proud(sadarpāḥ) unfruitful(avi) women(striyaḥ)
