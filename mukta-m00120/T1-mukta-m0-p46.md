@@ -2,34 +2,34 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-worlds-of auspicious-increase-giver-this vessel second salutation
+worlds' auspicious-increase-giving this vessel second homage
 
 ## mukta-m0-p46-v1127
-may-it-protect fifth-letter-principle-accompanied vessel third salutation
+protect fifth-makara-tattva-accompanied vessel third homage
 
 ## mukta-m0-p46-v1128
-that-vessel-and all-merit-happiness-giving vessel fourth salutation
+that-vessel-and all-merit-happiness-giving vessel fourth homage
 
 ## mukta-m0-p46-v1129
-drunk-brahma-essence ever-raised-hand vessel I-worship five-fold
+drunk-brahma-nectar always-raised-hand vessel worship fifth
 
 ## mukta-m0-p46-v1130
-glorious beautiful satisfaction liquid-essence vessel-and sixth I-worship
+auspicious beautiful oblation liquid-nectar vessel-and sixth worship
 
 ## mukta-m0-p46-v1131
-vessel seventh-filling worldly-fear-joy-more may-it-protect me
+vessel seventh-filling worldly-fear-bliss-more protect me
 
 ## mukta-m0-p46-v1132
-vessel-and eighth eight-siddhi-making mature serene always
+vessel-and eighth eight-siddhi-causing mature serene always
 
 ## mukta-m0-p46-v1133
-vessel which nine-lord-power-accompanied all-aims-accomplishment-giving
+vessel which nine-natha-shakti-accompanied all-aims-accomplishment-giving
 
 ## mukta-m0-p46-v1134
-thus glorious-all-bliss-lord-composed all-exaltation-thirty-five-exaltation
+thus auspicious-sarvananda-natha-composed sarvollasa-thirty-five-ullasa
 
 ## mukta-m0-p46-v1135
-doubt not-here to-be-done done and death may-occur
+option not-here to-be-done done and death would-be
 
 ## mukta-m0-p46-v1136
 being-given great-mantra I-tell listen dear
@@ -38,34 +38,34 @@ being-given great-mantra I-tell listen dear
 having-accepted auspicious goddess victory give again again
 
 ## mukta-m0-p46-v1138
-in-own-vessel cause mixed let-one-drink for-bliss-reason
+own-vessel cause mixed drink for-bliss-cause
 
 ## mukta-m0-p46-v1139
-power-formed great-goddess only-bliss-increasing
+shakti-form great-goddess pure-bliss-increasing
 
 ## mukta-m0-p46-v1140
-of-practitioner in-action-bliss radiant form-bearing
+practitioner's action-bliss radiant form-bearing
 
 ## mukta-m0-p46-v1141
-so woman of-man-also all-works-manifesting
+so woman man's-also all-works-manifesting
 
 ## mukta-m0-p46-v1142
 having-accepted cause goddess afterwards works accomplish
 
 ## mukta-m0-p46-v1143
-breath-control in-third and fourth mantra-should-be-done
+pranayama third and fourth japa-should-be-done
 
 ## mukta-m0-p46-v1144
-fifth vessel-accompanied of-circle characteristic O-Shiva
+fifth vessel-accompanied cakra's characteristic O-Shiva
 
 ## mukta-m0-p46-v1145
 sexual-union supreme-goddess tenth-bliss-should-practice
 
 ## mukta-m0-p46-v1146
-sound-bindu-made seat swan-pair manifested
+nada-bindu-made seat swan-pair manifested
 
 ## mukta-m0-p46-v1147
-in-heart meditate-god two-armed power-united
+heart meditate-god two-armed shakti-united
 
 ## mukta-m0-p46-v1148
 truth-consciousness happiness-desired-boon-giving
@@ -74,4 +74,4 @@ truth-consciousness happiness-desired-boon-giving
 gentle-smile full-compassion-treasury
 
 ## mukta-m0-p46-v1150
-glorious-guru always-I salutation
+auspicious-guru always I bow
