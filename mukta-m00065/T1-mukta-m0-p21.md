@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[knot-form-raised-knot-belly-disease-giving](granthi+rūpa+unnata+granthi+jaṭhara+āmaya+dāyaka)
+[knot+form+elevated+knot+belly+disease+giver](granthirūponnatagranthirjaṭharāmayadāyaka)
 
 ## mukta-m0-p21-v502
-[frost](tuṣāraṃ) [that-know](tad+vijānīyā) [son-grief-pain-giving](putra+śoka+ārti+dāyakam)
+[frost](tuṣāraṃ) [that+know](tadvijānīyā) [son+grief+pain+giver](putraśokārtidāyakam)
 
 ## mukta-m0-p21-v503
-[gold-sound-made](hema+ghoṣa+āmayaṃ) [copper](tāmra) [that-corrupt](tad+duṣṭaṃ) [tawny-mind](piṅgalā+mate)
+[gold+sound+made](hemaghoṣāmayaṃ) [copper](tāmra) [that+corrupt](tadduṣṭaṃ) [yellow+mind](piṅgalāmate)
 
 ## mukta-m0-p21-v504
-[people](janaṃ) [kills-iron-invaded](hanti+āyasa+ākrāntā) [stone](śilā) [copper-and](tāmra+ca) [sculptor](śilpinam)
+[people](janaṃ) [kills+iron+afflicted](hantyāyasākrāntā) [stone](śilā) [copper+and](tāmī) [and](ca) [artisan](śilpinam)
 
 ## mukta-m0-p21-v505
-[black](kṛṣṇaḥ) [yellow](pītaḥ) [red](aruṇaḥ) [dot](binduḥ) [he](sa) [grief-fear-disease-giving](śoka+bhaya+roga+daḥ)
+[black](kṛṣṇaḥ) [yellow+red](pīto'ruṇo) [spot](binduḥ) [that](sa) [grief+fear+disease+giver](śokabhayarogadaḥ)
 
 ## mukta-m0-p21-v506
-[yellow](pīte) [wealth-loss](dhana+kṣayaḥ) [maker](kartuḥ) [black](kṛṣṇe) [bondage](bandhaḥ) [of-two-twofold](dvayoḥ+dvidhā)
+[yellow](pīte) [wealth+loss](dhanakṣayaḥ) [maker](kartuḥ) [black](kṛṣṇe) [bondage](bandho) [of+two+twofold](dvayordvidhā)
 
 ## mukta-m0-p21-v507
-[line](rekhā) [line-pierced](rekhā+anubiddhā) [or](vā) [earthly](pārthivaṃ) [she](sā) [destroys](vināśayet)
+[line](rekhā) [line+penetrated](rekhānubiddhā) [or](vā) [earthly](pārthivaṃ) [that](sā) [destroys](vināśayet)
 
 ## mukta-m0-p21-v508
-[mistress](svāmidhnī) [and](ca) [four-cut](catuḥ+chinnā) [many-cut](bahu+chinnā) [family-end-maker](kula+anta+kṛt)
+[mistress](svāmidhnī) [and](ca) [four+cut](catuśchinnā) [many+cut](bahucchinnā) [family+ender](kulāntakṛt)
 
 ## mukta-m0-p21-v509
-[fly](makṣikā) [fly-shaped](makṣikā+ākārā) [by-that](tayā) [leprosy](kuṣṭhaṃ) [very-terrible](su+dāruṇam)
+[fly](makṣikā) [fly+shaped](makṣikākārā) [by+that](tayā) [leprosy](kuṣṭhaṃ) [very+terrible](sudāruṇam)
 
 ## mukta-m0-p21-v510
-[then](tadā) [various](nānā) [diseases](gadān) [does](kuryāt) [maker-and-indeed](kartuḥ+ca+eva) [no](na) [doubt](saṃśayaḥ)
+[then](tadā) [various](nānā) [diseases](gadān) [does](kuryāt) [maker+and+indeed](kartuścaiva) [not](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p21-v511
-[abandonable](tyājyaṃ) [then](tadā) [threefold](tridhā) [mark](liṅgaṃ) [king-realm-subjects-seeker](nṛpa+rāṣṭra+prajā+arthinā)
+[abandonable](tyājyaṃ) [then](tadā) [threefold](tridhā) [mark](liṅgaṃ) [king+realm+subjects+desiring](nṛparāṣṭraprajārthinā)
 
 ## mukta-m0-p21-v512
-[left-side-residing](vāma+pārśva+āśritaḥ) [somewhat](kiṃcit) [kills](hanyāt) [realm](rāṣṭraṃ) [with-king](sa+rājakam)
+[left+side+residing](vāmapārśvāśritaḥ) [somewhat+destroys+realm](kiṃciddhanyādrāṣṭraṃ) [with+king](sarājakam)
 
 ## mukta-m0-p21-v513
-[all-colors](sarva+varṇā) [strongly](bhṛśaṃ) [certainly](nūnaṃ) [life-taking-black-shame](prāṇa+hṛt+kṛṣṇa+hīrikā)
+[all+colors](sarvavarṇā) [very](bhṛśaṃ) [certainly](nūnaṃ) [life+taking+black+shame](prāṇahṛtkṛṣṇahīrikā)
 
 ## mukta-m0-p21-v514
-[raised](unnataḥ) [seen](lakṣyate) [who](yaḥ) [cat-foot](viḍāla+aṅghriḥ) [he](sa) [fault-bearing](doṣa+bhāk)
+[elevated](unnato) [seen](lakṣyate) [who+and](yaśca) [cat+foot](viḍālāṅghriḥ) [that](sa) [fault+bearing](doṣabhāk)
 
 ## mukta-m0-p21-v515
-[stone](śilāyāḥ) [form](rūpam) [observing](ālakṣya) [abandon](tyajet) [copper-in-auspicious-giving](tāmra+aśubha+pradām)
+[of+stone](śilāyā) [form+observe](rūpamālakṣya) [abandon+that+inauspicious+giving](tyajettāmaśubhapradām)
 
 ## mukta-m0-p21-v516
-[small-faults](svalpa+doṣān) [I-will-ask](prakṣyāmi) [as](yathā) [in-scriptures](śāstreṣu) [spoken](bhāṣitān)
+[small+faults](svalpadoṣān) [will+state](prakṣyāmi) [as](yathā) [in+treatises](śāstreṣu) [spoken](bhāṣitān)
 
 ## mukta-m0-p21-v517
-[anthill-ash-heap-risen](valmīka+oṣara+citya+utthā) [warm](koṣṇā) [alkali-water-middle-going](kṣāra+ambu+madhya+gā)
+[anthill+resin+city+risen](valmīkoṣaracityutthā) [warm](koṣṇā) [alkali+water+middle+dwelling](kṣārāmbumadhyagā)
 
 ## mukta-m0-p21-v518
-[bad-place-residing](kudik+sthā) [sun-heated](sūrya+santaptā) [bitter-risen](kad+utthā) [methya-undefiled](methya+adūṣitā)
+[bad+direction+standing](kudiksthā) [sun+scorched](sūryasantaptā) [bitter+risen+thus+corrupt](kadutthāmethyadūṣitā)
 
 ## mukta-m0-p21-v519
-[corrupt-life-sound](duṣṭa+jīva+svarā) [which](yā) [and](ca) [joined](yojitā) [not-other-work](na+anya+karmaṇi)
+[corrupt+life+sound](duṣṭajīvasvarā) [which](yā) [and](ca) [joined](yojitā) [not+other+work](nānyakarmaṇi)
 
 ## mukta-m0-p21-v520
-[which](yā) [pebble-adhering](yopala+anulagnā) [she](sā) [affection-cutting-maker](sneha+vicchitti+kārikāḥ)
+[which](yā) [stone+adhering](yopalānulagnā) [that](sā) [oil+cutting+causing](snehavicchittikārikāḥ)
 
 ## mukta-m0-p21-v521
-[saline-place-residing-wealth-heart-knowable](ūṣara+sthā+artha+hṛt+jñeyā) [thought-place](citi+sthā) [pain-giving](duḥkha+dāyinī)
+[saline+standing+meaning+heart+known](ūṣarasthārthahṛjjñeyā) [thought+standing](citisthā) [grief+giving](duḥkhadāyinī)
 
 ## mukta-m0-p21-v522
-[stone-platform-inauspicious-place-residing](pāṣadā+apuṇya+deśa+sthā) [killing-maker](vadha+kṛt) [tribal](bhilla) [served](sevitā)
+[stone+impure+place+standing](pāṣadāpuṇyadeśasthā) [killing+tribal](vadhakṛdbhilla) [served](sevitā)
 
 ## mukta-m0-p21-v523
-[burning](dāhaṃ) [loss](hāniṃ) [and](ca) [grief](śokaṃ) [and](ca) [poverty](naiḥsvaṃ) [disease](rogaṃ) [thus-brings](tathā+āvahet)
+[burning](dāhaṃ) [loss](hāniṃ) [and](ca) [grief](śokaṃ) [and](ca) [poverty](naiḥsvaṃ) [disease](rogaṃ) [thus+brings](tathāvahet)
 
 ## mukta-m0-p21-v524
-[liquor-wing-fat-smell](surā+pakṣi+vasā+gandhā) [anxiety-generating](udvega+jananī) [stone](śilā)
+[liquor+wing+fat+smell](surāpakṣivasāgandhā) [agitation+causing](udvegajananī) [stone](śilā)
 
 ## mukta-m0-p21-v525
-[thunderbolt-burnt-fire-burnt](vajra+dagdhā+agni+dagdhā) [and](ca) [king's-fire-fear-giving](rājñaḥ+anala+bhaya+pradā)
+[diamond+burned+fire+burned](vajradagdhāgnidagdhā) [and](ca) [king+fire+fear+giving](rājño'nalabhayapradā)
