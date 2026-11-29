@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-by-initiation-yoga(dīkṣāyogāt) then-of-īśa(tatheśasya) śūdra-etc(śūdrādiḥ) śiva-hood(śivatāṃ) may-attain(vrajet)
+by-initiation+union+then+of-lord shudra+etc shiva-hood may-go
 
 ## mukta-m0-p07-v152
-as(kulāla) wheel(kulālacakrasthaḥ) unbroken(avicchinnaṃ) revolves(bhramate) pot(ghaṭaḥ)
+like potter-wheel-situated uninterrupted turns pot
 
 ## mukta-m0-p07-v153
-impurity(malaṃ) poison-like(viṣamadaṃ) just-as(yadvat) destroys(hanti) indeed(vai) by-mantra-power(mantratejasā)
+impurity poison-giving just-as destroy indeed by-mantra-radiance
 
 ## mukta-m0-p07-v154
-becomes(syāt) by-kataka-fruit-power(katakaphalairyogāt) so(tadvat) by-mantras(mantraiḥ) tu(tu) man(mānavaḥ)
+may-be by-kataka-fruit+union so by-mantras indeed man
 
 ## mukta-m0-p07-v155
-so(tathaiva) by-mantra-power(mantrasāmarthyāt) impurity(malaṃ) having-killed(hatvā) becomes-śiva(śivī bhavet)
+thus by-mantra-power impurity having-killed shiva becomes
 
 ## mukta-m0-p07-v156
-thus(tatheśa) mantra-contact(mantrasaṃparkā) [mū,a,k,g: union(saṃyogā)] śiva-hood(śivatvaṃ) arises(jāyate) of-paśu(paśoḥ)
+thus lord-mantra-contact shiva-hood arises of-bound-soul
 
 ## mukta-m0-p07-v157
-śaiva-teachers(śaivācāryāḥ) give(prayacchanti) śiva-hood(śivatvaṃ) in-moving-and-still(sa carācare)
+shaiva-teachers bestow shiva-hood in moving+immoving
 
 ## mukta-m0-p07-v158
-teacher(ācāryaḥ) also(api) [kh: mantra tantra] thus(tathaiva) here(atra) śiva-hood(śivatvaṃ) goes(yāti) mantra-knower(mantravit)
+teacher also thus here shiva-hood goes mantra-knower
 
 ## mukta-m0-p07-v159
-are-purified(saṃskriyante) indeed(hi) by-mantras(mantraiḥ) ca(ca) gods-teachers-ascetics(devācāryatapasvinaḥ)
+are-purified indeed by-mantras and god-teachers ascetics
 
 ## mukta-m0-p07-v160
-as(yathā) venerable-veda-knower(pūjyaveda) [gh: -pūjama-] jñaḥ(jñastathā) śūdra(śudro) api(api) teacher(daiśikaḥ)
+like venerable-veda knower so shudra also teacher
 
 ## mukta-m0-p07-v161
-he(śivaḥ) himself(svayameva) indeed(syāt) never(nānya) form(rūpaḥ) ever(kadācana)
+he shiva himself indeed is not-other-form ever
 
 ## mukta-m0-p07-v162
-by-mantra-yoga(mantrayogāt) awaken(vibudhyante) lost-and-unwanted(naṣṭāniṣṭaṃ) thus(tathā) in-śiva(śive)
+by-mantra-union awaken destroyed-unpleasant thus in-shiva
 
 ## mukta-m0-p07-v163
-śaiva-teacher(śaivācāryaḥ) [mū,a,k: śaivācāryāḥ] supreme(param) place(sthānaṃ) so(tadvattā) [kh: tattvato] by-mantra-boat(mantranaukayā)
+shaiva-teacher supreme place likewise by-mantra-boat
 
 ## mukta-m0-p07-v164
-remainder(śeṣe) tu(tu) one-by-one-loss(ekaikahāniḥ) syāt(syāt) thousand(sahasre) ca(ca) hundred-fold(śatakramāt) [mū,a,k: two-hundred-fold(dveśate kramāt)]
+in-remainder but one-by-one-loss may-be in-thousand and hundred-fold
 
 ## mukta-m0-p07-v165
-grandfather-hundred(pitāmahaśataṃ) yāvat(yāvad) of-viṣṇu(viṣṇormānaṃ) is-prescribed(vidhīyate)
+grandfather-hundred until vishnu measure is-ordained
 
 ## mukta-m0-p07-v166
-perish(vinaśyanti) thus(tathā) upendra(upendrā) countless(asaṃkhyātāḥ) grandfathers(pitāmahāḥ)
+perish thus upendra countless grandfathers
 
 ## mukta-m0-p07-v167
-in-sādākhya-moment(sādākhyanimiṣeṇeśo) dissolution(layaṃ) goes(yāti) no-doubt(na saṃśayḥ)
+sadakhya-moment lord dissolution goes no doubt
 
 ## mukta-m0-p07-v168
-beyond-śiva(śivātparataraṃ) not(nāsti) iti(iti) in-scriptures(śāstreṣu) certainty(niścayaḥ)
+from-shiva higher not-is thus in-scriptures certainty
 
 ## mukta-m0-p07-v169
-therefore(tasmāt) than-śiva(śivadito) mantra(mantraḥ) gives(siddhimuktiphalapradaḥ)
+therefore from-shiva mantra accomplishment-liberation-fruit-giving
 
 ## mukta-m0-p07-v170
-by-mantras(mantraiḥ) in-śiva-sacrifice(śivādhvare) [k: śivapure; kh,g: śivāpure] born(jātaḥ) he(sa) śūdra(śūdraḥ) syāt(syāt) how(kathaṃ) again(punaḥ)
+by-mantras in-shiva-sacrifice born he shudra may-be how again
 
 ## mukta-m0-p07-v171
-thus(tathaiva) sin-removal(pāpahānaṃ) ca(ca) prākṛta(prākṛtāstu) [k: prākṛtaṃ tu na jāyate; kh: na prakṛtyāstu jātaḥ] is-born(prajāyate)
+thus sin-removal and natural indeed is-born
 
 ## mukta-m0-p07-v172
-in-world(loke) [mū,a,k,kh: lakṣyā] brāhmaṇa-etc(viprādikācārān) hellish(nārakīṇo) not(na) deliverers(tārakāḥ) [kh: kārakāḥ]
+in-world brahmin-etc-practices hellish not saviors
 
 ## mukta-m0-p07-v173
-not(na) would-be(bhaveyuḥ) then(tadā) indeed(nūnaṃ) twice-born(dvijā) gods-teachers(devādidaiśikāḥ)
+not would-be then certainly twice-born god-etc-teachers
 
 ## mukta-m0-p07-v174
-poison-spirits-planets(viṣabhūtagrahādyāśca) are-restrained(nigṛhyante) indeed(hi) by-mantra(mantrataḥ)
+poison-beings-planets-etc and are-subdued indeed by-mantra
 
 ## mukta-m0-p07-v175
-moving-and-still(carācaraṃ) attains(prapadyeta) śiva-hood(śivatvaṃ) instantly(tatkṣaṇāddhruvam)
+moving+immoving attains shiva-hood that-moment certainly
