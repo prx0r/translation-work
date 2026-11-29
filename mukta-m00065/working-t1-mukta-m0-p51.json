@@ -7,12 +7,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tasmāt",
-"quick_gloss": "therefore"
-},
-{
-"surface": "liṅgānugam",
-"quick_gloss": "linga-following"
+"surface": "tasmālliṅgānugaṃ",
+"quick_gloss": "therefore+linga-following"
 },
 {
 "surface": "pīṭhaṃ",
@@ -24,7 +20,7 @@
 },
 {
 "surface": "kartṛjīvane",
-"quick_gloss": "in-life-of-maker"
+"quick_gloss": "in-maker-life"
 }
 ]
 },
@@ -115,7 +111,7 @@
 "tokens": [
 {
 "surface": "munisārdhādhikaiḥ",
-"quick_gloss": "by-sages-plus-one"
+"quick_gloss": "with-sages-plus-one"
 },
 {
 "surface": "śambhuṃ",
@@ -148,7 +144,7 @@
 "tokens": [
 {
 "surface": "pādonāṣṭāṃśataḥ",
-"quick_gloss": "one-fourth-eighth-part"
+"quick_gloss": "quarter-less-eighth"
 },
 {
 "surface": "brahmā",
@@ -184,8 +180,12 @@
 "quick_gloss": "one"
 },
 {
-"surface": "surārcite+liṅge",
-"quick_gloss": "in-worshipped-linga"
+"surface": "surārcite",
+"quick_gloss": "in-god-worshipped"
+},
+{
+"surface": "liṅge",
+"quick_gloss": "linga"
 },
 {
 "surface": "brahmā",
@@ -222,7 +222,7 @@
 },
 {
 "surface": "vivarṇajāḥ",
-"quick_gloss": "of-faded-birth"
+"quick_gloss": "discolored-born"
 }
 ]
 },
@@ -235,15 +235,15 @@
 "tokens": [
 {
 "surface": "ratnajāḥ",
-"quick_gloss": "of-gems-born"
+"quick_gloss": "of-gems"
 },
 {
 "surface": "vā",
 "quick_gloss": "or"
 },
 {
-"surface": "lohaiḥ+vā",
-"quick_gloss": "by-metals"
+"surface": "lohairvā",
+"quick_gloss": "of-metals"
 },
 {
 "surface": "viśeṣāt",
@@ -276,7 +276,7 @@
 },
 {
 "surface": "hemajā",
-"quick_gloss": "gold-born"
+"quick_gloss": "of-gold"
 },
 {
 "surface": "piṇḍikā",
@@ -297,7 +297,7 @@
 "tokens": [
 {
 "surface": "bhāgadrayamathikaṃ",
-"quick_gloss": "three-parts-more"
+"quick_gloss": "three-parts-plus"
 },
 {
 "surface": "vā",
@@ -326,7 +326,7 @@
 },
 {
 "surface": "asyāḥ",
-"quick_gloss": "of-it"
+"quick_gloss": "its"
 },
 {
 "surface": "pūrvavat",
@@ -375,7 +375,7 @@
 },
 {
 "surface": "iṣyate",
-"quick_gloss": "is-said"
+"quick_gloss": "will-be"
 }
 ]
 },
@@ -407,10 +407,6 @@
 "quick_gloss": "to-do"
 },
 {
-"surface": "ca",
-"quick_gloss": "and"
-},
-{
 "surface": "sarvadā",
 "quick_gloss": "always"
 }
@@ -425,7 +421,7 @@
 "tokens": [
 {
 "surface": "bhuktimuktyubhayaprāptyai",
-"quick_gloss": "for-enjoyment-liberation-both-attainment"
+"quick_gloss": "for-both-enjoyment-liberation"
 },
 {
 "surface": "anyaḥ",
@@ -450,7 +446,7 @@
 "tokens": [
 {
 "surface": "padmārdhendugaṇākhyā",
-"quick_gloss": "of-lotus-half-moon-count-named"
+"quick_gloss": "half-moon-number-named"
 },
 {
 "surface": "ca",
@@ -458,11 +454,15 @@
 },
 {
 "surface": "kāmadā",
-"quick_gloss": "desire-giving"
+"quick_gloss": "wish-giving"
 },
 {
-"surface": "śubhamastake",
-"quick_gloss": "on-auspicious-head"
+"surface": "śubha",
+"quick_gloss": "auspicious"
+},
+{
+"surface": "mastake",
+"quick_gloss": "on-head"
 }
 ]
 },
@@ -483,7 +483,7 @@
 },
 {
 "surface": "vedāsrā",
-"quick_gloss": "of-veda-arrows"
+"quick_gloss": "veda-cornered"
 },
 {
 "surface": "bhadrā",
@@ -504,15 +504,15 @@
 "tokens": [
 {
 "surface": "ṣaḍasrā",
-"quick_gloss": "six-angled"
+"quick_gloss": "six-cornered"
 },
 {
-"surface": "āyuḥ+pradā",
+"surface": "āyuḥpradā",
 "quick_gloss": "life-giving"
 },
 {
 "surface": "vajrī",
-"quick_gloss": "vajri"
+"quick_gloss": "vajra"
 },
 {
 "surface": "mekhalātritayānvitā",
@@ -536,12 +536,8 @@
 "quick_gloss": "full-moon-like"
 },
 {
-"surface": "tvartha?",
-"quick_gloss": "thus"
-},
-{
 "surface": "arthadā",
-"quick_gloss": "desire-giving"
+"quick_gloss": "wealth-giving"
 },
 {
 "surface": "pañcamekhalā",
@@ -558,15 +554,15 @@
 "tokens": [
 {
 "surface": "candrāmburuparāmai",
-"quick_gloss": "of-moon-water-form-supreme"
+"quick_gloss": "moon-water-form-supreme"
 },
 {
-"surface": "vā",
-"quick_gloss": "or"
+"surface": "kāgnidyaṃśaistithi",
+"quick_gloss": "with-fire-part-tithi-divided"
 },
 {
-"surface": "kāgnidyaṃśaistithi+bhājitaiḥ",
-"quick_gloss": "of-fire-part-tithi-divided"
+"surface": "bhājitaiḥ",
+"quick_gloss": "bhājitaiḥ"
 }
 ]
 },
@@ -642,7 +638,7 @@
 "tokens": [
 {
 "surface": "vistarokchrayanālādi",
-"quick_gloss": "extent-height-stalk-etc"
+"quick_gloss": "width-height-stalk-etc"
 },
 {
 "surface": "sarbaṃ",
@@ -667,10 +663,10 @@
 "tokens": [
 {
 "surface": "saṃveṣṭya",
-"quick_gloss": "having-wrapped"
+"quick_gloss": "wrapping"
 },
 {
-"surface": "vartayet+piṇḍīṃ",
+"surface": "vartayetpiṇḍīṃ",
 "quick_gloss": "should-make-pedestal"
 },
 {
@@ -679,7 +675,7 @@
 },
 {
 "surface": "kāmaprasādhikam",
-"quick_gloss": "desire-accomplishing"
+"quick_gloss": "wish-fulfilling"
 }
 ]
 },
@@ -692,23 +688,23 @@
 "tokens": [
 {
 "surface": "mārūtīṃ",
-"quick_gloss": "of-maruti"
+"quick_gloss": "maruti"
 },
 {
 "surface": "dhānadīṃ",
-"quick_gloss": "of-dhana"
+"quick_gloss": "dhani"
 },
 {
 "surface": "raudrīṃ",
-"quick_gloss": "of-rudra"
+"quick_gloss": "raudri"
 },
 {
 "surface": "vaiṣṇāvīṃ",
-"quick_gloss": "of-vaishnava"
+"quick_gloss": "vaishnavi"
 },
 {
 "surface": "brahmajāṃ",
-"quick_gloss": "of-brahma-born"
+"quick_gloss": "brahma-born"
 },
 {
 "surface": "sadā",
