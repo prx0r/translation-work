@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-thus(ityeteṣām) of-these(ityeteṣām) in-absence(abhāve) but(tu) mercury(rasendram) joined-with-diamond(vajrasaṃyutam)
+[iti](ityeteṣāmabhāve) [eteṣām](ityeteṣāmabhāve) [abhāve](ityeteṣāmabhāve) [tu](tu) [rasendram](rasendraṃ) [vajra-saṃyutam](vajrasaṃyutam)
 
 ## mukta-m0-p05-v102
-with-cow-sarja(gavyasarjayutaiḥ) and-indeed(caiva) to-be-smeared(lepyam) for-color-nourishment(varṇakapuṣṭaye)
+[gavya-sarja-yutaiḥ](gavyasarjayutaiścaiva) [ca-eva](gavyasarjayutaiścaiva) [lepyam](lepyaṃ) [varṇaka-puṣṭaye](varṇakapuṣṭaye)
 
 ## mukta-m0-p05-v103
-with-good-door-constellation-season(sadvārarkṣartuyuktena) indeed(hi) with-beautiful-ascendant(cārulagnasamanvite)
+[sad-vāra-arkṣa-ṛtu-yuktena-hi](sadvārarkṣartuyuktenhi) [cāru-lagna-samanvite](cārulagnasamanvite)
 
 ## mukta-m0-p05-v104
-celestial-atmospheric-terrestrial(divyāntarikṣabhaumāni) for-auspicious-inauspicious-result(śubhāśubhaphalāptaye)
+[divya-antarikṣa-bhaumāni](divyāntarikṣabhaumāni) [śubha-aśubha-phala-āptaye](śubhāśubhaphalāptaye)
 
 ## mukta-m0-p05-v105
-etc(ityādi) auspicious-doing-divine(śubhakṛddivyam) therefore(ato) inauspicious-doing(aśubhakaram) indeed(tu) this(idam)
+[ityādi](ityādi) [śubha-kṛt-divyam](śubhakṛddivyam) [ato-aśubha-karam](ato'śubhakaraṃ) [tu-idam](tvidam)
 
 ## mukta-m0-p05-v106
-direction-burning-intense-wind(digdāhastīvravātaḥ) and(ca) moon-sun-eclipse(candrasūryopamardanam)
+[dig-dāha-stīvra-vātaḥ-ca](digdāhastīvravātaśca) [candra-sūrya-upamardanam](candrasūryopamardanam)
 
 ## mukta-m0-p05-v107
-dwelling-tree-top-situated(vāsavṛkṣāgrasaṃsthāyi) offering-eater-sweet-cry(balibhuṅmadhurārutiḥ)
+[vāsa-vṛkṣa-agra-saṃsthāyi](vāsavṛkṣāgrasaṃsthāyi) [bali-bhuk-madhura-ārutiḥ](balibhuṅmadhurārutiḥ)
 
 ## mukta-m0-p05-v108
-dust-blood-raining(pāṃśvasṛgvarṣaṇam) terrible(ghoram) celestial(āntarikṣam) inauspicious(aśobhanam)
+[pāṃśu-asṛk-varṣaṇam](pāṃśvasṛgvarṣaṇaṃ) [ghoram](ghoram) [āntarikṣam](āntarikṣamaśobhanam) [aśobhanam](āntarikṣamaśobhanam)
 
 ## mukta-m0-p05-v109
-curd-unbroken-rice-barley(dadhyakṣatayavā) durva(dūrvā) lamp(dīpaḥ) gorocana(gorocanā) banner(dhvajaḥ)
+[dadhi-akṣata-yavā](dadhyakṣatayavā) [dūrvā](dūrvā) [dīpaḥ](dīpo) [gorocanā](gorocanā) [dhvajaḥ](dhvajaḥ)
 
 ## mukta-m0-p05-v110
-cow-bull(go-vṛṣaḥ) and(ca) donkey(kharaḥ) horse(vājī) ash-eyed(bhasmākṣaḥ) king(bhūpatiḥ) elephant(dvipaḥ)
+[go-vṛṣaḥ-ca](govṛṣaśca) [kharaḥ](kharo) [vājī](vājī) [bhasma-akṣaḥ](bhasmākṣo) [bhūpatiḥ](bhūpatirdvipaḥ) [dvipaḥ](bhūpatirdvipaḥ)
 
 ## mukta-m0-p05-v111
-śiva(śivaḥ) in-water-pot-situated(śivodakuṃbhasthaḥ) owl(kauśikaḥ) left(vāmataḥ) auspicious(śubhaḥ)
+[śivaḥ](śivaḥ) [śiva-udaka-kumbha-sthaḥ](śivodakuṃbhasthaḥ) [kauśikaḥ](kauśiko) [vāmataḥ](vāmataḥ) [śubhaḥ](śubhaḥ)
 
 ## mukta-m0-p05-v112
-loose-haired(muktakeśaḥ) throwing(parākṣepaḥ) alkali(kṣāraḥ) charcoal(aṅgāraḥ) and(ca) wood(dāru) and(ca)
+[mukta-keśaḥ](muktakeśaḥ) [parākṣepaḥ](parākṣepaḥ) [kṣāraḥ](kṣāro'ṅgāraśca) [aṅgāraḥ-ca](kṣāro'ṅgāraśca) [dāru-ca](dāru ca)
 
 ## mukta-m0-p05-v113
-cut-limbed(chinnāṅgaḥ) eyeless(alocanaḥ) diseased(rogī) skull-bearer(kapālī) earth-tremor(bhūprakampanaḥ)
+[chinna-aṅgaḥ](chinnāṅgo'locano) [alocanaḥ](chinnāṅgo'locano) [rogī](rogī) [kapālī](kapālī) [bhū-prakampanaḥ](bhūprakampanaḥ)
 
 ## mukta-m0-p05-v114
-starved(kṣutkṣāma) mad-pair(unmattakau) thread(tantuḥ) and(ca) herb-seed-collection(auṣadhīṣaṇasañcayaḥ)
+[kṣut-kṣāma](kṣutkṣāmonmattakau) [unmattakau](kṣutkṣāmonmattakau) [tantuḥ-ca](tantuścauṣadhīṣaṇasañcayaḥ) [auṣadhī-ṣaṇa-sañcayaḥ](tantuścauṣadhīṣaṇasañcayaḥ)
 
 ## mukta-m0-p05-v115
-half-half-of-fortnight(pakṣārdhārdham) but(tu) abandoning(saṃtyajya) departure(prasthānam) done(kriyate) in-auspicious(śubhe)
+[pakṣa-ardha-ardham](pakṣārdhārdhaṃ) [tu](tu) [saṃtyajya](saṃtyajya) [prasthānam](prasthānaṃ) [kriyate](kriyate) [śubhe](śubhe)
 
 ## mukta-m0-p05-v116
-for-veda(vedase) may-be(syāt) two(dvite) traveler(yātā) indeed(tu) fire-staff-not-crossing(agnidaṇḍānatikramāt)
+[vedase](vedase) [syāt](syādvite) [dvite](syādvite) [yātā](yātā) [tu](tu) [agni-daṇḍa-an-atikramāt](agnidaṇḍānatikramāt)
 
 ## mukta-m0-p05-v117
-desired-beginning(iṣṭādau) śiva(śaṅkaram) praised(śastam) east-lord-moon-forest(prāgīśenduvanam) should-go(vrajet)
+[iṣṭa-ādau](iṣṭādau) [śaṅkaram](śaṅkaraṃ) [śastam](śastaṃ) [prāg-īśa-indu-vanam](prāgīśenduvanaṃ) [vrajet](vrajet)
 
 ## mukta-m0-p05-v118
-mercury-sun-moon-venus(budhārkendusite) jupiter(jīve) in-tree(vārkṣe) east-north-situated(prāguttarasthite)
+[budha-arka-indu-site](budhārkendusite) [jīve](jīve) [vārkṣe](vārkṣe) [prāg-uttara-sthite](prāguttarasthite)
 
 ## mukta-m0-p05-v119
-one-interval(ekāntarāsu) stars(tārāsu) remainder(śeṣe) and(ca) inauspicious-action(aniṣṭakarmaṇi)
+[eka-antarāsu](ekāntarāsu) [tārāsu](tārāsu) [śeṣe](śeṣe) [ca-aniṣṭa-karmaṇi](cāniṣṭakarmaṇi)
 
 ## mukta-m0-p05-v120
-niṣadha(niṣadhaḥ) blue-scent-named(nīlagandhākhyaḥ) śaṅgī-ketu-mountain-lords(śaṅgīketurnagādhipāḥ)
+[niṣadhaḥ](niṣadho) [nīla-gandha-ākhyaḥ](nīlagandhākhyaḥ) [śaṅgī-ketu](śaṅgīketurnagādhipāḥ) [nagādhipāḥ](śaṅgīketurnagādhipāḥ)
 
 ## mukta-m0-p05-v121
-nanda-named(nandākhyaḥ) malaya(malayaḥ) vindhya(vindhyaḥ) ujjayanta(ujjayantaḥ) then(atha) ṛkṣaka(ṛkṣakaḥ)
+[nanda-ākhyaḥ](nandākhyo) [malayaḥ](malayo) [vindhyaḥ](vindhya) [ujjayantaḥ](ujjayanto'tha) [atha](ujjayanto'tha) [ṛkṣakaḥ](ṛkṣakaḥ)
 
 ## mukta-m0-p05-v122
-yojanas(yojanāni) ten(daśa) of-these(eteṣām) mountains(girīṇām) near(nikaṭe) forest(vanam)
+[yojanāni](yojanāni) [daśa](daśaiteṣāṃ) [eteṣām](daśaiteṣāṃ) [girīṇām](girīṇāṃ) [nikaṭe](nikaṭe) [vanam](vanam)
 
 ## mukta-m0-p05-v123
-from-this-field-risen(etatkṣetrotthitāḥ) which(ye) indeed(tu) stones(pāṣāṇāḥ) trees(taravaḥ) auspicious(śubhāḥ)
+[etat-kṣetra-utthitāḥ](etatkṣetrotthitā) [ye](ye) [tu](tu) [pāṣāṇāḥ](pāṣāṇāstaravaḥ) [taravaḥ](pāṣāṇāstaravaḥ) [śubhāḥ](śubhāḥ)
 
 ## mukta-m0-p05-v124
-with-teacher(sācāryaḥ) practitioner(sādhakaḥ) by-artisan-people(śilpijanaiḥ) surrounded(parivataḥ) auspicious(śubhaiḥ)
+[sa-ācāryaḥ](sācāryaḥ) [sādhakaḥ](sādhakaḥ) [śilpi-janaiḥ](śilpijanaiḥ) [parivataḥ](parivataḥ) [śubhaiḥ](śubhaiḥ)
 
 ## mukta-m0-p05-v125
-meditating(dhyātvā) below(adhaḥ) material(prākṛtam) principle(tattvam) śiva-principle-filled(śivatattvamayīm) earth(mahīm)
+[dhyātvā](dhyātvādhaḥ) [adhaḥ](dhyātvādhaḥ) [prākṛtam](prākṛtaṃ) [tattvam](tattvaṃ) [śiva-tattva-mayīm](śivatattvamayīṃ) [mahīm](mahīm)
