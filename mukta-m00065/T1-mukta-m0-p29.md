@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p29-v701
-[should-be-made](kartavyā) [by-that-division](tad+dvibhāgena) [image](pratimā) [with-excellent](sa+uttamā) [considered](matā)
+[should-be-done](kartavyā) [by-that-division](taddvibhāgena) [image](pratimā) [with-excellent](sottamā) [considered](matā)
 
 ## mukta-m0-p29-v702
-[nine-ending](navāntaṃ) [in-three-triple-ends](tritrikānteṣu) [youngest-etc](kanyasādyāḥ) [declared](prakīrtitāḥ)
+[new-end](navāntaṃ) [in-three-triangles-ends](tritrikānteṣu) [youngest-etc](kanyasādyāḥ) [declared](prakīrtitāḥ)
 
 ## mukta-m0-p29-v703
-[pedestal](pīṭha) [door-expansion](dvāra+pravistāraṃ) [maya](mayaḥ) [made-in-own-opinion](cakre+svake+mate)
+[pedestal](pīṭha) [door-expansion](dvārapravistāraṃ) [Maya-made](mayaścakre) [in-own](svake) [opinion](mate)
 
 ## mukta-m0-p29-v704
-[by-tithi-seat-half-etc](tithi+māsana+vatya+ardhaiḥ) [lacking-middle-excellent-threefold](hīna+madhya+uttamāḥ+tridhā)
+[by-tithi+seat+half+less+middle+excellent+threefold](tithimāsanavatyardhaihīnamadhyottamāstridhā)
 
 ## mukta-m0-p29-v705
-[lame-forms](paṅgu+rūpāḥ) [and](ca) [kūṣmāṇḍas](kūṣmāṇḍāḥ) [sevenfold-images](saptadhā+arcāḥ) [and](ca) [should-fashion](vartayet)
+[lame-forms](paṅgurūpāśca) [pumpkin-etc](kūṣmāṇḍāḥ) [sevenfold-images](saptadhārcāśca) [should-be-made](vartayet)
 
 ## mukta-m0-p29-v706
-[dividing](vibhajya) [by-power-thread](śakti+sūtreṇa) [from-stars-etc](ṛkṣa+ādibhyaḥ) [auspicious-day](śubhe+dine)
+[dividing](vibhajya) [by-power-thread](śaktisūtreṇa) [from-stars-etc](ṛkṣādibhyaḥ) [on-auspicious-day](śubhe dine)
 
 ## mukta-m0-p29-v707
-[pedestal-self-refuge-life-parts](pīṭha+ātma+āśraya+jīva+aṃśa) [and](ca) [radiance-etc](prabhā+ādīn) [and](ca) [should-arrange](prakalpayet)
+[pedestal-self-refuge-life-parts](pīṭhātmāśrayajīvāṃśca) [radiance-etc](prabhādīṃśca) [should-be-arranged](prakalpayet)
 
 ## mukta-m0-p29-v708
-[having-made-lower-part](kṛtvā+adhaḥ+gataḥ) [pedestal](pīṭhaṃ) [in-three-part](tribhāge) [life-arrangement](jīva+kalpanā)
+[having-made-lower-part](kṛtvādhoṃśagataḥ) [pedestal](pīṭhaṃ) [in-third-part](tribhāge) [life-arrangement](jīvakalpanā)
 
 ## mukta-m0-p29-v709
-[with-self-refuge](sa+ātma+āśrayāṃ) [with-messenger](sa+dūtīṃ) [and](ca) [image](pratimāṃ) [should-fashion-then](vartayet+tataḥ)
+[with-self-refuge](sātmāśrayāṃ) [with-messenger](sadūtīṃ) [image](pratimāṃ) [should-be-made-then](vartayettataḥ)
 
 ## mukta-m0-p29-v710
-[making-one-part-angula](bhāga+eka+ma+ṅgula) [great-image](mahā+arcāṃ) [should-fashion](vatayet) [wise](budhaḥ)
+[making-one-part-angula](bhāgaikamaṅgula) [great-image](mahārcāṃ) [should-be-made](vatayedbudhaḥ)
 
 ## mukta-m0-p29-v711
-[one-part](eka+bhāge) [angula](aṅgulaṃ) [of-it](tasyā) [that-limb](tena+aṅgaṃ) [should-arrange](parikalpayet)
+[in-one-part-angula](eka bhāge'ṅgulaṃ) [of-that](tasyā) [limb](stenāṅgaṃ) [should-be-arranged](parikalpayet)
 
 ## mukta-m0-p29-v712
-[maya](maye) [thread](sūtraṃ) [even](samaṃ) [placing](nyasya) [straight-image](ṛju+arcāṃ) [should-make-auspicious](kārayet+śubhām)
+[Maya-thread-even-placing](maye sūtraṃ samaṃ nyasya) [straight-image](ṛjvarcāṃ) [should-be-made-auspicious](kārayecchubhām)
 
 ## mukta-m0-p29-v713
-[of-life](jīvasya) [by-length-measure](āt+dairghya+mānena) [limbs-now](pratyaṅgāni+adhunā) [I-will-speak](vruve)
+[of-life-length-measure](jīvasyāddairghyamānena) [limbs-now](pratyaṅgānyadhunā) [I-will-speak](vruve)
 
 ## mukta-m0-p29-v714
-[by-measures-tithi-number](mātrābhiḥ+tithi+saṃkhyābhiḥ) [crown](mukuṭa) [wrapping](veṣṭanaṃ) [becomes](bhavet)
+[by-measures-tithi-number](mātrābhistithisaṃkhyābhiḥ) [crown-wrapping](mukuṭa veṣṭanaṃ) [becomes](bhavet)
 
 ## mukta-m0-p29-v715
-[tala-measure](tāla+mānaṃ) [becomes-curved](bhaved+vakraṃ) [neck](grīvā) [and](ca) [four-angulas](caturaṅgulā)
+[tala-measure](tālamānaṃ) [becomes-curved](bhavedvakraṃ) [neck](grīvā) [four-angulas](ca caturaṅgulā)
 
 ## mukta-m0-p29-v716
-[tala-one-one-measure](tāla+eka+eka+pramāṇaṃ) [should-be](syāt) [thighs](ūrū) [tala-exit](tāla+vinirgamau)
+[tala-one-one-measure](tālaikaikapramāṇaṃ) [should-be-thighs](syādūrū) [tala-exit](tālavinirgamau)
 
 ## mukta-m0-p29-v717
-[known](jñeyau) [ankles](gulphau) [two-eyed](dvi+netrau) [and](ca) [heels-two-angulas](pārṣṇī+dvyaṅgulake) [opinion](mate)
+[should-be-known](jñeyau) [ankles](gulphau) [two-eyes](dvinetrau) [heels-two-angulas](pārṣṇīdvyaṅgulake) [in-opinion](mate)
 
 ## mukta-m0-p29-v718
-[in-middle](madhye) [two-art-increase](kalā+dvaya+ucchrāya) [front-half-half](agre+sārdha+ardha) [measure-two](mātrakau)
+[in-middle](madhye) [two-arts-height](kalādvayocchrāyovagresārdhārdha) [half-half-measure](mātrakau)
 
 ## mukta-m0-p29-v719
-[five-angulas](pañcāṅgulau) [by-wrapping](veṣṭanena) [with-half-angula-two-joints](sārdha+aṅgala+dviparvaṇī)
+[five-angulas](pañcāṅgulau) [by-wrapping](veṣṭanena) [with-half-angula-two-joints](sārdhāṅgaladviparvaṇī)
 
 ## mukta-m0-p29-v720
-[three-angulas](tryaṅgulā) [by-circumference](pariṇāhena) [are-spoken](kathyante) [now-other](tvadhunā+parāḥ)
+[three-angulas](tryaṅgulā) [circumference](pariṇāhena) [are-spoken-now-other](kathyante tvadhunāparāḥ)
 
 ## mukta-m0-p29-v721
-[toe-fingers-three-jointed](pāda+aṅgulyaḥ+triparvāṇaḥ) [joint-half-nail-beautified](parva+ardha+nakha+śobhitāḥ)
+[toe-fingers-three-joints](pādāṅgulyastriparvāṇaḥ) [half-joint-nail-beautiful](parvārdhanakhaśobhitāḥ)
 
 ## mukta-m0-p29-v722
-[nail-foot](nakhāṅghri) [sole](talakaṃ) [red](raktaṃ) [nails](nakhāḥ) [with-raised-red](sa+unnata+aruṇāḥ)
+[nail-sole](kārāṅghri) [red](raktaṃ) [nails-raised-reddish](nakhāḥ savonnatāruṇāḥ)
 
 ## mukta-m0-p29-v723
-[forearms](upabāhū) [ten-eight-parts](daśa+aṣṭa+aṃśau) [sixteen-angulas](ṣoḍaśa+aṅgulakau) [arms](bhujau)
+[upper-arms-ten-eight-parts](upabāhū daśāṣṭāṃśau) [sixteen-angulas](ṣoḍaśāṅgulakau) [arms](bhujau)
 
 ## mukta-m0-p29-v724
-[five-angulas](bhūta+aṅgulā) [becomes-middle](bhaven+madhyā) [half-less](ardha+hīnā) [ring-finger](tu+anāmikā)
+[five-angulas](bhūtāṅgulā) [becomes-middle](bhavenmadhyā) [half-less](ardhahīnā) [ring-finger](tvanāmikā)
 
 ## mukta-m0-p29-v725
-[middle-etc-three-jointed](madhyama+ādyāḥ+triparvāṇaḥ) [two-jointed-thumb](dviparva+aṅguṣṭhakaḥ) [opinion](mataḥ)
+[middle-etc-three-joints](madhyamādyāstriparvāṇo) [two-joint-thumb](dviparvāṅguṣṭhako) [considered](mataḥ)
