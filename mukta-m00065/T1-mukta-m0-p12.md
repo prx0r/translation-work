@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p12-v276
-tadvat-vedāḥ ku-vipra-sthāḥ kartuḥ syuḥ aśubha-pradāḥ
+[thus+vedas](tadvadvedāḥ) [false-brahmin-standards](kuviprasthāḥ) [of-maker](kartuḥ) [would-be+inauspicious-giving](syuraśubhapradāḥ)
 
 ## mukta-m0-p12-v277
-ete śaivāḥ samākhyātāḥ na tu ete brāhmaṇāḥ kvacit
+[these](ete) [shaivas](śaivāḥ) [are-called](samākhyātāḥ) [not+these](na+tvete) [brahmins](brāhmaṇāḥ) [ever](kvacit)
 
 ## mukta-m0-p12-v278
-saṃskṛtānām yatas teṣām naśyante pūrva-jātayaḥ
+[of-purified-ones](saṃskṛtānāṃ) [because+their](yatasteṣāṃ) [perish](naśyante) [previous-births](pūrvajātayaḥ)
 
 ## mukta-m0-p12-v279
-pṛthak-mantra-āgama-aveṣām vratāni kratavaḥ pṛthak
+[separate+mantras+agamas](pṛthaṅmantrāgamāveṣāṃ) [vows](vratāni) [sacrifices](kratavaḥ) [separate](pṛthak)
 
 ## mukta-m0-p12-v280
-mugdhāḥ kurvanti ye viprāḥ śiva-ādi-sthāpanam kalau
+[foolish](mugdhāḥ) [do](kurvanti) [who](ye) [brahmins](viprāḥ) [shiva-installation](śivādisthāpanaṃ) [in-kali](kalau)
 
 ## mukta-m0-p12-v281
-tathā eva śiva-yāgeṣu na mantrāḥ vaidika-ādayaḥ
+[thus+also](tathaiva) [in-shiva-rites](śivayāgeṣu) [not](na) [mantras](mantrāḥ) [vedic-etc](vaidikādayaḥ)
 
 ## mukta-m0-p12-v282
-na dvāram maṇḍapa-ādiḥ ca sthāpanam na śiva-ādike
+[not](na) [door](dvāraṃ) [pavilion-etc](maṇḍapādiśca) [installation](sthāpanaṃ) [not](na) [in-shiva-etc](śivādike)
 
 ## mukta-m0-p12-v283
-tasmāt śaivena mantreṇa pratiṣṭheta śiva-ādikam
+[therefore](tasmāt) [by-shaiva-mantra](chaivena+mantreṇa) [install](pratiṣṭheta) [shiva-etc](śivādikam)
 
 ## mukta-m0-p12-v284
-śiva-mantraiḥ tayoḥ samyak śiva-tvam na anya-mantrataḥ
+[shiva-mantras](śivamantraiḥ) [of-those-two](tayoḥ) [properly](samyak) [shiva-ness](śivatvaṃ) [not+other-mantra](nānyamantrataḥ)
 
 ## mukta-m0-p12-v285
-na anya-darśana-mantraiḥ vā pratiṣṭhā syāt śivasya tu
+[not+other-view-mantras](nānyadarśanamantrairvā) [installation](pratiṣṭhā) [would-be+of-shiva](syācchivasya) [but](tu)
 
 ## mukta-m0-p12-v286
-na ca śaivī-kriyā vede na ca khaḍga-ādi-siddhayaḥ
+[not](na) [ca](ca) [shaiva-rite](śaivīkriyā) [in-veda](vede) [not](na) [ca](ca) [sword-etc-siddhis](khaḍgadisiddhayaḥ)
 
 ## mukta-m0-p12-v287
-agniṣṭoma-ādayaḥ yajñāḥ veda-uktāḥ īśvareṇa tu
+[agnishtoma-etc](agniṣṭomādayo) [sacrifices](yajñāḥ) [veda-declared](vedoktāḥ) [by-ishvara](īśvareṇa) [tu](tu)
 
 ## mukta-m0-p12-v288
-siddhānta-sthāpanam dīkṣām na uktam vedeṣu śambhunā
+[siddhanta-installation](siddhāntasthāpanaṃ) [initiation](dīkṣāṃ) [not-declared](noktaṃ) [in-vedas](vedeṣu) [by-shambhu](śaṃbhunā)
 
 ## mukta-m0-p12-v289
-sva-mantra-bīja-jāḥ devāḥ na bahu-akṣara-ḍambarāt
+[own-mantra-seed-born](svamantrabījajāḥ) [gods](devāḥ) [not](na) [many-syllable-pomp](bavhakṣaraḍambarāt)
 
 ## mukta-m0-p12-v290
-na ete śiva-adhva-tattva-jñāḥ stāvakāḥ jana-rañjakāḥ
+[not+these](naite) [shiva-path-tattva-knowers](śivādhvatattvajñāḥ) [praisers](stāvakāḥ) [people-pleasers](janarañjakāḥ)
 
 ## mukta-m0-p12-v291
-stutyā eva sthāpanam na syāt śiva-liṅge cala-acale
+[by-praise](stutyaiva) [installation](sthāpanaṃ) [not](na) [would-be](syāt) [shiva-linga](śivaliṅge) [moving+immoving](calācale)
 
 ## mukta-m0-p12-v292
-śaiva-ācāryaiḥ tu sā kāryā rudra-brahma-arka-cakriṇām
+[by-shaiva-teachers](śaivācāryaistu) [that](sā) [should-be-done](kāryā) [rudra-brahma-arka-cakra-holders](rudrabrahmārkacakriṇām)
 
 ## mukta-m0-p12-v293
-yakṣa-rākṣasa-yoginyaḥ gaṇāḥ gaurīḥ tathā aparāḥ
+[yaksha-rakshasa-yoginis](yakṣarākṣasayoginyo) [troops](gaṇāḥ) [gauris](gauryaḥ) [and-others](tathāparāḥ)
 
 ## mukta-m0-p12-v294
-sva-saṃvedye api rāga-andhāḥ dvijāḥ īśvara-nindakāḥ
+[self-known](svasaṃvedye) [also](api) [passion-blind](rāgāndhāḥ) [brahmins](dvijāḥ) [ishvara-blasphemers](īśvaranindakāḥ)
 
 ## mukta-m0-p12-v295
-te api tyājyāḥ pratiṣṭhā-ādau dūrāt bauddha-dvija-ādayaḥ
+[those-too](te'pi) [to-be-abandoned](tyājyāḥ) [at-installation-beginning](pratiṣṭhādau) [from-afar+buddhist-brahmins-etc](dūrādbauddhadvijādayaḥ)
 
 ## mukta-m0-p12-v296
-śiva-ādi-sthāpanam kāryam na anyaiḥ tu brāhmaṇa-ādibhiḥ
+[shiva-etc-installation](śivādisthāpanaṃ) [should-be-done](kāryaṃ) [not+by-others](nānyaistu) [brahmins-etc](brāhmaṇādibhiḥ)
 
 ## mukta-m0-p12-v297
-sva-karma-abhiratāḥ viprāḥ śaiva-ādyāḥ kāpila-antakāḥ
+[own-duties-devoted](svakarmābhiratāḥ) [brahmins](viprāḥ) [shaiva-etc](śaivādyāḥ) [kapila-end](kāpilāntakāḥ)
 
 ## mukta-m0-p12-v298
-sva-ṣaṭ-karma-anvitaḥ nityam na anya-karmā dvijaḥ bhavet
+[own-six-acts-possessed](svaṣaṭkarmānvito) [always](nityaṃ) [not+other-acts](nānyakarmā) [brahmin](dvijo) [would-be](bhavet)
 
 ## mukta-m0-p12-v299
-adhyāpanam iti syuḥ ca ṣaṭ-karmāṇi sadā dvije
+[teaching-etc](adhyāpanamiti) [would-be](syuśca) [six-acts](ṣaṭkarmāṇi) [always](sadā) [in-brahmin](dvije)
 
 ## mukta-m0-p12-v300
-tṛṇa-ādi-mūlya-bhikṣānna-vṛttiḥ syāt brāhmaṇaḥ varaḥ
+[grass-etc-price-begging-food-livelihood](tṛṇādimūlyabhikṣānnavṛttiḥ) [would-be](syāt) [brahmin](brāhmaṇo) [best](varaḥ)
