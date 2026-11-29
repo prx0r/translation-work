@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[thus-of-these](ityeteṣām) [absence](abhāve) [but](tu) [mercury](rasendraṃ) [diamond-joined](vajrasaṃyutam)
+iti (thus) eteṣām (of-these) abhāve (in-absence) tu (but) rasendram (mercury) vajra-saṃyutam (diamond-joined)
 
 ## mukta-m0-p05-v102
-[gavya-sarja-joined](gavyasarjayutaiścaiva) [smearing](lepyaṃ) [color-nourishment](varṇakapuṣṭaye)
+gavya-sarja-yutaiḥ (with-cow-gum-joined) ca (and) eva (indeed) lepyam (to-be-smeared) varṇaka-puṣṭaye (for-color-nourishment)
 
 ## mukta-m0-p05-v103
-[good-door-constellation-season-joined](sadvārarkṣartuyuktenhi) [beautiful-adhered-together](cārulagnasamanvite)
+sad-vāra-ṛkṣa-ṛtu-yuktena (with-good-door-constellation-season-joined) hi (indeed) cāru-lagna-samanvite (with-beautiful-ascendant-endowed)
 
 ## mukta-m0-p05-v104
-[divine-sky-earthly](divyāntarikṣabhaumāni) [auspicious-inauspicious-fruit-obtaining](śubhāśubhaphalāptaye)
+divya-antarikṣa-bhaumāni (divine-aerial-terrestrial) śubha-aśubha-phala-āptaye (for-auspicious-inauspicious-result-obtaining)
 
 ## mukta-m0-p05-v105
-[etc](ityādi) [auspicious-doing-divine](śubhakṛddivyam) [therefore](ato) [inauspicious-doing](aśubhakaraṃ) [but-this](tvidam)
+ityādi (etc) śubha-kṛt-divyam (auspicious-doing-divine) ataḥ (therefore) aśubha-karam (inauspicious-doing) tu (but) idam (this)
 
 ## mukta-m0-p05-v106
-[direction-burning](digdāha) [fierce-wind](stīvravāta) [and](ca) [moon-sun-eclipse](candrasūryopamardanam)
+dig-dāha (direction-burning) tīvra-vāta (violent-wind) ca (and) candra-sūrya-upamardanam (moon-sun-eclipse) [mū, a, kha: pasarjanam]
 
 ## mukta-m0-p05-v107
-[Indra-tree-top-standing](vāsavṛkṣāgrasaṃsthāyi) [offering-eating-sweet-sound](balibhuṅmadhurārutiḥ)
+vāsa-vṛkṣa-agra-saṃsthāyi (dwelling-tree-top-residing) [ṅ: śramasthāyi] bali-bhuk (offering-eater) madhura-ārutiḥ (sweet-cry)
 
 ## mukta-m0-p05-v108
-[dust-blood-raining](pāṃśvasṛgvarṣaṇaṃ) [terrible](ghoram) [celestial](āntarikṣam) [inauspicious](aśobhanam)
+pāṃśu-asṛk-varṣaṇam (dust-blood-raining) ghoram (terrible) āntarikṣam (celestial) aśobhanam (inauspicious)
 
 ## mukta-m0-p05-v109
-[yogurt-akshata-barley](dadhyakṣatayavā) [durva](dūrvā) [lamp](dīpo) [cow-bile](gorocanā) [banner](dhvajaḥ)
+dadhi-akṣata-yavā (curd-unbroken-rice-barley) [mū, a: dadhyuddhṛtadharā] dūrvā (durva-grass) dīpa (lamp) go-rocanā (cow-bezoar) dhvaja (banner)
 
 ## mukta-m0-p05-v110
-[cow-bull](govṛṣa) [and](ca) [donkey](kharo) [horse](vājī) [ash-eyed](bhasmākṣo) [king](bhūpati) [elephant](dvipaḥ)
+go-vṛṣa (cow-bull) ca (and) khara (donkey) vājī (horse) bhasma-akṣa (ash-eyed) bhūpati (king) dvipa (elephant)
 
 ## mukta-m0-p05-v111
-[Shiva](śivaḥ) [Shiva-water-pot-standing](śivodakuṃbhasthaḥ) [Kushika](kauśiko) [left](vāmataḥ) [auspicious](śubhaḥ)
+śiva (Shiva) śiva-uda-kuṃbha-sthaḥ (Shiva-water-pot-residing) kauśika (Kushika) vāmataḥ (from-left) śubha (auspicious)
 
 ## mukta-m0-p05-v112
-[loose-haired](muktakeśaḥ) [throwing](parākṣepaḥ) [alkali](kṣāro) [charcoal](aṅgāra) [and](ca) [wood](dāru) [and](ca)
+mukta-keśa (loose-hair) parākṣepa (throwing) kṣāra (alkali) aṅgāra (charcoal) ca (and) dāru (wood) ca (and)
 
 ## mukta-m0-p05-v113
-[cut-limbed](chinnāṅgo) [eyeless](alocano) [sick](rogī) [skull-bearer](kapālī) [earth-trembling](bhūprakampanaḥ)
+chinna-aṅga (cut-limb) alocana (eyeless) rogī (diseased) kapālī (skull-bearer) bhū-prakampana (earth-tremor)
 
 ## mukta-m0-p05-v114
-[hunger-thirst-mad](kṣutkṣāmonmattakau) [thread](tantu) [and](ca) [herb-gathering](auṣadhīṣaṇasañcayaḥ)
+kṣut (hunger) kṣāma (emaciated) unmattaka (mad) tantu (thread) ca (and) auṣadhī-īṣaṇa-sañcaya (herb-desire-collection) [g: pañcamaḥ]
 
 ## mukta-m0-p05-v115
-[half-fortnight-half](pakṣārdhārdhaṃ) [but](tu) [abandoning](saṃtyajya) [departure](prasthānaṃ) [done](kriyate) [auspicious](śubhe)
+pakṣa-ardha-ardham (fortnight-half-half) tu (but) saṃtyajya (abandoning) prasthānam (departure) kriyate (is-done) śubhe (in-auspicious)
 
 ## mukta-m0-p05-v116
-[veda](vedase) [would-be](syād) [vite](vite) [traveler](yātā) [but](tu) [fire-staff-not-crossing](agnidaṇḍānatikramāt)
+vedase (for-Veda) syāt (may-be) vite [gh: yugāsrau syāddhitaiḥ] yātā (traveler) tu (but) agni-daṇḍa-an-atikramāt (fire-staff-not-crossing)
 
 ## mukta-m0-p05-v117
-[desired-beginning](iṣṭādau) [Shankara](śaṅkaraṃ) [praised](śastaṃ) [east-lord-moon-forest](prāgīśenduvanaṃ) [go](vrajet)
+iṣṭādau [kh: indrādau] śaṅkaram (Shankara) śastam (praised) prāg-īśa-indu-vanam [mū, a, k,: śendravanaṃ] vrajet (should-go)
 
 ## mukta-m0-p05-v118
-[Mercury-Sun-Moon-Venus](budhārkendusite) [Jupiter](jīve) [tree](vārkṣe) [northeast-standing](prāguttarasthite)
+budha (Mercury) arka (Sun) indu (Moon) site (Venus) jīve (Jupiter) vārkṣe (in-tree) prāg-uttara-sthite [gh: sthire] (east-north-situated)
 
 ## mukta-m0-p05-v119
-[one-interval](ekāntarāsu) [stars](tārāsu) [remainder](śeṣe) [and](ca) [inauspicious-work](aniṣṭakarmaṇi)
+ekāntarāsu [k: ekākarāsu] tārāsu (in-stars) śeṣe (in-remainder) ca (and) aniṣṭa-karmaṇi (in-inauspicious-action)
 
 ## mukta-m0-p05-v120
-[Nishadha](niṣadho) [blue-scent-named](nīlagandhākhyaḥ) [Shangi-ketu](śaṅgīketu) [mountain-lords](nagādhipāḥ)
+niṣadha (Nishadha) nīla-gandha-ākhyaḥ (blue-scent-named) śaṅgī (Shangi) ketu (Ketu) naga-adhipāḥ (mountain-lords)
 
 ## mukta-m0-p05-v121
-[Nanda-named](nandākhyo) [Malaya](malayo) [Vindhya](vindhya) [Ujjayanta](ujjayanto) [then](atha) [Rikshaka](ṛkṣakaḥ)
+nanda-ākhya (Nanda-named) malaya (Malaya) vindhya (Vindhya) ujjayanta [k: urjayanta] ṛkṣaka [g: ṛṣyakaḥ]
 
 ## mukta-m0-p05-v122
-[yojanas](yojanāni) [ten](daśa) [of-these](eteṣāṃ) [mountains](girīṇāṃ) [near](nikaṭe) [forest](vanam)
+yojanāni (yojanas) daśa (ten) eteṣām (of-these) girīṇām (of-mountains) nikaṭe (near) vanam (forest)
 
 ## mukta-m0-p05-v123
-[this-field-born](etat-kṣetrotthitā) [who](ye) [but](tu) [stones-trees](pāṣāṇāstaravaḥ) [auspicious](śubhāḥ)
+etat-kṣetra-utthitā (this-field-risen) ye (which) tu (but) pāṣāṇāḥ (stones) taravaḥ (trees) śubhāḥ (auspicious)
 
 ## mukta-m0-p05-v124
-[with-teacher](sācāryaḥ) [accomplisher](sādhakaḥ) [artisan-people](śilpijanaiḥ) [surrounded](parivataḥ) [auspicious](śubhaiḥ)
+sācārya (with-teacher) sādhaka (adept) śilpi-janaiḥ (artisan-people) parivata (surrounded) śubhaiḥ (auspicious)
 
 ## mukta-m0-p05-v125
-[meditating](dhyātvā) [below](adhaḥ) [material](prākṛtaṃ) [principle](tattvaṃ) [Shiva-principle-filled](śivatattvamayīṃ) [earth](mahīm)
+dhyātvā (having-meditated) adhaḥ (below) prākṛtam (material) tattvam (principle) śiva-tattva-mayīm (Shiva-principle-filled) mahīm (earth)
