@@ -11,7 +11,7 @@ etat-siddham sadā śaivam guru-rūpam a-janmakam
 viśeṣayātu sāmānyā guruḥ api evam eva tu
 
 ## mukta-m0-p08-v179
-ambhojam paṅkajam yadvat tadvat śaivāḥ na cetare
+ambhojam paṅkajam yadvat tadvat śaivāḥ na ca itare
 
 ## mukta-m0-p08-v180
 tathā eva śiva-liṅgānām śaivāḥ pāśupata-ādayaḥ
@@ -29,7 +29,7 @@ brahmacārī-gṛhastha-tva-bheda-bhinnam dvidhā sthitam
 kāmya-kāmi-kriyām vacmi sāmpratam saṃprabhedataḥ
 
 ## mukta-m0-p08-v185
-bhukti-mukti-icchukaḥ kāmī kuryāt dīkṣā-ādi-ājñayā
+bhukti-mukti-icchukaḥ kāmī kuryāt dīkṣā-ādi-m-ājñayā
 
 ## mukta-m0-p08-v186
 pratiṣṭhā-ādi-kriyā-śeṣā tat-kṛtā saṃpraśasyate
@@ -38,7 +38,7 @@ pratiṣṭhā-ādi-kriyā-śeṣā tat-kṛtā saṃpraśasyate
 śiva-adhikāra-vṛttiḥ yaḥ sa sāntānikaḥ ucyate
 
 ## mukta-m0-p08-v188
-paścāt kuryāt vivāham ca gṛhasthaḥ sa vatārpakaḥ
+paścāt kuryāt vivāham ca gṛhasthaḥ sa vata-arpakaḥ
 
 ## mukta-m0-p08-v189
 bhaikṣya-āśī saṃyata-ātmā ca vratī sa parikīrtitaḥ
@@ -50,7 +50,7 @@ puṣpa-pāta-abhidhānam tu maṭhī mudrābhiḥ iṣyate
 sat-vastram añjanam tailam nayate ramate hi tam
 
 ## mukta-m0-p08-v192
-mākṣāya vratīnam ca eva varayet matimān naraḥ
+mākṣāya vratinaṃ ca eva varayet matimān naraḥ
 
 ## mukta-m0-p08-v193
 laukikaḥ dravya-bhāgī syāt vidyā-bhāk pāra-laukikaḥ
