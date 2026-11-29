@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p68-v1676
-[with-these](ebhistu) [with-five](paṃcabhir) [joined](yuktaiḥ) [bathing](snānam) [worship-etc](arcādi) [purification](śodhanam)
+with-these (ebhiḥ) five (pañcabhiḥ) joined (yuktaiḥ) bathing (snānam) worship (arcā) etc (ādi) purification (śodhanam)
 
 ## mukta-m0-p68-v1677
-[īśāna-etc-mantras](īśānavaktraghorāhvaguhyājātākhyamantritaiḥ)
+īśāna (īśāna) face (vaktra) fierce (ghora) named (āhva) secret (guhya) unborn (ajāta) named (ākhya) mantras (mantritaiḥ)
 
 ## mukta-m0-p68-v1678
-[ploughed-by-bull-horn](vṛṣaśṛṅgasamutkhātāḥ) [born-from-fire-refuge](pavakāśrayasambhavāḥ)
+bull-horn (vṛṣa-śṛṅga) uprooted (samutkhātāḥ) fire (pavaka) refuge (āśraya) born (sambhavāḥ)
 
 ## mukta-m0-p68-v1679
-[by-goat](ajena) [washing](kṣālanāt) [earth](pṛthvī) [step-by-step](kramatastu) [with-parts](kalāvatā)
+by-goat (ajena) washing (kṣālanāt) earth (pṛthvī) step-by-step (kramataḥ) tu (tu) with-art (kalāvatā)
 
 ## mukta-m0-p68-v1680
-[with-lukewarm](kavoṣṇaistu) [third](tṛtīyena) [bathing](snānaṃ) [axe-wound-removing](ṭaṅkakṣatāpaham)
+lukewarm (kavoṣṇaiḥ) tu (tu) third (tṛtīyena) bathing (snānam) axe-wound (ṭaṅka-kṣata) removing (apaham)
 
 ## mukta-m0-p68-v1681
-[with-nidigdhikā-bala-roots](nidigdhikābalāmūlaiḥ) [bathing](snānaṃ) [secret](guhyena) [fault-removing](doṣahṛt)
+nidigdhikā (nidigdhikā) balā-roots (balā-mūlaiḥ) bathing (snānam) secret (guhyena) fault (doṣa) removing (hṛt)
 
 ## mukta-m0-p68-v1682
-[by-dhātrī-bathing](dhātryāsnānāt) [earth](mahī) [abandoned](tyakte) [by-sadyojāta](sadyojātena) [purified](śuddhyati)
+by-dhātrī (dhātryā) bathing (snānāt) earth (mahī) thus (ityakte) sadyojāta (sadyojātena) purified (śuddhyati)
 
 ## mukta-m0-p68-v1683
-[having-rubbed](samudvartya) [great-god](mahādevaṃ) [with-spring-waters](tīrthotthaiḥ) [bathe](snāpayejjalaiḥ)
+having-rubbed (samudvartya) great-god (mahādevam) tīrtha-born (tīrtha-utthaiḥ) waters (jalaiḥ) bathe (snāpayet)
 
 ## mukta-m0-p68-v1684
-[puṣkara](puṣkaraṃ) [naimiṣa-forest](naimiṣāraṇyaṃ) [tīrtha](tīrthaṃ) [and-varuṇa](ca varūṇaṃ) [thus](tathā)
+puṣkara (puṣkaram) naimiṣa-forest (naimiṣa-araṇyam) tīrtha (tīrtham) and (ca) varuṇa (varūṇam) thus (tathā)
 
 ## mukta-m0-p68-v1685
-[jāhnavī](jāhnavī) [yamunā](yamunā) [kauśī](kauśī) [sarayū](sarayū) [śoṇa-narmadā](śoṇanarmadā)
+jahnavī (jāhnavī) yamunā (yamunā) kauśī (kauśī) sarayū (sarayū) śoṇa (śoṇa) narmadā (narmadā)
 
 ## mukta-m0-p68-v1686
-[seven-godāvarī](saptagodāvarī) [thus](ityetāḥ) [holy-rivers](puṇyanadyo) [great-waters](mahājalaiḥ)
+seven-godāvarī (sapta-godāvarī) thus (ityetāḥ) holy-rivers (puṇya-nadyaḥ) great-waters (mahā-jalaiḥ)
 
 ## mukta-m0-p68-v1687
-[alkali-milk-curd-ghee-sugarcane-juice-sura-water](kṣārakṣīradadhisnehekṣurasodasurodakāḥ)
+alkali (kṣāra) milk (kṣīra) curd (dadhi) oil (sneha) sugarcane-juice (ikṣu-rasa) honey (oda) water (udakāḥ)
 
 ## mukta-m0-p68-v1688
-[crystal](sphāṭikaṃ) [padmarāga](padyarāgaṃ) [ca](ca) [rājāvarta](rājāvartaḥ) [with-coral](suvidrumam)
+crystal (sphāṭikam) padmarāga (padyarāgam) ca (ca) rājāvarta (rājāvartaḥ) su-vidruma (suvidrumam)
 
 ## mukta-m0-p68-v1689
-[this-gem-water-bathing](etadratnodakaiḥsnānaṃ) [great-prosperity-giving](mahābhūtikaraṃ) [supreme](param)
+this (etad) gem-water (ratna-udakaiḥ) bathing (snānam) great-prosperity (mahā-bhūti) causing (karam) supreme (param)
 
 ## mukta-m0-p68-v1690
-[camphor-aguru-musk-kaśmarī-sandal-etc](karpūrāgurukastūrīkāśmarīcandanādikaiḥ)
+camphor (karpūra) aguru (aguru) musk (kastūrī) kāśmarī (kāśmarī) sandal (candana) etc (ādikaiḥ)
 
 ## mukta-m0-p68-v1691
-[bathe-with-scented-water](snāpayedgandhatoyena) [by-ajāta-mantra](ajātenābhimantritam)
+bathe (snāpayet) fragrance-water (gandha-toyena) ajāta (ajātena) consecrated (abhimantritam)
 
 ## mukta-m0-p68-v1692
-[lotus-blue-lotus-red-lotus-sun-born](puṇḍarīkābjamālūranīlaraktotpalārkajam)
+puṇḍarīka (puṇḍarīka) lotus (abja) mālūra (mālūra) blue (nīla) red-lotus (rakta-utpala) arka-born (arka-jam)
 
 ## mukta-m0-p68-v1693
-[with-mango-aśvamāra](sahakārāśvamāraṃ) [ca](ca) [punnāga-bakula](punnāgabakulāni) [ca](ca)
+sahakāra (sahakāra) aśvamāra (aśvamāram) ca (ca) punnāga (punnāga) bakula (bakulāni) ca (ca)
 
 ## mukta-m0-p68-v1694
-[pāṭalā-droṇa-nepālī](pāṭalādroṇanepālī) [kuśa-kiṃśuka-siṃhikā](kuśakiṃśukasiṃhikāḥ)
+pāṭalā (pāṭalā) droṇa (droṇa) nepālī (nepālī) kuśa (kuśa) kiṃśuka (kiṃśuka) siṃhikā (siṃhikāḥ)
 
 ## mukta-m0-p68-v1695
-[soft-kunda-lotus-leaf](mṛdukundābjapatrī) [ca](ca) [bull-sage-buka-flower](vṛṣarṣibukapuṣpakam)
+soft (mṛdu) kunda (kunda) lotus-leaf (abja-patrī) vṛṣa (vṛṣa) ṛṣi (ṛṣi) buka (buka) flower (puṣpakam)
 
 ## mukta-m0-p68-v1696
-[bilva-āmra-mocana-araṅga](bilāmramocanāraṅga) [panasa](panasaṃ) [coconut](nālikerakam)
+bilva (bilāmra) mocana (mocana) āraṅga (āraṅga) panasa (panasam) coconut (nālikerakam)
 
 ## mukta-m0-p68-v1697
-[jujube-citron](vadarībījapūraṃ) [ca](ca) [kara-marda](karamardaṃ) [with-tinduka](satindukam)
+jujube (vadarī) bījapūra (bījapūram) ca (ca) kara (kara) marda (mardam) satinduka (satindukam)
 
 ## mukta-m0-p68-v1698
-[fruit-bathing](phalasnānam) [this](idam) [holy](pupyaṃ) [doer-desire-fruit-giving](karturicchāphalapradam)
+fruit-bathing (phala-snānam) this (idam) meritorious (pupyaṃ) doer (kartuḥ) desire (icchā) fruit (phala) giving (pradam)
 
 ## mukta-m0-p68-v1699
-[sesame-wheat-sugdā-etc](tilagodhumasugdādi) [barley-grain-priyaṅgu](yavadhānyapriyaṅgubhiḥ)
+sesame (tila) wheat (godhuma) sugdā (sugdā) etc (ādi) barley-grain (yava-dhānya) priyaṅgu (priyaṅgubhiḥ)
 
 ## mukta-m0-p68-v1700
-[with-five-brahma-born-mantras](pañcabrahmodbhavairmantrair) [great-bathing](mahāsnānaṃ) [auspicious-giving](śubhapradam)
+five-brahma (pañca-brahma) born (udbhavaiḥ) mantras (mantraiḥ) great-bathing (mahā-snānam) auspicious (śubha) giving (pradam)

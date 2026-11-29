@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p16-v376
-unafflictedness(akliṣṭatā) nourishment(puṣṭatā) and(ca) wheel-rim-sameness(rathanemisamānatā)
+unafflictedness plumpness and wheel-rim-evenness
 
 ## mukta-m0-p16-v377
-hood(phaṇi) head(śīrṣa) sameness(samānatvaṃ) clear-fluidity(prasannadravatā) thus(tathā)
+snake-head-evenness clarity-fluidity and
 
 ## mukta-m0-p16-v378
-all(sarva) marks(lakṣaṇa) endowedness(yuktatvaṃ) family(kula) mark(lakṣaṇa) devoidness(vihīnatā)
+all-marks endowedness family-mark absence
 
 ## mukta-m0-p16-v379
-refinement(saṃskāra) genitive(sya) glory(mahimnā) indeed(eva) shine(bhāsaṃte) those(te) qualities(guṇāḥ) beloved(priye)
+of-refinement greatness-as shine those qualities dear
 
 ## mukta-m0-p16-v380
-refinement(saṃskāra) also(api) all(samastāni) things(vastūni) nyāvaset(nyāvaset) beloved(priye)
+refinement-even all things places dear
 
 ## mukta-m0-p16-v381
-all(sarva) auspiciousness(saubhāgya) causing(janakaṃ) all(sarva) accomplishment(siddhi) great(mahā) foot(padaṃ)
+all-auspiciousness-causing all-accomplishment-great-foot
 
 ## mukta-m0-p16-v382
-bliss(ānanda) bhairava(bhairava) genitive(sya) worship(arcā) means(sādhanaṃ) world(viśva) deluding(mohanam)
+bliss Bhairava worship-means world-enchanting
 
 ## mukta-m0-p16-v383
-very(su) beautiful(śobha) step(dakra) devouring(magrāsī) all(samasta) pain(āpa) cutting(nikṛṃtanam)
+very-beautiful-step-devouring all-pain-cutting
 
 ## mukta-m0-p16-v384
-house(veśma) moon(caṃdra) digit(kalā) genitive(nāṃ) and(ca) abode(sadma) auspiciousness(saubhāgya) wealth(saṃpadām)
+house-moon-rays and abode-auspiciousness-wealth
 
 ## mukta-m0-p16-v385
-all(samasta) disease(roga) causing(janakaṃ) misfortune(daurbhāgya) promoting(pravartakam)
+all-disease-causing misfortune-promoting
 
 ## mukta-m0-p16-v386
-world(loka) reproach(upakrośa) causing(janakaṃ) world(loka) contempt(dhikkāra) giving(dāyakam)
+world-reproach-causing world-scorn-giving
 
 ## mukta-m0-p16-v387
-foamy(phelinaṃ) lost(naṣṭam) leftover(ucchiṣṭam) degraded(apakṛṣṭaṃ) rubbed(vicarcitam)
+foamy lost leftover degraded rubbed
 
 ## mukta-m0-p16-v388
-inside(aṃtaḥ) rough(karkkaśa) skin(carma) rich(āḍhyam) inner(aṃtar) cow(go) tongue(jihvayā) endowed(anvitam)
+inside rough-skin-rich inside-go-tongue-endowed
 
 ## mukta-m0-p16-v389
-scabies(pāma) itch(kaṇḍū) abundant(pracuritaṃ) most-sinful(pāpiṣṭaṃ) said(kathitaṃ) liquid(dravam)
+itch-scabies-abundant sinful said fluid
 
 ## mukta-m0-p16-v390
-own(svakīya) body(vapure) indeed(vai) that(tat) worship-means(pūjāsādhanam) is-considered(iṣyate)
+own body indeed that worship-means intended
 
 ## mukta-m0-p16-v391
-approaches(sannidhatte) supreme(paraḥ) directly(sākṣāt) bliss(ānanda) nondual(advaita) form(rūpa) bearing(dhṛt)
+approaches supreme-witness bliss-nondual form-bearing
 
 ## mukta-m0-p16-v392
-messenger(dūtī) face(mukhasya) refinement(saṃskāraḥ) is-said(kathyate) listen(śṛṇu) beautiful(saṃdari)
+messenger face refinement said listen-beautiful
 
 ## mukta-m0-p16-v393
-stimulation(uttejanaṃ) and(ca) by-weapon(śastreṇa) purification(nirmalīkaraṇaṃ) again(punaḥ)
+stimulation and by-weapon purification again
 
 ## mukta-m0-p16-v394
-oil(taila) gargle(gaṇḍuṣaṇāt) beauty(kāṃtiḥ) teeth(daṃtānām) arises(upajāyate)
+oil-gargling beauty teeth arises
 
 ## mukta-m0-p16-v395
-three(tri) pungents(kaṭu) three(tri) fruits(phalā) meats(māṃsi) jaggery(guḍa) bark(tvak) leaves(pattra) stamens(kesaraiḥ)
+three-pungents three-fruits meats jaggery-bark-leaves-stamens
 
 ## mukta-m0-p16-v396
-having-made(kṛtvā) akṣa(akṣa) similar(sadṛśān) balls(piṇḍān) that(taṃ) first(pūrvaṃ) messenger(dūtikā) swallows(gilet)
+making eye-like balls that first messenger-swallow
 
 ## mukta-m0-p16-v397
-by-filth(malena) indeed(eva) apa(apa) created(sṛṣṭānāṃ) all(sarveṣāṃ) pacification(śamanaṃ) becomes(bhavet)
+by-filth-even created all pacification becomes
 
 ## mukta-m0-p16-v398
-rub(mardaniyaṃ) with-effort(prayatnena) pill(guṭikā) make(kārayet) wise(budhaḥ)
+rubbing diligently pill-make wise
 
 ## mukta-m0-p16-v399
-messenger(pūtikāmati) fragrance(saurabhya) rice(śāli) mouth(vaktraṃ) arrange(prakalpayet)
+messenger-mind fragrance rice-mouth arrange
 
 ## mukta-m0-p16-v400
-thus(itthaṃ) body(śarīra) refinement(saṃskāraḥ) external(bāhya) internal(abhyaṃtara) declared(īritaḥ)
+thus body-refinement external-internal declared
