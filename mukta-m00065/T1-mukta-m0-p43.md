@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-veda-part-falling+corner mortal+with+blanket
+[from-veda-portion-falling](vedāṃśapātanāt) [corner](koṇa) [with-mortals](marṭāśair) [and](atha) [blanket](kambalam)
+
 ## mukta-m0-p43-v1052
-three-part-entry+throat one-by-one+exit hoof
+[from-three-portion-entering](tryaṃśapraveśanāt) [from-throat](kaṇṭhāt) [one-by-one-exit](ekaikanirgamaṃ) [hoof](khuram)
+
 ## mukta-m0-p43-v1053
-bell+and girdle+and make horns from-corner
+[bell](ghaṇṭāṃ) [and](ca) [girdle](mekhalāṃ) [and-indeed](caiva) [should-make](kuryāt) [horns](śṛṅgāṇi) [from-corner](koṇataḥ)
+
 ## mukta-m0-p43-v1054
-pendant-attached revanta umbrella-bearer+etc with
+[hanging-attached](prālambyāsakta) [revanta](revanta) [with-umbrella-stream-etc](chatradhārādibhir) [joined](yutaḥ)
+
 ## mukta-m0-p43-v1055
-various-gem-beautiful+wealthy fierce-radiance natural-born
+[adorned-with-various-gems](nānāratnasuveśāḍhyāḥ) [fierce-radiance](caṇḍatejāḥ) [born-by-nature](svabhāvajāḥ)
+
 ## mukta-m0-p43-v1056
-moon gentle white water-pot-japa-garlanded
+[moon](somaṃ) [gentle](saumyaṃ) [and](tathā) [white](śvetaṃ) [with-pot-prayer-garland](kuṇḍikājāpyamālinam)
+
 ## mukta-m0-p43-v1057
-mercury dark young formed bow-handed
+[mercury](budhaṃ) [dark](śyāmaṃ) [youthful](yuvānaṃ) [and](ca) [formed](rūpiṇaṃ) [bow-handed](cāpapāṇinam)
+
 ## mukta-m0-p43-v1058
-yama one-eyed white venus water-pot-mantra-garlanded
+[yama-one-eyed](yāmyekākṣaṃ) [white](sitaṃ) [venus](śukraṃ) [with-pot-mantra-garland](kuṇḍikāmantramālikam)
+
 ## mukta-m0-p43-v1059
-turned-face smiling tawny-brow-beard-eye
+[turned-face](vyāvṛttāsyaṃ) [with-smile](sahāsyaṃ) [and](ca) [tawny-brow-hair-eye](piṅgabhrūśmaśrulocanam)
+
 ## mukta-m0-p43-v1060
-three-hood smoke-colored half-man-serpent
+[three-hooded](triphalaṃ) [smoke-colored](dhūmravarṇābhaṃ) [half-man-serpent-form](naranāgārdharūpiṇam)
+
 ## mukta-m0-p43-v1061
-these all two-armed ornament-garment-equipped
+[these](etāṃs) [two-armed](dvibhujān) [all](sarvān) [with-ornaments-garments](bhūṣaṇāmbarasaṃyutān)
+
 ## mukta-m0-p43-v1062
-cart sacrifice these below vehicle in-order always
+[cart](śakaṭaṃ) [sacrifice](medhaṃ) [of-these](eteṣām) [below](adho) [vehicle](yānaṃ) [in-order](kramāt) [always](sadā)
+
 ## mukta-m0-p43-v1063
-white thousand-hooded lord blue-lotus-equipped
+[white](sitaḥ) [thousand-hooded](sahasrabhogaḥ) [lord](hīśvaraḥ) [with-blue-lotus](kuvalayānvitaḥ)
+
 ## mukta-m0-p43-v1064
-black karkotaka throat three-stripe-equipped
+[black](kṛṣṇaḥ) [karkoṭaka](karkoṭakaḥ) [on-neck](kaṇṭhe) [with-three-stripe-lines](śulkarekhātrayānvitaḥ)
+
 ## mukta-m0-p43-v1065
-conch-colored great-padma head black-trident-bearer
+[conch-colored](śaṅkhavarṇaḥ) [great-lotus](mahāpadmaḥ) [on-head](mastake) [black-trident-bearer](kṛṣṇaśūladhṛk)
+
 ## mukta-m0-p43-v1066
-kulika red-bodied half-moon made-head
+[kulika](kulikaḥ) [red-bodied](raktadehaḥ) [and](tu) [half-moon](candrārdha) [made-head](kṛtamastakaḥ)
+
 ## mukta-m0-p43-v1067
-rosary-holders all water-pot-tail-equipped
+[rosary-bearers](akṣasūtradharāḥ) [all](sarve) [with-pot-tail](kuṇḍikāpucchasaṃyutāḥ)
+
 ## mukta-m0-p43-v1068
-servants one-hood made same-form gem-less
+[servants](bhṛtyāḥ) [and-one-hooded](caikaphaṇāḥ) [to-be-made](kāryāḥ) [same-form](tadrūpāḥ) [gem-less](maṇivarjitāḥ)
+
 ## mukta-m0-p43-v1069
-necklace-earring-armlet always-ornament-adorned
+[with-garland-earring-armlet](hārakuṇḍalakeyūraiḥ) [always-ornamented](sadābharaṇabhūṣitā)
+
 ## mukta-m0-p43-v1070
-such mind-made srikantha-mind-born
+[such](īdṛśī) [by-mind](manasā) [to-be-made](kāryā) [born-from-shrikantha-mind](śrīkaṇṭhamanasambhavā)
+
 ## mukta-m0-p43-v1071
-yoga-band-covered lotus-seated water-pot rosary-bearer
+[yoga-band-wrapped](yogapaṭṭāvṛtaḥ) [lotus-seated](abjasthaḥ) [pot](kuṇḍikā) [and-rosary-bearer](cākṣasūtrabhṛt)
+
 ## mukta-m0-p43-v1072
-various-ornament-equipped lotus-gem bearer-hands
+[with-various-ornaments](nānālaṅkārasaṃyuktāv) [utpala-gem](utpalamaṇi) [bearing-hands](bhṛtkarau)
+
 ## mukta-m0-p43-v1073
-well-seen speaking own-lap son-bearing
+[well-seen](sudṛṣṭā) [speaking](jalpamānā) [and](ca) [in-own-lap](svotsaṅge) [son-bearing](putradhāriṇī)
+
 ## mukta-m0-p43-v1074
-lotus nanda-lotus-seated own-limb-goddess proclaimed
+[lotus](padmā) [nandana-lotus-seated](nandanapadmastha) [own-limb-goddess](svāṅgādevī) [proclaimed](prakīrtitā)
+
 ## mukta-m0-p43-v1075
-basukoka-kapi-two-tiger tiger-faced in-order
+[basukoka-kapi-dviksha](basukokakapidvikṣa) [tiger-tiger-faced](vyāghravyāghrāsyakaṃ) [in-order](kramāt)

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[knot+form+elevated+knot+belly+disease+giver](granthirūponnatagranthirjaṭharāmayadāyaka)
+[knot+form](granthirūpa) [raised](unnata) [knot](granthi) [stomach+disease](jaṭharāmaya) [giving](dāyaka)
 
 ## mukta-m0-p21-v502
-[frost+that+know+son+grief+pain+giver](tuṣāraṃ tadvijānīyā putraśokārtidāyakam)
+[frost](tuṣāraṃ) [that](tad) [know](vijānīyā) [son+grief+pain+giving](putraśokārtidāyakam)
 
 ## mukta-m0-p21-v503
-[gold+sound+made+copper+that+bad+in-piṅgalā-opinion](hemaghoṣāmayaṃ tāmra tadduṣṭaṃ piṅgalāmate)
+[gold+sound](hemaghoṣa) [disease](āmayaṃ) [copper](tāmra) [that](tad) [bad](duṣṭaṃ) [in+Piṅgalā's+opinion](piṅgalāmate)
 
 ## mukta-m0-p21-v504
-[people+kill+iron+afflicted+stone+that+and+copper+also+artisan](janaṃ hantyāyasākrāntā śilā tāmī ca śilpinam)
+[people](janaṃ) [kills](hanty) [iron+afflicted](āyasākrāntā) [stone](śilā) [and](ca) [copper+also](tāmrācca) [sculptor](śilpinam)
 
 ## mukta-m0-p21-v505
-[black+yellow+red+spot+that+grief+fear+disease+giver](kṛṣṇaḥ pīto'ruṇo binduḥ sa śokabhayarogadaḥ)
+[black](kṛṣṇaḥ) [yellow](pītaḥ) [red](aruṇaḥ) [spot](binduḥ) [he](sa) [grief+fear+disease+giving](śokabhayarogadaḥ)
 
 ## mukta-m0-p21-v506
-[yellow+wealth+loss+maker+black+bond+of-two+twofold](pīte dhanakṣayaḥ kartuḥ kṛṣṇe bandho dvayordvidhā)
+[yellow](pīte) [wealth+loss](dhanakṣayaḥ) [maker's](kartuḥ) [black](kṛṣṇe) [bondage](bandhaḥ) [of+two](dvayoḥ) [twofold](dvidhā)
 
 ## mukta-m0-p21-v507
-[line+line+pierced+or+earthly+that+destroy](rekhā rekhānubiddhā vā pārthivaṃ sā vināśayet)
+[line](rekhā) [line+intersected](rekhānubiddhā) [or](vā) [earthly](pārthivaṃ) [that](sā) [destroys](vināśayet)
 
 ## mukta-m0-p21-v508
-[mistress+and+four+cut+many+cut+family+ender](svāmidhnī ca catuśchinnā bahucchinnā kulāntakṛt)
+[mistress+of+self](svāmidhnī) [and](ca) [four+cut](catuśchinnā) [many+cut](bahucchinnā) [family+ender](kulāntakṛt)
 
 ## mukta-m0-p21-v509
-[fly+fly+shaped+by-that+leprosy+very+terrible](makṣikā makṣikākārā tayā kuṣṭhaṃ sudāruṇam)
+[fly](makṣikā) [fly+shaped](makṣikākārā) [by+that](tayā) [leprosy](kuṣṭhaṃ) [very+terrible](sudāruṇam)
 
 ## mukta-m0-p21-v510
-[then+various+diseases+make+of-maker+and+no+doubt](tadā nānā gadān kuryāt kartuścaiva na saṃśayaḥ)
+[then](tadā) [various](nānā) [diseases](gadān) [makes](kuryāt) [maker's](kartuś) [and](ca) [eva](eva) [no](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p21-v511
-[abandonable+then+three+mark+king+kingdom+subjects+desiring](tyājyaṃ tadā tridhā liṅgaṃ nṛparāṣṭraprajārthinā)
+[abandonable](tyājyaṃ) [then](tadā) [threefold](tridhā) [mark](liṅgaṃ) [king+realm+subjects+desiring](nṛparāṣṭraprajārthinā)
 
 ## mukta-m0-p21-v512
-[left+side+situated+somewhat+kill+kingdom+with+king](vāmapārśvāśritaḥ kiṃciddhanyādrāṣṭraṃ sarājakam)
+[left+side+seated](vāmapārśvāśritaḥ) [somewhat](kiṃcit) [kills](hanyāt) [realm](rāṣṭraṃ) [with+king](sarājakam)
 
 ## mukta-m0-p21-v513
-[all+colors+very+indeed+life+taking+black+shameful](sarvavarṇā bhṛśaṃ nūnaṃ prāṇahṛtkṛṣṇahīrikā)
+[all+colors](sarvavarṇā) [very](bhṛśaṃ) [surely](nūnaṃ) [life+taking](prāṇahṛt) [black+deficient](kṛṣṇahīrikā)
 
 ## mukta-m0-p21-v514
-[elevated+seen+who+and+cat+foot+that+fault+bearing](unnato lakṣyate yaśca viḍālāṅghriḥ sa doṣabhāk)
+[raised](unnato) [is+seen](lakṣyate) [who](yaśca) [cat's+foot](viḍālāṅghriḥ) [he](sa) [fault+bearing](doṣabhāk)
 
 ## mukta-m0-p21-v515
-[of-stone+form+observing+abandon+that+inauspicious+giving](śilāyā rūpamālakṣya tyajettāmaśubhapradām)
+[of+stone](śilāyā) [form](rūpam) [observing](ālakṣya) [abandon](tyajet) [that](tām) [inauspicious+giving](aśubhapradām)
 
 ## mukta-m0-p21-v516
-[small+faults+will+tell+as+in-treatises+spoken](svalpadoṣān prakṣyāmi yathā śāstreṣu bhāṣitān)
+[small+faults](svalpadoṣān) [I+will+tell](prakṣyāmi) [as](yathā) [in+scriptures](śāstreṣu) [spoken](bhāṣitān)
 
 ## mukta-m0-p21-v517
-[ant-hill+from+fallen+warm+alkaline+water+middle+situated](valmīkoṣaracityutthā koṣṇā kṣārāmbumadhyagā)
+[anthill+born](valmīkoṣaracityutthā) [warm](koṣṇā) [alkaline+water+middle+situated](kṣārāmbumadhyagā)
 
 ## mukta-m0-p21-v518
-[bad+place+situated+sun+heated+bitter+risen+not+defiled](kudiksthā sūryasantaptā kadutthāmethyadūṣitā)
+[bad+place+situated](kudiksthā) [sun+heated](sūryasantaptā) [bitter+born](kadutthā) [methy+undefiled](methyadūṣitā)
 
 ## mukta-m0-p21-v519
-[bad+life+sound+which+and+joined+not+other+work](duṣṭajīvasvarā yā ca yojitā nānyakarmaṇi)
+[bad+life+sound](duṣṭajīvasvarā) [which](yā) [ca](ca) [joined](yojitā) [not+other+work](nānyakarmaṇi)
 
 ## mukta-m0-p21-v520
-[which+stone+adhering+that+fat+cutting+causing](yā yopalānulagnā sā snehavicchittikārikāḥ)
+[which](yā) [which](yā) [pebble+attached](upalānulagnā) [she](sā) [fat+cutting+causing](snehavicchittikārikāḥ)
 
 ## mukta-m0-p21-v521
-[salt+ground+situated+wealth+taking+known+painting+situated+sorrow+giving](ūṣarasthārthahṛjjñeyā citisthā duḥkhadāyinī)
+[saline+place+situated](ūṣarasthā) [wealth+taking](arthahṛt) [known](jñeyā) [thought+place+situated](citisthā) [pain+giving](duḥkhadāyinī)
 
 ## mukta-m0-p21-v522
-[stone+impure+place+situated+killing+doing+bhilla+served](pāṣadāpuṇyadeśasthā vadhakṛdbhilla sevitā)
+[stone+place+meritless+place+situated](pāṣadāpuṇyadeśasthā) [killing](vadhakṛt) [Bhilla](bhilla) [served](sevitā)
 
 ## mukta-m0-p21-v523
-[burning+loss+and+grief+and+poverty+disease+thus+bring](dāhaṃ hāniṃ ca śokaṃ ca naiḥsvaṃ rogaṃ tathāvahet)
+[burning](dāhaṃ) [loss](hāniṃ) [and](ca) [grief](śokaṃ) [ca](ca) [poverty](naiḥsvaṃ) [disease](rogaṃ) [thus](tathā) [brings](āvahet)
 
 ## mukta-m0-p21-v524
-[wine+drinker+fat+smell+agitation+causing+stone](surāpakṣivasāgandhā udvegajananī śilā)
+[wine+drinker+fat+smell](surāpakṣivasāgandhā) [agitation+causing](udvegajananī) [stone](śilā)
 
 ## mukta-m0-p21-v525
-[diamond+burned+fire+burned+and+king+fire+fear+giving](vajradagdhāgnidagdhā ca rājño'nalabhayapradā)
+[diamond+burned](vajradagdhā) [fire+burned](agnidagdhā) [ca](ca) [king's](rājño) [fire+fear+giving](analabhayapradā)
