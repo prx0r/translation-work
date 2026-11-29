@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-granthi-rūpa-unnata-granthi-jaṭhara-āmaya-dāyaka(granthirūponnatagranthirjaṭharāmayadāyaka)
+[knot-shaped](granthirūponnatagranthirjaṭharāmayadāyaka)
 
 ## mukta-m0-p21-v502
-tuṣāraṃ(tuṣāraṃ) tat-vijānīyā(tadvijānīyā) putra-śoka-ārti-dāyakam(putraśokārtidāyakam)
+[frost](tuṣāraṃ) [that](tad) [know](vijānīyā) [son-grief-pain-giving](putraśokārtidāyakam)
 
 ## mukta-m0-p21-v503
-hema-ghoṣa-āmayaṃ(hemaghoṣāmayaṃ) tāmra(tāmra) tat-duṣṭaṃ(tadduṣṭaṃ) piṅgalā-mate(piṅgalāmate)
+[gold-sound-disease](hemaghoṣāmayaṃ) [copper](tāmra) [that](tad) [corrupt](duṣṭaṃ) [in-piṅgalā's-view](piṅgalāmate)
 
 ## mukta-m0-p21-v504
-janam(janaṃ) hanti-āyasa-ākrāntā(hantyāyasākrāntā) śilā(śilā) tāmī(tāmī) ca(ca) śilpinam(śilpinam)
+[people](janaṃ) [kills](hantyāyasākrāntā) [stone](śilā) [and](tāmī) [ca](ca) [artisan](śilpinam)
 
 ## mukta-m0-p21-v505
-kṛṣṇaḥ(kṛṣṇaḥ) pītaḥ(pīto) aruṇaḥ('ruṇo) binduḥ(binduḥ) sa(sa) śoka-bhaya-roga-daḥ(śokabhayarogadaḥ)
+[black](kṛṣṇaḥ) [yellow](pīto) [red](aruṇo) [spot](binduḥ) [he](sa) [grief-fear-disease-giving](śokabhayarogadaḥ)
 
 ## mukta-m0-p21-v506
-pīte(pīte) dhana-kṣayaḥ(dhanakṣayaḥ) kartuḥ(kartuḥ) kṛṣṇe(kṛṣṇe) bandhaḥ(bandho) dvayoḥ(dvayor) dvidhā(dvidhā)
+[in-yellow](pīte) [wealth-loss](dhanakṣayaḥ) [of-maker](kartuḥ) [in-black](kṛṣṇe) [bondage](bandho) [of-both](dvayordvidhā)
 
 ## mukta-m0-p21-v507
-rekhā(rekhā) rekhā-anubiddhā(rekhānubiddhā) vā(vā) pārthivam(pārthivaṃ) sā(sā) vināśayet(vināśayet)
+[line](rekhā) [line-pierced](rekhānubiddhā) [or](vā) [earthly](pārthivaṃ) [that](sā) [destroys](vināśayet)
 
 ## mukta-m0-p21-v508
-svāmidhnī(svāmidhnī) ca(ca) catuḥ-chinnā(catuśchinnā) bahu-chinnā(bahucchinnā) kula-anta-kṛt(kulāntakṛt)
+[self-killing](svāmidhnī) [and](ca) [four-cut](catuśchinnā) [many-cut](bahucchinnā) [lineage-ending](kulāntakṛt)
 
 ## mukta-m0-p21-v509
-makṣikā(makṣikā) makṣikā-ākārā(makṣikākārā) tayā(tayā) kuṣṭham(kuṣṭhaṃ) su-dāruṇam(sudāruṇam)
+[fly](makṣikā) [fly-shaped](makṣikākārā) [by-it](tayā) [leprosy](kuṣṭhaṃ) [very-terrible](sudāruṇam)
 
 ## mukta-m0-p21-v510
-tadā(tadā) nānā(nānā) gadān(gadān) kuryāt(kuryāt) kartuḥ(kartuś) ca(ca) eva(eva) na(na) saṃśayaḥ(saṃśayaḥ)
+[then](tadā) [various](nānā) [diseases](gadān) [makes](kuryāt) [of-maker](kartuścaiva) [no](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p21-v511
-tyājyam(tyājyaṃ) tadā(tadā) tri-dhā(tridhā) liṅgam(liṅgaṃ) nṛpa-rāṣṭra-prajā-arthinā(nṛparāṣṭraprajārthinā)
+[abandon](tyājyaṃ) [that](tadā) [threefold](tridhā) [mark](liṅgaṃ) [by-king-realm-subject-seeker](nṛparāṣṭraprajārthinā)
 
 ## mukta-m0-p21-v512
-vāma-pārśva-āśritaḥ(vāmapārśvāśritaḥ) kiṃcit(kiṃcid) hanyāt(hanyād) rāṣṭram(rāṣṭraṃ) sa-rājakam(sarājakam)
+[left-side-residing](vāmapārśvāśritaḥ) [somewhat](kiṃcid) [kills](hanyādrāṣṭraṃ) [realm](rāṣṭraṃ) [with-king](sarājakam)
 
 ## mukta-m0-p21-v513
-sarva-varṇā(sarvavarṇā) bhṛśam(bhṛśaṃ) nūnam(nūnaṃ) prāṇa-hṛt(prāṇahṛt) kṛṣṇa-hīrikā(kṛṣṇahīrikā)
+[all-colors](sarvavarṇā) [very](bhṛśaṃ) [indeed](nūnaṃ) [life-taking](prāṇahṛtkṛṣṇahīrikā)
 
 ## mukta-m0-p21-v514
-unnataḥ(unnato) lakṣyate(lakṣyate) yaḥ(yaś) ca(ca) viḍāla-aṅghriḥ(viḍālāṅghriḥ) sa(sa) doṣa-bhāk(doṣabhāk)
+[raised](unnato) [is-seen](lakṣyate) [who](yaśca) [cat-foot](viḍālāṅghriḥ) [he](sa) [fault-bearing](doṣabhāk)
 
 ## mukta-m0-p21-v515
-śilāyāḥ(śilāyā) rūpam(rūpam) ālakṣya(ālakṣya) tyajet(tyajet) tām(tām) aśubha-pradām(aśubhapradām)
+[of-stone](śilāyā) [form](rūpamālakṣya) [abandon](tyajettāmaśubhapradām)
 
 ## mukta-m0-p21-v516
-svalpa-doṣān(svalpadoṣān) prakṣyāmi(prakṣyāmi) yathā(yathā) śāstreṣu(śāstreṣu) bhāṣitān(bhāṣitān)
+[small-faults](svalpadoṣān) [I-will-tell](prakṣyāmi) [as](yathā) [in-scriptures](śāstreṣu) [spoken](bhāṣitān)
 
 ## mukta-m0-p21-v517
-valmīka-uṣara-cyut-utthā(valmīkoṣaracityutthā) koṣṇā(koṣṇā) kṣāra-ambu-madhya-gā(kṣārāmbumadhyagā)
+[ant-hill-born](valmīkoṣaracityutthā) [warm](koṣṇā) [alkaline](kṣārāmbumadhyagā)
 
 ## mukta-m0-p21-v518
-kudik-sthā(kudiksthā) sūrya-santaptā(sūryasantaptā) kad-utthā-methy-a-dūṣitā(kadutthāmethyadūṣitā)
+[bad-place](kudiksthā) [sun-heated](sūryasantaptā) [bitter-born](kadutthāmethyadūṣitā)
 
 ## mukta-m0-p21-v519
-duṣṭa-jīva-svarā(duṣṭajīvasvarā) yā(yā) ca(ca) yojitā(yojitā) na(na) anya-karmaṇi(anyakarmaṇi)
+[corrupt-life-sound](duṣṭajīvasvarā) [who](yā) [ca](ca) [joined](yojitā) [not-other-work](nānyakarmaṇi)
 
 ## mukta-m0-p21-v520
-yā(yā) yopa-lānu-lagnā(yopalānulagnā) sā(sā) sneha-vicchitti-kārikāḥ(snehavicchittikārikāḥ)
+[who](yā) [stone-clinging](yopalānulagnā) [she](sā) [fat-cutting-cause](snehavicchittikārikāḥ)
 
 ## mukta-m0-p21-v521
-ūṣara-sthā(ūṣarasthā) artha-hṛt(arthahṛt) jñeyā(jñeyā) citi-sthā(citisthā) duḥkha-dāyinī(duḥkhadāyinī)
+[salt-ground](ūṣarasthārthahṛjjñeyā) [mind-place](citisthā) [pain-giving](duḥkhadāyinī)
 
 ## mukta-m0-p21-v522
-pāṣadā(pāṣadā) apuṇya-deśa-sthā(apuṇyadeśasthā) vadha-kṛt(vadhakṛt) bhilla(bhilla) sevitā(sevitā)
+[stone-unmeritorious-place](pāṣadāpuṇyadeśasthā) [killer](vadhakṛdbhilla) [served](sevitā)
 
 ## mukta-m0-p21-v523
-dāham(dāhaṃ) hānim(hāniṃ) ca(ca) śokam(śokaṃ) ca(ca) naiḥsvam(naiḥsvaṃ) rogām(rogāṃ) tathā(tathā) āvahet(āvahet)
+[burning](dāhaṃ) [loss](hāniṃ) [and](ca) [grief](śokaṃ) [ca](ca) [poverty](naiḥsvaṃ) [disease](rogaṃ) [thus](tathāvahet)
 
 ## mukta-m0-p21-v524
-surā-pakṣi-vasā-gandhā(surāpakṣivasāgandhā) udvega-jananī(udvegajananī) śilā(śilā)
+[wine-smell](surāpakṣivasāgandhā) [agitation-causing](udvegajananī) [stone](śilā)
 
 ## mukta-m0-p21-v525
-vajra-dagdhā(vajradagdhā) agni-dagdhā(agnidagdhā) ca(ca) rājñaḥ(rājño) anala-bhaya-pradā('nalabhayapradā)
+[diamond-burned](vajradagdhāgnidagdhā) [ca](ca) [of-king](rājño) [fire-fear-giving](analabhayapradā)
