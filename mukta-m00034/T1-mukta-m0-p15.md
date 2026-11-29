@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[movement](calanāt) [delusion](moha) [form](rūpasya) [process](kramaṇāt) [supreme-consciousness](parasaṃvidaḥ)
-
+[gloss](calanāt) [gloss](moharūpasya) [gloss](kramaṇāt) [gloss](parasaṃvidaḥ)
 ## mukta-m0-p15-v352
-[illumination](uddyotāt) [transcendence](atikramaḥ) [also](ca) [api](api) [duality](dvaividhyena) [established](vyavasthitaḥ)
-
+[gloss](uddyotātikramaḥ) [gloss](cāpi) [gloss](dvaividhyena) [gloss](vyavasthitaḥ)
 ## mukta-m0-p15-v353
-[one](ekaḥ) [that](tad) [transcendence](vyukrama) [self](ātmā) [other](anyaḥ) [supreme-space](parākāśa) [established](pratiṣṭhitaḥ)
-
+[gloss](ekas) [gloss](tadvyukramātmānyaḥ) [gloss](parākāśapratiṣṭhitaḥ)
 ## mukta-m0-p15-v354
-[desire](kāma) [contact](saṃsarga) [from](tasya) [return](pratyāvṛttyā) [self](ātma) [all-around](samantataḥ)
-
+[gloss](kāmasaṃsargataḥ) [gloss](tasya) [gloss](pratyāvṛttyā) [gloss](samantataḥ)
 ## mukta-m0-p15-v355
-[objects](viṣaya) [enjoyment](bhoga) [discernment](nirjñāta) [nirvikalpa](nirvikalpe) [api](api) [that](yat) [clear](sphuṭam)
-
+[gloss](viṣayābhoganirjñātanirvikalpe'pi) [gloss](yat) [gloss](sphuṭam)
 ## mukta-m0-p15-v356
-[inwardness](antarmukhatve) [tu](tu) [illumination](uddyotāt) [being](bhāva) [reflection](āmarśa) [action](kriyā) [nature](ātmakāt)
-
+[gloss](antarmukhatve) [gloss](tu) [gloss](uddyotāt) [gloss](bhāvāmarśakriyātmakāt)
 ## mukta-m0-p15-v357
-[thus](evaṃ) [outwardness](bahirmukha) [absence](abhāva) [occasion](avasare) [hi](hi) [rising](udaya) [etc](ādikam)
-
+[gloss](evaṃ) [gloss](bahirmukhābhāvāvasare) [gloss](hi) [gloss](udayādikam)
 ## mukta-m0-p15-v358
-[that](tad) [outward](bahir) [universe](viśva) [resorting](āśritya) [action](kriyā) [nature](ātmanaḥ)
-
+[gloss](tad) [gloss](bahirviśvam) [gloss](āśritya) [gloss](kriyātmanaḥ)
 ## mukta-m0-p15-v359
-[resorting](samāśritya) [before](pūrvaṃ) [seat](pīṭha) [process](kramātmanaḥ)
-
+[gloss](samāśritya) [gloss](pūrvaṃ) [gloss](pīṭhakramātmanā)
 ## mukta-m0-p15-v360
-[then](tato) [universe](viśvasya) [establishment](saṃsthānam) [from-root](āmūlāt) [explained](pratipāditam)
-
+[gloss](tato) [gloss](viśvasya) [gloss](saṃsthānam) [gloss](āmūlāt) [gloss](pratipāditam)
 ## mukta-m0-p15-v361
-[now](idānīṃ) [by-which](yena) [form](rūpeṇa) [all-forms](sarvākāraṃ) [dissolves](vilīyate)
-
+[gloss](idānīṃ) [gloss](yena) [gloss](rūpeṇa) [gloss](sarvākāraṃ) [gloss](vilīyate)
 ## mukta-m0-p15-v362
-[harmony](sāmarasye) [arisen](pravṛtte) [api](api) [knowledge](jñāna) [melā](melā) [mark](lakṣaṇe)
-
+[gloss](sāmarasye) [gloss](pravṛtte'pi) [gloss](jñānamelāpalakṣaṇe)
 ## mukta-m0-p15-v363
-[therefore](ataḥ) [action](kriyāṃ) [without](vinā) [their](teṣāṃ) [hi](hi) [removal](nirharaṇaṃ) [becomes](bhavet)
-
+[gloss](ataḥ) [gloss](kriyāṃ) [gloss](vinā) [gloss](teṣāṃ) [gloss](hi) [gloss](nirharaṇaṃ) [gloss](bhavet)
 ## mukta-m0-p15-v364
-[enough](alaṃ) [grasping](grāsa) [proceeding](pravṛttena) [action](kriyā) [entry](veśena) [truly](tattvataḥ)
-
+[gloss](alaṃ) [gloss](grāsapravṛttena) [gloss](kriyāveśena) [gloss](tattvataḥ)
 ## mukta-m0-p15-v365
-[raudreśvarī](raudreśvarī) [may](mayaḥ) [sphere](sphāraḥ) [supreme-grace](parānugraha) [stage](bhūmikaḥ)
-
+[gloss](raudreśvarīmayaḥ) [gloss](sphāraḥ) [gloss](parānugrahabhūmikaḥ)
 ## mukta-m0-p15-v366
-[without-impressions](nissaṃskāra) [desire-nature](prakāmātmā) [supreme-power](parāśaktiḥ) [proceeds](pravartate)
-
+[gloss](nissaṃskāraprakāmātmā) [gloss](parāśaktiḥ) [gloss](pravartate)
 ## mukta-m0-p15-v367
-[uncoveredness](nirāvaraṇatā) [because](yasmāt) [therefore](ataḥ) [arises](sañjāyate) [clear](sphuṭam)
-
+[gloss](nirāvaraṇatā) [gloss](yasmāt) [gloss](ataḥ) [gloss](sañjāyate) [gloss](sphuṭam)
 ## mukta-m0-p15-v368
-[step](sopāna) [process](krama) [form](rūpeṇa) [sixty-four](catuṣṣaṣṭiḥ) [determined](nirūpitāḥ)
-
+[gloss](sopānakramarūpeṇa) [gloss](catuṣṣaṣṭiḥ) [gloss](nirūpitāḥ)
 ## mukta-m0-p15-v369
-[consciousness](cid) [reflection](vimarśa) [nature](svarūpeṇa) [forceful](haṭha) [cooking](pākena) [melting](gālanam)
-
+[gloss](cidvimarśasvarūpeṇa) [gloss](haṭhapākena) [gloss](gālanam)
 ## mukta-m0-p15-v370
-[there](tatra) [raudreśvarī](raudreśvarī) [form](rūpaṃ) [first](prathamaṃ) [sixteen](ṣoḍaśa) [nature](ātmanaḥ)
-
+[gloss](tatra) [gloss](raudreśvarīrūpaṃ) [gloss](prathamaṃ) [gloss](ṣoḍaśātmanaḥ)
 ## mukta-m0-p15-v371
-[uncoveredness](nirāvaraṇatāṃ) [to-lead](netuṃ) [proceeds](pravṛttaṃ) [consciousness-reflection](cidvimarśataḥ)
-
+[gloss](nirāvaraṇatāṃ) [gloss](netuṃ) [gloss](pravṛttaṃ) [gloss](cidvimarśataḥ)
 ## mukta-m0-p15-v372
-[ego](ahaṅkāreṇa) [accomplishment](siddhatvaṃ) [resorting](śritvā) [that](tad) [rays](marīcinām)
-
+[gloss](ahaṅkāreṇa) [gloss](siddhatvaṃ) [gloss](śritvā) [gloss](tattanmarīcinām)
 ## mukta-m0-p15-v373
-[entering](āviśya) [object](meya) [impression](saṃskāra) [circle](cakraṃ) [there](tatra) [dissolves](pralīyate)
-
+[gloss](āviśya) [gloss](meyasaṃskāracakraṃ) [gloss](tatra) [gloss](pralīyate)
 ## mukta-m0-p15-v374
-[mental](mānasa) [impression](saṃskāra) [circle](cakrasya) [return](pratyāvṛtti) [process](kramātmanaḥ)
-
+[gloss](mānasaṃskāracakrasya) [gloss](pratyāvṛttikramātmanaḥ)
 ## mukta-m0-p15-v375
-[thinking](manana) [protection](trāṇa) [qualities](dharmābhyāṃ) [mantra](mantra) [accomplished](siddha) [nature](mayātmatām)
+[gloss](mananatrāṇadharmābhyāṃ) [gloss](mantrasiddhamayātmatām)
