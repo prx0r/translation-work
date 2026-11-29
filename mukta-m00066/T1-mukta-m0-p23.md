@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p23-v551
-in-this-bliss-tantra indeed four supreme-declared
+[in-this-bliss-tantra](ānaṃdataṃtre) [indeed](ca) [in-this](evāsmin) [four](catvāraḥ) [supreme-declared](paramīritāḥ)
 
 ## mukta-m0-p23-v552
-therefore four delights here proclaimed O-great-lady
+[therefore](tasmāt) [four](catvāraḥ) [delights](ullāsāḥ) [here](iha) [declared](proktāḥ) [o-great-lady](maheśvari)
 
 ## mukta-m0-p23-v553
-therefore bliss worship garlanded not three
+[therefore](tasmāt) [bliss](ānaṃda) [worship](pūjāyāḥ) [garlanded](mālaṃvyaṃte) [not](na) [three](trayaḥ)
 
 ## mukta-m0-p23-v554
-thus thus supreme-bliss lord-knowledge one-should-reflect
+[thus](tathā) [thus](tathā) [supreme-bliss](parānaṃda) [lord-knowledge](nāthavidyāṃ) [touch](parāmṛśet)
 
 ## mukta-m0-p23-v555
-by-messenger kindled self bliss-form guru remember
+[by-messenger](dūtyā) [kindled](saṃdhukṣita) [own-self](svātmā) [bliss-form](naṃdamūrttiṃ) [guru](guruṃ) [remember](smaret)
 
 ## mukta-m0-p23-v556
-at-twelfth-end red-white-foot place
+[twelve-ended](dvādaśāṃtagate) [red-white-foot](raktaśuklapāde) [place](vinikṣipet)
 
 ## mukta-m0-p23-v557
-Shiva-state-empire foot-consecrated own contemplate
+[shiva-sovereignty](śivatvasāmrājya) [foot-anointed](padābhiṣiktaṃ) [own](svaṃ) [contemplate](viciṃtayet)
 
 ## mukta-m0-p23-v558
-seeing limb-sprout-tooth mountain-mind
+[seeing](paśyan) [limb-by-limb](pratyaṃgamaṃ) [sprout](kūrada) [naṃ](naṃ) [gottuṃgamānasaḥ](gottuṃgamānasaḥ)
 
 ## mukta-m0-p23-v559
-as youth-delight obtains O-mother messenger
+[as](yathā) [youthful-delight](yauvanamullāsaṃ) [attains](saṃprāpnoti) [mother](aṃba) [messenger](dūtikā)
 
 ## mukta-m0-p23-v560
-gaze-pleasure directly smile awakens Ganges
+[by-gazing](ālokaneratiḥ) [directly](sākṣāt) [smile](smite) [awakens](jāgarti) [ganges](jāhnavī)
 
 ## mukta-m0-p23-v561
-Ashvins nose-region and lip supreme-nectar
+[ashvins](aśvinau) [nose-region](nāsikābhāge) [and](tu) [lip](oṣṭhe) [supreme-nectar](paramāmṛtam)
 
 ## mukta-m0-p23-v562
-sweat and Varuni goddess desire-lord I in-act
+[in-sweat](svede) [varuni-goddess](vāruṇī) [devī](devī) [desire-lord](kāmanāthaḥ) [thus](tvahaṃ) [made](kṛtau)
 
 ## mukta-m0-p23-v563
-breasts-two Meru-mountain soundless Brahman-middle
+[in-two-breasts](stanadvaye) [meru-mountain](merugirirnniḥ) [silent](śabdaṃ) [brahma-middle](brahmamadhyame)
 
 ## mukta-m0-p23-v564
-three-folds and three-worlds navel-womb cave-mother
+[in-three-folds](valitraye) [three-worlds](trailokyaṃ) [navel-womb](nābhigarbhe) [cave-mother](guhāṃbikā)
 
 ## mukta-m0-p23-v565
-nails cool moon arm-root hook-deities
+[in-nails](nakheṣu) [cool](śītāṃ) [śu](śu) [kalā](kalā) [arm-root](dormmūleṃ) [goad-deity](kuśadevatāḥ)
 
 ## mukta-m0-p23-v566
-Kaveri indeed exhalation cow action
+[kaveri](kāverī) [indeed](caiva) [exhalation](niśvāse) [godāsī](godāsī) [tkāra](tkāra) [action](karmaṇi)
 
 ## mukta-m0-p23-v567
-pure-saliva-acts mind-rest leader
+[in-pure-lip-actions](amalālāpakṛtyeṣu) [mind-rest](cittaviśrāṃti) [leader](nāyakā)
 
 ## mukta-m0-p23-v568
-speech-power pleasure-hum speech-lord sound
+[speech-lordship](vākptiḥ) [pleasant-hum](sukhahuṃkāre) [speech-lord](gīṣpatī) [kākuka-sound](kākukādhvanau)
 
 ## mukta-m0-p23-v569
-Indra mind-elevation Agni object swallows
+[indra](iṃdraḥ) [mind-elevation](cittasamunnatyām) [agni](agnir) [object](vastu) [grasps](grasītviṣi)
 
 ## mukta-m0-p23-v570
-hand-etc movement sacrifice embrace sacrifice-person
+[hand-movement](hastādicālane) [sacrifice](yajñaḥ) [embrace](āśleṣe) [sacrifice-person](yajñapūruṣaḥ)
 
 ## mukta-m0-p23-v571
-dance and Tandava goddess her body-etc whirling
+[dance](lāsyaṃ) [and](ca) [tandava](tāṃḍavaṃ) [goddess](devi) [her](tasyā) [body-etc](dehādi) [whirling](ghūrṇane)
 
 ## mukta-m0-p23-v572
-those-all occur her mouthful-object
+[those](tāni) [all](sarvāṇi) [occur](varttate) [her](tasyā) [cheek-mouthful](gaṃḍūṣavastuni)
 
 ## mukta-m0-p23-v573
-that-fruit obtains messenger nectar-mouthful by-consuming
+[that-fruit](tatphalaṃ) [obtains](labhate) [messenger](dūtī) [nectar-mouthful](sudhāgaṃḍūṣa) [by-consuming](sevanāt)
 
 ## mukta-m0-p23-v574
-mouthful first goddess hero's-bliss increasing
+[mouthful](gaṃḍūṣam) [first](ādiraṃ) [goddess](devī) [hero's](vīrasya) [bliss](ānaṃda) [increasing](varddhanam)
 
 ## mukta-m0-p23-v575
-ever-moist nectar goddess love delight and that-part
+[ever-wet](nityaklinnā) [nectar-goddess](sudhā) [devī](devī) [delight](rati) [love](prītiḥ) [ca](ca) [that-part](tadbhage)
