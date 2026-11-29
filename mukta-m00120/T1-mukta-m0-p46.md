@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-[worlds](lokānāṃ) [auspicious-increase-giving](śubhavṛddhidāyakam) [vessel](pātraṃ) [second](dvitīyaṃ) [salutation](namaḥ)
+[worlds-of](lokānāṃ) [auspicious-increase-giving](śubhavṛddhidāyakam) [this](idaṃ) [vessel](pātraṃ) [second](dvitīyaṃ) [salutation](namaḥ)
 
 ## mukta-m0-p46-v1127
-[protect](pāyāt) [fifth-letter-principle](pañcamakāratattva+sahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [salutation](namaḥ)
+[may-it-protect](pāyāt) [five-m-letter-tattva-with](pañcamakāratattvasahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [salutation](namaḥ)
 
 ## mukta-m0-p46-v1128
-[that-vessel](tat+pātraṃ+ca) [all-merit-happiness-giving](samasta+puṇya+sukha+daṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [salutation](namaḥ)
+[that-vessel-and](tatpātrañca) [all-merit-happiness-giving](samastapuṇyasukhadaṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [salutation](namaḥ)
 
 ## mukta-m0-p46-v1129
-[drunk-brahma-essence](pīta+brahma+rasaṃ) [ever-raised-hand](sadodyata+karaṃ) [vessel](pātraṃ) [worship](bhaje) [five](pañcakam)
+[yellow-brahma-rasa](pītabrahmarasaṃ) [always-raised-hand](sadodyatakaraṃ) [vessel](pātraṃ) [i-worship](bhaje) [fivefold](pañcakam)
 
 ## mukta-m0-p46-v1130
-[glorious](śrīmat) [beautiful](sundarī) [libation](tarpaṇaṃ) [liquid-essence](drava+rasaṃ) [vessel](pātraṃ+ca) [sixth](ṣaṣṭhaṃ) [worship](bhaje)
+[glorious](śrīmat) [beautiful](sundarī) [libation](tarpaṇaṃ) [liquid-rasa](dravarasaṃ) [vessel-and](pātrañca) [sixth](ṣaṣṭhaṃ) [i-worship](bhaje)
 
 ## mukta-m0-p46-v1131
-[vessel](pātraṃ) [seventh-filling](saptama+pūraṇe) [world-fear-joy](bhava+bhaya+ānandaḥ) [more](adhikaḥ) [protect](pātu) [me](mām)
+[vessel](pātraṃ) [seventh-filling](saptamapūraṇe) [world-fear-joy-more](bhavabhayānando'dhikaḥ) [may-it-protect](pātu) [me](mām)
 
 ## mukta-m0-p46-v1132
-[vessel](pātraṃ+ca) [eighth](aṣṭamam) [eight-siddhi-making](aṣṭa+siddhi+karaṇaṃ) [mature](prauḍha) [pleased](prasannaṃ) [always](sadā)
+[vessel-and](pātrañcāṣṭamam) [eight-siddhi-making](aṣṭasiddhikaraṇaṃ) [mature](prauḍha) [pleased](prasannaṃ) [always](sadā)
 
 ## mukta-m0-p46-v1133
-[vessel](pātraṃ) [which](yat) [ninth-lord-power](navanātha+śakti+sahitaṃ) [all-aims-accomplishing](sarva+artha+siddhi+pradam)
+[vessel](pātraṃ) [which](yannavanāthaśaktisahitaṃ) [nine-lord-power-with](navanāthaśaktisahitaṃ) [all-aims-accomplishment-giving](sarvārthasiddhipradam)
 
 ## mukta-m0-p46-v1134
-[thus](iti) [glorious](śrī) [all-bliss-lord-composed](sarvānanda+nātha+viracite) [all-joy-thirty-five](sarvvollāsa+pañcatriṃśad+ullāsaḥ)
+[thus](iti) [glorious-all-bliss-lord-composed](śrīsarvānandanāthaviracite) [all-ecstasy-thirty-five-ecstasy](sarvvollāsepañcatriṃśadullāsaḥ)
 
 ## mukta-m0-p46-v1135
-[option](vikalpaḥ) [not](na) [here](atra) [to-be-done](kartavyaḥ) [done](kṛte) [and](ca) [death](maraṇaṃ) [would-be](bhavet)
+[alternative](vikalpo) [not-here](nātra) [to-be-done](kartavyaḥ) [done-and](kṛte) [death](ca) [would-be](maraṇaṃ) [bhavet](bhavet)
 
 ## mukta-m0-p46-v1136
-[given](dīyamānaṃ) [great-mantra](mahā+mantraṃ) [tell](kathayāmi) [listen](śṛṇu) [beloved](priye)
+[being-given](dīyamānaṃ) [great-mantra](mahāmantraṃ) [i-tell](kathayāmi) [listen](śṛṇu) [beloved](priye)
 
 ## mukta-m0-p46-v1137
 [accepting](svīkṛtya) [auspicious](subhage) [goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
 
 ## mukta-m0-p46-v1138
-[own-vessel](sva+pātre) [reason](kāraṇe) [mixed](miśraṃ) [drink](pivet) [bliss-cause](ānanda+hetave)
+[own-vessel](svapātre) [cause](kāraṇe) [mixed](miśraṃ) [let-one-drink](pivedānandahetave)
 
 ## mukta-m0-p46-v1139
-[power-form](śakti+rūpā) [great-goddess](mahā+devī) [pure-bliss-increasing](kevala+ānanda+varddhinī)
+[power-form](śaktirūpā) [great-goddess](mahādevī) [pure-bliss-increasing](kevalānandavarddhinī)
 
 ## mukta-m0-p46-v1140
-[adept](sādhakasya) [action-bliss](kriyā+ānande) [radiant](tejīyaḥ) [form-bearing](rūpa+dhāriṇī)
+[of-practitioner](sādhakasya) [action-bliss](kriyānande) [radiant](tejīyo) [form-bearing](rūpadhāriṇī)
 
 ## mukta-m0-p46-v1141
-[thus](tathā) [woman](nārī) [man](narasya+api) [all-works-revealing](sarva+kārya+prakāśikā)
+[thus](tathā) [woman](nārī) [of-man](narasyāpi) [all-works-revealing](sarvakāryaprakāśikā)
 
 ## mukta-m0-p46-v1142
-[accepting](svīkṛtya) [reason](kāraṇaṃ) [goddess](devi) [afterward](paścāt) [works](kāryāṇi) [accomplish](sādhayet)
+[accepting](svīkṛtya) [cause](kāraṇaṃ) [goddess](devi) [afterwards](paścāt) [works](kāryāṇi) [one-should-accomplish](sādhayet)
 
 ## mukta-m0-p46-v1143
-[breath-control](prāṇāyāmaṃ) [third](gṛtīye) [and](ca) [fourth](caturthe) [japa](japam) [take](āharet)
+[pranayama](prāṇāyāmaṃ) [in-third](gṛtīye) [ca](ca) [in-fourth](caturthe) [japa](japamāharet)
 
 ## mukta-m0-p46-v1144
-[fifth](pañcamaṃ) [vessel-with](pātra+sahitaṃ) [circle](cakrasya) [mark](lakṣaṇaṃ) [auspicious](śive)
+[fifth](pañcamaṃ) [vessel-with](pātrasahitaṃ) [of-cakra](cakrasya) [mark](lakṣaṇaṃ) [shive](śive)
 
 ## mukta-m0-p46-v1145
-[sexual-union](maithunaṃ) [supreme-goddess](parameśāni) [tenth](daśama) [bliss](ānandaṃ) [perform](ācaret)
+[sexual-union](maithunaṃ) [supreme-goddess](parameśāni) [tenth](daśamānandamācaret)
 
 ## mukta-m0-p46-v1146
-[sound-bindu-seat](nāda+bindu+mayaṃ) [pīṭhaṃ](pīṭhaṃ) [haṃsa-pair](haṃsa+yugmaṃ) [manifested](prakāśitam)
+[sound-bindu-made](nādabindumayaṃ) [seat](pīṭhaṃ) [hamsa-pair](haṃsayugmaṃ) [manifested](prakāśitam)
 
 ## mukta-m0-p46-v1147
-[heart](hṛdaye) [meditate](cintayed) [god](devaṃ) [two-armed](dvibhujaṃ) [power-united](śakti+saṃyutam)
+[in-heart](hṛdaye) [one-should-meditate](cintayeddevaṃ) [god](devaṃ) [two-armed](dvibhujaṃ) [with-power](śaktisaṃyutam)
 
 ## mukta-m0-p46-v1148
-[true-consciousness-bliss-desired-boon-giving](saccit+sukha+abhīṣṭa+vara+pradānam)
+[true-consciousness-bliss-desired-boon-giving](saccit) [sukhābhīṣṭavarāpradānam](sukhābhīṣṭavarāpradānam)
 
 ## mukta-m0-p46-v1149
-[gentle-smile](mandasmitaṃ) [full-compassion-treasury](pūrṇa+kṛpā+nidhānam)
+[gentle-smile](mandasmitaṃ) [full-compassion-treasury](pūrṇakṛpānidhānam)
 
 ## mukta-m0-p46-v1150
-[glorious-guru](śrī+dguruṃ) [always](nityam) [I](ahaṃ) [salute](namāmi)
+[glorious-guru](śrīdguruṃ) [always](nityamahaṃ) [i-bow](namāmi)
