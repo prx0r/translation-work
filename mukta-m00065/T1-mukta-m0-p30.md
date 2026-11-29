@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[index-finger](tarjanī)+[ring-finger](anāmikā)+[joint](parva) [with-foot](sapāda)+[grain](yava)+[excluded](varjitam)
+[tarjani-anamika-joint](tarjanyanāmikāparva) [with-thumb-and-yava-excluded](sapādayavavarjitam)
 
 ## mukta-m0-p30-v727
-[two-angula](dvyaṅgula)+[thumb](aṅguṣṭha)+[knot](granthi) [of-these](āsāṃ)+[half-joint](parvārdha)+[nails](nakhāḥ)
+[two-angula-thumb-knot](dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ) [half-joint-nails](parvārdhagā) [nails](nakhāḥ)
 
 ## mukta-m0-p30-v728
-[nose-height](nāsotsedhaḥ)+[with-breadth](savistāra)+[two-angula](dvyaṅgula)+[double-fold](dvipuṭaḥ) [auspicious](śubhaḥ)
+[nose-height](nāsotsedhaḥ) [with-width-two-angula](savistārodvyaṅgulo) [two-fold](dvipuṭaḥ) [auspicious](śubhaḥ)
 
 ## mukta-m0-p30-v729
-[one-and-half-grain](dvyardhaṃ)+[grain](yavaṃ)+[in-fold](puṭe)+[thick](sthūle) [middle](madhye)+[twenty](viṃśaḥ)+[by-three-grains](stribhiryavaḥ)
+[one-and-half-yava](dvyardhaṃ) [yava](yavaṃ) [in-thick-fold](puṭe) [sthūle](sthūle) [middle](madhye) [vaśa](vaśa) [by-three-yava](stribhiryavaḥ)
 
 ## mukta-m0-p30-v730
-[below](adhe)+[other](aparo)+[angula](aṅgulakaṃ)+[tu](tu) [two-angula](dvyaṅgule)+[chin-position](cibukasthitiḥ)
+[below-other-angula](adhe'paro'ṅgulakaṃ) [tu](tu) [two-angula-chin-position](dvyaṅgule) [cibukasthitiḥ](cibukasthitiḥ)
 
 ## mukta-m0-p30-v731
-[nose-root-side](nāsikāmūlapārśve)+[tu](tu) [eye](locane)+[two-angula-length](dvyaṅgulāyate)
+[nose-root-side](nāsikāmūlapārśve) [tu](tu) [eyes-two-angula-length](locane) [dvyaṅgulāyate](dvyaṅgulāyate)
 
 ## mukta-m0-p30-v732
-[blue-lotus-leaf-like](indīvarābjapatrābhā) [cucumber-fruit-like](paṭolaphalavat)+[woman](striyāḥ)
+[blue-lotus-leaf-like](indīvarābjapatrābhā) [snake-gourd-fruit-like-woman](paṭolaphalavatstriyāḥ)
 
 ## mukta-m0-p30-v733
-[fifth-part](pañcamāṃśaṃ)+[becomes](bhavet)+[light](jyotiḥ) [lip-corner-thread-like](sṛkkaṇīsūtratulyataḥ)
+[fifth-part](pañcamāṃśaṃ) [becomes-light](bhavejjyotiḥ) [lip-corner-thread-equal](sṛkkaṇīsūtratulyataḥ)
 
 ## mukta-m0-p30-v734
-[half-angula-equal](ardhāṅgulasamā)+[trough](droṇī) [one-and-half-angula-long](sārdhadvyaṅguladīrghatā)
+[half-angula-equal](ardhāṅgulasamā) [trough](droṇī) [one-and-half-angula-long](sārdhadvyaṅguladīrghatā)
 
 ## mukta-m0-p30-v735
-[their](tayoḥ)+[interval-half](antarārdhaṃ) [woman](striyāṃ)+[half-grain-broad](yavārdhavistṛte)
+[their-interval-half](tayora) [taramātrārdhaṃ](taramātrārdhaṃ) [woman-yava-half-spread](striyāṃ) [yavārdhavistṛte](yavārdhavistṛte)
 
 ## mukta-m0-p30-v736
-[ears](karṇau)+[eye-length](netradvayāyāmau) [their-half](tadardha)+[breadth](vistaraḥ)+[of-them](tayoḥ)
+[ears-eye-length](karṇau) [netradayāyāmau](netradayāyāmau) [that-half-width](tadardhādvistarastayoḥ)
 
 ## mukta-m0-p30-v737
-[half-art](kalārdhaṃ)+[those-ears](tadukau)+[khalva](khalvau) [loops](pāśau)+[as-desired](yathepsitau)
+[half-kalā](kalārdhaṃ) [tuḍhukau](tuḍhukau) [khalvau](khalvau) [pāśau](pāśau) [as-desired](yathepsitau)
 
 ## mukta-m0-p30-v738
-[indra-number-angula](indrasaṅkhyāṅgulaṃ)+[after](paścāt)+[between-ears](karṇayorantaraṃ)+[know](viduḥ)
+[indra-number-angula](indrasaṅkhyāṅgulaṃ) [after-ears-interval](paścātkarṇayorantaraṃ) [know](viduḥ)
 
 ## mukta-m0-p30-v739
-[forehead](lalāṭaḥ)+[eight-angula-length](aṣṭāṅgulāyāmaḥ)+[three-angula](tryaṅgulaḥ)+[temple](śaṅkhaḥ)+[called](ucyate)
+[forehead-eight-angula-length](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [śaṅkha](śaṅkha) [called](ucyate)
 
 ## mukta-m0-p30-v740
-[seven-angula](saptāṅgulau)+[cheeks](kapolau)+[tu](tu) [with-angula](sāṅgulau)+[with-grain-height](sayavocchrayau)
+[seven-angula-cheeks](saptāṅgulau) [kapolau](kapolau) [tu](tu) [with-angula-yava-height](sāṅgulau) [sayavocchrayau](sayavocchrayau)
 
 ## mukta-m0-p30-v741
-[jaw](hanū)+[kalā-three-long](kalātradīrghau) [four-kalā](caturkalāḥ)+[chin-rise](cibukodgamaḥ)
+[jaws-kalā-three-long](hanū) [kalātradīrghau](kalātradīrghau) [vdikalaścibukodgamaḥ](vdikalaścibukodgamaḥ)
 
 ## mukta-m0-p30-v742
-[shoulder](skandhaḥ)+[eight-angula-breadth](aṣṭāṅgulavistāraḥ)+[its-length](tadāyāmaḥ)+[four-kalā](catuṣkalā)
+[shoulder-eight-angula-width](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā)
 
 ## mukta-m0-p30-v743
-[breadth](vistāraḥ)+[elbow](kūrparaḥ)+[from-that](tasmāt)+[five-angula](bhūtāṅgulaiḥ)+[grains](yavaiḥ)+[thus](tathā)
+[width-elbow](vistāraḥ) [kūrparastasmādbhūtāṅgulairyavaistathā](kūrparastasmādbhūtāṅgulairyavaistathā)
 
 ## mukta-m0-p30-v744
-[four-angula-breadth](caturaṅgulavistāraḥ)+[wrist](maṇibandhaḥ)+[declared](prakīrtitaḥ)
+[four-angula-width](caturaṅgulavistāro) [wrist](maṇibandhaḥ) [declared](prakīrtitaḥ)
 
 ## mukta-m0-p30-v745
-[between-breasts](stanayorantaraṃ)+[palm](tālaṃ) [their-ends](tayoḥ)+[prāntau](prāntau)+[two-eyes](dvinetrakau)
+[breasts-interval-palm](stanayorantaraṃ) [tālaṃ](tālaṃ) [their-ends-two-eyes](tayoḥ) [prāntau](prāntau) [dvinetrakau](dvinetrakau)
 
 ## mukta-m0-p30-v746
-[navel](nābhiḥ)+[clockwise](pradakṣiṇāvartā) [depressed](nimnataḥ)+[half-angula-risen](ardhāṅguloditā)
+[navel-clockwise](nābhiḥ) [pradakṣiṇāvartā](pradakṣiṇāvartā) [depressed-half-angula-raised](nimnato'rdhāṅguloditā)
 
 ## mukta-m0-p30-v747
-[heart](hṛd)+[twenty-angula](viṃśatyaṅgulaṃ)+[said](proktaṃ) [navel-region](nābhideśaḥ)+[fourteen](caturdaśa)
+[heart-twenty-angula](hṛdviṃśatyaṅgulaṃ) [proktaṃ](proktaṃ) [navel-region-fourteen](nābhideśaścaturdaśa)
 
 ## mukta-m0-p30-v748
-[fifteen-angula](pañcādaśāṅgulaṃ) [chest](vakṣaḥ) [heart-region](hṛddeśaḥ)+[without-five](pañcabhirvinā)
+[fifteen-angula](pañcādaśāṅgulaṃ) [chest](vakṣo) [heart-region-five-less](hṛddeśaḥ) [pañcabhirvinā](pañcabhirvinā)
 
 ## mukta-m0-p30-v749
-[waist](kaṭiḥ)+[by-girdle](saṃveṣṭanena)+[said](uktā) [hundred](śatāt)+[ca](ca)+[two-more-angula](dvyadhikāṅgulā)
+[waist-girdle](kaṭiḥ) [saṃveṣṭanenoktā](saṃveṣṭanenoktā) [śatācca](śatācca) [dvyadhikāṅgulā](dvyadhikāṅgulā)
 
 ## mukta-m0-p30-v750
-[four-eye-breadth](caturnetrapravistārau) [elephant-temples-like](gajakumbhopamau)+[auspicious](śubhau)
+[four-eye-width](caturnetrapravistārau) [elephant-temples-like](gajakumbhopamau) [auspicious](śubhau)
