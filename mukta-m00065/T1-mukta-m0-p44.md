@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-[rakṣaḥ](rakṣodvitayakumbhīra) [dvitaya](rakṣodvitayakumbhīra) [kumbhīra](rakṣodvitayakumbhīra) [sarpa](sarpacakrāsyakaṃ) [cakra](sarpacakrāsyakaṃ) [āsya](sarpacakrāsyakaṃ) [ca](ca) [bham](bham)
+[rakṣa+dvitaya+kumbhīra](rakṣodvitayakumbhīra) [sarpa+cakra+asyaka](sarpacakrāsyakaṃ) [ca](ca) [bham](bham)
 
 ## mukta-m0-p44-v1077
-[aśvinau](aśvinau) [ca](ca) [yamaḥ](yamo) [vahniḥ](vahniḥ) [prajāpatiḥ](prajendrenduharo'ditiḥ) [indraḥ](prajendrenduharo'ditiḥ) [somaḥ](prajendrenduharo'ditiḥ) [hariḥ](prajendrenduharo'ditiḥ) [aditiḥ](prajendrenduharo'ditiḥ)
+[aśvinau](aśvinau) [ca](ca) [yamaḥ](yamo) [vahniḥ](vahniḥ) [prajā+indra+indu+hara+aditiḥ](prajendrenduharo'ditiḥ)
 
 ## mukta-m0-p44-v1078
-[tvaṣṭā](tvaṣṭā) [vāyuḥ](vāyuḥ) [surendraḥ](surendro'gnirmitrendrau) [agniḥ](surendro'gnirmitrendrau) [mitraḥ](surendro'gnirmitrendrau) [indrau](surendro'gnirmitrendrau) [yātu](yāvatpāmpatiḥ) [patiḥ](yāvatpāmpatiḥ)
+[tvaṣṭā](tvaṣṭā) [vāyuḥ](vāyuḥ) [surendraḥ](surendro'gnirmitrendrau) [yāvat+pām+patiḥ](yāvatpāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-[viṣṇuḥ](viṣṇurvasurajaikādipādahirbudhna) [vasuḥ](viṣṇurvasurajaikādipādahirbudhna) [aja](viṣṇurvasurajaikādipādahirbudhna) [eka](viṣṇurvasurajaikādipādahirbudhna) [ādi](viṣṇurvasurajaikādipādahirbudhna) [pāda](viṣṇurvasurajaikādipādahirbudhna) [ahi](viṣṇurvasurajaikādipādahirbudhna) [budhna](viṣṇurvasurajaikādipādahirbudhna) [pūṣā](pūṣakāḥ)
+[viṣṇuḥ](viṣṇurvasurajaikādipādahirbudhna) [vasuḥ](vasurajaikādipādahirbudhna) [aja+eka+ādi+pāda+ahi+budhna](ajaikādipādahirbudhna) [pūṣa+kāḥ](pūṣakāḥ)
 
 ## mukta-m0-p44-v1080
-[pumān](pumān) [gadī](gadī) [savīṇā](savīṇā) [ca](ca) [yoṣit](yoṣitta) [mithunaṃ](mithunaṃ) [dhanuḥ](dhanuḥ)
+[pumān](pumān) [gadī](gadī) [savīṇā](savīṇā) [ca](ca) [yoṣit](yoṣitta) [nmithunaṃ](nmithunaṃ) [dhanuḥ](dhanuḥ)
 
 ## mukta-m0-p44-v1081
-[strī](strī) [nauḥ](naustholkāsibhṛtkanyā) [ulkā](naustholkāsibhṛtkanyā) [asi](naustholkāsibhṛtkanyā) [bhṛt](naustholkāsibhṛtkanyā) [kanyā](naustholkāsibhṛtkanyā) [tulādhāraḥ](tulādhāro) [naraḥ](narastulā) [tulā](tulā)
+[strī](strī) [nauḥ](naustholkāsibhṛtkanyā) [tulā+dhāraḥ](tulādhāro) [naraḥ](narastulā) [tulā](tulā)
 
 ## mukta-m0-p44-v1082
-[meṣa](meṣādyāḥ) [ādyaḥ](meṣādyāḥ) [pañca](pañca) [ca](ca) [eva](caivānye) [anye](caivānye) [sva](svanāmatulyarūpakāḥ) [nāma](svanāmatulyarūpakāḥ) [tulya](svanāmatulyarūpakāḥ) [rūpaka](svanāmatulyarūpakāḥ)
+[meṣa+ādyāḥ](meṣādyāḥ) [pañca](pañca) [ca+eva+anye](caivānye) [sva+nāma+tulya+rūpakāḥ](svanāmatulyarūpakāḥ)
 
 ## mukta-m0-p44-v1083
-[hema](hemābhaḥ) [ābhaḥ](hemābhaḥ) [sakirīṭaḥ](sakirīṭaśca) [ca](sakirīṭaśca) [devarājaḥ](devarājaḥ) [surāvṛtaḥ](surāvṛtaḥ)
+[hema+ābhaḥ](hemābhaḥ) [sa+kirīṭaḥ](sakirīṭaśca) [ca](ca) [devarājaḥ](devarājaḥ) [surā+vṛtaḥ](surāvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-[chāga](chāgasthaḥ) [sthaḥ](chāgasthaḥ) [sākṣa](sākṣasūtrograḥ) [sūtra](sākṣasūtrograḥ) [ugraḥ](sākṣasūtrograḥ) [saptārciḥ](saptārciḥ) [śakti](śaktidhārakaḥ) [dhārakaḥ](śaktidhārakaḥ)
+[chāga+sthaḥ](chāgasthaḥ) [sākṣa+sūtra+ugraḥ](sākṣasūtrograḥ) [sapta+arciḥ](saptārciḥ) [śakti+dhārakaḥ](śaktidhārakaḥ)
 
 ## mukta-m0-p44-v1085
-[rakta](raktahṛkpāśabhṛtkṛṣṇo) [hṛd](raktahṛkpāśabhṛtkṛṣṇo) [pāśa](raktahṛkpāśabhṛtkṛṣṇo) [bhṛt](raktahṛkpāśabhṛtkṛṣṇo) [kṛṣṇaḥ](raktahṛkpāśabhṛtkṛṣṇo) [mahiṣa](mahiṣasthogradūtavān) [stha](mahiṣasthogradūtavān) [ugra](mahiṣasthogradūtavān) [dūta](mahiṣasthogradūtavān) [vān](mahiṣasthogradūtavān)
+[rakta+hṛd+pāśa+bhṛt+kṛṣṇaḥ](raktahṛkpāśabhṛtkṛṣṇo) [mahiṣa+stha+ugra+dūta+vān](mahiṣasthogradūtavān)
 
 ## mukta-m0-p44-v1086
-[puṃsthita](puṃsthita) [khaḍga](khaḍgahastaśca) [hastaḥ](khaḍgahastaśca) [ca](khaḍgahastaśca) [nīla](nīlābho) [ābhaḥ](nīlābho) [rākṣasa](rākṣasāvṛtaḥ) [āvṛtaḥ](rākṣasāvṛtaḥ)
+[puṃ+sthita](puṃsthita) [khaḍga+hastaḥ](khaḍgahastaśca) [ca](ca) [nīla+ābhaḥ](nīlābho) [rākṣasa+āvṛtaḥ](rākṣasāvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-[sarva](sarvābharaṇasaṃyukto) [ābharaṇa](sarvābharaṇasaṃyukto) [saṃyuktaḥ](sarvābharaṇasaṃyukto) [varūṇaḥ](varūṇaḥ) [pīta](pītavastrabhṛt) [vastra](pītavastrabhṛt) [bhṛt](pītavastrabhṛt)
+[sarva+ābharaṇa+saṃyuktaḥ](sarvābharaṇasaṃyukto) [varūṇaḥ](varūṇaḥ) [pīta+vastra+bhṛt](pītavastrabhṛt)
 
 ## mukta-m0-p44-v1088
-[rakta](raktakṣo) [akṣaḥ](raktakṣo) [rakta](raktavāsaśca) [vāsaḥ](raktavāsaśca) [ca](raktavāsaśca) [mṛga](mṛgasthaścaṅkuśī) [sthaḥ](mṛgasthaścaṅkuśī) [aṅkuśī](mṛgasthaścaṅkuśī) [dhvajī](dhvajī)
+[rakta+kṣa](raktakṣo) [rakta+vāsaḥ](raktavāsaśca) [ca](ca) [mṛga+sthaḥ](mṛgasthaścaṅkuśī) [caṅkuśī](caṅkuśī) [dhvajī](dhvajī)
 
 ## mukta-m0-p44-v1089
-[dhaneśaḥ](dhaneśo) [varadaḥ](varadaḥ) [kāryaḥ](kāryo) [nānā](nānābharaṇamaṇḍitaḥ) [ābharaṇa](nānābharaṇamaṇḍitaḥ) [maṇḍitaḥ](nānābharaṇamaṇḍitaḥ)
+[dhaneśaḥ](dhaneśo) [varadaḥ](varadaḥ) [kāryaḥ](kāryo) [nānā+ābharaṇa+maṇḍitaḥ](nānābharaṇamaṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-[īśānaḥ](īśāno'hīndubhṛccaite) [ahi](īśāno'hīndubhṛccaite) [indu](īśāno'hīndubhṛccaite) [bhṛt](īśāno'hīndubhṛccaite) [ca](īśāno'hīndubhṛccaite) [ete](īśāno'hīndubhṛccaite) [lokapālāḥ](lokapālā) [dvibāhavaḥ](dvibāhavaḥ)
+[īśānaḥ](īśāno'hīndubhṛccaite) [ahi+indu+bhṛt](ahīndubhṛt) [ca+ete](caite) [lokapālāḥ](lokapālā) [dvi+bāhavaḥ](dvibāhavaḥ)
 
 ## mukta-m0-p44-v1091
-[viśvakarmā](viśvakarmā) [sadā](sadā) [gauraḥ](gauro) [jñāna](jñānamudrākṣasūtrabhṛt) [mudrā](jñānamudrākṣasūtrabhṛt) [akṣa](jñānamudrākṣasūtrabhṛt) [sūtra](jñānamudrākṣasūtrabhṛt) [bhṛt](jñānamudrākṣasūtrabhṛt)
+[viśvakarmā](viśvakarmā) [sadā](sadā) [gauraḥ](gauro) [jñāna+mudrā+akṣa+sūtra+bhṛt](jñānamudrākṣasūtrabhṛt)
 
 ## mukta-m0-p44-v1092
-[ālīḍha](ālīḍhakaraṇāsaktaṃ) [karaṇa](ālīḍhakaraṇāsaktaṃ) [āsaktaṃ](ālīḍhakaraṇāsaktaṃ) [mahā](mahākāyaṃ) [kāyaṃ](mahākāyaṃ) [su](subhīṣaṇam) [bhīṣaṇam](subhīṣaṇam)
+[ālīḍha+karaṇa+āsaktaṃ](ālīḍhakaraṇāsaktaṃ) [mahā+kāyaṃ](mahākāyaṃ) [su+bhīṣaṇam](subhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-[pīta](pītadhvajadharaṃ) [dhvaja](pītadhvajadharaṃ) [dharaṃ](pītadhvajadharaṃ) [vāme](vāme) [tarjanīṃ](tarjanīṃ) [vā](vā) [hṛd](hṛdagrataḥ) [agrataḥ](hṛdagrataḥ)
+[pīta+dhvaja+dharaṃ](pītadhvajadharaṃ) [vāme](vāme) [tarjanīṃ](tarjanīṃ) [vā](vā) [hṛd+agrataḥ](hṛdagrataḥ)
 
 ## mukta-m0-p44-v1094
-[saṃpīḍya](saṃpīḍya) [rākasa](rākasān) [padbhyāṃ](padbhyāṃ) [muñcan](muñcannādaṃ) [nādaṃ](muñcannādaṃ) [marut](marutsutam) [sutam](marutsutam)
+[saṃpīḍya](saṃpīḍya) [rākasa+ān](rākasān) [padbhyāṃ](padbhyāṃ) [muñcan](muñcannādaṃ) [nādaṃ](nādaṃ) [marut+sutam](marutsutam)
 
 ## mukta-m0-p44-v1095
-[skandha](skandhayakṣānvitā) [yakṣa](skandhayakṣānvitā) [anvitā](skandhayakṣānvitā) [nityaṃ](nityaṃ) [kartavyā](kartavyā) [yoṣit](yoṣidanvitāḥ) [anvitāḥ](yoṣidanvitāḥ)
+[skandha+yakṣa+anvitā](skandhayakṣānvitā) [nityaṃ](nityaṃ) [kartavyā](kartavyā) [yoṣit+anvitāḥ](yoṣidanvitāḥ)
 
 ## mukta-m0-p44-v1096
-[mālā](mālābhṛto'thavā) [bhṛtaḥ](mālābhṛto'thavā) [athavā](mālābhṛto'thavā) [hṛṣṭāḥ](hṛṣṭāḥ) [kha](khasthā) [sthāḥ](khasthā) [vidyādharaḥ](vidyādharāḥ) [sadā](sadā)
+[mālā+bhṛtaḥ](mālābhṛto'thavā) [athavā](athavā) [hṛṣṭāḥ](hṛṣṭāḥ) [kha+sthā](khasthā) [vidyādharāḥ](vidyādharāḥ) [sadā](sadā)
 
 ## mukta-m0-p44-v1097
-[piṅga](piṅgavarvara) [varvara](piṅgavarvara) [keśa](keśāśva) [aśva](keśāśva) [vetālāḥ](vetālā) [vikṛta](vikṛtānanāḥ) [ānanāḥ](vikṛtānanāḥ)
+[piṅga+varvara+keśa+āśva](piṅgavarvara) [vetālāḥ](vetālā) [vikṛta+ānanāḥ](vikṛtānanāḥ)
 
 ## mukta-m0-p44-v1098
-[kapāla](kapālamālinaḥ) [mālinaḥ](kapālamālinaḥ) [śūla](śūladhārīṇaḥ) [dhārīṇaḥ](śūladhārīṇaḥ) [kṣetra](kṣetrapālakāḥ) [pālakāḥ](kṣetrapālakāḥ)
+[kapāla+mālinaḥ](kapālamālinaḥ) [śūla+dhārīṇaḥ](śūladhārīṇaḥ) [kṣetra+pālakāḥ](kṣetrapālakāḥ)
 
 ## mukta-m0-p44-v1099
-[kṛśāḥ](kṛśā) [mahā](mahodarāḥ) [udarāḥ](mahodarāḥ) [pretāḥ](pretā) [khalu](khalva) [gallāḥ](gallāśca) [ca](gallāśca) [lomaśāḥ](lomaśāḥ)
+[kṛśāḥ](kṛśā) [mahā+udarāḥ](mahodarāḥ) [pretāḥ](pretā) [khalu+gallāḥ](khalvagallāśca) [ca](ca) [lomaśāḥ](lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-[sva](svāṅgavarṇadharāḥ) [aṅga](svāṅgavarṇadharāḥ) [varṇa](svāṅgavarṇadharāḥ) [dharāḥ](svāṅgavarṇadharāḥ) [sarvāḥ](sarvā) [yathā](yathoktaṃ) [uktaṃ](yathoktaṃ) [brahma](brahmayāmale) [yāmale](brahmayāmale)
+[sva+aṅga+varṇa+dharāḥ](svāṅgavarṇadharāḥ) [sarvāḥ](sarvā) [yathā+uktaṃ](yathoktaṃ) [brahma+yāmale](brahmayāmale)

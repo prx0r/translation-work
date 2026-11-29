@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p51-v1251
-[tasmāt+liṅga+anugam](tasmālliṅgānugaṃ) [pīṭham](pīṭhaṃ) [kartavyam](kartavyaṃ) [kartṛ+jīvane](kartṛjīvane)
+therefore [tasmāt] liṅga-following [liṅgānugaṃ] pedestal [pīṭhaṃ] to-be-made [kartavyaṃ] maker-life [kartṛjīvane]
 
 ## mukta-m0-p51-v1252
-[yadi](yadi) [syāt](syāt) [pīḍyate](pīḍyate) [rogaiḥ](rogaiḥ) [kartā](kartā) [rāṣṭram](rāṣṭraṃ) [guruḥ+tathā](gurūstathā)
+if [yadi] be [syāt] afflicted [pīḍyate] diseases [rogaiḥ] maker [kartā] kingdom [rāṣṭraṃ] guru [gurūs] thus [tathā]
 
 ## mukta-m0-p51-v1253
-[ucchrayeṇa](ucchrayeṇa) [tri+liṅgānām](triliṅgānāṃ) [na](na) [nyūnaḥ](nyūno) [na](na) [adhikaḥ](adhiko) [hareḥ](hareḥ)
+by-height [ucchrayeṇa] three-liṅgas [triliṅgānāṃ] not [na] less [nyūno] not [na] greater [adhiko] of-Hari [hareḥ]
 
 ## mukta-m0-p51-v1254
-[muni+sārdha+adhikaiḥ](munisārdhādhikaiḥ) [śambhum](śambhuṃ) [kuryāt](kuryād) [āḍhyam](āḍhyaṃ) [vasoḥ](vasor) [harim](harim)
+sages-half-more [munisārdhādhikaiḥ] Śambhu [śambhuṃ] make [kuryāt] wealthy [āḍhyaṃ] wealth-Hari [vasorharim]
 
 ## mukta-m0-p51-v1255
-[pāda+ūna+aṣṭāṃśataḥ](pādonāṣṭāṃśato) [brahmā](brahmā) [kāryam](kāryaṃ) [ca](ca) [anāḍhyakam](anāḍhyakaṃ) [kvacit](kvacit)
+quarter-eighth [pādonāṣṭāṃśato] Brahmā [brahmā] to-be-made [kāryaṃ] and [ca] not-wealthy [anāḍhyakaṃ] sometimes [kvacit]
 
 ## mukta-m0-p51-v1256
-[ekam](ekaṃ) [surārcite](surārcite) [liṅge](liṅge) [brahmā](brahmā) [sapta+aṃśake](saptāṃśake) [dhruvam](dhruvam)
+one [ekaṃ] god-worshipped [surārcite] liṅga [liṅge] Brahmā [brahmā] seventh-part [saptāṃśake] certainly [dhruvam]
 
 ## mukta-m0-p51-v1257
-[sitādi+varṇa+avarṇānām](sitādivarṇāvarṇānāṃ) [pīṭha+ādyāḥ](pīṭhādyā) [na](na) [vivarṇajāḥ](vivarṇajāḥ)
+white-etc-colors [sitādivarṇāvarṇānāṃ] pedestal-etc [pīṭhādyā] not [na] discolored-born [vivarṇajāḥ]
 
 ## mukta-m0-p51-v1258
-[ratnajāḥ](ratnajā) [vā](vā) [atha](atha) [lohaiḥ+vā](lohairvā) [viśeṣāt](viśeṣāt) [kīrtaye+adhunā](kīrtaye'dhunā)
+gem-born [ratnajā] or [vā] then [atha] metals [lohaiḥ] or [vā] especially [viśeṣāt] for-fame [kīrtaye] now [adhunā]
 
 ## mukta-m0-p51-v1259
-[vaiḍūrya+ādi+uttame](vaiḍūryādyuttame) [nityam](nityaṃ) [hema+jā](hemajā) [piṇḍikā](piṇḍikā) [varā](varā)
+vaiḍūrya-etc [vaiḍūryādyuttame] always [nityaṃ] gold-born [hemajā] piṇḍikā [piṇḍikā] excellent [varā]
 
 ## mukta-m0-p51-v1260
-[bhāga+drayam+athikam](bhāgadrayamathikaṃ) [vā](vā) [vinyaset](vinyaset) [piṇḍikā+vaṭau](piṇḍikāvaṭau)
+portion-three-more [bhāgadrayamathikaṃ] or [vā] place [vinyaset] piṇḍikā-pit [piṇḍikāvaṭau]
 
 ## mukta-m0-p51-v1261
-[mekhalā+ādi+vibhāgaḥ](mekhalādivibhāgo) [asyāḥ](asyāḥ) [pūrvavat](pūrvavat) [samudāhṛtaḥ](samudāhṛtaḥ)
+girdle-etc-division [mekhalādivibhāgo] of-it [asyāḥ] as-before [pūrvavat] declared [samudāhṛtaḥ]
 
 ## mukta-m0-p51-v1262
-[na](na) [nyūnam](nyūnaṃ) [na](na) [adhikam](adhikaṃ) [mānāt](mānāt) [śobhanam](śobhanaṃ) [śvabhram](śvabhram) [iṣyate](iṣyate)
+not [na] less [nyūnaṃ] not [na] more [adhikaṃ] than-measure [mānāt] beautiful [śobhanaṃ] pit [śvabhram] will-be [iṣyate]
 
 ## mukta-m0-p51-v1263
-[pīṭha+doṣāt](pīṭhadoṣāt) [kṣayaḥ](kṣayo) [nāryāḥ](nāryāḥ) [kāraḥ](kāro) [kartum](kartuṃ) [ca](ca) [sarvadā](sarvadā)
+pedestal-defect [pīṭhadoṣāt] destruction [kṣayo] of-woman [nāryāḥ] maker [kāro] to-do [kartuṃ] and [ca] always [sarvadā]
 
 ## mukta-m0-p51-v1264
-[bhukti+mukti+ubhaya+prāptyai](bhuktimuktyubhayaprāptyai) [anyaḥ](anyaḥ) [kāmyasya](kāmyasya) [hetave](hetave)
+enjoyment-liberation-both-attainment [bhuktimuktyubhayaprāptyai] other [anyaḥ] of-desired [kāmyasya] cause [hetave]
 
 ## mukta-m0-p51-v1265
-[padma+ardha+indu+gaṇa+ākhyā](padmārdhendugaṇākhyā) [ca](ca) [kāmadā](kāmadā) [śubha+mastake](śubhamastake)
+lotus-half-moon-count-named [padmārdhendugaṇākhyā] and [ca] desire-giving [kāmadā] auspicious [śubha] on-head [mastake]
 
 ## mukta-m0-p51-v1266
-[dvi+mekhalā](dvimekhalā) [ca](ca) [veda+asrā](vedāsrā) [bhadrā](bhadrā) [yoga+ṛddhi+dāyinī](yogarddhidāyinī)
+two-girdle [dvimekhalā] and [ca] four-cornered [vedāsrā] auspicious [bhadrā] yoga-prosperity-giving [yogarddhidāyinī]
 
 ## mukta-m0-p51-v1267
-[ṣaḍ+asrā](ṣaḍasrā) [āyuḥ](āyuḥ) [pradā](pradā) [vajrī](vajrī) [mekhalā+tritaya+anvitā](mekhalātritayānvitā)
+six-cornered [ṣaḍasrā] life-giving [āyuḥpradā] vajrī [vajrī] three-girdles-endowed [mekhalātritayānvitā]
 
 ## mukta-m0-p51-v1268
-[maṇḍalā](maṇḍalā) [pūrṇa+candra+ābhā](pūrṇacandrābhā) [tu](tu) [artha+dā](arthadā) [pañca+mekhalā](pañcamekhalā)
+circular [maṇḍalā] full-moon-like [pūrṇacandrābhā] quick-wealth-giving [tvarthadā] five-girdle [pañcamekhalā]
 
 ## mukta-m0-p51-v1269
-[candra+ambu+rupa+parāmai](candrāmburuparāmai) [kā+agni+dyamśaiḥ](kāgnidyaṃśaistithi) [tithi](tithi) [bhājitaiḥ](bhājitaiḥ)
+moon-water-etc [candrāmburuparāmai] ka-agni-parts [kāgnidyaṃśaiḥ] tithi [tithi] divided [bhājitaiḥ]
 
 ## mukta-m0-p51-v1270
-[vṛttā](vṛttā) [padma+puṭa+ākārā](padmapuṭākārā) [karṇikā](karṇiko) [bhaya+cumbitā](bhayacumbitā)
+round [vṛttā] lotus-cup-shaped [padmapuṭākārā] karṇikā [karṇiko] fear-kissed [bhayacumbitā]
 
 ## mukta-m0-p51-v1271
-[aṣṭa+koṇā](aṣṭakoṇā) [gaṇa+ākhyātā](gaṇākhyātā) [mukti+dā](muktidā) [syāt](syād) [dvi+mekhalā](dvimekhalā)
+eight-cornered [aṣṭakoṇā] gaṇa-named [gaṇākhyātā] liberation-giving [muktidā] be [syāt] two-girdle [dvimekhalā]
 
 ## mukta-m0-p51-v1272
-[pūrva+uktam](pūrvoktam) [mekhalā+garta+nāla+kādi+samanvitā](mekhalāgartanālakādisamanvitā)
+previously-said-girdle-pit-stalk-etc-endowed [pūrvoktamekhalāgartanālakādisamanvitā]
 
 ## mukta-m0-p51-v1273
-[vistara+ucchraya+nāla+ādi](vistarokchrayanālādi) [sarvam](sarbaṃ) [pūrva+uditam](pūrvoṃditaṃ) [kramāt](kramāt)
+width-height-stalk-etc [vistarokchrayanālādi] all [sarbaṃ] previously-said [pūrvoṃditaṃ] in-order [kramāt]
 
 ## mukta-m0-p51-v1274
-[saṃveṣṭya](saṃveṣṭya) [vartayet](vartayet) [piṇḍīm](piṇḍīṃ) [kartuḥ](kartuḥ) [kāma+prasādhikam](kāmaprasādhikam)
+wrapping [saṃveṣṭya] make-piṇḍī [vartayetpiṇḍīṃ] maker's [kartuḥ] desire-accomplishing [kāmaprasādhikam]
 
 ## mukta-m0-p51-v1275
-[mārūtīm](mārūtīṃ) [dhānadīm](dhānadīṃ) [raudrīm](raudrīṃ) [vaiṣṇavīm](vaiṣṇāvīṃ) [brahma+jām](brahmajāṃ) [sadā](sadā)
+Maruti [mārūtīṃ] wealth-giving [dhānadīṃ] Rudra [raudrīṃ] Vaishnava [vaiṣṇāvīṃ] Brahma-born [brahmajāṃ] always [sadā]
