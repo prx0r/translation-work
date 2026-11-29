@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[vedāṃśa](vedāṃśa) [pātana](pātanāt) [koṇa](koṇa) [marṭāśa](marṭāśaiḥ) [atha](atha) [kambala](kambalam)
+[veda-part-fall](vedāṃśapātanātkoṇa) [mortal-share](marṭāśairatha) [blanket](kambalam)
 
 ## mukta-m0-p43-v1052
-[tryaṃśa](tryaṃśa) [praveśana](praveśanāt) [kaṇṭha](kaṇṭhāt) [ekaika](ekaika) [nirgama](nirgamaṃ) [khura](khuram)
+[three-part-entry](tryaṃśapraveśanātkaṇṭhādekaikanirgamaṃ) [hoof](khuram)
 
 ## mukta-m0-p43-v1053
-[ghaṇṭā](ghaṇṭāṃ) [ca](ca) [mekhalā](mekhalāṃ) [ca](ca) [eva](eva) [kuryāt](kuryāt) [śṛṅga](śṛṅgāṇi) [koṇataḥ](koṇataḥ)
+[bell](ghaṇṭāṃ) [girdle](ca) [mekhalā](mekhalāṃ) [caiva](caiva) [horns](kuryāchṛṅgāṇi) [corner](koṇataḥ)
 
 ## mukta-m0-p43-v1054
-[prālambya](prālambya) [āsakta](āsakta) [revanta](revanta) [chatra](chatra) [dhāra](dhārā) [ādi](ādibhiḥ) [yuta](yutaḥ)
+[pendant-attached](prālambyāsakta) [revanta](revanta) [parasol-ray-etc](śchatradhārādibhiryutaḥ)
 
 ## mukta-m0-p43-v1055
-[nānā](nānā) [ratna](ratna) [su](su) [veśa](veśa) [āḍhya](āḍhyāḥ) [caṇḍa](caṇḍa) [tejas](tejāḥ) [svabhāva](svabhāva) [ja](jāḥ)
+[various-gem-beautiful-rich](nānāratnasuveśāḍhyā) [fierce-radiance](caṇḍatejāḥ) [natural-born](svabhāvajāḥ)
 
 ## mukta-m0-p43-v1056
-[soma](somaṃ) [saumya](saumyaṃ) [tathā](tathā) [śveta](śvetaṃ) [kuṇḍikā](kuṇḍikā) [jāpya](jāpya) [mālin](mālinam)
+[moon](somaṃ) [gentle](saumyaṃ) [thus](tathā) [white](śvetaṃ) [kundika-japa-garland](kuṇḍikājāpyamālinam)
 
 ## mukta-m0-p43-v1057
-[budha](budhaṃ) [śyāma](śyāmaṃ) [yuvāna](yuvānaṃ) [ca](ca) [rūpiṇa](rūpiṇaṃ) [cāpa](cāpa) [pāṇi](pāṇinam)
+[mercury](budhaṃ) [dark](śyāmaṃ) [youthful](yuvānaṃ) [ca](ca) [form-bearing](rūpiṇaṃ) [bow-handed](cāpapāṇinam)
 
 ## mukta-m0-p43-v1058
-[yāmya](yāmya) [eka](eka) [akṣa](akṣaṃ) [sita](sitaṃ) [śukra](śukraṃ) [kuṇḍikā](kuṇḍikā) [mantra](mantra) [mālikā](mālikam)
+[south-one-eyed](yāmyekākṣaṃ) [white](sitaṃ) [venus](śukraṃ) [kundika-mantra-garland](kuṇḍikāmantramālikam)
 
 ## mukta-m0-p43-v1059
-[vyāvṛtta](vyāvṛttāsyaṃ) [āsya](āsyaṃ) [saha](saha) [āsya](āsyaṃ) [ca](ca) [piṅga](piṅga) [bhrū](bhrū) [śmaśru](śmaśru) [locana](locanam)
+[turned-face](vyāvṛttāsyaṃ) [with-smile](sahāsyaṃ) [ca](ca) [tawny-brow-beard-eye](piṅgabhrūśmaśrulocanam)
 
 ## mukta-m0-p43-v1060
-[triphaṇa](triphaṇaṃ) [dhūmra](dhūmra) [varṇa](varṇa) [ābha](ābhaṃ) [nara](nara) [nāga](nāga) [ardha](ardha) [rūpiṇa](rūpiṇam)
+[three-hooded](triphalaṃ) [smoke-colored](dhūmravarṇābhaṃ) [man-naga-half-form](naranāgārdharūpiṇam)
 
 ## mukta-m0-p43-v1061
-[etān](etāṃs) [tu](tu) [dvibhuja](dvibhujān) [sarva](sarvān) [bhūṣaṇa](bhūṣaṇa) [ambara](ambara) [saṃyuta](saṃyutān)
+[these](etāṃstu) [two-armed-all](dvibhujānsarvān) [ornament-garment-equipped](bhūṣaṇāmbarasaṃyutān)
 
 ## mukta-m0-p43-v1062
-[śakaṭa](śakaṭaṃ) [medha](medha) [eteṣām](eteṣām) [adhas](adho) [yāna](yānaṃ) [kramāt](kramāt) [sadā](sadā)
+[cart](śakaṭaṃ) [medha](medham) [these-below](eteṣāmadho) [vehicle](yānaṃ) [in-order-always](kramātsadā)
 
 ## mukta-m0-p43-v1063
-[sita](sitaḥ) [sahasra](sahasra) [bhoga](bhogaḥ) [hīśvara](hīśvaraḥ) [kuvalaya](kuvalaya) [anvita](anvitaḥ)
+[white](sitaḥ) [thousand-hooded](sahasrabhogo) [lord](hīśvaraḥ) [blue-lotus-equipped](kuvalayānvitaḥ)
 
 ## mukta-m0-p43-v1064
-[kṛṣṇa](kṛṣṇaḥ) [karkoṭaka](karkoṭakaḥ) [kaṇṭhe](kaṇṭhe) [śulka](śulka) [rekhā](rekhā) [traya](traya) [anvita](anvitaḥ)
+[black](kṛṣṇaḥ) [karkotaka](karkoṭakaḥ) [throat](kaṇṭhe) [three-stripe-marked](śulkarekhātrayānvitaḥ)
 
 ## mukta-m0-p43-v1065
-[śaṅkha](śaṅkha) [varṇa](varṇo) [mahāpadma](mahāpadmo) [mastake](mastake) [kṛṣṇa](kṛṣṇa) [śūla](śūla) [dhṛk](dhṛk)
+[conch-colored](śaṅkhavarṇo) [great-lotus](mahāpadmo) [head](mastake) [black-trident-bearing](kṛṣṇaśūladhṛk)
 
 ## mukta-m0-p43-v1066
-[kulika](kuliko) [rakta](rakta) [deha](dehaḥ) [tu](tu) [candrārdha](candrārdha) [kṛta](kṛta) [mastaka](mastakaḥ)
+[kulika](kuliko) [red-bodied](raktadehastu) [half-moon](candrārdha) [marked-head](kṛtamastakaḥ)
 
 ## mukta-m0-p43-v1067
-[akṣasūtra](akṣasūtra) [dhara](dharaḥ) [sarve](sarve) [kuṇḍikā](kuṇḍikā) [puccha](puccha) [saṃyuta](saṃyutāḥ)
+[rosary-bearing-all](akṣasūtradharāḥ) [sarve](sarve) [kundika-tail-equipped](kuṇḍikāpucchasaṃyutāḥ)
 
 ## mukta-m0-p43-v1068
-[bhṛtya](bhṛtyāḥ) [ca](ca) [eka](eka) [phaṇa](phaṇāḥ) [kārya](kāryāḥ) [tad](tad) [rūpa](rūpāḥ) [maṇi](maṇi) [varjita](varjitāḥ)
+[servants](bhṛtyāścaikaphaṇāḥ) [kāryāstadrūpā](kāryāstadrūpā) [gem-less](maṇivarjitāḥ)
 
 ## mukta-m0-p43-v1069
-[hāra](hāra) [kuṇḍala](kuṇḍala) [keyūra](keyūraiḥ) [sadā](sadā) [bharaṇa](bharaṇa) [bhūṣita](bhūṣitā)
+[necklace-earring-armlet](hārakuṇḍalakeyūraiḥ) [always-ornamented](sadābharaṇabhūṣitā)
 
 ## mukta-m0-p43-v1070
-[īdṛśī](īdṛśī) [manasā](manasā) [kāryā](kāryā) [śrīkaṇṭha](śrīkaṇṭha) [manas](manas) [bhava](bhavā)
+[such](īdṛśī) [by-mind](manasā) [to-be-made](kāryā) [shri-kantha-mind-born](śrīkaṇṭhamanasambhavā)
 
 ## mukta-m0-p43-v1071
-[yogapaṭṭa](yogapaṭṭa) [āvṛta](āvṛto) [abja](abja) [stha](sthaḥ) [kuṇḍikā](kuṇḍikā) [ca](ca) [akṣasūtra](akṣasūtra) [bhṛt](bhṛt)
+[yoga-band-covered](yogapaṭṭāvṛto) [lotus-seated]('bjasthaḥ) [kundika](kuṇḍikā) [rosary-bearing](cākṣasūtrabhṛt)
 
 ## mukta-m0-p43-v1072
-[nānā](nānā) [alaṅkāra](alaṅkāra) [saṃyukta](saṃyuktāv) [utpala](utpala) [maṇi](maṇi) [bhṛt](bhṛt) [karau](karau)
+[various-ornament-equipped](nānālaṅkārasaṃyuktāv) [utpala-gem-bearing-hands](utpalamaṇi) [bhṛtkarau](bhṛtkarau)
 
 ## mukta-m0-p43-v1073
-[sudṛṣṭā](sudṛṣṭā) [jalpa](jalpa) [mānā](mānā) [ca](ca) [sva](sva) [utsaṅga](utsaṅge) [putra](putra) [dhāriṇī](dhāriṇī)
+[well-seen](sudṛṣṭā) [speaking](jalpamānā) [ca](ca) [own-lap-son-bearing](svotsaṅge) [putradhāriṇī](putradhāriṇī)
 
 ## mukta-m0-p43-v1074
-[padmā](padmā) [nandana](nandana) [padma](padma) [stha](stha) [svāṅga](svāṅga) [devī](devī) [prakīrtitā](prakīrtitā)
+[lotus](padmā) [nandana-lotus-seated](nandanapadmastha) [own-limb-goddess](svāṅgādevī) [proclaimed](prakīrtitā)
 
 ## mukta-m0-p43-v1075
-[basuka](basuka) [oka](oka) [kapi](kapi) [dvikṣa](dvikṣa) [vyāghra](vyāghra) [vyāghra](vyāghra) [āsya](āsya) [kaṃ](kaṃ) [kramāt](kramāt)
+[basukoka-kapi-two](basukokakapidvikṣa) [tiger-tiger-faced](vyāghravyāghrāsyakaṃ) [in-order](kramāt)

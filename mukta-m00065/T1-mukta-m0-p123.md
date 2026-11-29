@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-fragrance(gandhaṃ) flower(puṣpaṃ) and(ca) incense-etc(dhūpādyaṃ) with-rice(sākṣataṃ) and(ca) sacred-thread(pavitrakam)
+[scent](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense-etc](dhūpādyaṃ) [with-unbroken-rice](sākṣataṃ) [and](ca) [sacred-thread](pavitrakam)
 
 ## mukta-m0-p123-v3052
-Shiva(śivaṃ) offer(nivedayet) on-head(mūrdhni) by-exhalation(recakena) made-nectar(amṛtīkṛtam)
+[Shiva](śivaṃ) [offer](nivedayet) [on-head](mūrdhni) [by-exhalation+made-nectar](recakenāmṛtīkṛtam)
 
 ## mukta-m0-p123-v3053
-morning(prātaḥ) bathed(snātaḥ) pure(śuciḥ) clean(śuddhaḥ) worship(pūjām) do(kuryāt) according-to-wealth(svavittataḥ)
+[morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [clean](śuddhaḥ) [worship](pūjāṃ) [do](kuryāt) [according-to-wealth](svavittataḥ)
 
 ## mukta-m0-p123-v3054
-with-five(pañcabhiḥ) sweets(madhuraiḥ) bathing(snānam) with-water-intervals(jalāntaraiḥ) drying(virukṣaṇam)
+[with-five+sweets](pañcabhirmadhuraiḥ) [bathing](snānaṃ) [with-water-intervals](jalāntaraiḥ) [drying](virukṣaṇam)
 
 ## mukta-m0-p123-v3055
-eight-limbed(aṣṭāṅgaḥ) argha(argham) offer(pradāya) then(atha) anoint(samālabhya) worship(prapūjayet)
+[eight-limbed](aṣṭāṅgaḥ) [arghya](arghaṃ) [giving](pradāya) [then](atha) [anointing](samālabhya) [worship](prapūjayet)
 
 ## mukta-m0-p123-v3056
-with-cloths(vastraiḥ) covered(saṃchāditam) house(veśma) with-pots+fans+ornaments(ghaṭa+ācāmara+bhūṣaṇaiḥ)
+[with-cloths](vastraiḥ) [covered](saṃchāditaṃ) [house](veśma) [with-pots+fly-whisks+ornaments](ghaṭācāmarabhūṣaṇaiḥ)
 
 ## mukta-m0-p123-v3057
-with-banana+mango+garlands(kadalī+cūta+mālābhiḥ) with-sprouted+seed+ornaments(jāta+bīja+sarocakaiḥ)
+[with-banana+mango+garlands](kadalīcūtamālābhiḥ) [with-born+seed+relish](jātabījasarocakaiḥ)
 
 ## mukta-m0-p123-v3058
-with-dance+song(nṛtya+gītaiḥ) sweet(kalaiḥ) with-music(vādyaiḥ) lead(nayed) night(rātrim) with-great-festivals(mahotsavaiḥ)
+[with-dance+songs](nṛtyagītaiḥ) [pleasant](kalaiḥ) [with-instruments](vādyaiḥ) [spend-night](nayedrātriṃ) [with-great-festivals](mahotsavaiḥ)
 
 ## mukta-m0-p123-v3059
-with-devotion(bhaktyā) satisfy(santoṣayet) all(sarvān) with-cloth+gift+etc+food(vastra+dāna+ādi+bhojanaiḥ)
+[with-devotion](bhaktyā) [satisfy](santoṣayet) [all](sarvān) [with-cloth-gifts-etc-food](vastradānādibhojanaiḥ)
 
 ## mukta-m0-p123-v3060
-freed-from-all+sins(sarva+pāpa+vinirmuktaḥ) in-Rudra+world(rudra+loke) honored(mahīyate)
+[freed-from-all-sins](sarvapāpavinirmuktaḥ) [in-Rudra-world](rudraloke) [is-honored](mahīyate)
 
 ## mukta-m0-p123-v3061
-bed-sleeping(khaṭvā+śayana) false-speech(mithyokti) women-travel(strīyātrā) meat(miṣa) avoider(varjakaḥ)
+[bed-sleeping-false-speech](khaṭvāśayanamithyokti) [women-travel-meat-avoider](strīyātrāmiṣavarjakaḥ)
 
 ## mukta-m0-p123-v3062
-worship(pūjām) do(kṛtvā) Shiva(śivam) bow(natvā) sacred-thread(pavitram) and(ca) dismiss(visarjayet)
+[worship](pūjāṃ) [doing](kṛtvā) [Shiva](śivaṃ) [bowing](natvā) [sacred-thread](pavitraṃ) [and](ca) [dismiss](visarjayet)
 
 ## mukta-m0-p123-v3063
-do(kṛtvā) throw(kṣipet) sacred-threads(pavitrāṇi) into-Shiva+fire(śiva+agnau) or(vā) into-water(sadā+ambhasi)
+[doing](kṛtvā) [throw](kṣipet) [sacred-threads](pavitrāṇi) [in-Shiva-fire](śivāgnau) [or](vā) [in-water](sadāmbhasi)
 
 ## mukta-m0-p123-v3064
-becomes(syāt) expiation+descending(prāyaścitta+adhogāmī) done(kṛtaḥ) Rudra(rudraḥ) for-crores+years(abda+koṭiśaḥ)
+[becomes](syāt) [expiation-descending](prāyaścittyadhogāmī) [done](kṛtaḥ) [Rudra](rudraḥ) [million-times](koṭiśaḥ)
 
 ## mukta-m0-p123-v3065
-copper+linga+worship+sun(tāmra+liṅga+arcana+arkaḥ) piśāca(piśācaḥ) from-bamboo+born(vaṃśa+sambhavāt)
+[copper-linga-worship-sun](tāmraliṅgārcanādarkaḥ) [demon](piśācaḥ) [from-bamboo-birth](vaṃśasambhavāt)
 
 ## mukta-m0-p123-v3066
-lead+born(sīsa+jā) yakshas(yakṣāḥ) all(sarve) iron+... (lohādrakṣo'surāntakāḥ)
+[lead-born](sīsajāḥ) [Yakshas](yakṣāḥ) [all](sarve) [iron-demon-asura-destroyers](lohādrakṣo'surāntakāḥ)
 
 ## mukta-m0-p123-v3067
-from-ruby(padmarāgāt) fire(hutāśaḥ) and(ca) from-sapphire+worship(indranīla+arcana+at) Hari(hariḥ)
+[from-ruby](padmarāgāt) [fire](hutāśaḥ) [and](ca) [from-sapphire-worship](indranīlārcanāt) [Vishnu](hariḥ)
 
 ## mukta-m0-p123-v3068
-from-coral+this+worship(vaidruma+asya+arcana+at) nagas(nāgāḥ) Venus(śukraḥ) from-carnelian(kārketana+at) always(sadā)
+[from-coral-mouth-worship](vaidrumāsyārcanāt) [serpents](nāgāḥ) [Venus](śukraḥ) [from-crystal](kārketanāt) [always](sadā)
 
 ## mukta-m0-p123-v3069
-Paulastya(paulastyaḥ) Jupiter-born(jīva+jāti+...) eight(ṣṭai) siddha+kinnaras(siddha+kinnarāḥ)
+[Paulastya](paulastyaḥ) [from-Jupiter-born](jīvajātibhyaḥ) [eight](aṣṭaiḥ) [from-?](ṭṭibhāt) [Siddhas+Kinnaras](siddhakinnarāḥ)
 
 ## mukta-m0-p123-v3070
-Ashvins(aśvinau) from-baked+clay+born(pakva+mṛd+bhūtāt) gandharvas(gandharvāḥ) from-wife+born(dāra+sambhavāt)
+[Ashvins](aśvinau) [from-baked-clay](pakvamṛdbhūtāt) [Gandharvas](gandharvāḥ) [from-wife-birth](dārasambhavāt)
 
 ## mukta-m0-p123-v3071
-turtle+... (kūrma+kauśika+...) Vasuki+leader(vāsuki+nāyakaḥ)
+[from-tortoise?](kūrmakauśi) [from-?](kasabhūtāt) [Vasuki+leader](vāsukinayināyakaḥ)
 
 ## mukta-m0-p123-v3072
-from-linga+installation+worship(liṅga+saṃsthāpana+arcana+at)
+[from-linga-installation-worship](liṅgasaṃsthāpanārcanāt)
 
 ## mukta-m0-p123-v3073
-soma-drinkers(somapāḥ)
+[soma-drinkers](somapāḥ)
 
 ## mukta-m0-p123-v3074
-various+fruit+born+lingas(nānā+phala+uttha+liṅgāni) by-rite(vidhinā) served(sevitāni) and(ca)
+[various-fruit-born-lingas](nānāphalotthaliṅgāni) [by-rite](vidhinā) [served](sevitāni) [and](ca)
 
 ## mukta-m0-p123-v3075
-from-sand(saikatāt) Vishvakarma(viśvakarmā) and(ca) Indra(śacīśaḥ) from-salt+born(lavaṇa+dbhavāt)
+[from-sand](saikatāt) [Vishvakarma](viśvakarmā) [and](ca) [Indra](śacīśaḥ) [from-salt](lavaṇāt) [born](bhavāt)
