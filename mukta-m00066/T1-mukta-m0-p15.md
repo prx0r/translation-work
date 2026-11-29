@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[saluting](namaskṛtya) [great-lady-of-śiva](maheśānīṃ) [great-tripura-beauty](mahātripurasuṃdarīm)
+[namaskṛtya](namaskṛtya) [maheśānīṃ](maheśānīṃ) [mahātripurasuṃdarīm](mahātripurasuṃdarīm)
 
 ## mukta-m0-p15-v352
-[circumambulation](pradakṣiṇa) [salutations](namaskārān) [having-done](kṛtvā) [devotion-bowed](bhaktiparānataḥ)
+[pradakṣiṇa](pradakṣiṇa) [namaskārān](namaskārān) [kṛtvā](kṛtvā) [bhakti-parānataḥ](bhaktiparānataḥ)
 
 ## mukta-m0-p15-v353
-[by-this-mantra](maṃtreṇānena) [at-that-foot](tatpāde) [scattering](vikṣipan) [staff-like-bow](daṃḍavannamet)
+[maṃtreṇa](maṃtreṇānena) [anena](maṃtreṇānena) [tat-pāde](tatpāde) [vikṣipan](vikṣipan) [daṃḍavat](daṃḍavannamet) [namet](daṃḍavannamet)
 
 ## mukta-m0-p15-v354
-[delight-sacrifice-now](ānaṃdayāgamadhunā) [I-do](karomyanugṛhāṇamām) [bless-me](anugṛhāṇamām)
+[ānaṃdaya](ānaṃdayāgamadhunā) [āgama](ānaṃdayāgamadhunā) [adhunā](ānaṃdayāgamadhunā) [karomi](karomyanugṛhāṇamām) [anugṛhāṇa](karomyanugṛhāṇamām) [mām](karomyanugṛhāṇamām)
 
 ## mukta-m0-p15-v355
-[own-teacher](svaguruṃ) [teacher's-wife](gurupatnīṃ) [and](ca) [twice-six](dviṣaṭkiṃte) [thrice](triśo) [worship](arcayet)
+[sva-guruṃ](svaguruṃ) [guru-patnīṃ](gurupatnīṃ) [ca](ca) [dviṣaṭkiṃte](dviṣaṭkiṃte) [triśaḥ](triśo'rcayet) [arcayet](triśo'rcayet)
 
 ## mukta-m0-p15-v356
-[kula-akula-eight-etc](kulākulāṣṭakādīni) [inviting](nimaṃtryāhūyaśobhitām) [summoning](āhūya) [adorned](śobhitām)
+[kulākula](kulākulāṣṭakādīni) [aṣṭakā](kulākulāṣṭakādīni) [ādīni](kulākulāṣṭakādīni) [nimaṃtrya](nimaṃtryāhūyaśobhitām) [āhūya](nimaṃtryāhūyaśobhitām) [śobhitām](nimaṃtryāhūyaśobhitām)
 
 ## mukta-m0-p15-v357
-[worshipping](abhyarcya) [all-limbs](sarvamapyaṃgam) [wiping](avamṛjya) [expert](vicakṣaṇaḥ)
+[abhyarcya](abhyarcya) [sarvam](sarvamapyaṃgamavamṛjyavicakṣaṇaḥ) [api](sarvamapyaṃgamavamṛjyavicakṣaṇaḥ) [aṃgam](sarvamapyaṃgamavamṛjyavicakṣaṇaḥ) [avamṛjya](sarvamapyaṃgamavamṛjyavicakṣaṇaḥ) [vicakṣaṇaḥ](sarvamapyaṃgamavamṛjyavicakṣaṇaḥ)
 
 ## mukta-m0-p15-v358
-[or](athavā) [picture](citram) [or](athavā) [leaf-wool](patrorṇaṃ) [charming](sumanoharam)
+[athavā](athavā) [citram](citramathavā) [athavā](citramathavā) [patra](patrorṇaṃ) [ūrṇaṃ](patrorṇaṃ) [sumanoharam](sumanoharam)
 
 ## mukta-m0-p15-v359
-[girdle-vine](kāṃcīlatā) [scale-crore](tulākoṭi) [necklace-single-row](hāraikāvali) [ornaments](vālibhiḥ)
+[kāṃcī](kāṃcīlatā) [latā](kāṃcīlatā) [tulā](tulākoṭi) [koṭi](tulākoṭi) [hāra](hāraikāvali) [ekāvali](hāraikāvali) [vālibhiḥ](vālibhiḥ)
 
 ## mukta-m0-p15-v360
-[other](anyaiścā) [ornaments](bharaṇaistāṃtu) [her](tāṃ) [adorning](bhūṣayitvā) [expert](vicakṣaṇaḥ)
+[anyaiḥ](anyaiścā) [ca](anyaiścā) [ābharaṇaiḥ](bharaṇaistāṃtu) [tām](bharaṇaistāṃtu) [tu](bharaṇaistāṃtu) [bhūṣayitvā](bhūṣayitvā) [vicakṣaṇaḥ](vicakṣaṇaḥ)
 
 ## mukta-m0-p15-v361
-[not-detached](na+viraktā) [not-extremely-attached](navātyaṃta+raktā) [not-quarrel-loving](na+kalaha+priyā)
+[na](na) [viraktā](viraktā) [na](na) [atyanta](navātyaṃta) [raktā](raktā) [na](na) [kalaha](kalaha) [priyā](priyā)
 
 ## mukta-m0-p15-v362
-[not-other-attached](nānyaraktā) [not-over-nourished](nātipuṣṭā) [not-too-short](nātikharvā) [not-emaciated](navākṛśā)
+[na](na) [anya](nānyaraktā) [raktā](nānyaraktā) [na](na) [ati](nātipuṣṭā) [puṣṭā](nātipuṣṭā) [na](na) [ati](nātikharvā) [kharvā](nātikharvā) [na](na) [ati](navākṛśā) [kṛśā](navākṛśā)
 
 ## mukta-m0-p15-v363
-[not-rough-limbed](narūkṣāṃgī) [not-crooked-eyed](na+jihmākṣī) [not-harsh](na+ca+karkaśa) [ribbed](kīkasā)
+[na](na) [rūkṣa](narūkṣāṃgī) [aṃgī](narūkṣāṃgī) [na](na) [jihma](jihmākṣī) [akṣī](jihmākṣī) [na](na) [ca](ca) [karkaśa](karkaśa) [kīkasā](kīkasā)
 
 ## mukta-m0-p15-v364
-[not-bawd](na+kuṭṭanī) [conduct](samācārā) [not-mockery-devoted](nopahāsaparāyaṇā)
+[na](na) [kuṭṭanī](kuṭṭanī) [samācārā](samācārā) [na](na) [upahāsa](nopahāsaparāyaṇā) [parāyaṇā](nopahāsaparāyaṇā)
 
 ## mukta-m0-p15-v365
-[not-bad-smelling](na+durgaṃdhā) [not-bad-character](na+duḥśīlā) [not-evil-speaking](na+ca+duṣparivādinī)
+[na](na) [durgaṃdhā](durgaṃdhā) [na](na) [duḥśīlā](duḥśīlā) [na](na) [ca](ca) [duṣ](duṣparivādinī) [parivādinī](duṣparivādinī)
 
 ## mukta-m0-p15-v366
-[not-long-disease-afflicted-limbed](na+dīrgharogagrastāṃgī) [suitable](yogyā) [becomes](bhavati) [messenger](dūtikā)
+[na](na) [dīrgha](dīrgharogagrastāṃgī) [roga](dīrgharogagrastāṃgī) [grasta](dīrgharogagrastāṃgī) [aṃgī](dīrgharogagrastāṃgī) [yogyā](yogyā) [bhavati](bhavati) [dūtikā](dūtikā)
 
 ## mukta-m0-p15-v367
-[bodily](śārīram) [and](atha) [of-life](jīvasya) [two-purifications](saṃskāradvitayaṃ) [certain](dhruve)
+[śārīra](śārīramathajīvasya) [atha](śārīramathajīvasya) [jīvasya](śārīramathajīvasya) [saṃskāra](saṃskāradvitayaṃ) [dvitayaṃ](saṃskāradvitayaṃ) [dhruve](dhruve)
 
 ## mukta-m0-p15-v368
-[anointing](abhyaṃgodvartane) [rubbing](udvartane) [and](caiva) [bathing](snānam) [anointing](ālepanaṃ) [then](tataḥ)
+[abhyaṃga](abhyaṃgodvartane) [udvartane](abhyaṃgodvartane) [ca](ca) [eva](caiva) [snāna](snānamālepanaṃ) [ālepanaṃ](snānamālepanaṃ) [tataḥ](tataḥ)
 
 ## mukta-m0-p15-v369
-[soft-cloth-wearing](mradīyavastradharaṇaṃ) [barley-time](yavakālaṃ) [act](kṛtiḥ) [cloth](paṭe)
+[mradīya](mradīyavastradharaṇaṃ) [vastra](mradīyavastradharaṇaṃ) [dharaṇaṃ](mradīyavastradharaṇaṃ) [yava](yavakālaṃ) [kālaṃ](yavakālaṃ) [kṛtiḥ](kṛtiḥ) [paṭe](paṭe)
 
 ## mukta-m0-p15-v370
-[hairiness](ālomaśaṃtvaṃ) [cleanliness](svacchatvaṃ) [smoothness](ślakṣṇatvaṃ) [and](ca) [fragrance](sugaṃdhitā)
+[ālomaśaṃtvaṃ](ālomaśaṃtvaṃ) [svacchatvaṃ](svacchatvaṃ) [ślakṣṇatvaṃ](ślakṣṇatvaṃ) [ca](ca) [sugaṃdhitā](sugaṃdhitā)
 
 ## mukta-m0-p15-v371
-[softness](sukomalatvaṃ) [purity](śuddhatvaṃ) [pleasant-touch](susparśatvaṃ) [and](ca) [Parvati](pārvati)
+[sukomalatvaṃ](sukomalatvaṃ) [śuddhatvaṃ](śuddhatvaṃ) [susparśatvaṃ](susparśatvaṃ) [ca](ca) [pārvati](pārvati)
 
 ## mukta-m0-p15-v372
-[natural](svabhāva) [tenderness](sukumāratvaṃ) [by-nature](svabhāvena) [fragrance](sugaṃdhitā)
+[svabhāva](svabhāva) [sukumāratvaṃ](sukumāratvaṃ) [svabhāvena](svabhāvena) [sugaṃdhitā](sugaṃdhitā)
 
 ## mukta-m0-p15-v373
-[excessive-laxity](ativaiśālya) [absence](rāhityam) [excessive-contraction](atisaṃkoca) [deficiency](hīnatā)
+[ati](ativaiśālya) [vaiśālya](ativaiśālya) [rāhityam](rāhityamatisaṃkoca) [ati](rāhityamatisaṃkoca) [saṃkoca](rāhityamatisaṃkoca) [hīnatā](hīnatā)
 
 ## mukta-m0-p15-v374
-[eight-enjoyments-suitability](aṣṭabhogopadheyatvaṃ) [enjoyment-impulse-endurance](bhogavegasahiṣṇutā)
+[aṣṭa](aṣṭabhogopadheyatvaṃ) [bhoga](aṣṭabhogopadheyatvaṃ) [upadheyatvaṃ](aṣṭabhogopadheyatvaṃ) [bhoga](bhogavegasahiṣṇutā) [vega](bhogavegasahiṣṇutā) [sahiṣṇutā](bhogavegasahiṣṇutā)
 
 ## mukta-m0-p15-v375
-[extreme-itching](atyaṃtacaṇḍakaṇḍūyā) [absence](rahitatvaṃ) [and](ca) [Parvati](pārvati)
+[atyanta](atyaṃtacaṇḍakaṇḍūyā) [caṇḍa](atyaṃtacaṇḍakaṇḍūyā) [kaṇḍū](atyaṃtacaṇḍakaṇḍūyā) [rahitatvaṃ](rahitatvaṃ) [ca](ca) [pārvati](pārvati)
