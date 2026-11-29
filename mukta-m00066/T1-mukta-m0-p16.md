@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p16-v376
-[akliṣṭatā](akliṣṭatā) [puṣṭatā](puṣṭatā) [ca](ca) [rathanemi+samānatā](rathanemisamānatā)
+unafflictedness + nourishment + and + wheel-rim-evenness
 
 ## mukta-m0-p16-v377
-[phaṇi+śīrṣa+samānatvaṃ](phaṇiśīrṣasamānatvaṃ) [prasanna+dravatā](prasannadravatā) [tathā](tathā)
+snake-head-evenness + clear-fluidity + thus
 
 ## mukta-m0-p16-v378
-[sarva+lakṣaṇa+yuktatvaṃ](sarvalakṣaṇayuktatvaṃ) [kula+lakṣaṇa+vihīnatā](kulakṣaṇavihīnatā)
+all-marks + endowedness + bad-marks + absence
 
 ## mukta-m0-p16-v379
-[saṃskārasya](saṃskārasya) [mahimnā+iva](mahimneva) [bhāsante](bhāsaṃte) [te](te) [guṇāḥ](guṇāḥ) [priye](priye)
+refinement's + greatness + shine + those + qualities + beloved
 
 ## mukta-m0-p16-v380
-[saṃskāraḥ+api](saṃskāropi) [samastāni](samastāni) [vastūni+nyāvaset](vastūninyāvaset) [priye](priye)
+refinement + also + all + things + places + beloved
 
 ## mukta-m0-p16-v381
-[sarva+saubhāgya+janakaṃ](sarvasaubhāgyajanakaṃ) [sarva+siddhi+mahā+padaṃ](sarvasiddhimahāpadaṃ)
+all-auspiciousness-causing + all-accomplishment-great-foot
 
 ## mukta-m0-p16-v382
-[ānanda+bhairavasya+arcā+sādhanaṃ](ānaṃdabhairavasyārcāsādhanaṃ) [viśva+mohanaṃ](viśvamohanam)
+bliss + bhairava's + worship-means + world-enchanting
 
 ## mukta-m0-p16-v383
-[su+śobha+dakrama+grāsī](suśobhadakramagrāsī) [samasta+āpana+nikṛṃtanaṃ](samastāpannikṛṃtanam)
+very-beautiful-step-devouring + all-affliction-cutting
 
 ## mukta-m0-p16-v384
-[veśma+caṃdra+kalānāṃ](veśmacaṃdrakalānāṃ) [ca](ca) [sadma+saubhāgya+saṃpadām](sadmasaubhāgyasaṃpadām)
+house-moon-phases + and + abode-auspiciousness-prosperity
 
 ## mukta-m0-p16-v385
-[samasta+roga+janakaṃ](samastarogajanakaṃ) [daurbhāgyasya+pravartakaṃ](daurbhāgyasyapravartakam)
+all-disease-causing + misfortune-promoting
 
 ## mukta-m0-p16-v386
-[loka+upakrośa+janakaṃ](lokopakrośajanakaṃ) [loka+dhikkāra+dāyakaṃ](lokadhikkāradāyakam)
+people-reproach-causing + people-contempt-giving
 
 ## mukta-m0-p16-v387
-[phelinaṃ](phelinaṃ) [naṣṭaṃ](naṣṭam) [ucchiṣṭaṃ](ucchiṣṭam) [apakṛṣṭaṃ](apakṛṣṭaṃ) [vicarcitaṃ](vicarcitam)
+foamy + lost + leftover + degraded + rubbed
 
 ## mukta-m0-p16-v388
-[antaḥ](aṃtaḥ) [karkaśa+carmāḍhyaṃ](karkkaśacarmāḍhyamaṃ) [antaḥ+go+jihvayā+anvitaṃ](aṃtargojihvayānvitam)
+inside + rough-skin-rich + inside-cow-tongue-endowed
 
 ## mukta-m0-p16-v389
-[pāma+kaṇḍū+pracuritaṃ](pāmakaṇḍūpracuritaṃ) [pāpiṣṭaṃ](pāpiṣṭaṃ) [kathitaṃ](kathitaṃ) [dravaṃ](dravam)
+itch-scabies-abundant + most-sinful + called + liquid
 
 ## mukta-m0-p16-v390
-[svakīya](svakīya) [vapuḥ](vapure) [vai](vai) [tat](tat) [pūjā+sādhanaṃ](pūjāsādhanamiṣyate) [iṣyate](iṣyate)
+own + body + indeed + that + worship-means + is-desired
 
 ## mukta-m0-p16-v391
-[sannidhatte](sannidhatte) [paraḥ+sākṣāt](paraḥsākṣādānaṃdādvaita) [ānanda+advaita+rūpa+dhṛt](rūpadhṛt)
+approaches + supreme + directly + bliss-nondual + form-bearing
 
 ## mukta-m0-p16-v392
-[dūtī+mukhasya](dūtīmukhasya) [saṃskāraḥ](saṃskāraḥ) [kathyate](kathyate) [śṛṇu+saṃdari](śṛṇusaṃdari)
+messenger + of-mouth + refinement + is-said + listen + beautiful
 
 ## mukta-m0-p16-v393
-[uttejanaṃ](uttejanaṃ) [ca](ca) [śastreṇa](śastreṇa) [nirmalīkaraṇaṃ](nirmalīkaraṇaṃ) [punaḥ](punaḥ)
+stimulation + and + by-weapon + purification + again
 
 ## mukta-m0-p16-v394
-[taila+gaṇḍūṣaṇāt](tailagaṇḍuṣaṇāt) [kāṃtiḥ](kāṃtirdaṃtānāmupajāyate) [daṃtānām](daṃtānām) [upajāyate](upajāyate)
+oil-gargling + beauty + of-teeth + arises
 
 ## mukta-m0-p16-v395
-[trikaṭu](trikaṭu) [triphalā](triphalā) [māṃsi](māṃsi) [guḍa+tvak+patraka+kesaraiḥ](guḍatvakpatrakesaraiḥ)
+three-pungents + three-fruits + flesh + jaggery-bark-leaves-stamens
 
 ## mukta-m0-p16-v396
-[kṛtvā](kṛtvā) [akṣa+sadṛśān](akṣasadṛśān) [piṇḍān](piṇḍān) [taṃ](taṃ) [pūrvaṃ](pūrvaṃ) [dūtikā+gilet](dūtikāgilet)
+making + eye-like + balls + that + first + messenger-swallow
 
 ## mukta-m0-p16-v397
-[malena+iva+apa+sṛṣṭānāṃ](malenaivāpasṛṣṭānāṃ) [sarveṣāṃ](sarveṣāṃ) [śamanaṃ](śamanaṃ) [bhavet](bhavet)
+by-filth + created + all + pacification + becomes
 
 ## mukta-m0-p16-v398
-[mardaniyaṃ](mardaniyaṃ) [prayatnena](prayatnena) [guṭikā+kārayet](guṭikākārayedbudhaḥ) [budhaḥ](budhaḥ)
+rubbing + with-effort + pill-make + wise
 
 ## mukta-m0-p16-v399
-[dūtikā](dūtikā) [saurabhya](saurabhya) [śāli+vaktraṃ](śālivaktraṃ) [prakalpayet](prakalpayet)
+messenger + fragrance + rice-mouth + should-make
 
 ## mukta-m0-p16-v400
-[itthaṃ](itthaṃ) [śarīra+saṃskāraḥ](śarīrasaṃskāro) [bāhya+ābhyaṃtaraḥ](bāhyābhyaṃtara) [īritaḥ](īritaḥ)
+thus + body-refinement + external-internal + declared
