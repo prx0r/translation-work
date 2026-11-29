@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p12-v276
-[tadvat](tadvad) [vedas](vedāḥ) [ku-vipra-sthah](kuviprasthāḥ) [kartuh](kartuḥ) [syuh](syura) [ashubha-pradah](aśubhapradāḥ)
+[tadvat-like](tadvad) [vedāḥ-Vedas](vedāḥ) [kuviprasthāḥ-false-Brahmins](kuviprasthāḥ) [kartuḥ-of-maker](kartuḥ) [syuḥ-would-be](syuḥ) [aśubha-pradāḥ-inauspicious-giving](aśubhapradāḥ)
 
 ## mukta-m0-p12-v277
-[ete](ete) [shaiva](śaivāḥ) [samakhyata](samākhyātā) [na](na) [tu](tu) [ete](ete) [brahmana](brāhmaṇāḥ) [kvachit](kvacit)
+[ete-these](ete) [śaivāḥ-Śaivas](śaivāḥ) [samākhyātā-called](samākhyātā) [na-not](na) [tu-but](tu) [ete-these](ete) [brāhmaṇāḥ-Brahmins](brāhmaṇāḥ) [kvacit-ever](kvacit)
 
 ## mukta-m0-p12-v278
-[samskritanam](saṃskṛtānāṃ) [yatah](yataḥ) [tesham](teṣāṃ) [nashyante](naśyante) [purva-jati](pūrvajātayaḥ)
+[saṃskṛtānāṃ-of-purified](saṃskṛtānāṃ) [yatas-because](yatas) [teṣāṃ-their](teṣāṃ) [naśyante-perish](naśyante) [pūrva-jātayaḥ-previous-births](pūrvajātayaḥ)
 
 ## mukta-m0-p12-v279
-[prithak](pṛthaṅ) [mantra-agama](mantrāgamā) [esham](eṣāṃ) [vrata](vratāni) [kratu](kratavaḥ) [prithak](pṛthak)
+[pṛthaṅ-separate](pṛthaṅ) [mantra-āgama-aveṣāṃ-mantra-Āgama-of-these](mantrāgamāveṣāṃ) [vratāni-vows](vratāni) [kratavaḥ-sacrifices](kratavaḥ) [pṛthak-separate](pṛthak)
 
 ## mukta-m0-p12-v280
-[mugdha](mugdhāḥ) [kurvanti](kurvanti) [ye](ye) [vipra](viprāḥ) [shiva-adi-sthapana](śivādisthāpanaṃ) [kalau](kalau)
+[mugdhāḥ-foolish](mugdhāḥ) [kurvanti-do](kurvanti) [ye-who](ye) [viprāḥ-Brahmins](viprāḥ) [śiva-ādi-sthāpanaṃ-Śiva-etc-installation](śivādisthāpanaṃ) [kalau-in-Kali](kalau)
 
 ## mukta-m0-p12-v281
-[tathaiva](tathaiva) [shiva-yageshu](śivayāgeṣu) [na](na) [mantra](mantrā) [vaidika-adi](vaidikādayaḥ)
+[tathaiva-so-too](tathaiva) [śiva-yāgeṣu-in-Śiva-sacrifices](śivayāgeṣu) [na-not](na) [mantrāḥ-mantras](mantrāḥ) [vaidika-ādayaḥ-Vedic-etc](vaidikādayaḥ)
 
 ## mukta-m0-p12-v282
-[na](na) [dvaram](dvāraṃ) [mandapa-adi](maṇḍapādi) [cha](ca) [sthapana](sthāpanaṃ) [na](na) [shiva-adike](śivādike)
+[na-not](na) [dvāraṃ-door](dvāraṃ) [maṇḍapa-ādiḥ-pavilion-etc](maṇḍapādiḥ) [ca-and](ca) [sthāpanaṃ-installation](sthāpanaṃ) [na-not](na) [śiva-ādike-in-Śiva-etc](śivādike)
 
 ## mukta-m0-p12-v283
-[tasmat](tasmāt) [shaivena](śaivena) [mantrena](mantreṇa) [pratishthet](pratiṣṭheta) [shiva-adikam](śivādikam)
+[tasmāt-therefore](tasmāc) [śaivena-by-Śaiva](śaivena) [mantreṇa-by-mantra](mantreṇa) [pratiṣṭheta-should-install](pratiṣṭheta) [śiva-ādikam-Śiva-etc](śivādikam)
 
 ## mukta-m0-p12-v284
-[shiva-mantraih](śivamantraiḥ) [tayoh](tayoḥ) [samyak](samyak) [shiva-tvam](śivatvaṃ) [na](na) [anya-mantratah](anyamantrataḥ)
+[śiva-mantraiḥ-by-Śiva-mantras](śivamantraiḥ) [tayoḥ-of-those-two](tayoḥ) [samyak-properly](samyak) [śivatvaṃ-Śiva-hood](śivatvaṃ) [na-not](na) [anya-mantrataḥ-by-other-mantra](anyamantrataḥ)
 
 ## mukta-m0-p12-v285
-[na](na) [anya-darshana-mantraih](anyadarśanamantraiḥ) [va](vā) [pratishtha](pratiṣṭhā) [syat](syāt) [shivasya](śivasya) [tu](tu)
+[na-not](na) [anya-darśana-mantraiḥ-by-other-doctrine-mantras](anyadarśanamantraiḥ) [vā-or](vā) [pratiṣṭhā-installation](pratiṣṭhā) [syāt-would-be](syāc) [śivasya-of-Śiva](śivasya) [tu-but](tu)
 
 ## mukta-m0-p12-v286
-[na](na) [cha](ca) [shaivi-kriya](śaivīkriyā) [vede](vede) [na](na) [cha](ca) [khadga-adi-siddhaya](khaḍgādisiddhayaḥ)
+[na-not](na) [ca-and](ca) [śaivī-kriyā-Śaiva-rite](śaivīkriyā) [vede-in-Veda](vede) [na-not](na) [ca-and](ca) [khaḍga-ādi-siddhayaḥ-sword-etc-powers](khaḍgadisiddhayaḥ)
 
 ## mukta-m0-p12-v287
-[agnishtoma-adi](agniṣṭomādayaḥ) [yajna](yajñā) [veda-ukta](vedoktā) [ishvarena](īśvareṇa) [tu](tu)
+[agniṣṭoma-ādayaḥ-Agniṣṭoma-etc](agniṣṭomādayaḥ) [yajñāḥ-sacrifices](yajñāḥ) [veda-uktāḥ-Veda-declared](vedoktā) [īśvareṇa-by-Īśvara](īśvareṇa) [tu-but](tu)
 
 ## mukta-m0-p12-v288
-[siddhanta-sthapana](siddhāntasthāpanaṃ) [diksha](dīkṣāṃ) [na](na) [ukta](uktaṃ) [vedeshu](vedeṣu) [shambhuna](śaṃbhunā)
+[siddhānta-sthāpanaṃ-Siddhānta-installation](siddhāntasthāpanaṃ) [dīkṣāṃ-initiation](dīkṣāṃ) [na-not](na) [uktam-stated](uktam) [vedeṣu-in-Vedas](vedeṣu) [śaṃbhunā-by-Śambhu](śaṃbhunā)
 
 ## mukta-m0-p12-v289
-[sva-mantra-bija-ja](svamantrabījajā) [deva](devā) [na](na) [bahvakshara-dambarat](bahvakṣaraḍambarāt)
+[sva-mantra-bīja-jāḥ-from-own-mantra-seed-born](svamantrabījajāḥ) [devāḥ-gods](devāḥ) [na-not](na) [bahu-akṣara-ḍambarāt-from-many-letters-pomp](bavhakṣaraḍambarāt)
 
 ## mukta-m0-p12-v290
-[na](na) [ete](ete) [shiva-adhva-tattva-jna](śivādhvatattvajñāḥ) [stavaka](stāvakā) [jana-ranjaka](janarañjakāḥ)
+[na-not](na) [ete-these](ete) [śiva-adhva-tattva-jñāḥ-knowers-of-Śiva-path-principle](śivādhvatattvajñāḥ) [stāvakāḥ-praisers](stāvakāḥ) [jana-rañjakāḥ-people-pleasing](janarañjakāḥ)
 
 ## mukta-m0-p12-v291
-[stutya](stutyaiva) [eva](eva) [sthapana](sthāpanaṃ) [na](na) [syat](syāt) [shiva-linge](śivaliṅge) [chara-chare](calācale)
+[stutyaiva-by-praise-only](stutyaiva) [sthāpanaṃ-installation](sthāpanaṃ) [na-not](na) [syāt-would-be](syāc) [śiva-liṅge-in-Śiva-liṅga](śivaliṅge) [calācale-in-moving-immoving](calācale)
 
 ## mukta-m0-p12-v292
-[shaiva-acharyaih](śaivācāryaiḥ) [tu](tu) [sa](sā) [karya](kāryā) [rudra-brahma-arka-chakrinam](rudrabrahmārkacakriṇām)
+[śaiva-ācāryaiḥ-by-Śaiva-teachers](śaivācāryaiḥ) [tu-but](tu) [sā-that](sā) [kāryā-to-be-done](kāryā) [rudra-brahma-arka-cakriṇām-of-Rudra-Brahmā-Sun-wheel-holders](rudrabrahmārkacakriṇām)
 
 ## mukta-m0-p12-v293
-[yaksha-rakshasa-yoginya](yakṣarākṣasayoginyo) [gana](gaṇā) [gauri](gauryaḥ) [tatha](tathā) [apara](aparāḥ)
+[yakṣa-rākṣasa-yoginyaḥ-Yakṣa-Rākṣasa-Yoginī](yakṣarākṣasayoginyaḥ) [gaṇāḥ-troops](gaṇāḥ) [gauryaḥ-Gaurīs](gauryaḥ) [tathā-and](tathā) [aparāḥ-others](aparāḥ)
 
 ## mukta-m0-p12-v294
-[sva-samvedye](svasaṃvedye) [api](api) [raga-andha](rāgāndhā) [dvija](dvijā) [ishvara-nindaka](īśvaranindakāḥ)
+[sva-saṃvedye-in-self-experience](svasaṃvedye) [api-even](api) [rāga-andhāḥ-passion-blind](rāgāndhāḥ) [dvijāḥ-Brahmins](dvijāḥ) [īśvara-nindakāḥ-God-blasphemers](īśvaranindakāḥ)
 
 ## mukta-m0-p12-v295
-[te](te) [api](api) [tyajya](tyājyāḥ) [pratishtha-adau](pratiṣṭhādau) [durat](dūrāt) [bauddha-dvija-adi](bauddhadvijādayaḥ)
+[te-api-those-too](te'pi) [tyājyāḥ-to-be-abandoned](tyājyāḥ) [pratiṣṭhā-ādau-at-installation-beginning](pratiṣṭhādau) [dūrāt-from-afar](dūrāt) [bauddha-dvija-ādayaḥ-Buddhist-Brahmin-etc](bauddhadvijādayaḥ)
 
 ## mukta-m0-p12-v296
-[shiva-adi-sthapana](śivādisthāpanaṃ) [karya](kāryaṃ) [na](na) [anyaih](anyaiḥ) [tu](tu) [brahmana-adi](brāhmaṇādibhiḥ)
+[śiva-ādi-sthāpanaṃ-Śiva-etc-installation](śivādisthāpanaṃ) [kāryaṃ-to-be-done](kāryaṃ) [na-not](na) [anyaiḥ-by-others](anyaiḥ) [tu-but](tu) [brāhmaṇa-ādibhiḥ-by-Brahmins-etc](brāhmaṇādibhiḥ)
 
 ## mukta-m0-p12-v297
-[sva-karma-abhirata](svakarmābhiratā) [vipra](viprāḥ) [shaiva-adi](śaivādyāḥ) [kapila-anta](kāpilāntakāḥ)
+[sva-karma-abhiratāḥ-devoted-to-own-duty](svakarmābhiratāḥ) [viprāḥ-Brahmins](viprāḥ) [śaiva-ādyāḥ-Śaiva-etc](śaivādyāḥ) [kāpila-antakāḥ-ending-in-Kāpila](kāpilāntakāḥ)
 
 ## mukta-m0-p12-v298
-[sva-shat-karma-anvita](svaṣaṭkarmānvitaḥ) [nityam](nityaṃ) [na](na) [anya-karma](anyakarmā) [dvija](dvijo) [bhavet](bhavet)
+[sva-ṣaṭ-karma-anvitaḥ-endowed-with-own-six-duties](svaṣaṭkarmānvitaḥ) [nityaṃ-always](nityaṃ) [na-not](na) [anya-karmā-other-duty](anyakarmā) [dvijaḥ-twice-born](dvijaḥ) [bhavet-should-be](bhavet)
 
 ## mukta-m0-p12-v299
-[adhyapana](adhyāpanam) [iti](iti) [syuh](syuśca) [cha](ca) [shat-karmani](ṣaṭkarmāṇi) [sada](sadā) [dvije](dvije)
+[adhyāpanam-teaching](adhyāpanam) [iti-thus](iti) [syuḥ-would-be](syuḥ) [ca-and](ca) [ṣaṭ-karmāṇi-six-duties](ṣaṭkarmāṇi) [sadā-always](sadā) [dvije-in-Brahmin](dvije)
 
 ## mukta-m0-p12-v300
-[trina-adi-mulya-bhiksha-anna-vritti](tṛṇādimūlyabhikṣānnavṛttiḥ) [syat](syāt) [brahmana](brāhmaṇo) [vara](varaḥ)
+[tṛṇa-ādi-mūlya-bhikṣā-anna-vṛttiḥ-straw-etc-price-begging-food-livelihood](tṛṇādimūlyabhikṣānnavṛttiḥ) [syāt-would-be](syā) [brāhmaṇaḥ-Brahmin](brāhmaṇaḥ) [varaḥ-excellent](varaḥ)
