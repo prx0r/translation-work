@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p39-v951
-[kameshvari+mantra](kāmeśvarīmanuṃ) [and](ca) [indeed](eva) [five+vidyas](paṃcavidyā) [remember](manusmaret)
+[kāmeśvarī+manuṃ](kāmeśvarīmanuṃ) [ca+eva](caiva) [paṃca+vidyā+manusmaret](paṃcavidyāmanusmaret)
 
 ## mukta-m0-p39-v952
-[by+this](anenāpi) [also](ca) [yoga](yogena) [if](yadi) [she](sā) [not](na) [indeed](hi) [melt](vidravet)
+[anena+api](anenāpi) [ca](ca) [yogena](yogena) [yadi](yadi) [sā](sā) [na](na) [hi](hi) [vidravet](vidravet)
 
 ## mukta-m0-p39-v953
-[employ](prāyuṃjīta) [rite](vidhānena) [chanting](japannamṛtanāyikām) [amrita+nayika](amṛtanāyikām)
+[prāyuṃjīta](prāyuṃjīta) [vidhānena](vidhānena) [japan+amṛta+nāyikām](japannamṛtanāyikām)
 
 ## mukta-m0-p39-v954
-[ghattali+lila](ghaṭṭālīlakayāmātaḥ) [agitate](kṣobhayenmadanālayam) [madana+abode](madanālayam)
+[ghaṭṭālīlakayāmātaḥ](ghaṭṭālīlakayāmātaḥ) [kṣobhayen+madana+ālayam](kṣobhayenmadanālayam)
 
 ## mukta-m0-p39-v955
-[by+that](tena) [dratyati+cira](dratyatīcīra) [drava+candra+kala+sira](dravācaṃdrakalāsirā)
+[tena](tena) [dratyatīcīra](dratyatīcīra) [dravā+caṃdra+kalā+sirā](dravācaṃdrakalāsirā)
 
 ## mukta-m0-p39-v956
-[very+hidden+great+vidya](atiguptamahāvidyā) [own+forms](svarūpāḥ) [shaila+nandini](śailanaṃdinī)
+[ati+gupta+mahā+vidyā](atiguptamahāvidyā) [sva+rūpāḥ](svarūpāḥ) [śaila+naṃdinī](śailanaṃdinī)
 
 ## mukta-m0-p39-v957
-[if](yadi) [true](satyaṃ) [world+supporter](jagaddhātā) [five+acts+bearer](paṃcakṛtyadharaḥ) [shiva](śivaḥ)
+[yadi](yadi) [satyaṃ](satyaṃ) [jagat+dhātā](jagaddhātā) [paṃca+kṛtya+dharaḥ](paṃcakṛtyadharaḥ) [śivaḥ](śivaḥ)
 
 ## mukta-m0-p39-v958
-[if](yadi) [true](satyaṃ) [of+all](samastānāṃ) [scriptures](śāstrāṇāṃ) [goal+self+seer](gatirātmadṛk)
+[yadi](yadi) [satyaṃ](satyaṃ) [samastānāṃ](samastānāṃ) [śāstrāṇāṃ](śāstrāṇāṃ) [gatiḥ+ātma+dṛk](gatirātmadṛk)
 
 ## mukta-m0-p39-v959
-[if](yadi) [true](satyaṃ) [desire](ratiḥ) [kama](kāmo) [conquer](vijayetetvayā) [world](jagat)
+[yadi](yadi) [satyaṃ](satyaṃ) [ratiḥ](ratiḥ) [kāmo](kāmo) [vijayeta+tvayā](vijayetetvayā) [jagat](jagat)
 
 ## mukta-m0-p39-v960
-[if](yadi) [true](satyaṃ) [of+body+bearers](dehabhājāṃ) [of+all](sarveṣāṃ) [pleasure+giver](sukhadaḥsmaraḥ)
+[yadi](yadi) [satyaṃ](satyaṃ) [deha+bhājāṃ](dehabhājāṃ) [sarveṣāṃ](sarveṣāṃ) [sukha+daḥ+smaraḥ](sukhadaḥsmaraḥ)
 
 ## mukta-m0-p39-v961
-[if](yadi) [true](satyaṃ) [good+giving](sudātvaṃ) [ca](ca) [supreme+bliss+giver](paramānaṃda+dāyake)
+[yadi](yadi) [satyaṃ](satyaṃ) [sudātvaṃ](sudātvaṃ) [ca](ca) [parama+ānaṃda](paramānaṃda) [dāyake](dāyake)
 
 ## mukta-m0-p39-v962
-[if](yadi) [true](satyaṃ) [by+all+worshipped](sarvapūjyā) [lion+throne](siṃhāsana) [maheshvari](maheśvarī)
+[yadi](yadi) [satyaṃ](satyaṃ) [sarva+pūjyā](sarvapūjyā) [siṃhāsana](siṃhāsana) [maheśvarī](maheśvarī)
 
 ## mukta-m0-p39-v963
-[if](yadi) [true](satyaṃ) [guru+command](gurorājñā) [everywhere+unfailing+rise](sarvatrāskhalitodayā)
+[yadi](yadi) [satyaṃ](satyaṃ) [guroḥ+ājñā](gurorājñā) [sarvatra+askhalita+udayā](sarvatrāskhalitodayā)
 
 ## mukta-m0-p39-v964
-[thus+eight+verse+path](ityaṣṭakārikāpāṭha) [immediately+indeed](samanaṃtarameva) [she](sā)
+[iti+aṣṭaka+kārikā+pāṭha](ityaṣṭakārikāpāṭha) [samanaṃtaram+eva](samanaṃtarameva) [sā](sā)
 
 ## mukta-m0-p39-v965
-[by+that+nectar](tenāmṛtena) [pure](śuddhena) [cool](śītalena) [light](laghīyasā)
+[tena+amṛtena](tenāmṛtena) [śuddhena](śuddhena) [śītalena](śītalena) [laghīyasā](laghīyasā)
 
 ## mukta-m0-p39-v966
-[ganga+water+form](gaṃgodakasvarūpeṇa) [satisfy](tarpayelliṃgapāvakam) [linga+fire](liṃgapāvakam)
+[gaṃga+udaka+svarūpeṇa](gaṃgodakasvarūpeṇa) [tarpayet+liṃga+pāvakam](tarpayelliṃgapāvakam)
 
 ## mukta-m0-p39-v967
-[this](idaṃ) [sacrifice](yajña) [gift+limb](pradānāṃgamīyaṃ) [kaivalya+path](kaivalyapaddhatiḥ)
+[idaṃ](idaṃ) [yajña](yajña) [pradāna+aṃga+mīyaṃ](pradānāṃgamīyaṃ) [kaivalya+paddhatiḥ](kaivalyapaddhatiḥ)
 
 ## mukta-m0-p39-v968
-[self+knowledge+fruit](ātmavidyāphalaṃ) [and](ca) [this](aitadātmavidyāphalaṃ) [this](tvidam)
+[ātma+vidyā+phalaṃ](ātmavidyāphalaṃ) [ca+etad+ātma+vidyā+phalaṃ](caitadātmavidyāphalaṃ) [tu+idam](tvidam)
 
 ## mukta-m0-p39-v969
-[by+that](tena) [well+worshipped](saṃpūjitaścāsau) [bhima+nature](bhīmatvaṃ) [to+him](tasya) [gives](yacchati)
+[tena](tena) [saṃpūjitaḥ+ca+asau](saṃpūjitaścāsau) [bhīma+tvaṃ](bhīmatvaṃ) [tasya](tasya) [yacchati](yacchati)
 
 ## mukta-m0-p39-v970
-[with+devotee](sabhaktaḥ) [supreme+space](paramākāśa) [form+pure+state](rūponirmalatāṃgataḥ)
+[sa+bhaktaḥ](sabhaktaḥ) [parama+ākāśa](paramākāśa) [rūpa+nirmala+tāṃ+gataḥ](rūponirmalatāṃgataḥ)
 
 ## mukta-m0-p39-v971
-[earth+etc](bhūmyādi) [all+beings](sarvabhūtānāmavakāśa) [gives+space](pradasvayam)
+[bhūmi+ādi](bhūmyādi) [sarva+bhūtānām+avakāśa](sarvabhūtānāmavakāśa) [pradaḥ+svayam](pradasvayam)
 
 ## mukta-m0-p39-v972
-[not](na) [by+merits](puṇyairnna) [nor](ca) [by+sins](pāpaiśca) [nor](na) [dharma+adharma+breaks](dharmādharmabhaṅgibhiḥ)
+[na](na) [puṇyaiḥ+nna](puṇyairnna) [ca](ca) [pāpaiḥ+ca](pāpaiśca) [na](na) [dharma+adharma+bhaṅgibhiḥ](dharmādharmabhaṅgibhiḥ)
 
 ## mukta-m0-p39-v973
-[nor](na) [by+harm+benefit](apakāropakāraiśca) [nor](na) [by+poverty+prosperity](dāridryavibhūtibhiḥ)
+[na+apakāra+upakāraiḥ+ca](nāpakāropakāraiśca) [na](na) [dāridrya+vibhūtibhiḥ](dāridryavibhūtibhiḥ)
 
 ## mukta-m0-p39-v974
-[nor](na) [by+bondage+release](ca+baṃdhavimokṣābhyāṃ) [untouched](aspṛṣṭaścitsudhāmayaḥ) [consciousness+nectar+full](citsudhāmayaḥ)
+[na](na) [ca](ca) [baṃdha+vimokṣābhyāṃ](baṃdhavimokṣābhyāṃ) [aspṛṣṭaḥ+cit+sudhā+mayaḥ](aspṛṣṭaścitsudhāmayaḥ)
 
 ## mukta-m0-p39-v975
-[gandharva+city+form](gaṃdharva+nagarākāramapi) [also](ca) [experiences](anubhavatyataḥ) [therefore](ataḥ)
+[gaṃdharva](gaṃdharva) [nagara+ākāram+api](nagarākāramapi) [ca+anubhavati+ataḥ](cānubhavatyataḥ)
