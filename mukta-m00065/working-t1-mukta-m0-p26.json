@@ -12,11 +12,11 @@
 },
 {
 "surface": "kaṇaṃ",
-"quick_gloss": "particle"
+"quick_gloss": "drop"
 },
 {
 "surface": "praveśena",
-"quick_gloss": "by-entry"
+"quick_gloss": "by-entering"
 },
 {
 "surface": "lāñchayitvā",
@@ -28,7 +28,7 @@
 },
 {
 "surface": "śātanam",
-"quick_gloss": "striking"
+"quick_gloss": "destruction"
 }
 ]
 },
@@ -74,7 +74,7 @@
 },
 {
 "surface": "śūnyadoṣaghnaṃ",
-"quick_gloss": "void-fault-destroying"
+"quick_gloss": "void-defect-destroying"
 },
 {
 "surface": "hastādekāṅgulaṃ",
@@ -99,11 +99,15 @@
 },
 {
 "surface": "kṣipedādye",
-"quick_gloss": "throws"
+"quick_gloss": "throws-first"
 },
 {
-"surface": "vedāṃśamamarorcite",
+"surface": "vedāṃśam",
 "quick_gloss": "veda-part"
+},
+{
+"surface": "amarorcite",
+"quick_gloss": "god-worshipped"
 }
 ]
 },
@@ -123,12 +127,16 @@
 "quick_gloss": "opinion"
 },
 {
-"surface": "proktamādyāmarārcitena",
+"surface": "proktam",
 "quick_gloss": "proclaimed"
 },
 {
+"surface": "ādyāmarārcitena",
+"quick_gloss": "first-god-worshipped"
+},
+{
 "surface": "tu",
-"quick_gloss": "tu"
+"quick_gloss": "but"
 }
 ]
 },
@@ -140,12 +148,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "bhaveyurvardhamānāni",
+"surface": "bhaveyur",
 "quick_gloss": "become"
 },
 {
+"surface": "vardhamānāni",
+"quick_gloss": "increasing"
+},
+{
 "surface": "vasudviṣaṭ",
-"quick_gloss": "vasu-two-six"
+"quick_gloss": "earth-six-hundred"
 },
 {
 "surface": "śatāni",
@@ -153,7 +165,7 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "ca"
+"quick_gloss": "and"
 }
 ]
 },
@@ -174,7 +186,7 @@
 },
 {
 "surface": "vaktavyaṃ",
-"quick_gloss": "to-be-spoken"
+"quick_gloss": "should-speak"
 },
 {
 "surface": "pīṭhavartanam",
@@ -194,7 +206,7 @@
 "quick_gloss": "that"
 },
 {
-"surface": "samasamaṃ",
+"surface": "savasamaṃ",
 "quick_gloss": "equal-linga"
 },
 {
@@ -240,7 +252,7 @@
 },
 {
 "surface": "caturasrepitāmahaḥ",
-"quick_gloss": "square"
+"quick_gloss": "four-cornered"
 }
 ]
 },
@@ -281,7 +293,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pañcadhāvyaktaliṅgāni",
+"surface": "pañcadhā",
 "quick_gloss": "fivefold"
 },
 {
@@ -298,7 +310,7 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "ca"
+"quick_gloss": "and"
 }
 ]
 },
@@ -335,8 +347,12 @@
 "quick_gloss": "four-varieties"
 },
 {
-"surface": "kāmyarūpātphala",
+"surface": "kāmyarūpāt",
 "quick_gloss": "desired-form"
+},
+{
+"surface": "phala",
+"quick_gloss": "fruit"
 },
 {
 "surface": "vadet",
@@ -374,7 +390,7 @@
 "tokens": [
 {
 "surface": "mānada",
-"quick_gloss": "measuring"
+"quick_gloss": "honor"
 },
 {
 "surface": "pakṣa",
@@ -382,11 +398,11 @@
 },
 {
 "surface": "lopācca",
-"quick_gloss": "by-loss"
+"quick_gloss": "loss"
 },
 {
 "surface": "vipulaṃ",
-"quick_gloss": "vast"
+"quick_gloss": "extensive"
 },
 {
 "surface": "khyātidaṃ",
@@ -419,7 +435,7 @@
 },
 {
 "surface": "syāccaturvidham",
-"quick_gloss": "would-be"
+"quick_gloss": "becomes"
 }
 ]
 },
@@ -436,11 +452,11 @@
 },
 {
 "surface": "dvikṣayātpūrṇaṃ",
-"quick_gloss": "by-two-decay"
+"quick_gloss": "two-decay"
 },
 {
 "surface": "mahāhlādakarasadā",
-"quick_gloss": "great-delight-causing"
+"quick_gloss": "great-delight-giving"
 }
 ]
 },
@@ -461,11 +477,11 @@
 },
 {
 "surface": "jñeyaṃ",
-"quick_gloss": "to-be-known"
+"quick_gloss": "known"
 },
 {
 "surface": "candaṃ",
-"quick_gloss": "canda"
+"quick_gloss": "moon"
 },
 {
 "surface": "caturvidhaṃ",
@@ -498,7 +514,7 @@
 },
 {
 "surface": "dvikṣayācchriye",
-"quick_gloss": "by-two-decay"
+"quick_gloss": "two-decay"
 }
 ]
 },
@@ -543,14 +559,6 @@
 "quick_gloss": "should-do"
 },
 {
-"surface": "viprādikāryārtha",
-"quick_gloss": "for-brahmin-etc-work"
-},
-{
-"surface": "ekaṃ",
-"quick_gloss": "one"
-},
-{
 "surface": "vā",
 "quick_gloss": "or"
 },
@@ -573,15 +581,15 @@
 },
 {
 "surface": "cendoḥ",
-"quick_gloss": "then-moon"
+"quick_gloss": "moon"
 },
 {
 "surface": "kṛkavākvaṇḍataḥ",
-"quick_gloss": "from-kṛkavāku-egg"
+"quick_gloss": "kṛkavāk-egg"
 },
 {
 "surface": "prajñāḥ",
-"quick_gloss": "wisdoms"
+"quick_gloss": "wisdom"
 }
 ]
 },
@@ -594,7 +602,7 @@
 "tokens": [
 {
 "surface": "jinaviṃśatiśārdūlairādye",
-"quick_gloss": "twenty-jina"
+"quick_gloss": "twenty-jinas"
 },
 {
 "surface": "brahmādiveṣṭanam",
@@ -615,11 +623,11 @@
 },
 {
 "surface": "smareṇāṃśatṛtīyāṃśayutena",
-"quick_gloss": "by-desire"
+"quick_gloss": "by-love"
 },
 {
 "surface": "ca",
-"quick_gloss": "ca"
+"quick_gloss": "and"
 }
 ]
 },
@@ -632,7 +640,7 @@
 "tokens": [
 {
 "surface": "bhāgatṛtīyabhāgena",
-"quick_gloss": "by-third-part"
+"quick_gloss": "third-part"
 },
 {
 "surface": "nakhacandrānvitena",
@@ -640,7 +648,7 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "ca"
+"quick_gloss": "and"
 }
 ]
 }

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[tarjani](tarjani) [anamika](anāmikā) [parva](parva) [sapada](sapāda) [yava](yava) [varjita](varjitam)
+[tarjani-index-finger](tarjanyanāmikāparva) [anamika-ring-finger](tarjanyanāmikāparva) [parva-joint](tarjanyanāmikāparva) [sapada-with-foot](sapādayavavarjitam) [yava-grain](sapādayavavarjitam) [varjita-devoid](sapādayavavarjitam)
 
 ## mukta-m0-p30-v727
-[dvi-angula](dvyaṅgulo) [angushtha](aṅguṣṭha) [granthi](granthi) [asaam](āsāṃ) [parva-ardha](parvārdha) [gah](gā) [nakha](nakhāḥ)
+[dvyaṅgula-two-fingers](dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ) [aṅguṣṭha-thumb](dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ) [granthi-knot](dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ) [rāsāṃ-row](dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ) [parva-half](parvārdhagā) [gā-going](parvārdhagā) [nakhāḥ-nails](nakhāḥ)
 
 ## mukta-m0-p30-v728
-[nasa-utsedha](nāsotsedhaḥ) [sa-vistara](savistāra) [dvi-angula](dvyaṅgulo) [dvi-puta](dvipuṭaḥ) [shubha](śubhaḥ)
+[nāsotsedha-nose-height](nāsotsedhaḥ) [savistāra-with-breadth](savistārodvyaṅgulo) [dvyaṅgula-two-fingers](savistārodvyaṅgulo) [dvipuṭa-two-folds](dvipuṭaḥ) [śubha-auspicious](śubhaḥ)
 
 ## mukta-m0-p30-v729
-[dvi-ardha](dvyardhaṃ) [yava](yavaṃ) [pute](puṭe) [sthula](sthūle) [madhye](madhye) [vasha](vaśa) [stri](stri) [yava](yavaḥ)
+[dvyardha-one-and-half](dvyardhaṃ) [yava-grain](yavaṃ) [puṭe-fold](puṭe) [sthūle-thick](sthūle) [madhye-middle](madhye) [vaśa-control](vaśa) [stribhiḥ-by-three](stribhiryavaḥ) [yava-grain](stribhiryavaḥ)
 
 ## mukta-m0-p30-v730
-[adhe](adhe) [apara](aparo) [angulaka](aṅgulakaṃ) [tu](tu) [dvi-angule](dvyaṅgule) [cibuka-sthiti](cibukasthitiḥ)
+[adhe-below](adhe'paro'ṅgulakaṃ) [apara-other](adhe'paro'ṅgulakaṃ) [aṅgulaka-finger](adhe'paro'ṅgulakaṃ) [tu-indeed](tu) [dvyaṅgule-two-fingers](dvyaṅgule) [cibuka-chin](cibukasthitiḥ) [sthiti-position](cibukasthitiḥ)
 
 ## mukta-m0-p30-v731
-[nasika-mula-parsve](nāsikāmūlapārśve) [tu](tu) [locane](locane) [dvi-angula-ayate](dvyaṅgulāyate)
+[nāsikā-nose](nāsikāmūlapārśve) [mūla-root](nāsikāmūlapārśve) [pārśve-side](nāsikāmūlapārśve) [tu-indeed](tu) [locane-eye](locane) [dvyaṅgulāyate-two-fingers-long](dvyaṅgulāyate)
 
 ## mukta-m0-p30-v732
-[indivara-abja-patra-abha](indīvarābjapatrābhā) [patola-phala-vat](paṭolaphalavat) [striya](striyāḥ)
+[indīvara-blue-lotus](indīvarābjapatrābhā) [abja-lotus](indīvarābjapatrābhā) [patra-leaf](indīvarābjapatrābhā) [ābhā-resemblance](indīvarābjapatrābhā) [paṭola-snake-gourd](paṭolaphalavatstriyāḥ) [phala-fruit](paṭolaphalavatstriyāḥ) [vat-like](paṭolaphalavatstriyāḥ) [striyāḥ-women](paṭolaphalavatstriyāḥ)
 
 ## mukta-m0-p30-v733
-[pancama-amsa](pañcamāṃśaṃ) [bhavet](bhave) [jyoti](jyotiḥ) [srikkaṇi-sutra-tulyata](sṛkkaṇīsūtratulyataḥ)
+[pañcama-fifth](pañcamāṃśaṃ) [aṃśa-part](pañcamāṃśaṃ) [bhavet-becomes](bhavejjyotiḥ) [jyotiḥ-light](bhavejjyotiḥ) [sṛkkaṇī-corner-of-mouth](sṛkkaṇīsūtratulyataḥ) [sūtra-thread](sṛkkaṇīsūtratulyataḥ) [tulyata-equality](sṛkkaṇīsūtratulyataḥ)
 
 ## mukta-m0-p30-v734
-[ardha-angula-sama](ardhāṅgulasamā) [droni](droṇī) [sa-ardha-dvi-angula-dirghata](sārdhadvyaṅguladīrghatā)
+[ardhāṅgula-half-finger](ardhāṅgulasamā) [samā-equal](ardhāṅgulasamā) [droṇī-groove](droṇī) [sārdha-with-half](sārdhadvyaṅguladīrghatā) [dvyaṅgula-two-fingers](sārdhadvyaṅguladīrghatā) [dīrghatā-length](sārdhadvyaṅguladīrghatā)
 
 ## mukta-m0-p30-v735
-[tayor](tayora) [atara-matra-ardha](taramātrārdhaṃ) [striya](striyāṃ) [yava-ardha-vistrte](yavārdhavistṛte)
+[tayora-of-those](tayora) [taramātrārdhaṃ-half-measure](taramātrārdhaṃ) [striyāṃ-woman](striyāṃ) [yavārdha-half-grain](yavārdhavistṛte) [vistṛte-spread](yavārdhavistṛte)
 
 ## mukta-m0-p30-v736
-[karna](karṇau) [netra-daya-ayama](netradayāyāmau) [tad-ardha-adhika-vistara](tadardhādvistarastayoḥ)
+[karṇau-ears](karṇau) [netra-eye](netradayāyāmau) [dayā-compassion](netradayāyāmau) [āyāmau-length](netradayāyāmau) [tadardhāt-half-of-that](tadardhādvistarastayoḥ) [vistaraḥ-breadth](tadardhādvistarastayoḥ) [tayoḥ-their](tadardhādvistarastayoḥ)
 
 ## mukta-m0-p30-v737
-[kala-ardha](kalārdhaṃ) [pasha](pāśau) [kuryat](kuryād) [yathepsita](yathepsitau)
+[kalārdha-half-kalā](kalārdhaṃ) [pāśau-loops](pāśau) [kuryāt-should-make](kuryādyathepsitau) [yathepsitau-as-desired](kuryādyathepsitau)
 
 ## mukta-m0-p30-v738
-[indra-sankhya-angula](indrasaṅkhyāṅgulaṃ) [pascat](paścāt) [karnayor-antara](karṇayorantaraṃ) [vidu](viduḥ)
+[indra-Indra](indrasaṅkhyāṅgulaṃ) [saṅkhyā-number](indrasaṅkhyāṅgulaṃ) [aṅgulaṃ-finger](indrasaṅkhyāṅgulaṃ) [paścāt-behind](paścātkarṇayorantaraṃ) [karṇayoḥ-ears](paścātkarṇayorantaraṃ) [antaraṃ-interval](paścātkarṇayorantaraṃ) [viduḥ-know](viduḥ)
 
 ## mukta-m0-p30-v739
-[lalata](lalāṭo) [ashta-angula-ayama](aṣṭāṅgulāyāma) [tri-angula](tryaṅgulaḥ) [shankha](śaṅkha) [ucyate](ucyate)
+[lalāṭa-forehead](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [aṣṭāṅgula-eight-fingers](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [āyāmaḥ-length](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [tri-aṅgula-three-fingers](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [śaṅkha-temple](śaṅkha) [ucyate-is-called](ucyate)
 
 ## mukta-m0-p30-v740
-[sapta-angula](saptāṅgulau) [kapola](kapolau) [tu](tu) [sa-angula](sāṅgulau) [sa-yava-ucchraya](sayavocchrayau)
+[sapta-seven](saptāṅgulau) [aṅgulau-fingers](saptāṅgulau) [kapolau-cheeks](kapolau) [tu-indeed](tu) [sāṅgulau-with-finger](sāṅgulau) [sayava-with-grain](sayavocchrayau) [ucchrayau-height](sayavocchrayau)
 
 ## mukta-m0-p30-v741
-[hanu](hanū) [kala](kalā) [tri-dirgha](tradīrghau) [vdi-kalasha](vdikalaśa) [cibuka-udgama](cibukodgamaḥ)
+[hanū-jaws](hanū) [kalā-tradīrghau](kalā) [tradīrghau-long](tradīrghau) [vdikalaścibukodgamaḥ](vdikalaścibukodgamaḥ)
 
 ## mukta-m0-p30-v742
-[skandha](skandho) [ashta-angula-vistara](aṣṭāṅgulavistāra) [tad-ayama](tadāyāma) [catu-kala](catuṣkalā)
+[skandha-shoulder](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā) [aṣṭāṅgula-eight-fingers](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā) [vistāraḥ-breadth](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā) [tadāyāmaḥ-its-length](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā) [catuṣkalā-four-kalā](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā)
 
 ## mukta-m0-p30-v743
-[vistara](vistāraḥ) [kurpara](kūrpara) [tasmad](tasmād) [bhuta-angulai](bhūtāṅgulai) [yavai](yavai) [tatha](tathā)
+[vistāraḥ-breadth](vistāraḥ) [kūrpara-elbow](kūrparastasmādbhūtāṅgulairyavaistathā) [tasmāt-therefore](kūrparastasmādbhūtāṅgulairyavaistathā) [bhūta-past](kūrparastasmādbhūtāṅgulairyavaistathā) [aṅgulaiḥ-fingers](kūrparastasmādbhūtāṅgulairyavaistathā) [yavaiḥ-grains](kūrparastasmādbhūtāṅgulairyavaistathā) [tathā-so](kūrparastasmādbhūtāṅgulairyavaistathā)
 
 ## mukta-m0-p30-v744
-[catur-angula-vistara](caturaṅgulavistāro) [manibandha](maṇibandhaḥ) [prakirtita](prakīrtitaḥ)
+[caturaṅgula-four-fingers](caturaṅgulavistāro) [vistāraḥ-breadth](caturaṅgulavistāro) [maṇibandha-wrist](maṇibandhaḥ) [prakīrtitaḥ-declared](prakīrtitaḥ)
 
 ## mukta-m0-p30-v745
-[stanayor-antara](stanayorantaraṃ) [tala](tālaṃ) [tayoh](tayoḥ) [pranta](prāntau) [dvi-netraka](dvinetrakau)
+[stanayoḥ-breasts](stanayorantaraṃ) [antaraṃ-interval](stanayorantaraṃ) [tāla-palm](tālaṃ) [tayoḥ-their](tayoḥ) [prāntau-ends](prāntau) [dvinetrakau-two-eyes](dvinetrakau)
 
 ## mukta-m0-p30-v746
-[nabhi](nābhiḥ) [pradakshina-avarta](pradakṣiṇāvartā) [nimnata](nimnato) [ardha-angula-udita](ardhāṅguloditā)
+[nābhiḥ-navel](nābhiḥ) [pradakṣiṇāvartā-clockwise](pradakṣiṇāvartā) [nimnata-depressed](nimnato'rdhāṅguloditā) [ardhāṅgula-half-finger](nimnato'rdhāṅguloditā) [uditā-raised](nimnato'rdhāṅguloditā)
 
 ## mukta-m0-p30-v747
-[hrid](hṛd) [vimshati-angula](viṃśatyaṅgulaṃ) [prokta](proktaṃ) [nabhi-desha](nābhideśaḥ) [caturdasha](caturdaśa)
+[hṛd-heart](hṛdviṃśatyaṅgulaṃ) [viṃśati-twenty](hṛdviṃśatyaṅgulaṃ) [aṅgulaṃ-finger](hṛdviṃśatyaṅgulaṃ) [proktaṃ-stated](proktaṃ) [nābhi-navel](nābhideśaścaturdaśa) [deśa-region](nābhideśaścaturdaśa) [caturdaśa-fourteen](nābhideśaścaturdaśa)
 
 ## mukta-m0-p30-v748
-[pancadasa-angula](pañcādaśāṅgulaṃ) [vaksha](vakṣo) [hrid-desha](hṛddeśaḥ) [panca-bhi-vina](pañcabhirvinā)
+[pañcādaśa-fifteen](pañcādaśāṅgulaṃ) [aṅgulaṃ-finger](pañcādaśāṅgulaṃ) [vakṣaḥ-chest](vakṣo) [hṛddeśaḥ-heart-region](hṛddeśaḥ) [pañcabhiḥ-by-five](pañcabhirvinā) [vinā-without](pañcabhirvinā)
 
 ## mukta-m0-p30-v749
-[kati](kaṭiḥ) [samveshtanena](saṃveṣṭanenoktā) [shata](śatāt) [ca](ca) [dvi-adhika-angula](dvyadhikāṅgulā)
+[kaṭiḥ-hips](kaṭiḥ) [saṃveṣṭanena-by-girdle](saṃveṣṭanenoktā) [uktā-stated](saṃveṣṭanenoktā) [śatāt-hundred](śatācca) [ca-and](śatācca) [dvyadhikāṅgulā-two-more-fingers](dvyadhikāṅgulā)
 
 ## mukta-m0-p30-v750
-[catu-netra-pravistara](caturnetrapravistārau) [gaja-kumbha-upama](gajakumbhopamau) [shubhau](śubhau)
+[caturnetra-four-eyes](caturnetrapravistārau) [pravistārau-wide-spread](caturnetrapravistārau) [gajakumbha-elephant-temples](gajakumbhopamau) [upamau-resembling](gajakumbhopamau) [śubhau-auspicious](śubhau)
