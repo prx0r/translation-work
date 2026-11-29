@@ -32,7 +32,7 @@
 },
 {
 "surface": "pavitrakam",
-"quick_gloss": "purifier"
+"quick_gloss": "sacred-thread"
 }
 ]
 },
@@ -45,19 +45,23 @@
 "tokens": [
 {
 "surface": "śivaṃ",
-"quick_gloss": "Shiva"
+"quick_gloss": "śiva"
 },
 {
 "surface": "nivedayet",
-"quick_gloss": "should-offer"
+"quick_gloss": "offer"
 },
 {
 "surface": "mūrdhni",
 "quick_gloss": "on-head"
 },
 {
-"surface": "recakenāmṛtīkṛtam",
-"quick_gloss": "by-exhalation+made-nectar"
+"surface": "recakena",
+"quick_gloss": "by-exhalation"
+},
+{
+"surface": "amṛtīkṛtam",
+"quick_gloss": "made-nectar"
 }
 ]
 },
@@ -90,7 +94,7 @@
 },
 {
 "surface": "kuryāt",
-"quick_gloss": "should-do"
+"quick_gloss": "do"
 },
 {
 "surface": "svavittataḥ",
@@ -106,12 +110,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pañcabhiḥ",
-"quick_gloss": "with-five"
-},
-{
-"surface": "madhuraiḥ",
-"quick_gloss": "sweet-things"
+"surface": "pañcabhirmadhuraiḥ",
+"quick_gloss": "with-five-sweets"
 },
 {
 "surface": "snānaṃ",
@@ -156,7 +156,7 @@
 },
 {
 "surface": "prapūjayet",
-"quick_gloss": "should-worship"
+"quick_gloss": "worship"
 }
 ]
 },
@@ -215,7 +215,7 @@
 },
 {
 "surface": "kalaiḥ",
-"quick_gloss": "pleasant"
+"quick_gloss": "with-arts"
 },
 {
 "surface": "vādyaiḥ",
@@ -223,7 +223,7 @@
 },
 {
 "surface": "nayedrātriṃ",
-"quick_gloss": "should-spend-night"
+"quick_gloss": "spend-night"
 },
 {
 "surface": "mahotsavaiḥ",
@@ -244,7 +244,7 @@
 },
 {
 "surface": "santoṣayet",
-"quick_gloss": "should-satisfy"
+"quick_gloss": "satisfy"
 },
 {
 "surface": "sarvān",
@@ -269,7 +269,7 @@
 },
 {
 "surface": "rudraloke",
-"quick_gloss": "in-Rudra-world"
+"quick_gloss": "in-rudra-world"
 },
 {
 "surface": "mahīyate",
@@ -286,11 +286,11 @@
 "tokens": [
 {
 "surface": "khaṭvāśayanamithyokti",
-"quick_gloss": "false-speech-on-bed"
+"quick_gloss": "bed-sleeping-false-speech"
 },
 {
 "surface": "strīyātrāmiṣavarjakaḥ",
-"quick_gloss": "avoiding-women-travel-meat"
+"quick_gloss": "women-travel-meat-avoider"
 }
 ]
 },
@@ -311,7 +311,7 @@
 },
 {
 "surface": "śivaṃ",
-"quick_gloss": "Shiva"
+"quick_gloss": "śiva"
 },
 {
 "surface": "natvā",
@@ -319,7 +319,7 @@
 },
 {
 "surface": "pavitraṃ",
-"quick_gloss": "purifier"
+"quick_gloss": "sacred-thread"
 },
 {
 "surface": "ca",
@@ -327,7 +327,7 @@
 },
 {
 "surface": "visarjayet",
-"quick_gloss": "should-dismiss"
+"quick_gloss": "dismiss"
 }
 ]
 },
@@ -344,15 +344,15 @@
 },
 {
 "surface": "kṣipet",
-"quick_gloss": "should-throw"
+"quick_gloss": "throw"
 },
 {
 "surface": "pavitrāṇi",
-"quick_gloss": "purifiers"
+"quick_gloss": "sacred-threads"
 },
 {
 "surface": "śivāgnau",
-"quick_gloss": "in-Shiva-fire"
+"quick_gloss": "in-śiva-fire"
 },
 {
 "surface": "vā",
@@ -377,7 +377,7 @@
 },
 {
 "surface": "prāyaścittadhogāmī",
-"quick_gloss": "atonement-descending"
+"quick_gloss": "expiation-descending"
 },
 {
 "surface": "kṛtaḥ",
@@ -385,11 +385,15 @@
 },
 {
 "surface": "rudraḥ",
-"quick_gloss": "Rudra"
+"quick_gloss": "rudra"
 },
 {
-"surface": "abdakoṭiśaḥ",
-"quick_gloss": "for-million-years"
+"surface": "abda",
+"quick_gloss": "for-a-year"
+},
+{
+"surface": "koṭiśaḥ",
+"quick_gloss": "crores"
 }
 ]
 },
@@ -401,8 +405,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tāmraliṅgārcanāt",
-"quick_gloss": "copper-linga-worship"
+"surface": "tāmraliṅgārcanādarkaḥ",
+"quick_gloss": "copper-liṅga-worship-sun"
 },
 {
 "surface": "piśācaḥ",
@@ -426,28 +430,16 @@
 "quick_gloss": "lead-born"
 },
 {
-"surface": "yakṣāḥ",
-"quick_gloss": "Yakshas"
+"surface": "guhyakāḥ",
+"quick_gloss": "yakṣas"
 },
 {
 "surface": "sarve",
 "quick_gloss": "all"
 },
 {
-"surface": "lohāt",
-"quick_gloss": "iron"
-},
-{
-"surface": "rakṣasaḥ",
-"quick_gloss": "Rakshasas"
-},
-{
-"surface": "asurāḥ",
-"quick_gloss": "Asuras"
-},
-{
-"surface": "antakāḥ",
-"quick_gloss": "destroyers"
+"surface": "lohādrakṣo'surāntakāḥ",
+"quick_gloss": "iron-demon-asura-destroyers"
 }
 ]
 },
@@ -464,7 +456,7 @@
 },
 {
 "surface": "hutāśaḥ",
-"quick_gloss": "fire-god"
+"quick_gloss": "fire"
 },
 {
 "surface": "ca",
@@ -476,7 +468,7 @@
 },
 {
 "surface": "hariḥ",
-"quick_gloss": "Vishnu"
+"quick_gloss": "hari"
 }
 ]
 },
@@ -497,15 +489,11 @@
 },
 {
 "surface": "śukraḥ",
-"quick_gloss": "Venus"
+"quick_gloss": "śukra"
 },
 {
-"surface": "kārketanāt",
-"quick_gloss": "from-carnelian"
-},
-{
-"surface": "sadā",
-"quick_gloss": "always"
+"surface": "kārketanātsadā",
+"quick_gloss": "from-crystal-always"
 }
 ]
 },
@@ -518,23 +506,19 @@
 "tokens": [
 {
 "surface": "paulastyaḥ",
-"quick_gloss": "Paulastya"
+"quick_gloss": "paulastya"
 },
 {
-"surface": "jīvajātibhyaḥ",
-"quick_gloss": "from-Jupiter-born"
-},
-{
-"surface": "aṣṭaiḥ",
-"quick_gloss": "eight"
+"surface": "jīvajātibhyaṣṭai",
+"quick_gloss": "from-jupiter-born-classes-eight"
 },
 {
 "surface": "ṭṭibhāt",
-"quick_gloss": "from-?"
+"quick_gloss": "from-ṭṭibha"
 },
 {
 "surface": "siddhakinnarāḥ",
-"quick_gloss": "Siddhas-Kinnaras"
+"quick_gloss": "siddhas-kinnaras"
 }
 ]
 },
@@ -547,7 +531,7 @@
 "tokens": [
 {
 "surface": "aśvinau",
-"quick_gloss": "Ashvins"
+"quick_gloss": "aśvins"
 },
 {
 "surface": "pakvamṛdbhūtāt",
@@ -555,7 +539,7 @@
 },
 {
 "surface": "gandharvāḥ",
-"quick_gloss": "Gandharvas"
+"quick_gloss": "gandharvas"
 },
 {
 "surface": "dārasambhavāt",
@@ -571,12 +555,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kūrmakauśikabhūtāt",
-"quick_gloss": "from-tortoise-shell"
+"surface": "kūrmakauśi",
+"quick_gloss": "from-tortoise-kuśa"
+},
+{
+"surface": "kasabhūtāt",
+"quick_gloss": "from-kasa"
 },
 {
 "surface": "vāsukinayināyakaḥ",
-"quick_gloss": "Vasuki-Nayinayaka"
+"quick_gloss": "vāsuki-nāga-lord"
 }
 ]
 },
@@ -589,7 +577,7 @@
 "tokens": [
 {
 "surface": "liṅgasaṃsthāpanārcanāt",
-"quick_gloss": "from-linga-installation-worship"
+"quick_gloss": "from-liṅga-installation-worship"
 }
 ]
 },
@@ -602,7 +590,7 @@
 "tokens": [
 {
 "surface": "somapāḥ",
-"quick_gloss": "moon-drinkers"
+"quick_gloss": "soma-drinkers"
 }
 ]
 },
@@ -615,7 +603,7 @@
 "tokens": [
 {
 "surface": "nānāphalotthaliṅgāni",
-"quick_gloss": "various-fruit-born-lingas"
+"quick_gloss": "various-fruit-born-liṅgas"
 },
 {
 "surface": "vidhinā",
@@ -644,7 +632,7 @@
 },
 {
 "surface": "viśvakarmā",
-"quick_gloss": "Vishvakarma"
+"quick_gloss": "viśvakarmā"
 },
 {
 "surface": "ca",
@@ -652,15 +640,11 @@
 },
 {
 "surface": "śacīśaḥ",
-"quick_gloss": "Shachi-lord"
+"quick_gloss": "śacī-lord"
 },
 {
-"surface": "lavaṇāt",
+"surface": "lavaṇodbhavāt",
 "quick_gloss": "from-salt"
-},
-{
-"surface": "bhavāt",
-"quick_gloss": "born"
 }
 ]
 }

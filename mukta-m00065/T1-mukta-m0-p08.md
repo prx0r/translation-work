@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p08-v176
-etat-this siddhaṃ-accomplished sadā-always śaivaṃ-śaiva guru-rūpam-guru-form ajanmakam-unborn
+[etat](etat) [siddham](siddhaṃ) [sadā](sadā) [śaivam](śaivaṃ) [guru-rūpam](gururūpam) [ajanmakam](ajanmakam)
 
 ## mukta-m0-p08-v177
-śivānta-nāmakāḥ-śiva-ending-named sarve-all bhasmāṅgā-ash-smeared brahmacāriṇaḥ-brahmacārins
+[śivānta-nāmakāḥ](śivāntanāmakāḥ) [sarve](sarve) [bhasmāṅgā](bhasmāṅgā) [brahmacāriṇaḥ](brahmacāriṇaḥ)
 
 ## mukta-m0-p08-v178
-viśeṣayātu-distinguish sāmānyā-common guru-r-api-guru-even evameva-thus tu-but
+[viśeṣayātu](viśeṣayātu) [sāmānyā](sāmānyā) [guruḥ](guruḥ) [api](api) [evam](evam) [eva](eva) [tu](tu)
 
 ## mukta-m0-p08-v179
-ambhojaṃ-lotus paṅkajaṃ-mud-born yadvat-as tadvat-so śaivā-śaivas na-not cetare-others
+[ambhojam](ambhojaṃ) [paṅkajam](paṅkajaṃ) [yadvat](yadvat) [tadvat](tadvat) [śaivāḥ](śaivāḥ) [na](na) [cetare](cetare)
 
 ## mukta-m0-p08-v180
-tathaiva-so-too śivaliṅgānāṃ-of-śiva-liṅgas śaivāḥ-śaivas pāśupatādayaḥ-pāśupatas-etc
+[tathaiva](tathaiva) [śivaliṅgānām](śivaliṅgānāṃ) [śaivāḥ](śaivāḥ) [pāśupatādayaḥ](pāśupatādayaḥ)
 
 ## mukta-m0-p08-v181
-liṅgabheda-phalaiḥ-liṅga-difference-fruits yukto-endowed yāti-goes asau-he rauravaṃ-raurava dhruvam-certainly
+[liṅgabheda-phalaiḥ](liṅgabhedaphalaiḥ) [yuktaḥ](yuktaḥ) [yāti](yāti) [asau](asau) [rauravam](rauravaṃ) [dhruvam](dhruvam)
 
 ## mukta-m0-p08-v182
-anyathā-otherwise pāpakārī-sinner syāt-would-be iti-thus ājñā-command pārameśvarī-supreme
+[anyathā](anyathā) [pāpakārī](pāpakārī) [syāt](syāt) [iti](iti) [ājñā](ājñā) [pārameśvarī](pārameśvarī)
 
 ## mukta-m0-p08-v183
-brahmacārī-brahmacārin gṛhasthatva-householder-state bhedabhinnaṃ-difference-divided dvidhā-two sthitam-established
+[brahmacārī-gṛhastha-tva-bheda-bhinnam](brahmacārīgṛhasthatvabhedabhinnaṃ) [dvidhā](dvidhā) [sthitam](sthitam)
 
 ## mukta-m0-p08-v184
-kāmya-kāmi-kriyāṃ-desired-action vacmi-I-speak sāmprataṃ-now saṃprabhedataḥ-distinctly
+[kāmya-kāmi-kriyām](kāmyakāmikriyāṃ) [vacmi](vacmi) [sāmpratam](sāmprataṃ) [saṃprabhedataḥ](saṃprabhedataḥ)
 
 ## mukta-m0-p08-v185
-bhukti-mukti-icchukaḥ-desiring-enjoyment-liberation kāmī-desirer kuryāt-should-do dīkṣā-ādi-dīkṣā-etc ājñayā-by-command
+[bhukti-mukti-icchukaḥ](bhuktimuktīcchukaḥ) [kāmī](kāmī) [kuryāt](kuryāddīkṣādimājñayā) [dīkṣā-ādi-ājñayā](dīkṣādimājñayā)
 
 ## mukta-m0-p08-v186
-pratiṣṭhā-ādi-kriyā-śeṣā-installation-etc-remaining-actions tatkṛtā-done-by-him saṃpraśasyate-praised
+[pratiṣṭhā-ādi-kriyā-śeṣā](pratiṣṭhādikriyāśeṣā) [tat-kṛtā](tatkṛtā) [saṃpraśasyate](saṃpraśasyate)
 
 ## mukta-m0-p08-v187
-śivādhikāra-vṛttiḥ-śiva-authority-conduct yaḥ-who sa-he sāntānika-called sāntānika? ucyate-is-called
+[śivādhikāra-vṛttiḥ](śivādhikāravṛttiryaḥ) [yaḥ](yaḥ) [sa](sa) [sāntānikaḥ](sāntānikaḥ) [ucyate](ucyate)
 
 ## mukta-m0-p08-v188
-paścāt-afterwards kuryāt-should-do vivāhaṃ-marriage ca-and gṛhasthaḥ-householder sa-he vatārpakaḥ-vatārpaka
+[paścāt](paścātkuryādvivāhaṃ) [kuryāt](kuryāt) [vivāham](vivāhaṃ) [ca](ca) [gṛhasthaḥ](gṛhasthaḥ) [sa](sa) [vatārpakaḥ](vatārpakaḥ)
 
 ## mukta-m0-p08-v189
-bhaikṣyāśī-begging-food saṃyatātmā-controlled-self ca-and vratī-vowed sa-he parikīrtitaḥ-renowned
+[bhaikṣyāśī](bhaikṣyāśī) [saṃyatātmā](saṃyatātmā) [ca](ca) [vratī](vratī) [sa](sa) [parikīrtitaḥ](parikīrtitaḥ)
 
 ## mukta-m0-p08-v190
-puṣpapāta-abhidhānaṃ-flower-falling-named tu-but maṭhī-maṭhī mudrābhiḥ-with-mudrās iṣyate-is-desired
+[puṣpapāta-abhidhānam](puṣpapātābhidhānaṃ) [tu](tu) [maṭhī](maṭhī) [mudrābhiḥ](mudrābhiriṣyate) [iṣyate](iṣyate)
 
 ## mukta-m0-p08-v191
-sadvatraṃ-good-cloth mañjanaṃ-ointment tailaṃ-oil nayate-carries ramate-enjoys hi-indeed tam-him
+[sadvastram](sadvastramañjanaṃ) [añjanam](añjanam) [tailam](tailaṃ) [nayate](nayate) [ramate](ramate) [hi](hi) [tam](tam)
 
 ## mukta-m0-p08-v192
-mākṣāya-for-honey vratinaṃ-vowed caiva-and matimān-wise naraḥ-man varayet-should-choose
+[mākṣāya](mākṣāya) [vratinaṃ](vratinaṃ) [ca](ca) [eva](eva) [varayet](varayenmatimānnaraḥ) [matimān](matimān) [naraḥ](naraḥ)
 
 ## mukta-m0-p08-v193
-laukikaḥ-worldly dravyabhāgī-wealth-sharer syāt-is vidyābhāk-knowledge-sharer pāralaukikaḥ-transcendent
+[laukikaḥ](laukiko) [dravyabhāgī](dravyabhāgī) [syāt](syādvidyābhāk) [vidyābhāk](vidyābhāk) [pāralaukikaḥ](pāralaukikaḥ)
 
 ## mukta-m0-p08-v194
-bhrātṛṇaṃ-brother gurvabhāve-guru-absence syāt-is gṛhasthānāṃ-householders svaputrakam-own-son
+[bhrātṛṇām](bhrātṛṇaṃ) [gurvabhāve](gurvabhāve) [syāt](syādgṛhasthānāṃ) [gṛhasthānām](gṛhasthānāṃ) [svaputrakam](svaputrakam)
 
 ## mukta-m0-p08-v195
-ayogyāḥ-unfit śivakāryeṣu-śiva-works ghaṇṭāsambandhinaḥ-bell-related haret-should-remove
+[ayogyāḥ](ayogyāḥ) [śivakāryeṣu](śivakāryeṣu) [ghaṇṭāsambandhinaḥ](ghaṇṭāsambandhino) [haret](haret)
 
 ## mukta-m0-p08-v196
-ṛṇe-debt dravye-wealth ca-and piṇḍe-offering ca-and sa-he evaikaḥ-only praśasyate-praised
+[ṛṇe](ṛṇe) [dravye](dravye) [ca](ca) [piṇḍe](piṇḍe) [ca](ca) [sa](sa) [eva](eva) [ekaḥ](ekaḥ) [praśasyate](praśasyate)
 
 ## mukta-m0-p08-v197
-caturgocara-middle-in ca-and śaivaḥ-śaiva jyeṣṭhāyate-is-eldest param-supreme
+[caturgocaramadhye](caturgocaramadhye) [ca](ca) [śaivaḥ](śaivaḥ) [jyeṣṭhāyate](jyeṣṭhāyate) [param](param)
 
 ## mukta-m0-p08-v198
-śaivācāryaḥ-śaiva-teacher tataḥ-then śreṣṭhaḥ-best sthāpayet-should-install sarvadevatāḥ-all-deities
+[śaivācāryaḥ](śaivācāryastataḥ) [tataḥ](tataḥ) [śreṣṭhaḥ](śreṣṭhaḥ) [sthāpayet](sthāpayetsarvadevatāḥ) [sarvadevatāḥ](sarvadevatāḥ)
 
 ## mukta-m0-p08-v199
-bhukti-mukti-pradātā-giver-enjoyment-liberation ca-and nānyaḥ-not-other vai-indeed viśvakṛt-world-maker guruḥ-guru
+[bhukti-mukti-pradātā](bhuktimuktipradātā) [ca](ca) [na](na) [anyaḥ](anyaḥ) [vai](vai) [viśvakṛt](viśvakṛdguruḥ) [guruḥ](guruḥ)
 
 ## mukta-m0-p08-v200
-tadabhāve-in-absence tu-but kartavyāḥ-should-be-done svadeva-vrata-cāriṇaḥ-own-deity-vow-observers
+[tadabhāve](tadabhāve) [tu](tu) [kartavyāḥ](kartavyāḥ) [svadevavratacāriṇaḥ](svadevavratacāriṇaḥ)
