@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-gandharva-veda (gāṃdharvastu) but (tu) great (mahān) veda (vedo) by-bharata-and-others (bharatādyaiḥ) expanded (pravistṛtaḥ)
+[gandharva-veda](gāṃdharvastu) [but](tu) [great](mahān) [veda](vedo) [by-bharata-and-others](bharatādyaiḥ) [spread-out](pravistṛtaḥ)
 
 ## mukta-m0-p05-v102
-that (yaḥ) tu (tu) both-kinds (ubhayaprakāreṇa) pleases (saṃtoṣayati) good-people (sajjanāt)
+[that-which](yastūbhayaprakāreṇa) [by-both-modes](ubhayaprakāreṇa) [pleases](saṃtoṣayati) [good-people](sajjanāt)
 
 ## mukta-m0-p05-v103
-generally (prāyaḥ) music-essences (saṃgītasārāṇi) sounds (nādakāni) are-called (pracakṣate)
+[generally](prāyaḥ) [music-essences](saṃgītasārāṇi) [sounds](nādakāni) [are-called](pracakṣate)
 
 ## mukta-m0-p05-v104
-by-abundance (bāhulyāt) to-be-explained (pratipādya) may-be (syāt) shining (ujvalaḥ) erotic-rasa (śṛṃgārorasaḥ)
+[by-abundance](bāhulyāt) [to-be-established](pratipādya) [may-be](syāt) [shringara-rasa](śṛṃgārorasa) [bright](ujvalaḥ)
 
 ## mukta-m0-p05-v105
-by-that-coloring (tenoparaṃjitatvāt) or (vā) their (teṣāṃ) rasa (rasaḥ) thus (iti) remembered (smṛtiḥ)
+[by-that-coloring](tenoparaṃjitatvādvā) [of-them](teṣāṃ) [rasa](rasa) [thus](iti) [remembered](smṛtiḥ)
 
 ## mukta-m0-p05-v106
-with-favorable-giving (sacānukūladā) of-two (catyoḥ) sight-touch-nature (darśanasparśanātmakaḥ)
+[with-favorable-giving](sacānukūladā) [of-two](catyordarśanasparśanātmakaḥ)
 
 ## mukta-m0-p05-v107
-that (tat) ca (ca) two-fold (dvidhā) niti-shastra (nītiśāstraṃ) barhaspatya (bārhaspatyaṃ) and (ca) bhargava (bhārgavam)
+[that-two-fold](taccadvidhā) [niti-shastra](nītiśāstraṃ) [of-brihaspati](bārhaspatyaṃ) [and-of-bhargava](ca bhārgavam)
 
 ## mukta-m0-p05-v108
-by-six-virtues (ṣaḍbhirguṇaiḥ) by-powers (śaktibhiḥ) by-three (tisṛbhiḥ) also (ca) by-accomplishments (siddhibhiḥ)
+[by-six-virtues](ṣaḍbhirguṇaiḥ) [by-powers](śaktibhiścatisṛbhiścāpi) [and-by-three](catisṛbhiścāpi) [accomplishments](siddhibhiḥ)
 
 ## mukta-m0-p05-v109
-niti-shastra (nītiśāstram) this (idaṃ) all (sarvaṃ) wealth-prosperity-increasing (vittasaṃpatsamṛddhidam)
+[niti-shastra](nītiśāstramidaṃ) [this](idaṃ) [all](sarvaṃ) [wealth-prosperity-increasing](vittasaṃpatsamṛddhidam)
 
 ## mukta-m0-p05-v110
-third-purushartha (tṛtīyapuruṣārthaḥ) this (ayaṃ) self-bliss (svacānaṃda) own-form (svarūpakaḥ)
+[third-purushartha](tṛtīyapuruṣārtho'yaṃ) [own-bliss](svacānaṃda) [essential-form](svarūpakaḥ)
 
 ## mukta-m0-p05-v111
-thus (iti) eighteen-vidyas (aṣṭādaśavidyānāṃ) purpose (tātparyaṃ) well (samyak) declared (īritam)
+[thus](ityaṣṭādaśavidyānāṃ) [of-eighteen-vidyas](aṣṭādaśavidyānāṃ) [meaning](tātparyaṃ) [well-spoken](samyagīritam)
 
 ## mukta-m0-p05-v112
-everywhere (sarvatra) in-shastra (śāstre) moksha (mokṣaḥ) is (asti) its (tasya) form (rūpaṃ) separate (pṛthak) separate (pṛthak)
+[everywhere](sarvatra) [in-shastra](śāstremokṣo'sti) [liberation](mokṣo'sti) [its-form](tasyarūpaṃ) [separate-separate](pṛthak pṛthak)
 
 ## mukta-m0-p05-v113
-otherwise (nocet) activity (pravṛttiḥ) by-whom (kena) syāt (syāt) of-that-doctrine-followers (tattatsiddhāṃtavartinām)
+[otherwise](nocet) [activity](pravṛttiḥ) [by-whom](kenasyāt) [of-that-doctrine-holders](tattatsiddhāṃta vartinām)
 
 ## mukta-m0-p05-v114
-non-bliss (anānaṃda) own-form (svarūpatvāt) stone-state (śilāvasthān) mocking (viḍaṃbhayan)
+[non-bliss](anānaṃda) [essential-form](svarūpatvāt) [stone-state](śilāvasthānviḍaṃbhayan)
 
 ## mukta-m0-p05-v115
-by-that-fault (tad-doṣāt) own-wife (nijayoṣā) also (api) stone-state (dṛṣadbhāvaṃ) indeed (kila) attained (āgamat)
+[by-that-fault](tad doṣānnijayoṣāpi) [own-wife](nijayoṣāpi) [stone-state](dṛṣadbhāvaṃ) [indeed-attained](kilāgamat)
 
 ## mukta-m0-p05-v116
-he (saḥ) eva (eva) moksha (mokṣaḥ) no-other (nānyaḥ) is (asti) sorrow-form (duḥkhākāra) devoid (vivarjitaḥ)
+[that-alone](sa eva) [liberation](mokṣonānyo'sti) [no-other](nānyo'sti) [free-from-suffering-form](duḥkhākāravivarjitaḥ)
 
 ## mukta-m0-p05-v117
-bliss-lord (ānaṃdanātha) linga-seated (liṃgastham) concerning (adhikṛtya) proceeds (pravartate)
+[bliss-lord](ānaṃdanātha) [linga-seated](liṃgasthamadhikṛtyapravartate) [concerning](adhikṛtyapravartate)
 
 ## mukta-m0-p05-v118
-thus (iti) ananda-tantra (ānaṃdataṃtre) third (tṛtīyaḥ) chapter (paṭalaḥ)
+[thus](ityānaṃdataṃtre) [in-ananda-tantra](ānaṃdataṃtre) [third](tṛtīyaḥ) [chapter](paṭalaḥ)
 
 ## mukta-m0-p05-v119
-linga-bliss-filled (liṃgānaṃdamayaḥ) who (yaḥ) this (ayam) lord (īśvaraḥ) explained (pratipāditaḥ)
+[linga-bliss-filled](liṃgānaṃdamayo) [this](yo'yamīśvaraḥ) [lord](īśvaraḥ) [established](pratipāditaḥ)
 
 ## mukta-m0-p05-v120
-some (kecit) them (tān) worship (pūjayaṃti) eva (eva) enjoyment-only (bhogamātra) averse (parāṅmukhān)
+[some](kecittān) [worship](pūjayaṃ) [only](tyeva) [enjoyment-only](bhogamātra) [turning-away](parāṅmukhān)
 
 ## mukta-m0-p05-v121
-other (anyānyapi) pleasure-attached (sukhāsaktān) ati (āti) unite (saṃdadhate) welfare (hite)
+[others](anyānyapi) [pleasure-attached](sukhāsaktānāti) [join](saṃdadhate) [welfare](hite)
 
 ## mukta-m0-p05-v122
-foolish-activities (mūrkhapravṛttayaḥ) some (kecit) beneficial-harmful-averse (hitāhitaparāṅmukhāḥ)
+[foolish-activities](mūrkhapravṛttayaḥ) [some](kecit) [benefit-harm-turning-away](hitāhitaparāṅmukhāḥ)
 
 ## mukta-m0-p05-v123
-destruction (vināśam) eva (eva) go (gacchaṃti) niṃdatolaiṃgam (niṃdatolaiṃgam) lord (īśvaram)
+[to-destruction](vināśameva) [go](gacchaṃti) [scolding](niṃdatolaiṃgamīśvaram) [linga-lord](laiṃgamīśvaram)
 
 ## mukta-m0-p05-v124
-not (nā) stone-made (aśmanānirmitaṃ) goddess (devī) not (nā) iron (ayasā) nor (ca) wood (dārubhiḥ)
+[not-by-stone](nāśmanānirmitaṃ) [goddess](devī) [not-by-iron](nāyasāna) [nor-by-wood](ca dārubhiḥ)
 
 ## mukta-m0-p05-v125
-of-elements (dhātūnāṃ) own-form (svarūpaṃ) that (tat) transformation (pariṇāmaḥ) hi (hi) of-semen (retasaḥ)
+[of-elements](dhātūnāṃ) [essential-form](ca svarūpaṃ) [that](tat) [transformation](pariṇāmo) [indeed](hi) [of-semen](retasaḥ)
