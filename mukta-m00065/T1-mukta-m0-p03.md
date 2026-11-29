@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-[great-jewel](mahāratnaṃ) [great-valued](mahāmūlyaṃ) [virtue-endowed](guṇayuktaṃ) [worship-always](yajetsadā)
+great-jewel great-value virtue-endowed worship-always
 
 ## mukta-m0-p03-v52
-[well-radiant](supratāpo) [fame](yaśaś) [life](cāyur) [long-endure](bhaveyurnṛpateściram)
+well-radiance fame-and-life become king's long
 
 ## mukta-m0-p03-v53
-[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [also](cāpi) [auspicious](śastaṃ) [jewel](ratnam) [unmade](anirmitam)
+blue yellow white and excellent jewel-unmade
 
 ## mukta-m0-p03-v54
-[conch+crystal+like](śaṅkhasphaṭikasaṃkāśaṃ) [radiant](javārambhādaladyuti)
+conch-crystal-resembling java-beginning-petal-radiance
 
 ## mukta-m0-p03-v55
-[washed-mouth-like](dhautāsyābho) [twice-born](dvijātīnāṃ) [king-worthy](nṛpārhau) [yellow-red](pītaraktakau)
+washed-face-like twice-borns king-worthy yellow-red
 
 ## mukta-m0-p03-v56
-[that-mark](talliṅgam) [life](āyuṣo) [increase](vṛddhayai) [all-disease-destroying](sarvarogavināśakam)
+that-lingam life's increase all-disease-destroying
 
 ## mukta-m0-p03-v57
-[Indra-Agni-friend-born](śakrāgni(gnī) casamitroye) [fourfold](caturdhā) [that-sometimes-opinion](tatkvacinmatam)
+indra-fire and-friend fourfold sometimes-opinion
 
 ## mukta-m0-p03-v58
-[autumn-water-like](śaradambunibhaṃ) [pure](svacchaṃ) [smooth](snigdhaṃ) [and](ca) [crystal](sphāṭikaṃ) [beneficial](hitam)
+autumn-water-like pure smooth and crystal beneficial
 
 ## mukta-m0-p03-v59
-[with-garbha-wave-joined](sagarbhamūrmisaṃyuktaṃ) [light-pearl-dense](jyotirmuktaghanaṃ) [reject](tyajet)
+with-garbha-wave-associated light-pearl-dense reject
 
 ## mukta-m0-p03-v60
-[thick](sthūlaṃ) [long](dīrgha) [grass](kuśaṃ) [short](hrasvaṃ) [middle-etc-thin](madhyādyanteṣu vā kṛśam)
+thick long kusha short middle-beginning-end or thin
 
 ## mukta-m0-p03-v61
-[other-born-attached](anyajātivilagnaṃ) [and](ca) [pierced](viddhaṃ) [fear-causing](bhītikaraṃ) [reject](tyajet)
+other-birth-attached and pierced fear-causing reject
 
 ## mukta-m0-p03-v62
-[crystal](sphāṭikaṃ) [mark](liṅgamiṣṭārthaṃ) [death-conquering](mṛtyujit) [desire-giving](kāmadaṃ) [worship](yajet)
+crystal lingam desired-purpose death-conquering desire-giving worship
 
 ## mukta-m0-p03-v63
-[mark](liṅgaṃ) [always-fire-sacrifice-like](sadāgnihotrābhaṃ) [worship](pūjya) [no](no) [fault-causing](doṣakṛnnṛṇām)
+lingam ever-fire-sacrifice-like worship no fault-causing men
 
 ## mukta-m0-p03-v64
-[always](sadā) [low](nimnena) [success](siddhiḥ) [syāt](syāt) [high](ucce) [high](tūccā) [equal](same) [equal](samā)
+always low success be high high equal equal
 
 ## mukta-m0-p03-v65
-[jewel-mark](ratnaliṅgaṃ) [twofold](dvidhākhyātaṃ) [own-pedestal](svapīṭhaṃ) [metal-pedestal-born](dhātupīṭhajam)
+jewel-lingam twofold-called own-pedestal metal-pedestal-born
 
 ## mukta-m0-p03-v66
-[movable-mark](calaliṅgaṃ) [twofold](dvidhākāryaṃ) [metal-jewel](dhāturatnamayaṃ) [auspicious](śubham)
+movable-lingam twofold-made metal-jewel-made auspicious
 
 ## mukta-m0-p03-v67
-[small-jewel-born](kṣudraratnottham) [also](apyevaṃ) [own-measure](svamānā) [two-jewel-born](dvararatnajam)
+small-jewel-born also own-measure door-jewel-born
 
 ## mukta-m0-p03-v68
-[Vaishyas](vaiśyānāṃ) [love-end](manmathāntaṃ) [Shudras](syācchūdrāṇāṃ) [twelve-limit](dvādaśāvadhiḥ)
+vaishyas love-end be shudras twelve-limit
 
 ## mukta-m0-p03-v69
-[movable](calaṃ) [that-above](tadūrdhvaṃ) [gods](devānāṃ) [twenty-three-angula](trayoviṃśatikāṅgulam)
+movable that-above gods twenty-three-angula
 
 ## mukta-m0-p03-v70
-[immovable](acalaṃ) [lead](khadrūbhasthāyi) [hand-nine](karādanavasāmakam)
+immovable khadru-standing hand-lead
 
 ## mukta-m0-p03-v71
-[six-cubits](saḍḍhataṃ) [mixed](miśrakaṃ) [mark](liṅgaṃ) [not](nordhvaṃ) [and](ca) [firm](sthiramiṣyate)
+six-cubits mixed lingam not-above and fixed desired
 
 ## mukta-m0-p03-v72
-[six-cubits-not-exceed](ṣaḍḍhastānnādhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [mountain-like](śailavatsadā)
+six-cubits not-exceeding wooden earthen mountain-like always
 
 ## mukta-m0-p03-v73
-[Yaksha-Rakshasa-Asura-serpent](yakṣarakṣo'suravyāla) [Gandharva-Apsaras](gandharvāpsarasāṃ) [sometimes](kvacit)
+yaksha-rakshasa-asura-serpent gandharva-apsaras sometimes
 
 ## mukta-m0-p03-v74
-[circumference-height](pariṇāhocchrayābhyāṃ) [and](ca) [gods](devānāṃ) [twenty-one](ekaviṃśatiḥ)
+circumference-height by and gods twenty-one
 
 ## mukta-m0-p03-v75
-[five-angula](pañcāṅgulaṃtu) [paste-born-first](paiṣṭyādyaṃ) [fruit-born](phalajaṃ) [own-measure](svapramāṇataḥ)
+five-angula but flour-born fruit-born own-measure
