@@ -12,7 +12,7 @@
 },
 {
 "surface": "virecya",
-"quick_gloss": "having-purified"
+"quick_gloss": "having-cleared"
 },
 {
 "surface": "cāstreṇa",
@@ -48,7 +48,7 @@
 "quick_gloss": "chant"
 },
 {
-"surface": "niṣṭadevatām",
+"surface": "nniṣṭadevatām",
 "quick_gloss": "chosen-deity"
 }
 ]
@@ -66,15 +66,11 @@
 },
 {
 "surface": "lakṣaṇasamuccaye",
-"quick_gloss": "in-collection-of-marks"
+"quick_gloss": "in-characteristics-collection"
 },
 {
-"surface": "liṅgadravyanirṇaya",
-"quick_gloss": "determination-of-linga-substance"
-},
-{
-"surface": "vanapraveśo",
-"quick_gloss": "entry-into-forest"
+"surface": "liṅgadravyanirṇayavanapraveśo",
+"quick_gloss": "linga-substance-determination-forest-entry"
 },
 {
 "surface": "nāma",
@@ -99,15 +95,19 @@
 },
 {
 "surface": "kathyate",
-"quick_gloss": "is-told"
+"quick_gloss": "is-described"
 },
 {
-"surface": "samyag",
+"surface": "samyak",
 "quick_gloss": "properly"
 },
 {
-"surface": "iṣṭāniṣṭa",
-"quick_gloss": "auspicious-and-inauspicious"
+"surface": "iṣṭa",
+"quick_gloss": "favorable"
+},
+{
+"surface": "aniṣṭa",
+"quick_gloss": "unfavorable"
 },
 {
 "surface": "ca",
@@ -115,7 +115,7 @@
 },
 {
 "surface": "karmaṇi",
-"quick_gloss": "in-action"
+"quick_gloss": "action"
 }
 ]
 },
@@ -132,7 +132,7 @@
 },
 {
 "surface": "śāstrārthakārī",
-"quick_gloss": "performer-of-scriptural-meaning"
+"quick_gloss": "scripture-meaning-doer"
 },
 {
 "surface": "ca",
@@ -238,16 +238,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "antarvedī",
-"quick_gloss": "antarvedi"
-},
-{
-"surface": "pratiṣṭhāna",
-"quick_gloss": "pratishthana"
-},
-{
-"surface": "śrāvastyā",
-"quick_gloss": "shravasti"
+"surface": "antarvedīpratiṣṭhānaśrāvastyā",
+"quick_gloss": "antarvedi-pratishthana-shravasti"
 },
 {
 "surface": "guravo",
@@ -272,23 +264,19 @@
 },
 {
 "surface": "jāṭodbhavāḥ",
-"quick_gloss": "jat-born"
+"quick_gloss": "from-jatodbhava"
 },
 {
 "surface": "ca",
 "quick_gloss": "and"
 },
 {
-"surface": "eti",
-"quick_gloss": "iti"
+"surface": "ete",
+"quick_gloss": "these"
 },
 {
 "surface": "sapta",
 "quick_gloss": "seven"
-},
-{
-"surface": "ete",
-"quick_gloss": "these"
 },
 {
 "surface": "madhyamāḥ",
@@ -320,16 +308,16 @@
 "quick_gloss": "paundra"
 },
 {
-"surface": "tu",
-"quick_gloss": "thus"
-},
-{
-"surface": "aṣṭa",
-"quick_gloss": "eight"
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "ete",
 "quick_gloss": "these"
+},
+{
+"surface": "aṣṭa",
+"quick_gloss": "eight"
 },
 {
 "surface": "guravo",
@@ -398,16 +386,16 @@
 "quick_gloss": "and"
 },
 {
-"surface": "aṣṭa",
-"quick_gloss": "eight"
-},
-{
 "surface": "ete",
 "quick_gloss": "these"
 },
 {
+"surface": "aṣṭa",
+"quick_gloss": "eight"
+},
+{
 "surface": "bhṛśam",
-"quick_gloss": "greatly"
+"quick_gloss": "strongly"
 },
 {
 "surface": "ninditā",
@@ -428,7 +416,7 @@
 },
 {
 "surface": "śubhe",
-"quick_gloss": "in-auspicious"
+"quick_gloss": "auspicious"
 },
 {
 "surface": "neṣṭā",
@@ -494,11 +482,11 @@
 "tokens": [
 {
 "surface": "gotragocarasaṃyuktāḥ",
-"quick_gloss": "gotra-gocara-united"
+"quick_gloss": "gotra-pasture-joined"
 },
 {
 "surface": "samayādyuktalakṣaṇāḥ",
-"quick_gloss": "samaya-etc-united-marks"
+"quick_gloss": "with-convention-etc-marked"
 }
 ]
 },
@@ -511,19 +499,15 @@
 "tokens": [
 {
 "surface": "dīkṣāguṇenasaṃpūrṇāṃ",
-"quick_gloss": "initiation-quality-complete"
+"quick_gloss": "initiation-quality-filled"
 },
 {
 "surface": "ye",
 "quick_gloss": "who"
 },
 {
-"surface": "jānanty",
+"surface": "jānantyatha",
 "quick_gloss": "know"
-},
-{
-"surface": "atha",
-"quick_gloss": "then"
 },
 {
 "surface": "saṃhitām",
@@ -590,7 +574,7 @@
 },
 {
 "surface": "vimatsarāḥ",
-"quick_gloss": "free-from-envy"
+"quick_gloss": "non-envious"
 }
 ]
 },
@@ -615,7 +599,7 @@
 },
 {
 "surface": "pañcaśrautārthavedakāḥ",
-"quick_gloss": "five-shrauta-meaning-knowers"
+"quick_gloss": "five-shruti-meaning-knowers"
 }
 ]
 },
@@ -631,12 +615,12 @@
 "quick_gloss": "firm-vow"
 },
 {
-"surface": "janadrohi",
-"quick_gloss": "people-harmless"
+"surface": "janadrohi? no",
+"quick_gloss": "people-friendly"
 },
 {
 "surface": "satyavāg",
-"quick_gloss": "truthful-speech"
+"quick_gloss": "truth-speaker"
 },
 {
 "surface": "bhūtavatsalāḥ",
@@ -661,7 +645,7 @@
 },
 {
 "surface": "smiṃ",
-"quick_gloss": "in-this"
+"quick_gloss": "indeed"
 },
 {
 "surface": "catvāro",
@@ -707,7 +691,7 @@
 "tokens": [
 {
 "surface": "śūdrādīnāṃ",
-"quick_gloss": "shudra-etc"
+"quick_gloss": "of-shudra-etc"
 },
 {
 "surface": "tathā",
@@ -715,7 +699,7 @@
 },
 {
 "surface": "mantrairyuktānāṃ",
-"quick_gloss": "by-mantras"
+"quick_gloss": "with-mantras"
 },
 {
 "surface": "śreṣṭhatā",

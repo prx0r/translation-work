@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p04-v76
-[on-ground](sthaṇḍile) [in-circle](maṇḍale) [worship](pūjya) [initiation+establishment+etc](dīkṣā+sthāpana+ādike)
+[in-ground](sthaṇḍile) [in-circle](maṇḍale) [worshipable](pūjya) [initiation-establishment-etc](syāddīkṣāsthāpanādike)
 
 ## mukta-m0-p04-v77
-[lord+honor+giving](prabhu+māna+pradaṃ) [conch](śāṅkhaṃ) [army+cut+elephant+tusk+born](sainya+cchinna+aga+danta+jaṃ)
+[lord-honor-giving](prabhumānapradaṃ) [conch](śāṅkhaṃ) [army-cut-elephant-tusk-born](sainyacchinnāgadantajam)
 
 ## mukta-m0-p04-v78
-[microcosm+etc+king+lineage+born](aṇimā+ādi+nṛ+kulya+utthaṃ) [mutual+year+half+from](anyonya+abda+ardhataḥ) [always](sadā)
+[atom-etc-king-tube-risen](aṇimādinṛkulyottham) [mutual-month-half-from](anyonyabdārdhataḥ) [always](sadā)
 
 ## mukta-m0-p04-v79
-[rice+flour+born](śāli+piṣṭa+udbhavaṃ) [for-nourishment](puṣṭyai) [sixty-day-rice](ṣāṣṭikaṃ) [nourishment+increasing](puṣṭi+vardhanaṃ)
+[rice-flour-born](śālipiṣṭodbhavaṃ) [for-nourishment](puṣṭyai) [sixty-day-rice](ṣāṣṭikaṃ) [nourishment-increasing](puṣṭivardhanam)
 
 ## mukta-m0-p04-v80
-[enemy+splitting](ripu+bheda+karaṃ) [mung](maudgaṃ) [woman+giving](strī+daṃ) [shyamaka+born](śyāmāka+sambhavaṃ)
+[enemy-splitting](ripubhedakaraṃ) [mung-bean](maudgaṃ) [woman-giving](strīdaṃ) [shyamaka-born](śyāmākasambhavam)
 
 ## mukta-m0-p04-v81
-[pleasure+making](sukha+kṛt) [not-churned](nāvanītaṃ) [but](tu) [cow+dung](gomayaṃ) [disease+destroying](roga+nāśanaṃ)
+[pleasure-making-not-churned](sukhakṛnnāvanītaṃ) [but](tu) [cow-dung](gomayaṃ) [disease-destroying](roganāśanam)
 
 ## mukta-m0-p04-v82
-[various+fruit+born](nānā+phala+udbhavaṃ) [linga](liṅgaṃ) [various+desire+giving](nānā+kāma+pradāyakaṃ)
+[various-fruit-born](nānāphalodbhavaṃ) [linga](liṅgaṃ) [various-desire-giving](nānākāmapradāyakam)
 
 ## mukta-m0-p04-v83
-[in-expulsion](uccāṭane) [but](tu) [dust+born](pāṃśavyaṃ) [root](maulaṃ) [enemy+destruction+bringing](śatru+kṣaya+āvahaṃ)
+[in-expulsion](uccāṭane) [but](tu) [dust-born](pāṃśavyaṃ) [root](maulaṃ) [enemy-destruction-bringing](śatrukṣayāvaham)
 
 ## mukta-m0-p04-v84
-[city+agitating](pura+kṣobha+karaṃ) [citizen](pauraṃ) [asafoetida](rāmaṭhaṃ) [harshness+causing](caugrya+kārakaṃ)
+[city-agitation-making](purakṣobhakaraṃ) [citizen](pauraṃ) [asafoetida](rāmaṭhaṃ) [fierceness-making](caugryakārakam)
 
 ## mukta-m0-p04-v85
-[clay+image+born](mṛd+bimba+udbhavaṃ) [desired+purpose](iṣṭa+arthaṃ) [from-smearing](lepāt) [would-be](syuḥ) [all+prosperities](sarva+saṃpadaḥ)
+[clay-image-born-desired-purpose](mṛdbimbodbhavamiṣṭārthaṃ) [from-smearing](lepāt) [would-be](syuḥ) [all-prosperities](sarvasaṃpadaḥ)
 
 ## mukta-m0-p04-v86
-[that+much+time](tāvat+kāla) [but](tu) [worshipping](saṃpūya) [releasing](visṛjya) [those](tāni) [who](ke) [would-throw](kṣipet)
+[that-much-time](tāvatkāla) [but](tu) [worship](saṃpūya) [release](visṛjya) [those](tāni) [who](ke) [throw](kṣipet)
 
 ## mukta-m0-p04-v87
-[boiling-down](niṣkvāthya) [cloth+garland+smearing](paṭa+māla+ālepya) [drying](saṃśoṣya) [wiping](pāri+mārjya) [and](ca)
+[boil](niṣkvāthya) [cloth-smear](paṭamālepya) [dry](saṃśoṣya) [wipe](pārimārjya) [and](ca)
 
 ## mukta-m0-p04-v88
-[metal+bilva+juice+with](dhātu+bilva+rasaiḥ) [drawing](lekhyaṃ) [threefold](tridhā) [linga](liṅgaṃ) [on+cloth+etc](paṭa+ādike)
+[metal-bilva-juice-with-drawing](dhātubilvarasairlekhyaṃ) [threefold](tridhā) [linga](liṅgaṃ) [cloth-etc](paṭādike)
 
 ## mukta-m0-p04-v89
-[strength+revolving+desire](bala+saṃvartanī+icchāyāḥ) [sight](dṛṣṭi) [emotion+dependent](bhāva+āśritā) [always](sadā)
+[strength-revolving-desire](balasaṃvartanīcchāyā) [sight](dṛṣṭi) [state-dependent](bhāvāśritā) [always](sadā)
 
 ## mukta-m0-p04-v90
-[compassion+wonder+peace+and](karuṇā+adbhuta+śāntāḥ+ca) [nine+emotion+natured](nava+bhāva+ātmikāḥ) [sometimes](kvacit)
+[compassion-wonder-peace-and](karuṇādbhutaśāntāśca) [nine-emotion-natured](navabhāvātmikāḥ) [sometimes](kvacit)
 
 ## mukta-m0-p04-v91
-[by+own+will](sva+icchayā) [would-worship](pūjayet) [this](etan) [clay+made](mṛn+maya) [now](adhunā) [is-said](ucyate)
+[by-own-will](svecchayā) [worship-this](pūjayedetan) [clay-made](mṛnmayāny) [is-called](ucyate) [now](adhunā)
 
 ## mukta-m0-p04-v92
-[immediate+mantra](sadya+mantra) [and+uncooked](ca+apakvaṃ) [sequence+nine+hand+etc](krama+an+nava+kara+ādikaṃ)
+[instant-mantra](sadyomantreṇa) [and-unripe](cāpakvaṃ) [sequence-nine-hand-etc](kramānnavakarādikam)
 
 ## mukta-m0-p04-v93
-[twice-born+etc+castes](dvija+ādi+jātibhiḥ) [with+clays](mṛdbhiḥ) [unmanifest+etc](avyakta+ādi) [and](ca) [by+desire](kāmataḥ)
+[brahmin-etc-castes-by-clays](dvijādijātibhirmṛdbhir) [unmanifest-etc](avyaktādi) [and](ca) [by-desire](kāmataḥ)
 
 ## mukta-m0-p04-v94
-[in+wells+pools+tanks](vāpī+kūpa+taḍāgeṣu) [from+pond](dīrghikāyāḥ) [would-gather](samāharet)
+[well-well-pond-in](vāpīkūpataḍāgeṣu) [from-long-tank](dīrghikāyāḥ) [gather](samāharet)
 
 ## mukta-m0-p04-v95
-[for-nourishment](puṣṭyai) [three+metal+womb](tri+loha+garbhaṃ) [and](ca) [for+wealth+treasury+increase](dhana+koṣa+vivṛddhaye)
+[for-nourishment](puṣṭyai) [three-metal-womb](trilohagarbhaṃ) [and](ca) [wealth-treasury-increase](dhanakoṣavivṛddhaye)
 
 ## mukta-m0-p04-v96
-[left+named](vāma+ākhyena) [pyre](citāṃ) [making](kṛtvā) [fierce](ghoreṇa) [burning+around](pari+dāhya) [and](ca)
+[left-named](vāmākhyena) [pyre](citāṃ) [having-made](kṛtvā) [fierce](ghoreṇa) [burn-around](paridāhya) [and](ca)
 
 ## mukta-m0-p04-v97
-[by+Ishana](īśānena) [taking](gṛhītvā) [but](tu) [then](tataḥ) [purifying](saṃskṛtya) [would-worship](pūjayet)
+[by-ishana](īśānena) [taking](gṛhītvā) [but](tu) [then](tataḥ) [purify](saṃskṛtya) [worship](pūjayet)
 
 ## mukta-m0-p04-v98
-[sal+resin+asafoetida+guggulu](sarja+hiṅgu+puraṃbola) [sesame+oil](mata+sī+tailaṃ) [indeed](eva) [and](ca)
+[sal-resin-asafoetida-guggulu](sarjahiṅgupuraṃbola) [sesame-oil-only](matasītailameva) [and](ca)
 
 ## mukta-m0-p04-v99
-[in+clay](mṛdi) [throwing](kṣiptvā) [arranging](vyavasthāpya) [month](māsaṃ) [that](tāṃ) [rubbing+around](pari+mṛdya) [and](ca)
+[in-clay](mṛdi) [throwing](kṣiptvā) [arrange](vyavasthāpya) [month](māsaṃ) [her](tāṃ) [rub-around](parimṛdya) [and](ca)
 
 ## mukta-m0-p04-v100
-[hemp+fiber+included](śaṇa+tatva+nvitaṃ) [making](katvā) [clay+made](mṛn+mayaṃ) [would-fashion](ghaṭayet) [auspicious](śubham)
+[hemp-essence-possessed](śaṇatatvanvitaṃ) [having-done](katvā) [clay-made](mṛnmayaṃ) [fashion-auspicious](ghaṭayecchubham)
