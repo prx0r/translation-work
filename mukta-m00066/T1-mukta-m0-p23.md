@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p23-v551
-[ānaṃdataṃtre](ānaṃdataṃtre) [ca](ca) [eva](eva) [asmin](asmin) [catvāraḥ](catvāraḥ) [paramīritāḥ](paramīritāḥ)
+[joy-tantra](ānaṃdataṃtre) [in-this](caivāsmin) [four](catvāraḥ) [declared](paramīritāḥ)
 
 ## mukta-m0-p23-v552
-[tasmāt](tasmāt) [catvāra](catvāra) [ullāsā](ullāsā) [iha](iha) [proktā](proktā) [maheśvari](maheśvari)
+[therefore](tasmāccatvāra) [delights](ullāsā) [here](iha) [proclaimed](proktā) [great-lady](maheśvari)
 
 ## mukta-m0-p23-v553
-[tasmāt](tasmāt) [ānaṃda](ānaṃda) [pūjāyā](pūjāyā) [mālaṃvyaṃte](mālaṃvyaṃte) [tu](tu) [na](na) [trayaḥ](trayaḥ)
+[therefore](tasmādānaṃda) [worship](pūjāyā) [garlanded](mālaṃvyaṃte) [not](tu) [three](na trayaḥ)
 
 ## mukta-m0-p23-v554
-[tathā](tathā) [tathā](tathā) [parānaṃda](parānaṃda) [nāthavidyāṃ](nāthavidyāṃ) [parāmṛśet](parāmṛśet)
+[thus](tathā) [thus](tathā) [supreme-joy](parānaṃda) [lord-knowledge](nāthavidyāṃ) [reflect](parāmṛśet)
 
 ## mukta-m0-p23-v555
-[dūtyā](dūtyā) [saṃdhukṣita](saṃdhukṣita) [svātmā](svātmā) [naṃdamūrttiṃ](naṃdamūrttiṃ) [guruṃ](guruṃ) [smaret](smaret)
+[messenger](dūtyā) [kindled](saṃdhukṣita) [self](svātmā) [joy-form](naṃdamūrttiṃ) [guru](guruṃ) [remember](smaret)
 
 ## mukta-m0-p23-v556
-[dvādaśāṃtagate](dvādaśāṃtagate) [raktaśuklapāde](raktaśuklapāde) [vinikṣipet](vinikṣipet)
+[twelve-end-gone](dvādaśāṃtagate) [red-white-foot](raktaśuklapāde) [place](vinikṣipet)
 
 ## mukta-m0-p23-v557
-[śivatvasāmrājya](śivatvasāmrājya) [padābhiṣiktaṃ](padābhiṣiktaṃ) [svaṃviciṃtayet](svaṃviciṃtayet)
+[shiva-state-empire](śivatvasāmrājya) [foot-consecrated](padābhiṣiktaṃ) [own-mind-contemplate](svaṃviciṃtayet)
 
 ## mukta-m0-p23-v558
-[paśyan](paśyan) [pratyaṃgamaṃkūradanaṃ](pratyaṃgamaṃkūradanaṃ) [gottuṃgamānasaḥ](gottuṃgamānasaḥ)
+[seeing](paśyan) [limb-sprout-tooth](pratyaṃgamaṃkūradanaṃ) [mountain-going-mind](gottuṃgamānasaḥ)
 
 ## mukta-m0-p23-v559
-[yathā](yathā) [yauvanamullāsaṃ](yauvanamullāsaṃ) [saṃprāpnotyaṃba](saṃprāpnotyaṃba) [dūtikā](dūtikā)
+[as](yathā) [youth-delight](yauvanamullāsaṃ) [obtains](saṃprāpnotyaṃba) [mother](amba) [messenger](dūtikā)
 
 ## mukta-m0-p23-v560
-[ālokaneratiḥ](ālokaneratiḥ) [sākṣāt](sākṣāt) [smite](smite) [jāgarti](jāgarti) [jāhnavī](jāhnavī)
+[gazing-pleasure](ālokaneratiḥ) [directly](sākṣāt) [smile](smite) [awakens](jāgarti) [jahnavi](jāhnavī)
 
 ## mukta-m0-p23-v561
-[aśvinau](aśvinau) [nāsikābhāge](nāsikābhāge) [tvoṣṭhe](tvoṣṭhe) [ca](ca) [paramāmṛtam](paramāmṛtam)
+[ashvins](aśvinau) [nose-region](nāsikābhāge) [and](tvoṣṭhe) [lip](oṣṭhe) [supreme-nectar](paramāmṛtam)
 
 ## mukta-m0-p23-v562
-[svede](svede) [ca](ca) [vāruṇī](vāruṇī) [devī](devī) [kāmanāthastvahaṃ](kāmanāthastvahaṃ) [kṛtau](kṛtau)
+[sweat](svede) [and](ca) [varuni](vāruṇī) [goddess](devī) [desire-lord](kāmanāthastvahaṃ) [made](kṛtau)
 
 ## mukta-m0-p23-v563
-[stanadvaye](stanadvaye) [merugirirnniḥ](merugirirnniḥ) [śabdaṃ](śabdaṃ) [brahmamadhyame](brahmamadhyame)
+[breasts-two](stanadvaye) [meru-mountain](merugirirnniḥ) [soundless](śabdaṃ) [brahma-middle](brahmamadhyame)
 
 ## mukta-m0-p23-v564
-[valitraye](valitraye) [ca](ca) [trailokyaṃ](trailokyaṃ) [nābhigarbhe](nābhigarbhe) [guhāṃbikā](guhāṃbikā)
+[three-folds](valitraye) [and](ca) [three-worlds](trailokyaṃ) [navel-womb](nābhigarbhe) [cave-mother](guhāṃbikā)
 
 ## mukta-m0-p23-v565
-[nakheṣu](nakheṣu) [śītāṃ](śītāṃ) [śu](śu) [kalādormmūleṃkuśadevatāḥ](kalādormmūleṃkuśadevatāḥ)
+[nails](nakheṣu) [cool](śītāṃ) [white](śu) [crescent-arm-root](kalādormmūleṃkuśadevatāḥ) [hook-deities](kuśadevatāḥ)
 
 ## mukta-m0-p23-v566
-[kāverī](kāverī) [caiva](caiva) [niśvāse](niśvāse) [godāsītkāra](godāsītkāra) [karmaṇi](karmaṇi)
+[kaveri](kāverī) [and](caiva) [indeed](eva) [breath](niśvāse) [goda-sit-kara](godāsītkāra) [action](karmaṇi)
 
 ## mukta-m0-p23-v567
-[amalālāpakṛtyeṣu](amalālāpakṛtyeṣu) [cittaviśrāṃti](cittaviśrāṃti) [nāyakā](nāyakā)
+[pure-saliva-acts](amalālāpakṛtyeṣu) [mind-rest](cittaviśrāṃti) [leader](nāyakā)
 
 ## mukta-m0-p23-v568
-[vākptiḥ](vākptiḥ) [sukhahuṃkāre](sukhahuṃkāre) [gīṣpatīkākukādhvanau](gīṣpatīkākukādhvanau)
+[speech-lord](vākptiḥ) [pleasure-hum](sukhahuṃkāre) [roar-lord-cuckoo-sound](gīṣpatīkākukādhvanau)
 
 ## mukta-m0-p23-v569
-[iṃdraścittasamunnatyāmagnirvastu](iṃdraścittasamunnatyāmagnirvastu) [grasītviṣi](grasītviṣi)
+[indra](iṃdraścittasamunnatyāmagnirvastu) [mind-elevation](cittasamunnatyām) [agni](agnirvastu) [object](vastu) [swallows-ray](grasītviṣi)
 
 ## mukta-m0-p23-v570
-[hastādicālane](hastādicālane) [yajñastvāśleṣe](yajñastvāśleṣe) [yajñapūruṣaḥ](yajñapūruṣaḥ)
+[hand-etc-movement](hastādicālane) [sacrifice](yajñastvāśleṣe) [embrace](āśleṣe) [sacrifice-person](yajñapūruṣaḥ)
 
 ## mukta-m0-p23-v571
-[lāsyaṃ](lāsyaṃ) [ca](ca) [tāṃḍavaṃ](tāṃḍavaṃ) [devi](devi) [tasyā](tasyā) [dehādi](dehādi) [ghūrṇane](ghūrṇane)
+[lasya](lāsyaṃ) [and](ca) [tandava](tāṃḍavaṃ) [goddess](devi) [her](tasyā) [body-etc](dehādi) [whirling](ghūrṇane)
 
 ## mukta-m0-p23-v572
-[tānisarvāṇi](tānisarvāṇi) [varttate](varttate) [tasyāgaṃḍūṣavastuni](tasyāgaṃḍūṣavastuni)
+[those-all](tānisarvāṇi) [occur](varttate) [her](tasyāgaṃḍūṣavastuni) [cheekful-object](gaṃḍūṣavastuni)
 
 ## mukta-m0-p23-v573
-[tatphalaṃ](tatphalaṃ) [labhate](labhate) [dūtī](dūtī) [sudhāgaṃḍūṣa](sudhāgaṃḍūṣa) [sevanāt](sevanāt)
+[that-fruit](tatphalaṃ) [obtains](labhate) [messenger](dūtī) [nectar-cheekful](sudhāgaṃḍūṣa) [use](sevanāt)
 
 ## mukta-m0-p23-v574
-[gaṃḍūṣamādiraṃ](gaṃḍūṣamādiraṃ) [devī](devī) [vīrasyānaṃda](vīrasyānaṃda) [varddhanam](varddhanam)
+[cheekful-first](gaṃḍūṣamādiraṃ) [goddess](devī) [hero-joy](vīrasyānaṃda) [increase](varddhanam)
 
 ## mukta-m0-p23-v575
-[nityaklinnāsudhā](nityaklinnāsudhā) [devī](devī) [rati](rati) [prītiśca](prītiśca) [tadbhage](tadbhage)
+[ever-wet-nectar](nityaklinnāsudhā) [goddess](devī) [love](rati) [delight](prītiśca) [and](ca) [that-part](tadbhage)
