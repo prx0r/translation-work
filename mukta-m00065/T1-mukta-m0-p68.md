@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p68-v1676
-with-these five-associated bathing worship-etc-purification
+[with-these](ebhiḥ) [but](tu) [with-five](pañcabhiḥ) [joined](yuktaiḥ) [bathing](snānam) [purification-of-worship-etc](arcādiśodhanam)
+
 ## mukta-m0-p68-v1677
-īśāna-vaktra-ghora-āhva-guhya-ajāta-named-mantras
+[consecrated-by-mantras-named-īśāna-vaktra-ghora-āhvaya-guhya-ajāta](īśānavaktraghorāhvaguhyājātākhyamantritaiḥ)
+
 ## mukta-m0-p68-v1678
-bull-horn-excavated fire-refuge-born
+[vṛṣa-śṛṅga-extracted](vṛṣaśṛṅgasamutkhātāḥ) [fire-refuge-born](pavakāśrayasambhavāḥ)
+
 ## mukta-m0-p68-v1679
-goat washing-from earth-step-by kalā-possessing
+[by-goat](ajena) [by-washing](kṣālanāt) [earth-sequence](pṛthvīkramataḥ) [tu](tu) [with-art](kalāvatā)
+
 ## mukta-m0-p68-v1680
-lukewarm-by third bathing chisel-wound-removing
+[lukewarm](kavoṣṇaiḥ) [tu](tu) [third](tṛtīyena) [bathing](snānam) [removing-axe-wound](ṭaṅkakṣatāpaham)
+
 ## mukta-m0-p68-v1681
-nidigdhikā balā-roots bathing secret sin-removing
+[nidigdhikā](nidigdhikā) [balā-roots](balāmūlaiḥ) [bathing](snānam) [secret](guhyena) [fault-removing](doṣahṛt)
+
 ## mukta-m0-p68-v1682
-dhātrī bathing earth-thus-spoken sadyojāta purified
+[dhātrī](dhātryā) [by-bathing](snānāt) [earth-thus-spoken](mahītyakte) [by-sadyojāta](sadyojātena) [purifies](śuddhyati)
+
 ## mukta-m0-p68-v1683
-rubbing great-god tīrtha-born waters bathe
+[having-rubbed](samudvartya) [mahādeva](mahādevam) [spring-born](tīrthotthaiḥ) [bathe](snāpayet) [waters](jalaiḥ)
+
 ## mukta-m0-p68-v1684
-puṣkara naimiṣa-forest tīrtha and varuṇa so
+[puṣkara](puṣkaram) [naimiṣa-forest](naimiṣāraṇyam) [tīrtha](tīrtham) [and](ca) [varuṇa](varūṇam) [thus](tathā)
+
 ## mukta-m0-p68-v1685
-jāhnavī yamunā kauśī sarayū śoṇa-narmadā
+[jāhnavī](jāhnavī) [yamunā](yamunā) [kauśī](kauśī) [sarayū](sarayū) [śoṇa-narmadā](śoṇanarmadā)
+
 ## mukta-m0-p68-v1686
-seven-godāvarī thus these holy-rivers great-waters
+[seven-godāvarī](saptagodāvarī) [thus-these](ityetāḥ) [holy-rivers](puṇyanadyaḥ) [great-waters](mahājalaiḥ)
+
 ## mukta-m0-p68-v1687
-alkaline-milk-curd-oil-sugarcane-juice-sura-water
+[alkali-milk-curd-oil-sugarcane-juice-sura-water](kṣārakṣīradadhisnehekṣurasodasurodakāḥ)
+
 ## mukta-m0-p68-v1688
-crystal padmarāga and rājāvarta coral
+[crystal](sphāṭikam) [padmarāga](padyarāgam) [and](ca) [rājāvarta](rājāvartam) [suvidruma](suvidrumam)
+
 ## mukta-m0-p68-v1689
-these-jewel-waters bathing great-prosperity-causing supreme
+[these-gem-waters](etadratnodakaiḥ) [bathing](snānam) [great-prosperity-making](mahābhūtikaram) [supreme](param)
+
 ## mukta-m0-p68-v1690
-camphor-aguru-musk-kāśmarī-sandal-etc
+[camphor-aguru-musk-kāśmarī-sandal-etc](karpūrāgurukastūrīkāśmarīcandanādikaiḥ)
+
 ## mukta-m0-p68-v1691
-bathe fragrant-water ajāta-mantra-consecrated
+[bathe](snāpayet) [fragrant-water](gandhatoyena) [by-ajāta](ajātena) [consecrated](abhimantritam)
+
 ## mukta-m0-p68-v1692
-puṇḍarīka-lotus-mālūra blue-red-lotus arka-born
+[puṇḍarīka-lotus-mālūra-blue-red-lotus-arka-born](puṇḍarīkābjamālūranīlaraktotpalārkajam)
+
 ## mukta-m0-p68-v1693
-sahakāra aśvamāra and punnāga bakula and
+[mango](sahakāram) [aśvamāra](aśvamāram) [and](ca) [punnāga-bakula](punnāgabakulāni) [and](ca)
+
 ## mukta-m0-p68-v1694
-pāṭalā droṇa nepālī kuśa kiṃśuka siṃhikā
+[pāṭalā](pāṭalā) [droṇa-nepālī](droṇanepālī) [kuśa-kiṃśuka-siṃhikā](kuśakiṃśukasiṃhikāḥ)
+
 ## mukta-m0-p68-v1695
-soft-kunda-lotus-leaf and vṛṣa-ṛṣi-buka-flower
+[soft-kunda-lotus-leaf](mṛdukundābjapatrī) [and](ca) [vṛṣa-ṛṣi-buka-flower](vṛṣarṣibukapuṣpakam)
+
 ## mukta-m0-p68-v1696
-bilva-āmra-moca-nāraṅga jackfruit coconut
+[bilva-āmra-mocana-āraṅga](bilāmramocanāraṅga) [jackfruit](panasam) [coconut](nālikerakam)
+
 ## mukta-m0-p68-v1697
-badarī bījapūra and kara marda satinduka
+[jujube-citron](vadarībījapūram) [and](ca) [karamarda](karamardam) [with-tinduka](satindukam)
+
 ## mukta-m0-p68-v1698
-fruit-bathing this meritorious doer-desire-fruit-giving
+[fruit-bathing](phalasnānam) [this](idam) [holy](pupyam) [doer-desire-fruit-giving](karturicchāphalapradam)
+
 ## mukta-m0-p68-v1699
-sesame-wheat-sugarcane-etc barley-grains priyaṅgu
+[sesame-wheat-sugdā-etc](tilagodhumasugdādi) [barley-grains-priyaṅgu](yavadhānyapriyaṅgubhiḥ)
+
 ## mukta-m0-p68-v1700
-five-brahma-born mantras great-bathing auspicious-giving
+[five-brahma-born](pañcabrahmodbhavaiḥ) [mantras](mantraiḥ) [great-bathing](mahāsnānam) [auspicious-giving](śubhapradam)
