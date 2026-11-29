@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-great-jewel great-price virtue-endowed worship-always
+mahāratnaṃ(great-jewel) mahāmūlyaṃ(great-value) guṇayuktaṃ(virtue-endowed) yajet(should-worship) sadā(always)
 
 ## mukta-m0-p03-v52
-well-radiance fame-life become king's long
+supratāpo(well-radiant) yaśaścāyurbhaveyur(fame-and-life-become) nṛpateḥ(of-king) ciram(long)
 
 ## mukta-m0-p03-v53
-blue yellow white and excellent jewel-unmade
+nīlaṃ(blue) pītaṃ(yellow) sitaṃ(white) cāpi(and-also) śastaṃ(excellent) ratnam(jewel) anirmitam(unmade)
 
 ## mukta-m0-p03-v54
-conch-crystal-resembling hibiscus-bud-luster
+śaṅkhasphaṭikasaṃkāśaṃ(conch-crystal-resembling) javārambhādaladyuti(hibiscus-bud-petal-radiance)
 
 ## mukta-m0-p03-v55
-washed-face-like brahmins king-worthy yellow-red
+dhautāsyābhaḥ(washed-face-like) dvijātīnām(of-twice-born) nṛpārhau(king-worthy) pītaraktakau(yellow-red)
 
 ## mukta-m0-p03-v56
-that-lingam life increase all-disease-destroyer
+talliṅgam(that-linga) āyuṣo(of-life) vṛddhayai(for-increase) sarvarogavināśakam(all-disease-destroying)
 
 ## mukta-m0-p03-v57
-Indra-fire-and-friend fourfold sometimes opinion
+śakrāgnicasamitroye(Indra-fire-friend-born) caturdhā(fourfold) tat(that) kvacin(sometimes) matam(opinion)
 
 ## mukta-m0-p03-v58
-autumn-water-like pure smooth and crystal beneficial
+śaradambunibhaṃ(autumn-water-like) svacchaṃ(clear) snigdhaṃ(smooth) ca(and) sphāṭikaṃ(crystal) hitam(beneficial)
 
 ## mukta-m0-p03-v59
-with-garbha-wave-joined light-pearl-dense reject
+sagarbhamūrmisaṃyuktaṃ(with-embryo-wave-associated) jyotirmuktaghanaṃ(light-pearl-dense) tyajet(reject)
 
 ## mukta-m0-p03-v60
-thick long kusha short middle-beginning-end or thin
+sthūlaṃ(thick) dīrgha(long) kuśaṃ(kuśa) hrasvaṃ(short) madhyādyanteṣu(in-middle-etc) vā(or) kṛśam(thin)
 
 ## mukta-m0-p03-v61
-other-birth-attached and pierced fear-causing reject
+anyajātivilagnaṃ(other-caste-attached) ca(and) viddhaṃ(pierced) bhītikaraṃ(fear-causing) tyajet(reject)
 
 ## mukta-m0-p03-v62
-crystal lingam desired-purpose death-conquering wish-giving worship
+sphāṭikaṃ(crystal) liṅgamiṣṭārthaṃ(linga-desired-object) mṛtyujitkāmadaṃ(death-conquering-desire-giving) yajet(worship)
 
 ## mukta-m0-p03-v63
-lingam always-fire-sacrifice-like worship no fault-causing men
+liṅgaṃ(linga) sadāgnihotrābhaṃ(always-fire-sacrifice-like) pūjya(worshipable) no(not) doṣakṛnnṛṇām(fault-causing-to-men)
 
 ## mukta-m0-p03-v64
-always low success be high high equal equal
+sadā(always) nimnena(by-low) siddhiḥ(success) syāt(would-be) ucce(in-high) tūccā(then-low) same(equal) samā(equal)
 
 ## mukta-m0-p03-v65
-jewel-lingam twofold-called own-pedestal metal-pedestal-born
+ratnaliṅgaṃ(jewel-linga) dvidhākhyātaṃ(twofold-called) svapīṭhaṃ(own-pedestal) dhātupīṭhajam(metal-pedestal-born)
 
 ## mukta-m0-p03-v66
-movable-lingam twofold-made metal-jewel-made auspicious
+calaliṅgaṃ(movable-linga) dvidhākāryaṃ(twofold-made) dhāturatnamayaṃ(metal-jewel-made) śubham(auspicious)
 
 ## mukta-m0-p03-v67
-small-jewel-born also thus own-measure door-jewel-born
+kṣudraratnotthamapyevaṃ(small-jewel-born-also-thus) svamānā(own-measure) dvararatnajam(door-jewel-born)
 
 ## mukta-m0-p03-v68
-vaishyas love-end be shudras twelve-limit
+vaiśyānāṃ(of-vaiśyas) manmathāntaṃ(love-end) śūdrāṇāṃ(of-śūdras) dvādaśāvadhiḥ(twelve-limit)
 
 ## mukta-m0-p03-v69
-movable that-above gods twenty-three-angula
+calaṃ(movable) tadūrdhvaṃ(that-above) devānāṃ(of-gods) trayoviṃśatikāṅgulam(twenty-three-angula)
 
 ## mukta-m0-p03-v70
-immovable lead-based standing hand-nine
+acalaṃ(immovable) khadrūbhasthāyi(khadrū-staying) karādanavasāmakam(hand-from-nine)
 
 ## mukta-m0-p03-v71
-six-cubits mixed lingam not-above and fixed desired
+saḍḍhataṃ(six-cubits) miśrakaṃ(mixed) liṅgaṃ(linga) nordhvaṃ(not-above) ca(and) sthiramiṣyate(fixed-desired)
 
 ## mukta-m0-p03-v72
-six-cubits not-exceeding wooden earthen mountain-like always
+ṣaḍḍhastānnādhikaṃ(six-cubits-not-exceeding) vārkṣaṃ(wooden) pārthivaṃ(earthen) śailavatsadā(mountain-like-always)
 
 ## mukta-m0-p03-v73
-yaksha-rakshasa-asura-serpent gandharva-apsaras sometimes
+yakṣarakṣo'suravyāla(yakṣa-rakṣa-asura-serpent) gandharvāpsarasāṃ(gandharva-apsarasām) kvacit(sometimes)
 
 ## mukta-m0-p03-v74
-circumference-height by and gods twenty-one
+pariṇāhocchrayābhyāṃ(circumference-height-by) devānāmekaviṃśatiḥ(gods-twenty-one)
 
 ## mukta-m0-p03-v75
-five-angula but flour-made etc fruit-born own-measure
+pañcāṅgulaṃtu(five-angula) paiṣṭyādyaṃ(flour-etc) phalajaṃ(fruit-born) svapramāṇataḥ(own-measure)
