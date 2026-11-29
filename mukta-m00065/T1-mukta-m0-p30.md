@@ -2,79 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[tarjani](tarjanyanāmikāparva?) no
-
-Need exact. Let's just output best-effort.## mukta-m0-p30-v726
 [tarjani](tarjani) [anāmikā](anāmikā) [parva](parva) [sapāda](sapāda) [yava](yava) [varjitam](varjitam)
 
 ## mukta-m0-p30-v727
-[dvyaṅgula](dvyaṅgulo) [aṅguṣṭhaka](aṅguṣṭhaka) [granthi](granthir) [āsām](āsāṃ) [parva](parva) [ardha](ardha) [gā](gā) [nakhāḥ](nakhāḥ)
+[dvyaṅgula](dvyaṅgula) [aṅguṣṭhaka](aṅguṣṭhaka) [granthi](granthi) [āsām](āsām) [parva](parva) [ardha](ardha) [gā](gā) [nakhāḥ](nakhāḥ)
 
 ## mukta-m0-p30-v728
-[nāsotsedha](nāsotsedhaḥ) [savistāra](savistāro) [dvyaṅgula](dvyaṅgulo) [dvipuṭa](dvipuṭaḥ) [śubha](śubhaḥ)
+[nāsā](nāsā) [utsedha](utsedha) [savistāra](savistāra) [dvyaṅgula](dvyaṅgula) [dvipuṭa](dvipuṭa) [śubha](śubha)
 
 ## mukta-m0-p30-v729
-[dvyaṅgula](dvyardhaṃ) [yava](yavaṃ) [puṭa](puṭe) [sthūla](sthūle) [madhya](madhye) [vaśa](vaśa) [stri](striyāḥ)
+[dvya](dvya) [ardha](ardha) [yava](yava) [puṭe](puṭe) [sthūle](sthūle) [madhye](madhye) [vaśa](vaśa) [stribhiḥ](stribhiḥ) [yava](yava)
 
 ## mukta-m0-p30-v730
-[adha](adhe) [apara](aparo) [aṅgulaka](aṅgulakaṃ) [tu](tu) [dvyaṅgula](dvyaṅgule) [cibuka](cibuka) [sthiti](sthitiḥ)
+[adha](adha) [apara](apara) [aṅgulaka](aṅgulaka) [tu](tu) [dvyaṅgule](dvyaṅgule) [cibuka](cibuka) [sthiti](sthiti)
 
 ## mukta-m0-p30-v731
-[nāsikā](nāsikā) [mūla](mūla) [pārśva](pārśve) [tu](tu) [locana](locane) [dvyaṅgula](dvyaṅgulāyate)
+[nāsikā](nāsikā) [mūla](mūla) [pārśve](pārśve) [tu](tu) [locane](locane) [dvyaṅgulāyate](dvyaṅgulāyate)
 
 ## mukta-m0-p30-v732
-[indīvara](indīvarābja) [patra](patrābhā) [paṭola](paṭola) [phala](phalavat) [stri](striyāḥ)
+[indīvara](indīvara) [abja](abja) [patra](patra) [ābhā](ābhā) [paṭola](paṭola) [phala](phala) [vat](vat) [striyāḥ](striyāḥ)
 
 ## mukta-m0-p30-v733
-[pañcama](pañcamāṃśaṃ) [bhavet](bhave) [jyotiḥ](jyotiḥ) [sṛkkaṇī](sṛkkaṇī) [sūtra](sūtra) [tulya](tulyataḥ)
+[pañcama](pañcama) [aṃśa](aṃśa) [bhavet](bhavet) [jyotiḥ](jyotiḥ) [sṛkkaṇī](sṛkkaṇī) [sūtra](sūtra) [tulyataḥ](tulyataḥ)
 
 ## mukta-m0-p30-v734
-[ardhāṅgula](ardhāṅgulasamā) [droṇī](droṇī) [sārdha](sārdha) [dvyaṅgula](dvyaṅgula) [dīrgha](dīrghatā)
+[ardha](ardha) [aṅgula](aṅgula) [samā](samā) [droṇī](droṇī) [sārdha](sārdha) [dvyaṅgula](dvyaṅgula) [dīrghatā](dīrghatā)
 
 ## mukta-m0-p30-v735
-[tayoḥ](tayora) [taramātra](taramātrārdhaṃ) [stri](striyāṃ) [yava](yava) [ardha](ardha) [vistṛta](vistṛte)
+[tayoḥ](tayoḥ) [atara](atara) [mātra](mātra) [ardha](ardha) [striyām](striyām) [yava](yava) [ardha](ardha) [vistṛte](vistṛte)
 
 ## mukta-m0-p30-v736
-[karṇa](karṇau) [netra](netra) [dayā](dayā) [āyāma](āyāmau) [tad](tad) [ardha](ardha) [vistara](vistaraḥ) [tayoḥ](tayoḥ)
+[karṇau](karṇau) [netra](netra) [dayā](dayā) [āyāmau](āyāmau) [tad](tad) [ardha](ardha) [advistara](advistara) [stayoḥ](stayoḥ)
 
 ## mukta-m0-p30-v737
-[kalā](kalārdhaṃ) [tad](tad) [ukau](ukau) [khalva](khalvau) [pāśa](pāśau) [kuryāt](kuryāt) [yathā](yathepsitau)
+[kalā](kalā) [ardha](ardha) [tadukau](tadukau) [khalvau](khalvau) [pāśau](pāśau) [kuryāt](kuryāt) [yathā](yathā) [īpsitau](īpsitau)
 
 ## mukta-m0-p30-v738
-[indra](indra) [saṅkhyā](saṅkhyā) [aṅgula](aṅgulaṃ) [paścāt](paścāt) [karṇa](karṇayoḥ) [antara](antaraṃ) [viduḥ](viduḥ)
+[indra](indra) [saṅkhyā](saṅkhyā) [aṅgula](aṅgula) [paścāt](paścāt) [karṇayoḥ](karṇayoḥ) [antara](antara) [viduḥ](viduḥ)
 
 ## mukta-m0-p30-v739
-[lalāṭa](lalāṭo) [aṣṭāṅgula](aṣṭāṅgulāyāma) [tri](tri) [aṅgula](aṅgulaḥ) [śaṅkha](śaṅkha) [ucyate](ucyate)
+[lalāṭa](lalāṭa) [aṣṭāṅgula](aṣṭāṅgula) [āyāma](āyāma) [tryaṅgula](tryaṅgula) [śaṅkha](śaṅkha) [ucyate](ucyate)
 
 ## mukta-m0-p30-v740
-[sapta](saptāṅgulau) [kapola](kapolau) [tu](tu) [sāṅgula](sāṅgulau) [sayava](sayavocchrayau)
+[saptāṅgula](saptāṅgula) [kapolau](kapolau) [tu](tu) [sāṅgula](sāṅgula) [sayava](sayava) [ucchrayau](ucchrayau)
 
 ## mukta-m0-p30-v741
-[hanu](hanū) [kalā](kalā) [tri](tri) [dīrgha](dīrghau) [vdikala](vdikalaś) [cibuka](cibuka) [udgama](udgamaḥ)
+[hanū](hanū) [kalā](kalā) [tradīrghau](tradīrghau) [vdikala](vdikala) [ścibuka](ścibuka) [udgama](udgama)
 
 ## mukta-m0-p30-v742
-[skandha](skandho) [aṣṭāṅgula](aṣṭāṅgulavistāra) [tad](tad) [āyāma](āyāmaś) [catuṣ](catuṣ) [kalā](kalā)
+[skandha](skandha) [aṣṭāṅgula](aṣṭāṅgula) [vistāra](vistāra) [tad](tad) [āyāma](āyāma) [ścatuṣkalā](ścatuṣkalā)
 
 ## mukta-m0-p30-v743
-[vistāra](vistāraḥ) [kūrpara](kūrparas) [tasmāt](tasmāt) [bhūta](bhūta) [aṅgula](aṅgulaiḥ) [yava](yavaiḥ) [tathā](tathā)
+[vistāra](vistāra) [kūrpara](kūrpara) [tasmāt](tasmāt) [bhūta](bhūta) [aṅgulaiḥ](aṅgulaiḥ) [yavaiḥ](yavaiḥ) [tathā](tathā)
 
 ## mukta-m0-p30-v744
-[caturaṅgula](caturaṅgulavistāro) [maṇibandha](maṇibandhaḥ) [prakīrtita](prakīrtitaḥ)
+[caturaṅgula](caturaṅgula) [vistāra](vistāra) [maṇibandha](maṇibandha) [prakīrtita](prakīrtita)
 
 ## mukta-m0-p30-v745
-[stana](stanayoḥ) [antara](antaraṃ) [tāla](tālaṃ) [tayoḥ](tayoḥ) [prānta](prāntau) [dvi](dvi) [netraka](netrakau)
+[stanayoḥ](stanayoḥ) [antara](antara) [tāla](tāla) [tayoḥ](tayoḥ) [prāntau](prāntau) [dvinetrakau](dvinetrakau)
 
 ## mukta-m0-p30-v746
-[nābhi](nābhiḥ) [pradakṣiṇa](pradakṣiṇāvartā) [nimna](nimnato) [ardhāṅgula](ardhāṅguloditā)
+[nābhi](nābhi) [pradakṣiṇāvartā](pradakṣiṇāvartā) [nimnata](nimnata) [ardha](ardha) [aṅgula](aṅgula) [uditā](uditā)
 
 ## mukta-m0-p30-v747
-[hṛd](hṛd) [viṃśati](viṃśatyaṅgulaṃ) [prokta](proktaṃ) [nābhi](nābhi) [deśa](deśaś) [caturdaśa](caturdaśa)
+[hṛd](hṛd) [viṃśatyaṅgula](viṃśatyaṅgula) [prokta](prokta) [nābhi](nābhi) [deśa](deśa) [caturdaśa](caturdaśa)
 
 ## mukta-m0-p30-v748
-[pañcādaśa](pañcādaśāṅgulaṃ) [vakṣas](vakṣo) [hṛd](hṛd) [deśa](deśaḥ) [pañca](pañca) [vinā](vinā)
+[pañcādaśāṅgula](pañcādaśāṅgula) [vakṣa](vakṣa) [hṛddeśa](hṛddeśa) [pañcabhiḥ](pañcabhiḥ) [vinā](vinā)
 
 ## mukta-m0-p30-v749
-[kaṭi](kaṭiḥ) [saṃveṣṭana](saṃveṣṭanena) [ukta](uktā) [śata](śatāt) [ca](ca) [dvi](dvi) [adhika](adhikāṅgulā)
+[kaṭi](kaṭi) [saṃveṣṭanena](saṃveṣṭanena) [uktā](uktā) [śatāt](śatāt) [ca](ca) [dvyadhikāṅgulā](dvyadhikāṅgulā)
 
 ## mukta-m0-p30-v750
-[catuḥ](caturnetra) [pravistāra](pravistārau) [gaja](gaja) [kumbha](kumbhopamau) [śubha](śubhau)
+[caturnetra](caturnetra) [pravistārau](pravistārau) [gajakumbha](gajakumbha) [upamau](upamau) [śubhau](śubhau)

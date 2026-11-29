@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[granthi+rūpa](granthirūpa) [unnata+granthi](unnatagranthi) [jaṭhara+āmaya+dāyaka](jaṭharāmayadāyaka)
+[knot](granthi) [form](rūpa) [raised](unnata) [knot](granthi) [belly](jaṭhara) [disease](āmaya) [giving](dāyaka)
 
 ## mukta-m0-p21-v502
-[tuṣāra](tuṣāraṃ) [tat+vijānīyā](tadvijānīyā) [putra+śoka+ārti+dāyaka](putraśokārtidāyakam)
+[frost](tuṣāra) [that](tad) [know](vijānīyā) [son](putra) [grief](śoka) [pain](ārti) [giving](dāyaka)
 
 ## mukta-m0-p21-v503
-[hema+ghoṣa+āmaya](hemaghoṣāmayaṃ) [tāmra](tāmra) [tat+duṣṭa](tadduṣṭaṃ) [piṅgalā+mate](piṅgalāmate)
+[gold](hema) [sound](ghoṣa) [disease](āmaya) [copper](tāmra) [that](tad) [bad](duṣṭa) [in-piṅgalā-opinion](piṅgalāmate)
 
 ## mukta-m0-p21-v504
-[jana](janaṃ) [hanti](hantyāyasākrāntā) [āyasa+ākrāntā](āyasākrāntā) [śilā](śilā) [tāmī](tāmī) [ca](ca) [śilpinam](śilpinam)
+[people](jana) [kills](hanti) [iron](āyasa) [struck](ākrāntā) [stone](śilā) [and](ca) [copper](tāmra) [artisan](śilpin)
 
 ## mukta-m0-p21-v505
-[kṛṣṇa](kṛṣṇaḥ) [pīta](pīto) [aruṇa](aruṇo) [bindu](binduḥ) [sa](sa) [śoka+bhaya+roga+da](śokabhayarogadaḥ)
+[black](kṛṣṇa) [yellow](pīta) [red](aruṇa) [spot](bindu) [that](sa) [grief-fear-disease-giving](śoka+bhaya+roga+da)
 
 ## mukta-m0-p21-v506
-[pīte](pīte) [dhana+kṣaya](dhanakṣayaḥ) [kartuḥ](kartuḥ) [kṛṣṇe](kṛṣṇe) [bandha](bandho) [dvayoḥ](dvayordvidhā)
+[yellow](pīte) [wealth-loss](dhanakṣaya) [maker](kartuḥ) [black](kṛṣṇe) [bondage](bandha) [both](dvayoḥ) [twofold](dvidhā)
 
 ## mukta-m0-p21-v507
-[rekhā](rekhā) [rekhā+anubiddhā](rekhānubiddhā) [vā](vā) [pārthiva](pārthivaṃ) [sā](sā) [vināśayet](vināśayet)
+[line](rekhā) [line-pierced](rekhānubiddhā) [or](vā) [earthly](pārthiva) [that](sā) [destroys](vināśayet)
 
 ## mukta-m0-p21-v508
-[svāmidhnī](svāmidhnī) [ca](ca) [catuḥ+chinnā](catuśchinnā) [bahu+chinnā](bahucchinnā) [kula+anta+kṛt](kulāntakṛt)
+[self-lord](svāmidhnī) [and](ca) [four-cut](catuśchinnā) [many-cut](bahucchinnā) [lineage-end-making](kulāntakṛt)
 
 ## mukta-m0-p21-v509
-[makṣikā](makṣikā) [makṣikā+ākārā](makṣikākārā) [tayā](tayā) [kuṣṭha](kuṣṭhaṃ) [su+dāruṇam](sudāruṇam)
+[fly](makṣikā) [fly-shaped](makṣikākārā) [by-that](tayā) [leprosy](kuṣṭha) [very-terrible](sudāruṇa)
 
 ## mukta-m0-p21-v510
-[tadā](tadā) [nānā](nānā) [gadān](gadān) [kuryāt](kuryāt) [kartuḥ](kartuścaiva) [ca](ca) [eva](eva) [na](na) [saṃśayaḥ](saṃśayaḥ)
+[then](tadā) [various](nānā) [diseases](gadān) [makes](kuryāt) [maker](kartuḥ) [and](ca) [eva](eva) [no](na) [doubt](saṃśaya)
 
 ## mukta-m0-p21-v511
-[tyājyaṃ](tyājyaṃ) [tadā](tadā) [tridhā](tridhā) [liṅgaṃ](liṅgaṃ) [nṛpa+rāṣṭra+prajā+arthinā](nṛparāṣṭraprajārthinā)
+[abandonable](tyājya) [then](tadā) [threefold](tridhā) [mark](liṅga) [king-realm-subject-desiring](nṛpa+rāṣṭra+prajā+arthinā)
 
 ## mukta-m0-p21-v512
-[vāma+pārśva+āśritaḥ](vāmapārśvāśritaḥ) [kiṃcit](kiṃciddhanyādrāṣṭraṃ) [hanyāt](hanyāt) [rāṣṭraṃ](rāṣṭraṃ) [sa+rājakaṃ](sarājakam)
+[left-side](vāma+pārśva) [situated](āśritaḥ) [somewhat](kiṃcit) [kills](hanyāt) [realm](rāṣṭra) [with-king](sarājaka)
 
 ## mukta-m0-p21-v513
-[sarva+varṇā](sarvavarṇā) [bhṛśaṃ](bhṛśaṃ) [nūnaṃ](nūnaṃ) [prāṇa+hṛt](prāṇahṛt) [kṛṣṇa+hīrikā](kṛṣṇahīrikā)
+[all-colors](sarvavarṇā) [very](bhṛśaṃ) [indeed](nūnaṃ) [life-taking](prāṇahṛt) [blackish](kṛṣṇa) [hīrikā](hīrikā)
 
 ## mukta-m0-p21-v514
-[unnataḥ](unnato) [lakṣyate](lakṣyate) [yaḥ](yaśca) [ca](ca) [viḍāla+aṅghriḥ](viḍālāṅghriḥ) [sa](sa) [doṣa+bhāk](doṣabhāk)
+[raised](unnataḥ) [is-seen](lakṣyate) [who](yaḥ) [ca](ca) [cat-foot](viḍālāṅghriḥ) [that](sa) [fault-bearing](doṣabhāk)
 
 ## mukta-m0-p21-v515
-[śilāyāḥ](śilāyā) [rūpam](rūpam) [ālakṣya](ālakṣya) [tyajet](tyajettāmaśubhapradām) [tām](tām) [aśubha+pradām](aśubhapradām)
+[of-stone](śilāyāḥ) [form](rūpam) [observing](ālakṣya) [abandon](tyajet) [that](tām) [inauspicious-giving](aśubha+pradām)
 
 ## mukta-m0-p21-v516
-[svalpa+doṣān](svalpadoṣān) [prakṣyāmi](prakṣyāmi) [yathā](yathā) [śāstreṣu](śāstreṣu) [bhāṣitān](bhāṣitān)
+[small-faults](svalpa+doṣān) [I-will-tell](prakṣyāmi) [as](yathā) [in-scriptures](śāstreṣu) [spoken](bhāṣitān)
 
 ## mukta-m0-p21-v517
-[valmīka+uṣara+cit+utthā](valmīkoṣaracityutthā) [koṣṇā](koṣṇā) [kṣāra+ambu+madhya+gā](kṣārāmbumadhyagā)
+[anthill-born](valmīka+uṣara+cita+utthā) [warm](koṣṇā) [alkaline](kṣārā) [in-water-middle](ambu+madhya+gā)
 
 ## mukta-m0-p21-v518
-[kudik+sthā](kudiksthā) [sūrya+santaptā](sūryasantaptā) [kadu+utthā](kadutthā) [methyā](methyadūṣitā) [dūṣitā](dūṣitā)
+[bad-place](kudik+sthā) [sun-heated](sūrya+santaptā) [bitter-born](kadu+utthā) [methya-undamaged](methya+adūṣitā)
 
 ## mukta-m0-p21-v519
-[duṣṭa+jīva+svarā](duṣṭajīvasvarā) [yā](yā) [ca](ca) [yojitā](yojitā) [na+anya+karmaṇi](nānyakarmaṇi)
+[faulty-life-sound](duṣṭa+jīva+svarā) [which](yā) [ca](ca) [joined](yojitā) [not-other-work](na+anya+karmaṇi)
 
 ## mukta-m0-p21-v520
-[yā](yā) [yopalā+anulagnā](yopalānulagnā) [sā](sā) [sneha+vicchitti+kārikā](snehavicchittikārikā)
+[which](yā) [stone-adhered](upalānulagnā) [that](sā) [oil-disruption-causing](sneha+vicchitti+kārikā)
 
 ## mukta-m0-p21-v521
-[ūṣara+sthā](ūṣarasthā) [artha+hṛt](arthahṛt) [jñeyā](jñeyā) [citisthā](citisthā) [duḥkha+dāyinī](duḥkhadāyinī)
+[saline-place](ūṣara+sthā) [wealth-taking](artha+hṛt) [known](jñeyā) [citisthā](citisthā) [pain-giving](duḥkha+dāyinī)
 
 ## mukta-m0-p21-v522
-[pāṣadā+puṇya+deśa+sthā](pāṣadāpuṇyadeśasthā) [vadha+kṛt](vadhakṛt) [bhilla](bhilla) [sevitā](sevitā)
+[stone](pāṣa) [dā](dā) [unmerit-place](puṇya+deśa+sthā) [killer](vadhakṛt) [bhilla](bhilla) [served](sevitā)
 
 ## mukta-m0-p21-v523
-[dāhaṃ](dāhaṃ) [hāniṃ](hāniṃ) [ca](ca) [śokaṃ](śokaṃ) [ca](ca) [naiḥsvaṃ](naiḥsvaṃ) [rogaṃ](rogaṃ) [tathā](tathā) [āvahet](āvahet)
+[burning](dāha) [loss](hāni) [and](ca) [grief](śoka) [and](ca) [poverty](naiḥsva) [disease](roga) [thus](tathā) [brings](āvahet)
 
 ## mukta-m0-p21-v524
-[surā+pakṣi+vasā+gandhā](surāpakṣivasāgandhā) [udvega+jananī](udvegajananī) [śilā](śilā)
+[liquor-smell](surā+pakṣi+vasā+gandhā) [agitation-causing](udvega+jananī) [stone](śilā)
 
 ## mukta-m0-p21-v525
-[vajra+dagdhā](vajradagdhā) [agni+dagdhā](agnidagdhā) [ca](ca) [rājñaḥ](rājño) [anala+bhaya+pradā](analabhayapradā)
+[vajra-burned](vajra+dagdhā) [fire-burned](agni+dagdhā) [ca](ca) [king](rājñaḥ) [fire-fear-giving](anala+bhaya+pradā)

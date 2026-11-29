@@ -7,7 +7,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sasaptadaśabhiś",
+"surface": "sasaptadaśabhiḥ",
 "quick_gloss": "with-seventeen"
 },
 {
@@ -36,16 +36,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sārdhadvitribhujair",
-"quick_gloss": "with-half-two-three-triangles"
+"surface": "sārdhadvitribhujaiḥ",
+"quick_gloss": "with-two-and-a-half-triangles"
 },
 {
 "surface": "viṣṇuḥ",
 "quick_gloss": "viṣṇu"
 },
 {
-"surface": "sāṅghryekatribhujair",
-"quick_gloss": "with-foot-one-three-triangles"
+"surface": "sāṅghryekatribhujaiḥ",
+"quick_gloss": "with-one-foot-and-one-triangle"
 },
 {
 "surface": "haraḥ",
@@ -74,11 +74,11 @@
 },
 {
 "surface": "pānānnaṃ",
-"quick_gloss": "drink-food"
+"quick_gloss": "food-and-drink"
 },
 {
 "surface": "jaṭharonnate",
-"quick_gloss": "in-belly-raised"
+"quick_gloss": "in-raised-belly"
 }
 ]
 },
@@ -103,7 +103,7 @@
 },
 {
 "surface": "sthūlamūle",
-"quick_gloss": "thick-root"
+"quick_gloss": "in-thick-root"
 },
 {
 "surface": "tvarogatā",
@@ -128,7 +128,7 @@
 },
 {
 "surface": "luñcite",
-"quick_gloss": "in-cropped"
+"quick_gloss": "plucked"
 },
 {
 "surface": "kuryāt",
@@ -161,7 +161,7 @@
 },
 {
 "surface": "lalāṭe",
-"quick_gloss": "forehead"
+"quick_gloss": "on-forehead"
 },
 {
 "surface": "nimnaka",
@@ -182,7 +182,7 @@
 "tokens": [
 {
 "surface": "madhye",
-"quick_gloss": "middle"
+"quick_gloss": "in-middle"
 },
 {
 "surface": "kṛśaṃ",
@@ -194,19 +194,11 @@
 },
 {
 "surface": "śokāya",
-"quick_gloss": "for-grief"
+"quick_gloss": "for-sorrow"
 },
 {
-"surface": "durbhikṣam",
-"quick_gloss": "famine"
-},
-{
-"surface": "adhaḥ",
-"quick_gloss": "below"
-},
-{
-"surface": "kṛśam",
-"quick_gloss": "thin"
+"surface": "dubhikṣadamadhaḥ+kṛśam",
+"quick_gloss": "famine-below-thin"
 }
 ]
 },
@@ -219,7 +211,7 @@
 "tokens": [
 {
 "surface": "vraṇitāmayavṛddhiśca",
-"quick_gloss": "wounded-disease-increase"
+"quick_gloss": "wound-disease-increase"
 },
 {
 "surface": "durbhikṣaṃ",
@@ -230,7 +222,7 @@
 "quick_gloss": "and"
 },
 {
-"surface": "cātikoṭare",
+"surface": "ātikoṭare",
 "quick_gloss": "in-deep-navel"
 }
 ]
@@ -260,7 +252,7 @@
 },
 {
 "surface": "pārśve",
-"quick_gloss": "side"
+"quick_gloss": "on-side"
 },
 {
 "surface": "tathā",
@@ -268,7 +260,7 @@
 },
 {
 "surface": "udare",
-"quick_gloss": "belly"
+"quick_gloss": "in-belly"
 }
 ]
 },
@@ -281,11 +273,11 @@
 "tokens": [
 {
 "surface": "samyak",
-"quick_gloss": "well"
+"quick_gloss": "properly"
 },
 {
 "surface": "sunirvraṇaṃ",
-"quick_gloss": "without-wound"
+"quick_gloss": "well-unwounded"
 },
 {
 "surface": "dhautaṃ",
@@ -314,7 +306,7 @@
 "tokens": [
 {
 "surface": "makarādarśacāpobhisrakkamaṇḍalutoraṇāḥ",
-"quick_gloss": "makara-mirror-bow-garland-circle-arches"
+"quick_gloss": "crocodile-mirror-bow-garland-circle-arch"
 }
 ]
 },
@@ -327,7 +319,7 @@
 "tokens": [
 {
 "surface": "śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ",
-"quick_gloss": "śrīvatsa-nandī-etc"
+"quick_gloss": "śrīvatsa-nandī-āvarta-chariot-garland-elephant-ornaments"
 }
 ]
 },
@@ -339,8 +331,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "mayūravājivāsobhistaruvajrapavitrakāḥ",
+"surface": "mayūravājivāsobhiḥ",
 "quick_gloss": "peacock-feather-garments"
+},
+{
+"surface": "taruvajrapavitrakāḥ",
+"quick_gloss": "tree-thunderbolt-purifier"
 }
 ]
 },
@@ -353,11 +349,15 @@
 "tokens": [
 {
 "surface": "liṅgāṅge",
-"quick_gloss": "linga-limb"
+"quick_gloss": "on-limb"
 },
 {
-"surface": "yatra tatra",
-"quick_gloss": "where-where"
+"surface": "yatra",
+"quick_gloss": "where"
+},
+{
+"surface": "tatra",
+"quick_gloss": "there"
 },
 {
 "surface": "syāt",
@@ -378,7 +378,7 @@
 "tokens": [
 {
 "surface": "karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ",
-"quick_gloss": "skull-vulture-etc"
+"quick_gloss": "skull-vulture-garuda-snake-hawk-crow-donkey-mouse"
 }
 ]
 },
@@ -391,19 +391,15 @@
 "tokens": [
 {
 "surface": "yajamānaprajārājñāṃ",
-"quick_gloss": "sacrificer-people-king"
+"quick_gloss": "of-sacrificer-people-king"
 },
 {
 "surface": "liṅgaṃ",
-"quick_gloss": "linga"
+"quick_gloss": "mark"
 },
 {
-"surface": "bhīśa",
-"quick_gloss": "fear"
-},
-{
-"surface": "kadāyakam",
-"quick_gloss": "kadāyakam"
+"surface": "bhīśakadāyakam",
+"quick_gloss": "fear-giving"
 }
 ]
 },
@@ -424,7 +420,7 @@
 },
 {
 "surface": "pārthivā",
-"quick_gloss": "earthly"
+"quick_gloss": "royal"
 },
 {
 "surface": "varṇā",
@@ -432,7 +428,7 @@
 },
 {
 "surface": "liṅgacinhāni",
-"quick_gloss": "linga-marks"
+"quick_gloss": "marks"
 },
 {
 "surface": "bhūtaye",
@@ -457,7 +453,7 @@
 },
 {
 "surface": "vāruṇā",
-"quick_gloss": "watery"
+"quick_gloss": "varuṇa"
 },
 {
 "surface": "varṇā",
@@ -465,7 +461,7 @@
 },
 {
 "surface": "prajāyurdhanalābhadāḥ",
-"quick_gloss": "people-life-wealth-gain"
+"quick_gloss": "people-life-wealth-gain-giving"
 }
 ]
 },
@@ -478,11 +474,11 @@
 "tokens": [
 {
 "surface": "āgneyā",
-"quick_gloss": "fiery"
+"quick_gloss": "āgneya"
 },
 {
 "surface": "agnisantrāsadurbhikṣavyādhivardhanāḥ",
-"quick_gloss": "fire-terror-famine-disease-increase"
+"quick_gloss": "fire-fear-famine-disease-increase"
 }
 ]
 },
@@ -495,11 +491,11 @@
 "tokens": [
 {
 "surface": "vāyavyā",
-"quick_gloss": "airy"
+"quick_gloss": "vāyavya"
 },
 {
 "surface": "vāyusantrāsakalahādvegakārakāḥ",
-"quick_gloss": "wind-terror-quarrel-speed-causing"
+"quick_gloss": "wind-fear-quarrel-speed-causing"
 }
 ]
 },
@@ -512,15 +508,15 @@
 "tokens": [
 {
 "surface": "sādhane",
-"quick_gloss": "in-rite"
+"quick_gloss": "in-means"
 },
 {
 "surface": "ca",
 "quick_gloss": "and"
 },
 {
-"surface": "astriliṅgaṃ",
-"quick_gloss": "three-linga"
+"surface": "triliṅgaṃ",
+"quick_gloss": "three-marked"
 },
 {
 "surface": "ca",
@@ -528,7 +524,7 @@
 },
 {
 "surface": "digliṅgaṃ",
-"quick_gloss": "direction-linga"
+"quick_gloss": "direction-marked"
 },
 {
 "surface": "ca",
@@ -561,14 +557,14 @@
 },
 {
 "surface": "vedāsraṃ",
-"quick_gloss": "vedic-triangular"
+"quick_gloss": "four-cornered"
 },
 {
 "surface": "ca",
 "quick_gloss": "and"
 },
 {
-"surface": "ipsitapradam",
+"surface": "cepsitapradam",
 "quick_gloss": "desired-giving"
 }
 ]
@@ -615,7 +611,7 @@
 },
 {
 "surface": "rogavṛddhyarthaṃ",
-"quick_gloss": "disease-increase-purpose"
+"quick_gloss": "for-disease-increase"
 },
 {
 "surface": "bhayaghnaṃ",
@@ -644,7 +640,7 @@
 },
 {
 "surface": "liṅgaṃ",
-"quick_gloss": "linga"
+"quick_gloss": "mark"
 },
 {
 "surface": "vikārāsraṃ",
