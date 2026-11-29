@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p56-v1376
-in-winter knowledge-giving linga in-cool-season all-beings-giving
+[in-winter](hemante) [knowledge-giving](jñānadaṃ) [liṅga](liṅgaṃ) [in-cool-season](śiśire) [all-beings-giving](sarvabhūtidam)
+
 ## mukta-m0-p56-v1377
-for-ascetics at-all-times linga-installation accepted
+[for-ascetics](yatīnāṃ) [at-all-times](sarvakāleṣu) [of-liṅga-installation](liṅgasyāropaṇaṃ) [considered](matam)
+
 ## mukta-m0-p56-v1378
-in-southern-ayana not-worshipable beyond-three-years fear-bringing
+[in-southern-ayana](dakṣiṇāyane) [not-worshipful]('pūjyaṃ) [beyond-three-years](trivarṣordhvaṃ) [fear-bringing](bhayāvaham)
+
 ## mukta-m0-p56-v1379
-for-decay for-growth and in-southern in-northern other sun
+[for-decay](kṣayāya) [for-growth](bṛddhaye) [and-is](syācca) [in-southern](yāmye) [in-auspicious](saumye) [other](apare) [sun](ravau)
+
 ## mukta-m0-p56-v1380
-six-six-months-beyond three-years by-maya-mata fruit in-order
+[six-six-months-beyond](ṣaṭṣaṇmāsottarān) [three-years](tryabdān) [from-me](mayamatāt) [fruit](phalaṃ) [in-order](kramāt)
+
 ## mukta-m0-p56-v1381
-black-magic becomes there installed southern-ayana
+[black-magic](abhicāro) [becomes](bhavet) [there](tatra) [installed](sthāpite) [in-southern](dakṣiṇe) [ayana](ayane)
+
 ## mukta-m0-p56-v1382
-boys oppressed girls-loss and arises
+[boys](kumārāḥ) [are-oppressed](saṃprapīḍyante) [girls-loss](kanyānāśaḥ) [and](ca) [arises](jāyate)
+
 ## mukta-m0-p56-v1383
-doer's decay constant-sorrow in-house becomes terrible
+[of-doer](kartuḥ) [decay](kṣayaḥ) [constant-sorrow](sadāśokaḥ) [in-house](gṛhe) [becomes](bhavati) [terrible](dāruṇaḥ)
+
 ## mukta-m0-p56-v1384
-auspicious-seeker not proceed goddess mantra-etc-scripture
+[auspicious-seeker](śubhārthī) [not](na) [should-act](pravarteta) [of-goddess](devyāḥ) [mantra-etc-scripture](mantrādiśāstrataḥ)
+
 ## mukta-m0-p56-v1385
-therefore place guru obtaining protect from-black-magic
+[therefore](tasmāt) [place](sthānaṃ) [guru](guruṃ) [obtaining](prāpya) [for-protection](rakṣaye) [from-black-magic](dābhicārikam)
+
 ## mukta-m0-p56-v1386
-installation indeed to-be-done from-cool-season three-seasons
+[installation](sthāpanaṃ) [but](tu) [should-be-done](prakartavyaṃ) [from-cool-season](śiśirādau) [three-seasons](ṛtutraye)
+
 ## mukta-m0-p56-v1387
-with-moon-star-yoga good-lagna-karana-endowed
+[with-moon-star-yoga](sacandratārakāyoge) [with-good-lagna-karaṇa](sulagnakaraṇānvite)
+
 ## mukta-m0-p56-v1388
-non-dual and indeed dark too mantra-form by-distinction
+[on-non-dual](advaite) [and](ca) [indeed](eva) [on-dark](kṛsṇe) [also](api) [mantra-form](mantramūrti) [by-distinction](prabhedataḥ)
+
 ## mukta-m0-p56-v1389
-pancaratra-worthy mixed fifty-years-duration
+[pañcarātra](pāñcarātrāḥ) [should-take](arharet) [mixed](miśrā) [fifty-years](pañcāśadvarṣa) [duration](saṃsthitiḥ)
+
 ## mukta-m0-p56-v1390
-hundred-years-or more indeed it stands banalinga like-self-born
+[hundred-years](śatābdam) [but](tu) [that](sā) [stands](tiṣṭhet) [stone-liṅga](vāṇaliṅgaṃ) [like-self-born](svayambhubat)
+
 ## mukta-m0-p56-v1391
-many-meanings-fallings purification-etc installation
+[of-many-meanings](bahvarthatvān) [of-fallings](nipātānāṃ) [in-purification-beginning](saṃskārādau) [installation](pratiṣṭhitiḥ)
+
 ## mukta-m0-p56-v1392
-purified substance-mantra-purification which goddess-worthy and
+[purified](saṃskṛtā) [substances](dravyasan) [mantra-purification](mantrasaṃskṛtiḥ) [which](yā) [divine](suragya) [and](ca)
+
 ## mukta-m0-p56-v1393
-image five-divisions indeed installation fivefold-declared
+[image](pratimāṃ) [with-five-divisions](pañcabhedaiḥ) [but](tu) [installation](pratiṣṭhā) [fivefold](pañcadhā) [declared](uditā)
+
 ## mukta-m0-p56-v1394
-second life-giving gives third son-prosperity
+[second](dvitīyā) [life](āyu) [gives](dadyāt) [third](tṛtīyā) [son-wealth](putrasaṃpadaḥ)
+
 ## mukta-m0-p56-v1395
-tenth land-gain and good-fortune and thirteenth
+[tenth](daśamī) [land-gain](bhūmilābhaṃ) [and](ca) [good-fortune](saubhāgyaṃ) [and](ca) [thirteenth](trayodaśī)
+
 ## mukta-m0-p56-v1396
-one-doer-shankara nanda bhadrā fortnight-rishi-sun
+[one](eka) [doer](kartuḥ) [śaṅkara](śaṅkaraiḥ) [nandā](nandā) [bhadrā](bhadrā) [fortnight-ṛṣi-sun](pakṣarṣibhānubhiḥ)
+
 ## mukta-m0-p56-v1397
-arrow-direction-tithis full deficient-equal-harmful in-order
+[by-arrow-direction-tithis](bāṇadiktithibhiḥ) [full](pūrṇā) [deficient-equal-harmful](hīnatulyāhitāḥ) [in-order](kramāt)
+
 ## mukta-m0-p56-v1398
-jupiter ten-five-years buddhi victory-wealth and
+[jupiter](vṛhaspatiḥ) [ten-five-years](dvipañcāyuḥ) [mercury](budhaḥ) [victory-wealth](jayadhanāni) [and](ca)
+
 ## mukta-m0-p56-v1399
-cancer taurus libra sagittarius woman lion planet-pair
+[cancer](karka) [taurus-libra-sagittarius](vṛṣatulācāpa) [woman-lion-planet-pair](strīsiṃhagrāhayugmake)
+
 ## mukta-m0-p56-v1400
-six-eight-four-yamas four zodiac-in-order indeed
+[six-eight-four-yāmas](ṣaḍaṣṭacaturoyāmāt) [four](catuḥ) [zodiac-order](rāśikrameṇa) [but](tu)
