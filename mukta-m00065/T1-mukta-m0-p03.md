@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-great-jewel(great-jewel) great-value(great-value) quality-endowed(quality-endowed) worship-always(worship-always)
+[great-jewel](mahāratnaṃ) [great-valued](mahāmūlyaṃ) [virtue-endowed](guṇayuktaṃ) [worship-always](yajetsadā)
 
 ## mukta-m0-p03-v52
-well-radiant(well-radiant) fame-and-life-become(fame-and-life-become) king's-long(king's-long)
+[well-radiant](supratāpo) [fame](yaśaś) [and](ca) [life](āyur) [may-become](bhaveyur) [of-king](nṛpateḥ) [long](ciram)
 
 ## mukta-m0-p03-v53
-blue(blue) yellow(yellow) white(white) and(and) auspicious(auspicious) jewel-unmade(jewel-unmade)
+[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [and](ca) [api](api) [auspicious](śastaṃ) [jewel](ratnam) [unmade](anirmitam)
 
 ## mukta-m0-p03-v54
-conch-crystal-like(conch-crystal-like) java-beginning-etc-radiance(java-beginning-etc-radiance)
+[conch-crystal-like](śaṅkhasphaṭikasaṃkāśaṃ) [java-beginning-radiance](javārambhādaladyuti)
 
 ## mukta-m0-p03-v55
-washed-face-like(washed-face-like) twice-born's(twice-born's) king-worthy(king-worthy) yellow-red(yellow-red)
+[washed-mouth-like](dhautāsyābho) [of-twice-born](dvijātīnāṃ) [king-worthy](nṛpārhau) [yellow-red](pītaraktakau)
 
 ## mukta-m0-p03-v56
-that-lingam(that-lingam) life's-increase(life's-increase) all-disease-destroyer(all-disease-destroyer)
+[that-mark](talliṅgam) [of-life](āyuṣo) [for-increase](vṛddhayai) [all-disease-destroying](sarvarogavināśakam)
 
 ## mukta-m0-p03-v57
-indra-fire-friend-born(indra-fire-friend-born) fourfold(fourfold) that-sometimes-opinion(that-sometimes-opinion)
+[indra-fire-friend-born](śakrāgnicalamitrottha) [fourfold](caturdhā) [that-sometimes-opinion](tatkvacinmatam)
 
 ## mukta-m0-p03-v58
-autumn-water-like(autumn-water-like) clear(clear) smooth(smooth) and(and) crystal(crystal) beneficial(beneficial)
+[autumn-water-like](śaradambunibhaṃ) [clear](svacchaṃ) [smooth](snigdhaṃ) [and](ca) [crystal](sphāṭikaṃ) [beneficial](hitam)
 
 ## mukta-m0-p03-v59
-with-garbha-wave-joined(with-garbha-wave-joined) light-pearl-dense(light-pearl-dense) reject(reject)
+[with-garbha-wave-joined](sagarbhamūrmisaṃyuktaṃ) [light-pearl-dense](jyotirmuktaghanaṃ) [abandon](tyajet)
 
 ## mukta-m0-p03-v60
-thick(thick) long(long) kusha(kusha) short(short) middle-etc-in(middle-etc-in) or(or) thin(thin)
+[thick](sthūlaṃ) [long](dīrgha) [kuśa](kuśaṃ) [short](hrasvaṃ) [middle-etc-at-ends](madhyādyanteṣu) [or](vā) [thin](kṛśam)
 
 ## mukta-m0-p03-v61
-other-caste-attached(other-caste-attached) and(and) pierced(pierced) fear-causing(fear-causing) reject(reject)
+[other-born-attached](anyajātivilagnaṃ) [and](ca) [pierced](viddhaṃ) [fear-causing](bhītikaraṃ) [abandon](tyajet)
 
 ## mukta-m0-p03-v62
-crystal(crystal) lingam(lingam) desired-purpose(desired-purpose) death-conquering-desire-giving(death-conquering-desire-giving) worship(worship)
+[crystal](sphāṭikaṃ) [mark](liṅgam) [desired-object](iṣṭārthaṃ) [death-conquering](mṛtyujit) [desire-giving](kāmadaṃ) [worship](yajet)
 
 ## mukta-m0-p03-v63
-lingam(lingam) ever-fire-sacrifice-like(ever-fire-sacrifice-like) worship(worship) no(no) fault-causing-for-men(fault-causing-for-men)
+[mark](liṅgaṃ) [always-fire-sacrifice-like](sadāgnihotrābhaṃ) [worship](pūjya) [no](no) [fault-causing](doṣakṛt) [of-men](nṛṇām)
 
 ## mukta-m0-p03-v64
-always(always) low(low) success(success) be(be) high(high) very-high(very-high) equal(equal) equal(equal)
+[always](sadā) [low](nimnena) [success](siddhiḥ) [may-be](syāt) [high](ucce) [tu](tu) [high](uccā) [level](same) [equal](samā)
 
 ## mukta-m0-p03-v65
-jewel-lingam(jewel-lingam) twofold-called(twofold-called) own-pedestal(own-pedestal) metal-pedestal-born(metal-pedestal-born)
+[jewel-mark](ratnaliṅgaṃ) [twofold-called](dvidhākhyātaṃ) [with-own-pedestal](svapīṭhaṃ) [metal-pedestal-born](dhātupīṭhajam)
 
 ## mukta-m0-p03-v66
-movable-lingam(movable-lingam) twofold-made(twofold-made) metal-jewel-made(metal-jewel-made) auspicious(auspicious)
+[moving-mark](calaliṅgaṃ) [twofold-made](dvidhākāryaṃ) [metal-jewel](dhāturatnamayaṃ) [auspicious](śubham)
 
 ## mukta-m0-p03-v67
-small-jewel-born(small-jewel-born) also-thus(also-thus) own-measure(own-measure) two-jewel-born(two-jewel-born)
+[small-jewel-born](kṣudraratnottham) [api](api) [evaṃ](evaṃ) [own-measure](svamānā) [two-jewel-born](dvararatnajam)
 
 ## mukta-m0-p03-v68
-vaishyas'(vaishyas') love-end(limit) be(be) shudras'(shudras') twelve-limit(twelve-limit)
+[of-vaiśyas](vaiśyānāṃ) [love-end](manmathāntaṃ) [may-be](syāt) [of-śūdras](śūdrāṇāṃ) [twelve-limit](dvādaśāvadhiḥ)
 
 ## mukta-m0-p03-v69
-movable(movable) that-above(that-above) gods'(gods') twenty-three-angulas(twenty-three-angulas)
+[moving](calaṃ) [that-above](tadūrdhvaṃ) [of-gods](devānāṃ) [twenty-three-angula](trayoviṃśatikāṅgulam)
 
 ## mukta-m0-p03-v70
-immovable(immovable) lead-staying(lead-staying) hand-from-nine-measures(hand-from-nine-measures)
+[immovable](acalaṃ) [khadrūbha-staying](khadrūbhasthāyi) [hand-nine-sāmaka](karādanavasāmakam)
 
 ## mukta-m0-p03-v71
-six-cubits(six-cubits) mixed(mixed) lingam(lingam) not-upward(not-upward) and(and) firm-desired(firm-desired)
+[six-hasta](saḍḍhataṃ) [mixed](miśrakaṃ) [mark](liṅgaṃ) [not](na) [above](ūrdhvaṃ) [and](ca) [firm](sthiram) [desired](iṣyate)
 
 ## mukta-m0-p03-v72
-six-cubits-not-more(six-cubits-not-more) wooden(wooden) earthen(earthen) stone-like(stone-like) always(always)
+[six-hasta-not-exceeding](ṣaḍḍhastānnādhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [mountain-like](śailavatsadā)
 
 ## mukta-m0-p03-v73
-yaksha-rakshasa-asura-serpent(yaksha-rakshasa-asura-serpent) gandharva-apsaras(gandharva-apsaras) sometimes(sometimes)
+[yakṣa-rakṣa-asura-vyāla](yakṣarakṣo'suravyāla) [gandharva-apsaras](gandharvāpsarasāṃ) [sometimes](kvacit)
 
 ## mukta-m0-p03-v74
-circumference-height-by(circumference-height-by) and(and) gods'(gods') twenty-one(twenty-one)
+[circumference-height](pariṇāhocchrayābhyāṃ) [and](ca) [of-gods](devānām) [twenty-one](ekaviṃśatiḥ)
 
 ## mukta-m0-p03-v75
-five-angulas(five-angulas) flour-etc-born(fLOUR-etc-born) fruit-born(fruit-born) own-measure(own-measure)
+[five-angula](pañcāṅgulaṃ) [tu](tu) [pastry-etc](paiṣṭyādyaṃ) [fruit-born](phalajaṃ) [own-measure](svapramāṇataḥ)
