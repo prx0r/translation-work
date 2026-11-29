@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p37-v901
-in-mind (citte) thus (iti) word (padaṃ) having-spoken (procya) semen (reto) release-two (muṃcadvayaṃ) should-say (vadet)
+[in-mind](citte) [thus](iti) [word](padaṃ) [having-spoken](procya) [semen](reto) [release-two](muṃcadvayaṃ) [let-say](vadet)
 
 ## mukta-m0-p37-v902
-thus (evaṃ) mantra (maṃtraṃ) reciting (japanneva) linga-dance (liṃgatāṃḍavam) should-practice (ācaret)
+[thus](evaṃ) [mantra](maṃtraṃ) [reciting](japanneva) [linga-dance](liṃgatāṃḍavam) [perform](ācaret)
 
 ## mukta-m0-p37-v903
-throbbing-secret-hidden-sound (sphuradgupigupitkāraṃ) releases (vimuṃcati) supreme-nectar (parāmṛtam)
+[throbbing-secret-hidden-action](sphuradgupigupitkāraṃ) [releases](vimuṃcati) [supreme-nectar](parāmṛtam)
 
 ## mukta-m0-p37-v904
-with-Yamuna-waters (yamunāsalilair) lords (īśāḥ) sprinkling-fruit (saṃśekaphalam) obtains (aśnute)
+[with-yamuna-waters](yamunāsalilair) [lords](īśāḥ) [sprinkling-fruit](saṃśekaphalam) [obtains](aśnute)
 
 ## mukta-m0-p37-v905
-gives (datte) Pashupati-hood (paśupatatvaṃ) and (ca) sacrificer-form (yajamānamayīṃ) state (sthitim)
+[gives](datte) [paśupati-state](paśupatatvaṃ) [and](ca) [sacrificer-form](yajamānamayīṃ) [condition](sthitim)
 
 ## mukta-m0-p37-v906
-of-all (sarveṣām) thus-mantras (evamaṃtrāṇāṃ) by-itself (svayameva) manifestation (prakāśatā)
+[of-all-thus-mantras](sarveṣāmevamaṃtrāṇāṃ) [by-itself](svayameva) [shining](prakāśatā)
 
 ## mukta-m0-p37-v907
-of-poetry (kavitvasya) highest-limit (parākāṣṭhā) rasa-fortune-possessing (rasasaubhāgyaśālinī)
+[poetry-ness](kavitvasya) [supreme-limit](parākāṣṭhā) [rasa-fortune-possessing](rasasaubhāgyaśālinī)
 
 ## mukta-m0-p37-v908
-activity (pravṛttiṃ) and (ca) cessation (nivṛttiṃ) and (ca) of-beings (bhūtānām) like (iva) wholly (sarvaśaḥ)
+[activity](pravṛttiṃ) [and](ca) [cessation](nivṛttiṃ) [and](ca) [of-beings](bhūtānām) [like](iva) [wholly](sarvaśaḥ)
 
 ## mukta-m0-p37-v909
-rasa-accomplishment (rasasiddhiṃ) of-sandal (pādukāyāḥ) accomplishment (siddhiṃ) eye-ointment (nidhyaṃjanaṃ) and (tathā)
+[rasa-siddhi](rasasiddhiṃ) [of-sandal](pādukāyāḥ) [siddhi](siddhiṃ) [collyrium](nidhyaṃjanaṃ) [and](tathā)
 
 ## mukta-m0-p37-v910
-sky-going (ākāśagamane) and (ca) indeed (eva) other-body (parakāya) entering (praveśane)
+[sky-going](ākāśagamane) [and](caiva) [other-body](parakāya) [entering](praveśane)
 
 ## mukta-m0-p37-v911
-image-moving (pratimācalane) and (ca) indeed (eva) spirit-vetala (bhūtavetāla) seeing (vīkṣaṇe)
+[image-moving](pratimācalane) [and](caiva) [spirit-vetala](bhūtavetāla) [seeing](vīkṣaṇe)
 
 ## mukta-m0-p37-v912
-skill (pāṭavaṃ) supreme (paramaṃ) obtains (ghatte) seventh-offering (saptamāhuti) adept (sādhakaḥ)
+[skill](pāṭavaṃ) [supreme](paramaṃ) [obtains](ghatte) [seventh-offering](saptamāhuti) [adept](sādhakaḥ)
 
 ## mukta-m0-p37-v913
-great-linga-great-lord (mahāliṃgamaheśāna) with-own-juices-and-moonlight (svarasaiścāṃdracaṃdrikaiḥ)
+[great-linga-great-lord](mahāliṃgamaheśāna) [with-own-rasas-and-moon-rays](svarasaiścāṃdracaṃdrikaiḥ)
 
 ## mukta-m0-p37-v914
-seven-wells-boundary (saptakūpāraparyaṃta) tank-glory (vāpikīrti) increasing (vivardhanī)
+[seven-wells-boundary](saptakūpāraparyaṃta) [tank-fame](vāpikīrti) [increasing](vivardhanī)
 
 ## mukta-m0-p37-v915
-this-offering (etadāhuti) time (velāyāṃ) messenger (dūtikā) indeed (va) state (sthitiṃ) I-say (bruve)
+[this-offering](etadāhuti) [at-time](velāyāṃ) [messenger](dūtikā) [indeed](va) [condition](sthitiṃ) [I-say](bruve)
 
 ## mukta-m0-p37-v916
-bliss (ānaṃda) happiness-abundance (sukhasaṃbhārād) very (ati) slow (maṃtharatā) body (tanau)
+[bliss](ānaṃda) [happiness-abundance](sukhasaṃbhārād) [very](ati) [slow-limbed](maṃtharatātanau)
 
 ## mukta-m0-p37-v917
-great-bliss-milk-ocean (mahānaṃdapayorāśau) immersion (majjanaṃ) but (tu) moment (kṣaṇe) moment (kṣaṇe)
+[great-bliss-milk-ocean](mahānaṃdapayorāśau) [immersion](majjanaṃ) [indeed](tu) [moment](kṣaṇe) [moment](kṣaṇe)
 
 ## mukta-m0-p37-v918
-of-lover (ramaṇasya) arm (bhujā) embrace (śleṣaṃ) somewhat (kiṃcit) loosening (chlathanatā) and (tathā)
+[lover's-arm](ramaṇasyabhujā) [embrace](śleṣaṃ) [somewhat](kiṃcit) [loosening](chlathanatā) [and](tathā)
 
 ## mukta-m0-p37-v919
-hip-orb (nitaṃbabiṃbakaṃ) afterwards (paścāt) love-umbrella (kāmacchatrasya) dancing (narttanam)
+[buttock-orb](nitaṃbabiṃbakaṃ) [behind](paścāt) [love-umbrella](kāmacchatrasya) [dancing](narttanam)
 
 ## mukta-m0-p37-v920
-speech-interrupted (vacovicchinna) interrupted-repeated (vicchinnapunaruktaṃ) and (ca) again (bhūyasā)
+[speech-interrupted](vacovicchinna) [interrupted-repeated](vicchinnapunaruktaṃ) [and](ca) [again](bhūyasā)
 
 ## mukta-m0-p37-v921
-unrelated-meaning (asaṃbaṃdhārthanaṃ) somewhat (kiṃcit) somewhat-dry (kiṃcicchuṣkaṃ) and (ca) weeping (rodanam)
+[unrelated-meaning](asaṃbaṃdhārthanaṃ) [somewhat](kiṃcit) [somewhat-dry](kiṃcicchuṣkaṃ) [and](ca) [weeping](rodanam)
 
 ## mukta-m0-p37-v922
-enough (alaṃ) lord (nātha) salutation (namastubhyaṃ) again (punar) folded-hands (teracitoṃjaliḥ)
+[enough](alaṃ) [lord](nātha) [salutation-to-you](namastubhyaṃ) [again-folded-hands](punasteracitoṃjaliḥ)
 
 ## mukta-m0-p37-v923
-not (na) endure (sahe) your (bhavato) force (vegaṃ) not (na) endure (sahe) your (bhavato) passion (ratim)
+[not](na) [endure-your](sahebhavato) [force](vegaṃ) [not](na) [endure-your](sahebhavato) [passion](ratim)
 
 ## mukta-m0-p37-v924
-why (kimarthaṃ) me (māṃ) flesh-trough (rasadroṇyāṃ) you-drown (majjayasi) thus-cruel (evanirghṛṇā)
+[why](kimarthaṃ) [me](māṃ) [rasa-trough](rasadroṇyāṃ) [you-drown](majjayasi) [thus-cruel](evanirghṛṇā)
 
 ## mukta-m0-p37-v925
-I-eat (khādāmi) what (kiṃ) your (te) whole-body (sarvāṃgaṃ) release-me (muṃcamāṃ) release-beloved (muṃcavallabha)
+[I-eat](khādāmi) [what-your](kiṃte) [whole-body](sarvāṃgaṃ) [release-me](muṃcamāṃ) [release-beloved](muṃcavallabha)

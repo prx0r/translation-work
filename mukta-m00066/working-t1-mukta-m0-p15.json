@@ -8,15 +8,23 @@
 "tokens": [
 {
 "surface": "namaskṛtya",
-"quick_gloss": "having-bowed"
+"quick_gloss": "having-saluted"
 },
 {
 "surface": "maheśānīṃ",
-"quick_gloss": "great+śiva+lady"
+"quick_gloss": "great-goddess"
 },
 {
-"surface": "mahātripurasuṃdarīm",
-"quick_gloss": "great+tripura+beauty"
+"surface": "mahā",
+"quick_gloss": "great"
+},
+{
+"surface": "tripura",
+"quick_gloss": "tripura"
+},
+{
+"surface": "suṃdarīm",
+"quick_gloss": "beauty"
 }
 ]
 },
@@ -29,7 +37,7 @@
 "tokens": [
 {
 "surface": "pradakṣiṇa",
-"quick_gloss": "circumambulation"
+"quick_gloss": "clockwise"
 },
 {
 "surface": "namaskārān",
@@ -40,8 +48,12 @@
 "quick_gloss": "having-done"
 },
 {
-"surface": "bhaktiparānataḥ",
-"quick_gloss": "devotion-filled"
+"surface": "bhakti",
+"quick_gloss": "devotion"
+},
+{
+"surface": "parānataḥ",
+"quick_gloss": "bowed"
 }
 ]
 },
@@ -53,20 +65,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "maṃtreṇānena",
-"quick_gloss": "by-mantra"
+"surface": "maṃtreṇa",
+"quick_gloss": "with-mantra"
+},
+{
+"surface": "anena",
+"quick_gloss": "this"
 },
 {
 "surface": "tatpāde",
-"quick_gloss": "at-her-feet"
+"quick_gloss": "that-foot"
 },
 {
 "surface": "vikṣipan",
-"quick_gloss": "casting"
+"quick_gloss": "scattering"
 },
 {
-"surface": "daṃḍavannamet",
-"quick_gloss": "like-a-staff"
+"surface": "daṃḍavat",
+"quick_gloss": "staff-like"
+},
+{
+"surface": "namet",
+"quick_gloss": "bow"
 }
 ]
 },
@@ -78,16 +98,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "adhunā",
-"quick_gloss": "now"
-},
-{
-"surface": "ānaṃdayāgamadhunā",
+"surface": "ānaṃdaya",
 "quick_gloss": "delight"
 },
 {
-"surface": "karomyanugṛhāṇamām",
-"quick_gloss": "I-do"
+"surface": "yaga",
+"quick_gloss": "sacrifice"
+},
+{
+"surface": "madhunā",
+"quick_gloss": "now"
+},
+{
+"surface": "karomi",
+"quick_gloss": "i-do"
+},
+{
+"surface": "anugṛhāṇamām",
+"quick_gloss": "favor-me"
 }
 ]
 },
@@ -104,7 +132,7 @@
 },
 {
 "surface": "gurupatnīṃ",
-"quick_gloss": "guru's-wife"
+"quick_gloss": "guru-wife"
 },
 {
 "surface": "ca",
@@ -136,8 +164,16 @@
 "quick_gloss": "kula-akula-eight-etc"
 },
 {
-"surface": "nimaṃtryāhūyaśobhitām",
-"quick_gloss": "having-invited"
+"surface": "nimaṃtrya",
+"quick_gloss": "inviting"
+},
+{
+"surface": "āhūya",
+"quick_gloss": "having-called"
+},
+{
+"surface": "śobhitām",
+"quick_gloss": "adorned"
 }
 ]
 },
@@ -157,12 +193,16 @@
 "quick_gloss": "all"
 },
 {
-"surface": "apyaṃgam",
+"surface": "aṃgam",
 "quick_gloss": "limb"
 },
 {
-"surface": "avamṛjyavicakṣaṇaḥ",
+"surface": "avamṛjya",
 "quick_gloss": "having-wiped"
+},
+{
+"surface": "vicakṣaṇaḥ",
+"quick_gloss": "expert"
 }
 ]
 },
@@ -187,7 +227,7 @@
 },
 {
 "surface": "patrorṇaṃ",
-"quick_gloss": "leaf-garment"
+"quick_gloss": "leaf-cloth"
 },
 {
 "surface": "sumanoharam",
@@ -203,20 +243,36 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kāṃcīlatā",
+"surface": "kāṃcī",
 "quick_gloss": "girdle"
 },
 {
-"surface": "tulākoṭi",
+"surface": "latā",
+"quick_gloss": "creeper"
+},
+{
+"surface": "tulā",
 "quick_gloss": "scale"
 },
 {
-"surface": "hāraikāvali",
+"surface": "koṭi",
+"quick_gloss": "tip"
+},
+{
+"surface": "hāra",
 "quick_gloss": "necklace"
 },
 {
-"surface": "vālibhiḥ",
-"quick_gloss": "bracelets"
+"surface": "ekāvali",
+"quick_gloss": "single-strand"
+},
+{
+"surface": "vā",
+"quick_gloss": "or"
+},
+{
+"surface": "libhiḥ",
+"quick_gloss": "ornaments"
 }
 ]
 },
@@ -228,12 +284,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "anyaiścā",
-"quick_gloss": "by-other"
+"surface": "anyaiśca",
+"quick_gloss": "with-others"
 },
 {
 "surface": "bharaṇaistāṃtu",
-"quick_gloss": "ornaments"
+"quick_gloss": "adornments"
 },
 {
 "surface": "bhūṣayitvā",
@@ -266,7 +322,7 @@
 },
 {
 "surface": "atyanta",
-"quick_gloss": "too"
+"quick_gloss": "very"
 },
 {
 "surface": "raktā",
@@ -277,8 +333,12 @@
 "quick_gloss": "not"
 },
 {
-"surface": "kalaha+priyā",
-"quick_gloss": "quarrel-loving"
+"surface": "kalaha",
+"quick_gloss": "quarrel"
+},
+{
+"surface": "priyā",
+"quick_gloss": "loving"
 }
 ]
 },
@@ -303,7 +363,7 @@
 },
 {
 "surface": "atipuṣṭā",
-"quick_gloss": "too-stout"
+"quick_gloss": "over-nourished"
 },
 {
 "surface": "na",
@@ -318,8 +378,8 @@
 "quick_gloss": "not"
 },
 {
-"surface": "avākṛśā",
-"quick_gloss": "too-thin"
+"surface": "vākṛśā",
+"quick_gloss": "emaciated"
 }
 ]
 },
@@ -360,7 +420,7 @@
 },
 {
 "surface": "kīkasā",
-"quick_gloss": "ribbed"
+"quick_gloss": "rib"
 }
 ]
 },
@@ -443,7 +503,7 @@
 },
 {
 "surface": "dīrgharogagrastāṃgī",
-"quick_gloss": "long-disease-afflicted"
+"quick_gloss": "long-disease-afflicted-limbed"
 },
 {
 "surface": "yogyā",
@@ -479,16 +539,16 @@
 "quick_gloss": "of-life"
 },
 {
-"surface": "dvitayaṃ",
-"quick_gloss": "two"
+"surface": "saṃskāra",
+"quick_gloss": "purification"
 },
 {
-"surface": "saṃskāra",
-"quick_gloss": "purifications"
+"surface": "dvitayaṃ",
+"quick_gloss": "pair"
 },
 {
 "surface": "dhruve",
-"quick_gloss": "fixed"
+"quick_gloss": "certain"
 }
 ]
 },
@@ -500,8 +560,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "abhyaṃgodvartane",
+"surface": "abhyaṃga",
 "quick_gloss": "anointing"
+},
+{
+"surface": "udvartane",
+"quick_gloss": "rubbing"
 },
 {
 "surface": "ca",
@@ -546,7 +610,7 @@
 },
 {
 "surface": "paṭe",
-"quick_gloss": "on-cloth"
+"quick_gloss": "cloth"
 }
 ]
 },
@@ -563,7 +627,7 @@
 },
 {
 "surface": "svacchatvaṃ",
-"quick_gloss": "cleanliness"
+"quick_gloss": "purity"
 },
 {
 "surface": "ślakṣṇatvaṃ",
@@ -596,7 +660,7 @@
 },
 {
 "surface": "susparśatvaṃ",
-"quick_gloss": "pleasant-touch"
+"quick_gloss": "good-touch"
 },
 {
 "surface": "ca",
@@ -604,7 +668,7 @@
 },
 {
 "surface": "pārvati",
-"quick_gloss": "o-pārvatī"
+"quick_gloss": "parvati"
 }
 ]
 },
@@ -616,8 +680,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "svabhāva+sukumāratvaṃ",
-"quick_gloss": "natural-softness"
+"surface": "svabhāva",
+"quick_gloss": "natural"
+},
+{
+"surface": "sukumāratvaṃ",
+"quick_gloss": "softness"
 },
 {
 "surface": "svabhāvena",
@@ -645,8 +713,12 @@
 "quick_gloss": "absence"
 },
 {
-"surface": "atisaṃkoca",
-"quick_gloss": "excessive-tightness"
+"surface": "ati",
+"quick_gloss": "excessive"
+},
+{
+"surface": "saṃkoca",
+"quick_gloss": "contraction"
 },
 {
 "surface": "hīnatā",
@@ -663,11 +735,11 @@
 "tokens": [
 {
 "surface": "aṣṭabhogopadheyatvaṃ",
-"quick_gloss": "eight-enjoyments-fitness"
+"quick_gloss": "eight-enjoyments-suitability"
 },
 {
 "surface": "bhogavegasahiṣṇutā",
-"quick_gloss": "enjoyment-urge-tolerance"
+"quick_gloss": "enjoyment-impulse-endurance"
 }
 ]
 },
@@ -692,7 +764,7 @@
 },
 {
 "surface": "pārvati",
-"quick_gloss": "o-pārvatī"
+"quick_gloss": "parvati"
 }
 ]
 }

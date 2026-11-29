@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-rogāṇi-avaśyaṃ-nighnaṃti svabhāvaḥ-vā-asya-vastunaḥ
+[diseases](rogāṇi) [necessarily](avaśyaṃ) [destroy](nighnaṃti) [nature](svabhāvaḥ) [or](vā) [of-this](asya) [of-thing](vastunaḥ)
+
 ## mukta-m0-p21-v502
-saḥ-vīrabhadraḥ suśroṇi sākṣāt-saṃhāra-bhairavaḥ
+[he](sa) [virabhadra](vīrabhadraḥ) [beautiful-hipped](suśroṇi) [directly](sākṣāt) [destruction](saṃhāra) [bhairava](bhairavaḥ)
+
 ## mukta-m0-p21-v503
-dakṣa-kopāt-prajvalataḥ tasya-aṃgāt-roma-kūpataḥ
+[from-daksha's-anger](dakṣakopāt) [blazing](prajvalataḥ) [from-his-limb](tasyāṃgāt) [from-hair-pore](romakūpataḥ)
+
 ## mukta-m0-p21-v504
-tam-anuproddhitāḥ sarve vyādhayaḥ-vividha-kramāḥ
+[him](tam) [provoked](anuproddhitāḥ) [all](sarve) [diseases](vyādhayaḥ) [various-courses](vividhakramāḥ)
+
 ## mukta-m0-p21-v505
-atyaṃta-lolāḥ-durvārāḥ prajvalaṃtaḥ sadā-amuṣā
+[extremely-unsteady](atyaṃtalolāḥ) [irresistible](durvārāḥ) [blazing](prajvalaṃtaḥ) [always](sadā) [with-him](muṣā)
+
 ## mukta-m0-p21-v506
-tam-āśritya mahā-satvaṃ vīrabhadraṃ mahā-udayam
+[him](tam) [resorting](āśritya) [great-being](mahāsatvam) [virabhadra](vīrabhadraṃ) [great-rise](mahodayam)
+
 ## mukta-m0-p21-v507
-pāpa-śīlān durācārān kanyā-vidveṣa-kāriṇaḥ
+[sinful-natured](pāpaśīlān) [misbehaving](durācārān) [girl-hating](kanyāvidveṣakāriṇaḥ)
+
 ## mukta-m0-p21-v508
-āgama-drohiṇaḥ pāpān vṛthā-kalaha-kāriṇaḥ
+[scripture](āgamaḥ) [hostile](drohiṇaḥ) [sinners](pāpān) [quarrel-causing](vṛthākalahakāriṇaḥ)
+
 ## mukta-m0-p21-v509
-bhakṣayaṃti mahā-rogāḥ pibaṃti rudhiraṃ bahu
+[devour](bhakṣayaṃti) [great-diseases](mahārogāḥ) [drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
+
 ## mukta-m0-p21-v510
-vṛdhe
+[growth](vṛdhe)
+
 ## mukta-m0-p21-v511
-marma-bheda karāla-āpāṃ dhārmika-ācāra-niṃdakān
+[vital-point-piercing](marmabheda) [terrible](karālāpāṃ) [righteous-conduct](dhārmikācāra) [slanderers](niṃdakān)
+
 ## mukta-m0-p21-v512
-hiṃsaṃti vyādhayaḥ-tīvrāḥ tat-saṃgāt-aparān-api
+[harm](hiṃsaṃti) [diseases](vyādhayaḥ) [severe](tīvrāḥ) [from-his-contact](tatsaṃgāt) [others-too](aparānapi)
+
 ## mukta-m0-p21-v513
-āśaṃkamānaiḥ-vilayaṃ mahā-haṃsaṃ-prārthitaḥ purā
+[fearing](āśaṃkamānaiḥ) [dissolution](vilaya) [great-swan](mahaṃsaṃ) [prayed](prārthitaḥ) [formerly](purā)
+
 ## mukta-m0-p21-v514
-para-brahmaḥ sāsvāda-maya-mānaṃda-dāyakam
+[supreme-brahman](parabrahmaḥ) [tasty](sāsvādam) [bliss-giving](ānandadāyakam)
+
 ## mukta-m0-p21-v515
-saḥ-biṃdu-śata-sāhasra-pravahaḥ pavana-āhatam
+[that](sa) [drop](biṃdu) [hundred-thousand](śatasāhasra) [flow](pravahaḥ) [wind-struck](pavanāhatam)
+
 ## mukta-m0-p21-v516
-viveśa-ca-oṣadhiḥ sarvāḥ soma-rūpaḥ-mahā-rasaḥ
+[entered](viveśa) [herbs](oṣadhiḥ) [all](sarvāḥ) [moon-form](somarūpaḥ) [great-essence](mahārasaḥ)
+
 ## mukta-m0-p21-v517
-tataḥ-prabhṛti vīrut-sujāgartti parama-amṛtam
+[then](tataḥ) [from](prabhṛti) [plants](vīrud) [awaken](jāgartti) [supreme-nectar](paramāmṛtam)
+
 ## mukta-m0-p21-v518
-vividhaṃ vaidya-taṃtraṃ tu jvarādīnāṃ vinuttaye
+[various](vividhaṃ) [medical-treatise](vaidyatantraṃ) [but](tu) [fever-etc](jvarādīnāṃ) [for-removal](vinuttaye)
+
 ## mukta-m0-p21-v519
-śārīra-vaidyake proktāḥ prakvātha-ghuṭikā-ādayaḥ
+[in-body-medicine](śārīravaidyake) [stated](proktāḥ) [decoctions-pills-etc](prakvāthaghuṭikādayaḥ)
+
 ## mukta-m0-p21-v520
-yathā dehaḥ-jvaraṃ śītaṃ pittaṃ śleṣma-malaḥ-nilah
+[as](yathā) [body](dehaḥ) [fever](jvaraṃ) [cold](śītaṃ) [bile](pittaṃ) [phlegm](śleṣma) [waste](malaḥ) [wind](nilaḥ)
+
 ## mukta-m0-p21-v521
-tathā jīve gadāḥ proktāḥ krodhaḥ-udveṣaḥ-ca-matsaraḥ
+[so](tathā) [in-soul](jīve) [diseases](gadāḥ) [stated](proktāḥ) [anger](krodhaḥ) [aversion](udveṣaḥ) [envy](matsaraḥ)
+
 ## mukta-m0-p21-v522
-nirvedaḥ-ca paritrāsaḥ śaṃkā-kutsita-ciṃtanam
+[despair](nirvedaḥ) [and](ca) [terror](paritrāsaḥ) [suspicion](śaṃkā) [contemptuous-thought](kutsitaciṃtanam)
+
 ## mukta-m0-p21-v523
-vikaṃpa-tvaṃ vimūḍha-tvaṃ vidyā-āloka-navarjitam
+[boasting](vikaṃpatvaṃ) [delusion](vimūḍhatvaṃ) [knowledge-light](vidyāloka) [devoid](navarjitam)
+
 ## mukta-m0-p21-v524
-sarvasya-kutsā-śīla-tvaṃ sarvatra-api jugupsanam
+[all-contempt](sarvasyakutsā) [habit](śīlatvaṃ) [everywhere](sarvatrāpi) [disgust](jugupsanam)
+
 ## mukta-m0-p21-v525
-etāḥ dṛśā-eka-bhedāḥ koṭīnām-api-koṭayaḥ
+[these](etāḥ) [views](dṛśāḥ) [one-kind](naikabhedāḥ) [crores](koṭīnām) [crores](apikoṭayaḥ)
