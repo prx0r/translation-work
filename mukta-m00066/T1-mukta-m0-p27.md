@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-beating chief action cause tell lord
+[beating](tāḍana) [chief](pramukhaṃ) [action](karmataṃ) [cause](hetuṃ) [tell](kathaya) [lord](prabho)
 
 ## mukta-m0-p27-v652
-delusion moment moment-messenger enjoy playful-action
+[delusion](mohaṃ) [moment](kṣaṇe) [messenger](kṣaṇedūtyā) [serve](bhajaṃte) [playful-acts](narmakarmaṇi)
 
 ## mukta-m0-p27-v653
-therefore-laziness obtained not melt indeed messengers
+[therefore](tasmād) [laziness](alasatāṃ) [obtained](prāptā) [not](na) [flow](dravaṃtyeva) [messengers](dūtikāḥ)
 
 ## mukta-m0-p27-v654
-delays pleasure give that-delay pleasure-where
+[delays](vilaṃbate) [pleasure](ratiṃ) [give](dātuṃ) [that-delay](tadvilaṃbāt) [pleasure-where](sukhaṃkutaḥ)
 
 ## mukta-m0-p27-v655
-they awakened enthusiasm begin pleasure-sacrifice
+[they](tāḥ) [awakened](prabuddhāḥ) [enthusiasm](samutsāha) [begin](mārabhaṃte) [pleasure-sacrifice](ratādhvare)
 
 ## mukta-m0-p27-v656
-messenger-runs much like-butter by-fire
+[messenger](dūtyā) [flows](udravati) [much](bahuśaḥ) [butter-like](navanītam) [fire](agninā)
 
 ## mukta-m0-p27-v657
-dissolution meaning-dissolution and then striking-dissolution beloved
+[dissolution](layam) [meaning-dissolution](arthalayaṃ) [also](cāpi) [then](tadā) [striking-dissolution](ghaṭṭalayaṃ) [beloved](priye)
 
 ## mukta-m0-p27-v658
-moving-messenger-body blissful-state lead
+[moving](acaran) [messenger-body](dūtikāgātram) [blissful-state](ānandamayatāṃ) [lead](nayet)
 
 ## mukta-m0-p27-v659
-oneself extremely steady-soul meditating linga-key
+[oneself](svayam) [extremely](atyaṃta) [steadfast-self](dhīrātmā) [contemplating](bhāvayan) [linga-key](liṃgakuṃcikām)
 
 ## mukta-m0-p27-v660
-eternal-bliss essence world-pervading contemplate
+[eternal-bliss](nityānandamayaṃ) [essence](tatvaṃ) [world-pervading](jagadvyāptaṃ) [contemplate](viciṃtayat)
 
 ## mukta-m0-p27-v661
-this indeed great-sacrifice austerity and supreme
+[this](ayam) [indeed](eva) [great-sacrifice](mahāyajñaḥ) [austerity](tapaḥ) [supreme](anuttamam)
 
 ## mukta-m0-p27-v662
-this vow great-merit bliss-nonduality-giving
+[this](idaṃ) [vow](vrataṃ) [great-merit](mahāpuṇyam) [bliss-nonduality-giving](ānandādvaitadāyakaṃ)
 
 ## mukta-m0-p27-v663
-drop-emission named sacrifice-concluding-rite called
+[drop-emission](biṃduvikṣaraṇaṃ) [named](nāma) [sacrifice-concluding-rite](yajñāvabhṛthaḥ) [called](ucyate)
 
 ## mukta-m0-p27-v664
-as as time-length steadiness-bond greatly
+[as](yathā) [as](yathā) [time-length](kāladairghyaṃ) [steadiness-bond](dhairyabaṃdhena) [greatly](bhūyasā)
 
 ## mukta-m0-p27-v665
-fire in-mouth mercury-like not steadiness-follows
+[fire](agniḥ) [mouth](mukhe) [mercury-like](pāradavat) [not](na) [steadiness](dhairyam) [follow](anudhāvati)
 
 ## mukta-m0-p27-v666
-how becomes fierce-lord stiff white-limb
+[how](kathaṃ) [becomes](bhavati) [fierce-lord](caṇḍīśa) [stiff](prastabdhaṃ) [white-limb](śuklamaṃgake)
 
 ## mukta-m0-p27-v667
-extremely-wonder-causing if-white retention
+[extremely](atyaṃta) [wonderful](āścaryajanakaṃ) [if](yadi) [white](śuklasya) [retention](dhāraṇā)
 
 ## mukta-m0-p27-v668
-not-easily even effort arises white-retention
+[not](na) [even](tukenāpi) [effort](yatnena) [arises](jāyate) [white-retention](śukladhāraṇā)
 
 ## mukta-m0-p27-v669
-in-kama-tantras much by-enjoyers what-performed
+[kama-tantras](kāmataṃtreṣu) [many](bahuśaḥ) [enjoyers](bhogibhiḥ) [performed](yadanuṣṭhitam)
 
 ## mukta-m0-p27-v670
-that I-say great-fortunate stopping mercury-excellences
+[that](tad) [say](vadāmi) [great-fortunate](mahābhāge) [stopping](staṃbhanaṃ) [mercury-accomplishments](rasasaṃpadām)
 
 ## mukta-m0-p27-v671
-delight somehow matured one-essence by-wise
+[not-obtained](nandavyate) [somehow](kathamapi) [matured](prauḍham) [one-mercury](ekorasobudhaiḥ)
 
 ## mukta-m0-p27-v672
-all elements goddess each-own-place made-refuge
+[all](sarve) [metals](dhātavaḥ) [goddess](devī) [own-own](svasva) [place](sthāne) [made-refuge](kṛtāśrayāḥ)
 
 ## mukta-m0-p27-v673
-in-nadi-cakras all residing even mercury-lord
+[channels-wheels](nāḍīcakreṣu) [all](sarveṣu) [residing](vasan) [even](api) [mercury-lord](raseśvaraḥ)
 
 ## mukta-m0-p27-v674
-some say between-brows some in-heart jewel
+[some](kecid) [say](vadaṃti) [brow-middle](bhrūmadhye) [some](kecid) [heart-gem](hṛdiparemaṇau)
 
 ## mukta-m0-p27-v675
-some on-durvā-tip goddess some on-hip-joint
+[some](kecid) [durva-tip](ūrvostale) [goddess](devi) [some](kecid) [hip-crest](jaghanasīmani)

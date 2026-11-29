@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-na(not) kiṃcidapi(anything) jānāmi(I-know) nātha(lord) bodhaya(enlighten) bodhaya(enlighten)
+[not](na) [anything](kiṃcidapi) [I-know](jānāmi) [lord-teach](nāthabodhaya) [teach](bodhaya)
 
 ## mukta-m0-p36-v877
-etat(this) saukhyanidānāya(for-cause-of-happiness) svastiliṃgāya(for-auspicious-sign) śaṃbhave(to-Shambhu)
+[this](etat) [bliss-cause](saukhya+nidānāya) [well-being-sign](svasti+liṃgāya) [to-śambhu](śaṃbhave)
 
 ## mukta-m0-p36-v878
-śivārpaṇam(offering-to-Shiva) idaṃ(this) bhūyāt(may-be) punaḥ(again) astu(may-be) śivārpaṇam(offering-to-Shiva)
+[śiva-offering](śivārpaṇam) [this](idaṃ) [may-be](bhūyāt) [again](punaḥ) [śiva-offering](śivārpaṇam)
 
 ## mukta-m0-p36-v879
-mlānā(withered) padmamṛṇālī(lotus-stalk) va(and) mālikevāsya? vakṣasi(on-chest)
+[withered](mlānā) [lotus-stalk](padma+mṛṇālī) [like](iva) [garland](mālikā) [of-him](asya) [chest](vakṣasi)
 
 ## mukta-m0-p36-v880
-līnalīnākṣaraṃ? paścān? maṃdamaṃdākṣaraṃ? punaḥ?
+[absorbed](līna) [absorbed](līnā) [syllable](akṣaraṃ) [afterwards](paścāt) [slow](maṃda) [slow](maṃda) [syllable](akṣaraṃ) [again](punaḥ)
 
 ## mukta-m0-p36-v881
-evamādiguṇādūtyāḥ? ṣaḍāhuti? mahotsave?
+[thus](evam) [etc](ādi) [qualities](guṇa) [messenger](dūtyāḥ) [sixth-offering](ṣaḍāhuti) [great-festival](mahotsave)
 
 ## mukta-m0-p36-v882
-ṣaṣṭhiṣaḍrasasaṃpanna? bahubhojanadāyinī?
+[sixth](ṣaṣṭhi) [six-tastes](ṣaḍrasa) [endowed](saṃpannā) [much-food](bahubhojana) [giving](dāyinī)
 
 ## mukta-m0-p36-v883
-ṣaḍaṃgadevatā? rūpā? sarvadākriyatāṃbudhaiḥ?
+[six-limbs](ṣaḍaṃga) [deity](devatā) [form](rūpā) [always](sarvadā) [to-be-done](kriyatām) [by-lords](budhaiḥ)
 
 ## mukta-m0-p36-v884
-nāyikāyāśca? vidṛtyā? sukhaśrāṃtiḥ? pravartate?
+[of-heroine](nāyikāyāḥ) [and](ca) [opening](vidṛtyā) [comfort-rest](sukha+śrāṃtiḥ) [proceeds](pravartate)
 
 ## mukta-m0-p36-v885
-śarkarāmṛtasaṃmiśraṃ? śuddhiyūṣasanādhitam?
+[sugar](śarkarā) [nectar](amṛta) [mixed](saṃmiśraṃ) [pure](śuddhi) [soup](yūṣa) [with-ghee](sanādhitam)
 
 ## mukta-m0-p36-v886
-svayaṃtadavaśiṣṭaṃ? ca? pibed? bhakti? bharānataḥ?
+[self](svayaṃ) [that](tad) [remainder](avaśiṣṭaṃ) [and](ca) [drink](pibet) [devotion](bhakti) [with-reverence](bharānataḥ)
 
 ## mukta-m0-p36-v887
-maṃtraṃ? cānaṃdadevasya? śataśovāsahasraśaḥ?
+[mantra](maṃtraṃ) [and](ca) [of-ānandadeva](ānaṃdadevasya) [hundred-times](śataśaḥ) [or](vā) [thousand-times](sahasraśaḥ)
 
 ## mukta-m0-p36-v888
-ayuktayaṃtraḥ? prajaped? devatāśāpamāpnuyāt?
+[unfit](ayukta) [yantra](yaṃtraḥ) [recite](prajapet) [deity-curse](devatā+śāpam) [obtain](āpnuyāt)
 
 ## mukta-m0-p36-v889
-evaṃ? japte? parānaṃdarūpi? liṃgamaheśvaraḥ?
+[thus](evaṃ) [recited](japte) [supreme-bliss-form](parānaṃda+rūpi) [liṅga](liṃga) [great-lord](maheśvaraḥ)
 
 ## mukta-m0-p36-v890
-yāvajjapati? vīroyaṃ? dūtiviśrāṃti? hetave?
+[as-long-as](yāvat) [recites](japati) [hero](vīraḥ) [this](ayaṃ) [messenger-rest](dūti+viśrāṃti) [for-cause](hetave)
 
 ## mukta-m0-p36-v891
-iththaṃ? krameṇa? viśrāṃtiṃ? gatāyāṃ? dūtikātanau?
+[thus](iththaṃ) [by-steps](krameṇa) [rest](viśrāṃtiṃ) [gone](gatāyāṃ) [messenger-body](dūtikā+tanau)
 
 ## mukta-m0-p36-v892
-caṃdrarekhārthāṃ? gulinā? pronnatā? caṃdracaṃdrikā?
+[moon-crescent](caṃdrarekhā) [for](arthāṃ) [gum](gulinā) [raised](pronnatā) [moon-moonlight](caṃdra+caṃdrikā)
 
 ## mukta-m0-p36-v893
-atasī? puṣpasaṃkāśā? trikoṇākāratāṃ? gatā?
+[flax](atasī) [flower-like](puṣpa+saṃkāśā) [triangle-form](trikoṇa+ākāratāṃ) [gone](gatā)
 
 ## mukta-m0-p36-v894
-ciradravāpi? nāthaika? kluptairaṃguṣṭha? cuṃbanaiḥ?
+[long-flowing](ciradravā) [also](api) [lord](nātha) [one](eka) [arranged](kluptaiḥ) [thumb](aṃguṣṭha) [kisses](cuṃbanaiḥ)
 
 ## mukta-m0-p36-v895
-nābhaucapeṭa? patanairnitaṃbe? hastamardanaiḥ?
+[navel](nābhai) [slap](capeṭa) [falls](patanaiḥ) [buttock](nitaṃbe) [hand-rubbing](hasta+mardanaiḥ)
 
 ## mukta-m0-p36-v896
-nijaṃrasaṃ? sravaṃtyeva? nāyikācaṃdracaṃdrikā?
+[own](nijaṃ) [essence](rasaṃ) [flowing](sravaṃtyeva) [heroine](nāyikā) [moon-moonlight](caṃdra+caṃdrikā)
 
 ## mukta-m0-p36-v897
-paiṣṭimadyasamāmodaṃ? bāṇapuṣpolbaṇadyuti?
+[flour-wine](paiṣṭi+madya) [like-fragrance](samāmodaṃ) [arrow-flower](bāṇa+puṣpa) [abundant-radiance](ulbaṇa+dyuti)
 
 ## mukta-m0-p36-v898
-prāptisiddhiprajananaṃ? sarvaiśvaryākhyavāṅmayam?
+[attainment](prāpti) [success](siddhi) [procreation](prajananaṃ) [all-powers](sarvaiśvarya) [named](ākhya) [speech](vāṅmayam)
 
 ## mukta-m0-p36-v899
-samastavyādhiśamanaṃ? laghuśītalanirmalam?
+[all-diseases](samasta+vyādhi) [pacifying](śamanaṃ) [light](laghu) [cool](śītala) [pure](nirmalam)
 
 ## mukta-m0-p36-v900
-tadājapeditaṃ? maṃtraṃ? ca? palāṃbādhidaivatam?
+[then](tadā) [recited](japeditaṃ) [mantra](maṃtraṃ) [and](ca) [palāmbā](palāṃbā) [presiding-deity](adhidaivatam)
