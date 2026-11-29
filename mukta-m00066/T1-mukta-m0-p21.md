@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[word](rogāṇyavaśyaṃ) [word](nighnaṃti) [word](svabhāvo) [word](vāsya) [word](vastunaḥ)
+[diseases](rogāṇyavaśyaṃ) [destroy](nighnaṃti) [nature](svabhāvo) [or](vā) [of-this](asya) [thing](vastunaḥ)
 
 ## mukta-m0-p21-v502
-[word](sa) [word](vīrabhadraḥ) [word](suśroṇi) [word](sākṣāt) [word](saṃhāra) [word](bhairavaḥ)
+[he-is](sa) [virabhadra](vīrabhadraḥ) [beautiful-hipped](suśroṇi) [directly](sākṣāt) [destruction](saṃhāra) [bhairava](bhairavaḥ)
 
 ## mukta-m0-p21-v503
-[word](dakṣakopātprajvalataḥ) [word](tasyāṃgādromakūpataḥ)
+[from-daksha's-anger](dakṣakopātprajvalataḥ) [from-his-limbs](tasyāṃgādromakūpataḥ)
 
 ## mukta-m0-p21-v504
-[word](tamanuproddhitāḥ) [word](sarve) [word](vyādhayovividhakramāḥ)
+[all](sarve) [diseases](vyādhayovividhakramāḥ) [various-orders](vyādhayovividhakramāḥ)
 
 ## mukta-m0-p21-v505
-[word](atyaṃtalolādurvārāḥ) [word](prajvalaṃtaḥ) [word](sadāmuṣā)
+[extremely-unsteady](atyaṃtalolādurvārāḥ) [always-burning](prajvalaṃtaḥ) [with-him](sadāmuṣā)
 
 ## mukta-m0-p21-v506
-[word](tamāśritya) [word](mahāsatvaṃ) [word](vīrabhadraṃ) [word](mahodayam)
+[having-recourse-to](tamāśritya) [great-being](mahāsatvaṃ) [virabhadra](vīrabhadraṃ) [great-rise](mahodayam)
 
 ## mukta-m0-p21-v507
-[word](pāpaśīlān) [word](durācārān) [word](kanyāvidveṣakāriṇaḥ)
+[sinful-natured](pāpaśīlān) [misbehaving](durācārān) [girl-hating](kanyāvidveṣakāriṇaḥ)
 
 ## mukta-m0-p21-v508
-[word](āgama) [word](drohiṇo) [word](pāpān) [word](vṛthākalahakāriṇaḥ)
+[scripture-opposing](āgama) [sinners](drohiṇo) [sinful](pāpān) [vain-quarrel-making](vṛthākalahakāriṇaḥ)
 
 ## mukta-m0-p21-v509
-[word](bhakṣayaṃti) [word](mahārogāḥ) [word](pibaṃti) [word](rudhiraṃ) [word](bahu)
+[devour](bhakṣayaṃti) [great-diseases](mahārogāḥ) [drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
 
 ## mukta-m0-p21-v510
-[word](vṛdhe-])
+[vṛdhe-](vṛdhe-)
 
 ## mukta-m0-p21-v511
-[word](marmabheda) [word](karālāpāṃ) [word](dhārmikācāra) [word](niṃdakān)
+[limb-splitting](marmabheda) [terrible](karālāpāṃ) [dharma-practice](dhārmikācāra) [blaming](niṃdakān)
 
 ## mukta-m0-p21-v512
-[word](hiṃsaṃti) [word](vyādhayastīvrāstatsaṃgādaparānapi)
+[harm](hiṃsaṃti) [diseases](vyādhayastīvrāstatsaṃgādaparānapi) [severe](vyādhayastīvrāstatsaṃgādaparānapi) [others-too](vyādhayastīvrāstatsaṃgādaparānapi)
 
 ## mukta-m0-p21-v513
-[word](āśaṃkamānairvilaya) [word](mahaṃsaṃprārthitaḥ)
+[fearing](āśaṃkamānairvilaya) [great-swan](mahaṃsaṃprārthitaḥ) [formerly](purā)
 
 ## mukta-m0-p21-v514
-[word](parabrahmaḥ) [word](sāsvādamayamānaṃdadāyakam)
+[supreme-brahman](parabrahmaḥ) [tasty](sāsvādamayamānaṃdadāyakam) [giving-joy](sāsvādamayamānaṃdadāyakam)
 
 ## mukta-m0-p21-v515
-[word](sa) [word](biṃdu) [word](śatasāhasra) [word](pravahaḥ) [word](pavanāhatam)
+[that](sa) [drop](biṃdu) [hundred-thousand](śatasāhasra) [flow](pravahaḥ) [wind-struck](pavanāhatam)
 
 ## mukta-m0-p21-v516
-[word](viveśacauṣadhiḥ) [word](sarvāḥ) [word](somarūpomahārasaḥ)
+[entered](viveśacauṣadhiḥ) [all-herbs](sarvāḥ) [moon-formed](somarūpomahārasaḥ) [great-essence](somarūpomahārasaḥ)
 
 ## mukta-m0-p21-v517
-[word](tataḥ) [word](prabhṛti) [word](vīrutsujāgartti) [word](paramāmṛtam)
+[then](tataḥ) [from](prabhṛti) [creepers](vīrutsujāgartti) [awaken](paramāmṛtam) [supreme-nectar](paramāmṛtam)
 
 ## mukta-m0-p21-v518
-[word](vividhaṃ) [word](vaidyataṃtraṃ) [word](tu) [word](jvarādīnāṃ) [word](vinuttaye)
+[various](vividhaṃ) [medical-treatise](vaidyataṃtraṃ) [for-removal](tu) [of-fever-etc](jvarādīnāṃ) [vinuttaye](vinuttaye)
 
 ## mukta-m0-p21-v519
-[word](śārīravaidyake) [word](proktāḥ) [word](prakvāthaghuṭikādayaḥ)
+[bodily-medicine](śārīravaidyake) [stated](proktāḥ) [decoctions-pills-etc](prakvāthaghuṭikādayaḥ)
 
 ## mukta-m0-p21-v520
-[word](yathā) [word](dehojvaraṃ) [word](śītaṃ) [word](pittaṃ) [word](śleṣmamalonilaḥ)
+[as](yathā) [body](dehojvaraṃ) [fever](śītaṃ) [bile](pittaṃ) [phlegm](śleṣmamalonilaḥ) [waste-wind](śleṣmamalonilaḥ)
 
 ## mukta-m0-p21-v521
-[word](tathā) [word](jīve) [word](gadāḥ) [word](proktāḥ) [word](krodhodveṣaścamatsaraḥ)
+[so](tathā) [in-living-being](jīve) [diseases](gadāḥ) [stated](proktāḥ) [anger](krodhodveṣaścamatsaraḥ) [aversion](krodhodveṣaścamatsaraḥ) [envy](krodhodveṣaścamatsaraḥ)
 
 ## mukta-m0-p21-v522
-[word](nirvedaśca) [word](paritrāsaḥ) [word](śaṃkākutsitaciṃtanam)
+[disgust](nirvedaśca) [terror](paritrāsaḥ) [doubt](śaṃkākutsitaciṃtanam) [contemptuous-thought](śaṃkākutsitaciṃtanam)
 
 ## mukta-m0-p21-v523
-[word](vikaṃpatvaṃ) [word](vimūḍhatvaṃ) [word](vidyāloka) [word](navarjitam)
+[boastfulness](vikaṃpatvaṃ) [delusion](vimūḍhatvaṃ) [knowledge-light](vidyāloka) [devoid](navarjitam)
 
 ## mukta-m0-p21-v524
-[word](sarvasyakutsā) [word](śīlatvaṃ) [word](sarvatrāpi) [word](jugupsanam)
+[of-all](sarvasyakutsā) [habit-of-blaming](śīlatvaṃ) [everywhere](sarvatrāpi) [disgust](jugupsanam)
 
 ## mukta-m0-p21-v525
-[word](etā) [word](dṛśānaikabhedāḥ) [word](koṭīnāmapikoṭayaḥ)
+[these](etā) [seen](dṛśānaikabhedāḥ) [one-kind](koṭīnāmapikoṭayaḥ) [crores-of-crores](koṭīnāmapikoṭayaḥ)
