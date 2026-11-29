@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p18-v426
-[anaṃga+śakti](anaṃgaśaktayo) [aṣṭau](aṣṭau) [tu](tu) [pūjanīyā](pūjanīyā) [manīṣibhiḥ](manīṣibhiḥ)
+limbless-powers eight indeed worship-worthy by-the-wise
 
 ## mukta-m0-p18-v427
-[anaṃga+madana+anaṃga+madana+āturayā](anaṃgamadanānaṃga) [madanāturayā](madanāturayā) [saha](saha)
+limbless-madana limbless madana-afflicted with
 
 ## mukta-m0-p18-v428
-[anaṃga+mālinī](anaṃgamālinī) [ca](ca) [aṣṭau](aṣṭau) [pūjanīyā](pūjanīyā) [vidhānataḥ](vidhānataḥ)
+limbless-garlanded also eight worship-worthy duly
 
 ## mukta-m0-p18-v429
-[ānaṃda+cakra](ānaṃdacakram) [ānaṃda](ānaṃda) [kolāhala+vivarddhana](kolāhalavivarddhanam)
+bliss-wheel bliss uproar-increasing
 
 ## mukta-m0-p18-v430
-[taṭit+prabhā](taṭitprabhā) [samullāsa+piṃjara](samullāsapiṃjaraiḥ) [kāma+raśmi](kāmaraśmibhiḥ)
+lightning-radiance shining cage with-desire-rays
 
 ## mukta-m0-p18-v431
-[anaṃga+śakti](anaṃgaśakti) [saṃkṣobha](saṃkṣobhāṃ) [nāḍī+bhyas](nāḍībhyo) [galita](galitaṃ) [nava](navam)
+limbless-power agitation channels-from flowed new
 
 ## mukta-m0-p18-v432
-[śṛṃgāra+vāhinī+pūra](śṛṃgāravāhinīpūra) [pūrṇa+rāgā](pūrṇarāgāṃ) [kura+aruṇa](kurāruṇam)
+erotic-stream full-passion red-dark
 
 ## mukta-m0-p18-v433
-[manmatha+drava+saṃdoha](manmathadrava) [juṣṭa](juṣṭam) [artha+prabhedana](arthaprabhedanaiḥ)
+love-fluid abundance joined meaning-distinctions
 
 ## mukta-m0-p18-v434
-[ka](keyaṃ) [caṃdra+kalā](caṃdrakalā) [nāma](nāma) [kutra](kutra) [tiṣṭhati](tiṣṭhati) [śaṃkara](śaṃkara)
+who this moon-digit named where resides shankara
 
 ## mukta-m0-p18-v435
-[śṛṇu](śṛṇu) [kāma+kalā](kāmakalā) [nāma](nāma) [nāḍī+bhoga+ambu+vāhinī](nāḍībhogāṃbuvāhinī)
+listen love-digit named channel-enjoyment-water-carrying
 
 ## mukta-m0-p18-v436
-[nāḍī+cakra](nāḍīcakraṃ) [samasta](samastaṃ) [ca](ca) [tayā](tayā) [vyāpta](vyāptaṃ) [varānane](varānane)
+channel-wheel all and by-her pervaded best-faced
 
 ## mukta-m0-p18-v437
-[kāścit](kāścid) [ānaṃda+vāhinī](ānaṃdavāhinya) [eka](eka) [eva](eva) [amala+vāhinī](amalavāhinī)
+some bliss-carrying one only impurity-carrying
 
 ## mukta-m0-p18-v438
-[aṣṭau](aṣṭau) [bhoga+ambu+vāhinī](bhogāṃbuvāhinyaḥ) [tāsu](tāsu) [caṃdra+kalā](caṃdrakalā) [parā](parā)
+eight enjoyment-water-carrying in-them moon-digit supreme
 
 ## mukta-m0-p18-v439
-[caṃdra+rekhā](caṃdrarekhā) [caṃdra+vatī](caṃdravatī) [tathā](tathā) [caṃdra+mahodayā](caṃdramahodayā)
+moon-streak moon-possessing likewise moon-great-rising
 
 ## mukta-m0-p18-v440
-[etā](etā) [bhoga+ambu+vāhinī](bhogāṃbuvāhinya) [sva+aṃśaiḥ](svāṃśaiḥ) [caṃdra+kalā+āśritāḥ](caṃdrakalāśritāḥ)
+these enjoyment-water-carrying by-own-parts moon-digit-dependent
 
 ## mukta-m0-p18-v441
-[pradhāna+bhūtā](pradhānabhūtā) [vilasat](vilasad) [vidyut+dāma](vidyuddāma) [sama+prabhā](samaprabhā)
+principal shining lightning-garland equal-radiance
 
 ## mukta-m0-p18-v442
-[sarva+nāḍī+mūla+bhūtaṃ](sarvanāḍīmūlabhūtaṃ) [nābhi+cakra](nābhicakraṃ) [samāśritā](samāśritā)
+all-channels-root navel-wheel resorted
 
 ## mukta-m0-p18-v443
-[tat](tan) [mukha+udghāṭana](mukhotghāṭanaṃ) [loke](loke) [durlabha](durlabhaṃ) [parameśvari](parameśvari)
+that mouth-opening in-world rare supreme-goddess
 
 ## mukta-m0-p18-v444
-[dvi+trāṇām](dvitrāṇām) [eva](eva) [jāyeta](jāyeta) [sahasreṣu](sahasreṣu) [atha](atha) [kauliṣu](kauliṣu)
+of-two-or-three indeed arises among-thousands then-kaulikas
 
 ## mukta-m0-p18-v445
-[yasya](yasya) [liṃga+īśvara+āseka](liṃgesvarāseka) [sakṛt](sakṛt) [vā](vā) [api](api) [janmani](janmani)
+whose linga-lord-union once-or-pool-birth
 
 ## mukta-m0-p18-v446
-[anirvācya](anirvācyasya) [nirvāṇa](nirvāṇa) [padavī](padavī) [nadaviyasī](nadaviyasī)
+ineffable liberation path sky-like
 
 ## mukta-m0-p18-v447
-[samaya](samayasya) [parijñānāt](parijñānāt) [upacāra](upacārasya) [kalpanāt](kalpanāt)
+convention knowledge from worship-rite imagination
 
 ## mukta-m0-p18-v448
-[kadācit](kadācit) [kvacid](kvacid) [unmeṣa](unmeṣaṃ) [mukha+udghāṭana+lakṣaṇa](mukhodghāṭanalakṣaṇam)
+sometimes somewhere opening mouth-opening-marked
 
 ## mukta-m0-p18-v449
-[tat+arthāni](tadarthānyeva) [eva](eva) [śāstrāṇi](śāstrāṇi) [tat+arthāḥ](tadarthāśca) [ca](ca) [pravṛttayaḥ](pravṛttayaḥ)
+for-that-only scriptures for-that-only activities
 
 ## mukta-m0-p18-v450
-[tasmāt](tasmāt) [caṃdra+kalā+nāḍyāṃ](caṃdrakalānāḍyāṃ) [bhoga+amṛta+mahodadhim](bhogāmṛtamahodadhim)
+therefore moon-digit-channel enjoyment-nectar-great-ocean
