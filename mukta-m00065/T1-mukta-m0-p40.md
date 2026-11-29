@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p40-v976
-[secondary](gauṇaḥ) [in-field](kṣetre) [or](athavā) [six-door-one-faced](ṣaḍdorekavaktraḥ) [praised](praśasyate)
+gauṇaḥ (secondary) kṣetre (in-field) athavā (or) ṣaḍdora+eka+vaktraḥ (six-doored-one-faced) praśasyate (is-praised)
 
 ## mukta-m0-p40-v977
-[in-order](yathākramaṃ) [always](sadā) [with-six](ṣaḍbhiḥ) [right-left-hands](dakṣiṇottarapāṇibhiḥ)
+yathākramaṃ (in-order) sadā (always) ṣaḍbhiḥ (with-six) dakṣiṇa+uttara+pāṇibhiḥ (right-left-hands)
 
 ## mukta-m0-p40-v978
-[holding-power](bibhrachaktiṃ) [in-hand](kare) [southern](yāmye) [cock](tāmracūḍaṃ) [and-other](tathetare)
+bibhrat (bearing) śaktiṃ (power) kare (in-hand) yāmye (right) tāmracūḍaṃ (copper-crested) tathā (and) itare (other)
 
 ## mukta-m0-p40-v979
-[peacock-mounted](śikhyārūḍhaḥ) [but](tu) [Śarva-this](śārvo'yaṃ) [all-ornament-covered](sarvālaṅkārabhaṣitaḥ)
+śikhi+ārūḍhaḥ (peacock-mounted) tu (but) śārvaḥ (Śarva) ayam (this) sarva+alaṅkāra+bhaṣitaḥ (all-ornament-adorned)
 
 ## mukta-m0-p40-v980
-[stone-gold-etc-metals](śilāhemādilohair) [or](vā) [bull](vṛṣaṃ) [make](kuryāt) [as-desired](yathepsitam)
+śilā+hema+ādi+lohaiḥ (stone-gold-etc-metals) vā (or) vṛṣaṃ (bull) kuryāt (should-make) yathā+ipsitam (as-desired)
 
 ## mukta-m0-p40-v981
-[common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [by-context](prastāvāt) [prescribed](vihito) [bull](vṛṣaḥ)
+sādhāraṇeṣu (in-common) liṅgeṣu (lingas) prastāvāt (by-context) vihitaḥ (prescribed) vṛṣaḥ (bull)
 
 ## mukta-m0-p40-v982
-[liṅga-three-part-abandoned](liṅgatryaṃśojhitaḥ) [to-be-made](kāryaḥ) [that-twice-length-figure](taddvirāyativigrahaḥ)
+liṅga+tryaṃśa+ujhitaḥ (linga-three-part-abandoned) kāryaḥ (to-be-made) tat+dvi+rāyati+vigrahaḥ (that-double-rayed-figure)
 
 ## mukta-m0-p40-v983
-[auspicious-opened-eye-mark](śubhonmolitadṛglakṣma) [liṅga-head-head](liṅgamastakamastakaḥ)
+śubha+unmolita+dṛg+lakṣma (auspicious-opened-eye-mark) liṅga+mastaka+mastakaḥ (linga-top-top)
 
 ## mukta-m0-p40-v984
-[by-length](dairghyāt) [square-etc](caturaśotyaśāḥ) [finger](aṅgulaṃ) [by-that](tena) [planning](kalpanam)
+dairghyāt (by-length) caturaśa+utyaśaḥ (square-?) cāṅgulaṃ (and-inch) tena (by-that) kalpanam (measurement)
 
 ## mukta-m0-p40-v985
-[eight-eye-breadth](aṣṭanetrapṛthutvaṃ) [may-be](syāt) [high](proccaiḥ) [that-face-length](tadvaktradīrghatā)
+aṣṭa+netra+pṛthutvaṃ (eight-eye-breadth) syāt (is) proccaiḥ (high) tat+vaktra+dīrghatā (that-face-length)
 
 ## mukta-m0-p40-v986
-[string-part](tantribhāgaṃ) [but](tu) [star](tārā) [may-be](syāt) [light](jyotiḥ) [that-fifth-part](tatpañcamāṃśataḥ)
+tantri+bhāgaṃ (string-part) tu (but) tārā (star) syāt (is) jyotiḥ (light) tat+pañcama+aṃśataḥ (that-fifth-part)
 
 ## mukta-m0-p40-v987
-[nose-finger-measure-round](nāsāṅgulapramāvṛttā) [two-eye](dvinetraṃ) [hollow-interior](śuṣirāntaram)
+nāsā+aṅgula+pramā+vṛttā (nose-inch-measure-round) dvi+netraṃ (two-eyed) śuṣira+antaram (hollow-interior)
 
 ## mukta-m0-p40-v988
-[five-eye](pañcanetraṃ) [but](tu) [breadth](vistāraṃ) [that-above](tadūrdhva) [but](tu) [increases](vivardhate)
+pañca+netraṃ (five-eyed) tu (but) vistāraṃ (breadth) tat+ūrdhva (that-above) tu (but) vivardhate (increases)
 
 ## mukta-m0-p40-v989
-[four-eye](caturnetraḥ) [both](obhayoḥ) [side](pārśve) [face-measure](vaktramānaṃ) [but](tu) [joined](sandhitaḥ)
+caturnetra (four-eyed) ubhayoḥ (of-both) pārśve (sides) vaktra+mānaṃ (face-measure) tu (but) sandhitaḥ (joined)
 
 ## mukta-m0-p40-v990
-[that-base](tanmūle) [seven-breadth](saptavistāraṃ) [ear-base-accompanied](karṇamūlasamanvitam)
+tat+mūle (at-that-base) sapta+vistāraṃ (seven-breadth) karṇa+mūla+samanvitam (ear-base-endowed)
 
 ## mukta-m0-p40-v991
-[finger-half-equal](aṅgulārdhasamaṃ) [as-far](yāvat) [base](mūlaṃ) [five-round](pañcakavartulam)
+aṅgula+ardha+samaṃ (half-inch-equal) yāvat (up-to) mūlaṃ (base) pañcaka+vartulaṃ (five-round)
 
 ## mukta-m0-p40-v992
-[from-ear-base](karṇamūlāt) [but](tu) [nose-half](nāsārdhaṃ) [thread-smile](sūtrahāsa) [bring-equal](nayetsamam)
+karṇa+mūlāt (from-ear-base) tu (but) nāsā+ardhaṃ (nose-half) sūtra+hāsāt (thread-smile) nayet (should-lead) samam (equal)
 
 ## mukta-m0-p40-v993
-[conch-base](śaṅkhamūla) [two-eye](dvinetraṃ) [may-be](syāt) [as-front](yathāgre) [eye-foot](netrapādakam)
+śaṅkha+mūla (conch-base) dvi+netraṃ (two-eyed) syāt (is) yathā+agre (as-front) netra+pādakam (eye-foot)
 
 ## mukta-m0-p40-v994
-[side-lump](pārśvapiṇḍī) [two-eye-half](dvinetrārdhaṃ) [six-eye-front-tuft](ṣaḍnetrāgrāvaṭuḥ) [remembered](smṛtaḥ)
+pārśva+piṇḍī (side-lump) dvi+netra+ardhaṃ (two-eye-half) ṣaḍ+netra+agra+avaṭuḥ (six-eye-front-pit) smṛtaḥ (called)
 
 ## mukta-m0-p40-v995
-[two-eye-height-above](dvinetrocchrayatordhvaṃ) [may-be](syāt) [round-above](vṛttamūrdhvaṃ) [as](yathā) [becomes](bhavet)
+dvi+netra+ucchraya (two-eye-height) ūrdhvaṃ (above) syāt (is) vṛtta+mūrdhvaṃ (round-top) yathā (as) bhavet (becomes)
 
 ## mukta-m0-p40-v996
-[joint](sandhiḥ) [eye-excess](netrādhikaḥ) [stated](proktaḥ) [four-eye-calf](caturnetropajaṅghikā)
+sandhiḥ (joint) netra+adhikaḥ (eye-excess) proktaḥ (said) caturnetra+upajaṅghikā (four-eyed-shank)
 
 ## mukta-m0-p40-v997
-[ankle-half](gulphārdhaṃ) [hoof-eye](khurikānetraṃ) [of-foot](pādasya) [by-measure](parimāṇataḥ)
+gulpha+ardhaṃ (ankle-half) khurikā+netraṃ (hoof-eye) pādasya (of-foot) āt (from) parimāṇataḥ (by-measure)
 
 ## mukta-m0-p40-v998
-[fourteen-etc](caturdaśādi) [that-word](tadvaca) [three-less](trihīne) [and-calf](copajaṅghrikā)
+caturdaśa+ādi (fourteen-etc) tat+vaca (that-speech) tri+hīne (three-less) ca (and) upajaṅghrikā (shank)
 
 ## mukta-m0-p40-v999
-[six-eye-end](ṣaḍnetrāntaḥ) [thus](tathā) [to-be-known](jñeyā) [therefore](tasmāt) [may-be](syāt) [tail-continuity](pucchasantatiḥ)
+ṣaḍ+netra+antaḥ (six-eye-end) tathā (thus) jñeyā (to-be-known) tasmāt (therefore) syāt (is) puccha+santatiḥ (tail-continuity)
 
 ## mukta-m0-p40-v1000
-[palm-three](tālatrayaṃ) [very-long](pradīrghaṃ) [may-be](syāt) [palm-half](tālārdhaṃ) [hair-mass](keśasaṃhatiḥ)
+tāla+trayaṃ (three-palm) pradīrghaṃ (very-long) syāt (is) tāla+ardhaṃ (half-palm) keśa+saṃhatiḥ (hair-mass)

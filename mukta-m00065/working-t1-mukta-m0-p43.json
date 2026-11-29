@@ -8,23 +8,23 @@
 "tokens": [
 {
 "surface": "vedāṃśapātanāt",
-"quick_gloss": "from-veda-portion-falling"
+"quick_gloss": "veda-part-falling"
 },
 {
 "surface": "koṇa",
 "quick_gloss": "corner"
 },
 {
-"surface": "marṭāśairatha",
-"quick_gloss": "and-with-mortals"
+"surface": "marṭāśaiḥ",
+"quick_gloss": "by-mortals"
+},
+{
+"surface": "atha",
+"quick_gloss": "and"
 },
 {
 "surface": "kambalam",
 "quick_gloss": "blanket"
-},
-{
-"surface": "kandharam",
-"quick_gloss": "kh: neck"
 }
 ]
 },
@@ -37,7 +37,7 @@
 "tokens": [
 {
 "surface": "tryaṃśapraveśanāt",
-"quick_gloss": "three-portion-entry"
+"quick_gloss": "three-part-entering"
 },
 {
 "surface": "kaṇṭhāt",
@@ -123,8 +123,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nānāratnasuveśāḍhyā",
-"quick_gloss": "with-various-gem-beautiful-garment-rich"
+"surface": "nānāratnasuveśāḍhyāḥ",
+"quick_gloss": "with-various-gems-beauty"
 },
 {
 "surface": "caṇḍatejāḥ",
@@ -161,7 +161,7 @@
 },
 {
 "surface": "kuṇḍikājāpyamālinam",
-"quick_gloss": "pitcher-prayer-garlanded"
+"quick_gloss": "with-pot-garland"
 }
 ]
 },
@@ -207,7 +207,7 @@
 "tokens": [
 {
 "surface": "yāmyekākṣaṃ",
-"quick_gloss": "southern-one-eyed"
+"quick_gloss": "south-one-eyed"
 },
 {
 "surface": "sitaṃ",
@@ -219,7 +219,7 @@
 },
 {
 "surface": "kuṇḍikāmantramālikam",
-"quick_gloss": "pitcher-mantra-garlanded"
+"quick_gloss": "with-pot-mantra-garland"
 }
 ]
 },
@@ -244,7 +244,7 @@
 },
 {
 "surface": "piṅgabhrūśmaśrulocanam",
-"quick_gloss": "tawny-brow-hair-eye"
+"quick_gloss": "tawny-brow-beard-eye"
 }
 ]
 },
@@ -265,7 +265,7 @@
 },
 {
 "surface": "naranāgārdharūpiṇam",
-"quick_gloss": "half-man-serpent-formed"
+"quick_gloss": "half-man-serpent-form"
 }
 ]
 },
@@ -277,12 +277,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "etāṃstu dvibhujānsarvān",
-"quick_gloss": "these-all-two-armed"
+"surface": "etāṃstu",
+"quick_gloss": "these"
+},
+{
+"surface": "dvibhujānsarvān",
+"quick_gloss": "two-armed-all"
 },
 {
 "surface": "bhūṣaṇāmbarasaṃyutān",
-"quick_gloss": "with-ornament-garment-united"
+"quick_gloss": "with-ornaments-garments"
 }
 ]
 },
@@ -314,12 +318,8 @@
 "quick_gloss": "vehicle"
 },
 {
-"surface": "kramāt",
-"quick_gloss": "in-order"
-},
-{
-"surface": "sadā",
-"quick_gloss": "always"
+"surface": "kramātsadā",
+"quick_gloss": "in-order-always"
 }
 ]
 },
@@ -339,8 +339,8 @@
 "quick_gloss": "thousand-hooded"
 },
 {
-"surface": "īśvaraḥ",
-"quick_gloss": "lord"
+"surface": "hīśvaraḥ",
+"quick_gloss": "indeed-lord"
 },
 {
 "surface": "kuvalayānvitaḥ",
@@ -440,7 +440,7 @@
 },
 {
 "surface": "kuṇḍikāpucchasaṃyutāḥ",
-"quick_gloss": "pitcher-tail-united"
+"quick_gloss": "with-pot-tail"
 }
 ]
 },
@@ -465,7 +465,7 @@
 },
 {
 "surface": "maṇivarjitāḥ",
-"quick_gloss": "gem-devoid"
+"quick_gloss": "gem-less"
 }
 ]
 },
@@ -527,16 +527,8 @@
 "quick_gloss": "lotus-seated"
 },
 {
-"surface": "kuṇḍikā",
-"quick_gloss": "pitcher"
-},
-{
-"surface": "ca",
-"quick_gloss": "and"
-},
-{
-"surface": "akṣasūtrabhṛt",
-"quick_gloss": "rosary-holder"
+"surface": "kuṇḍikācākṣasūtrabhṛt",
+"quick_gloss": "with-pot-and-rosary-holder"
 }
 ]
 },
@@ -549,10 +541,10 @@
 "tokens": [
 {
 "surface": "nānālaṅkārasaṃyuktāv",
-"quick_gloss": "with-various-ornaments-united"
+"quick_gloss": "with-various-ornaments"
 },
 {
-"surface": "utpalamaṇi bhṛtkarau",
+"surface": "utpalamaṇibhṛtkarau",
 "quick_gloss": "lotus-gem-holder-hands"
 }
 ]
@@ -578,11 +570,11 @@
 },
 {
 "surface": "svotsaṅge",
-"quick_gloss": "on-lap"
+"quick_gloss": "on-own-lap"
 },
 {
 "surface": "putradhāriṇī",
-"quick_gloss": "son-holding"
+"quick_gloss": "son-bearing"
 }
 ]
 },
@@ -619,8 +611,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "basukokakapidvikṣa vyāghravyāghrāsyakaṃ kramāt",
-"quick_gloss": "basukoka-kapi-two-tiger-tiger-faced-in-order"
+"surface": "basukokakapidvikṣa",
+"quick_gloss": "basukoka-kapi-two-trees"
+},
+{
+"surface": "vyāghravyāghrāsyakaṃ",
+"quick_gloss": "tiger-tiger-faced"
+},
+{
+"surface": "kramāt",
+"quick_gloss": "in-order"
 }
 ]
 }
