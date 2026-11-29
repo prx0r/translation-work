@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[index-finger](tarjani) [ring-finger](anāmikā) [joint](parva) [with](sa) [foot](pāda) [barley](yava) [excluded](varjitam)
+tarjani(index-finger) anāmikā(ring-finger) parva(joint) sa(with) pāda(foot) yava(barley-grain) varjitam(devoid)
 
 ## mukta-m0-p30-v727
-[two](dvyaṅgulo) [thumb](aṅguṣṭhaka) [knot](granthi) [of-these](āsāṃ) [half-joint](parvārdha) [nails](nakhāḥ)
+dvyaṅgula(two-angulas) aṅguṣṭhaka(thumb) granthi(knot) āsām(of-these) parva(joint) ardha(half) gā(going) nakhāḥ(nails)
 
 ## mukta-m0-p30-v728
-[nose](nāsā) [height](utsedhaḥ) [with-width](savistāra) [two-angulas](dvyaṅgulo) [double-fold](dvipuṭaḥ) [auspicious](śubhaḥ)
+nāsa(nose) utsedha(height) sa(with) vistāra(breadth) dvyaṅgula(two-angulas) dvipuṭa(two-fold) śubha(auspicious)
 
 ## mukta-m0-p30-v729
-[one-and-half](dvyardhaṃ) [barley](yavaṃ) [in-fold](puṭe) [thick](sthūle) [middle](madhye) [twenty](viṃśaḥ) [by-three-barleys](stribhiryavaḥ)
+dvyaṅgula(two-angulas) ardha(half) yava(barley-grain) puṭe(fold) sthūle(thick) madhye(middle) vaśa(control) striyāḥ(women) yava(barley-grain)
 
 ## mukta-m0-p30-v730
-[below](adhe) [other](aparo) [small-angula](aṅgulakaṃ) [tu](tu) [two-angulas](dvyaṅgule) [chin-position](cibukasthitiḥ)
+adha(below) apara(lower) aṅgulaka(small-angula) tu(indeed) dvyaṅgule(two-angulas) cibuka(chin) sthiti(position)
 
 ## mukta-m0-p30-v731
-[nose-root](nāsikāmūla) [side](pārśve) [tu](tu) [eyes](locane) [two-angulas](dvyaṅgulāyate)
+nāsikā(nose) mūla(root) pārśve(side) tu(indeed) locane(eyes) dvyaṅgula(two-angulas) āyate(extended)
 
 ## mukta-m0-p30-v732
-[blue-lotus](indīvara) [lotus-leaf](abja) [resembling](patrābhā) [pointed-gourd](paṭola) [fruit-like](phalavat) [woman](striyāḥ)
+indīvara(blue-lotus) abja(lotus) patra(leaf) ābhā(resemblance) paṭola(fruit) phala(fruit) vat(like) striyāḥ(women)
 
 ## mukta-m0-p30-v733
-[fifth-part](pañcamāṃśaṃ) [becomes](bhave) [light](jyotiḥ) [corner-of-mouth](sṛkkaṇī) [thread-like](sūtratulyataḥ)
+pañcama(fifth) aṃśa(part) bhavet(becomes) jyotiḥ(light) sṛkkaṇī(mouth-corner) sūtra(thread) tulyataḥ(equality)
 
 ## mukta-m0-p30-v734
-[half-angula](ardhāṅgula) [equal](samā) [trough](droṇī) [one-and-half-angula](sārdhadvyaṅgula) [long](dīrghatā)
+ardha(half) aṅgula(angula) samā(equal) droṇī(trough) sārdha(with-half) dvyaṅgula(two-angulas) dīrghatā(length)
 
 ## mukta-m0-p30-v735
-[their](tayora) [measure](mātrā) [half](ardhaṃ) [woman](striyāṃ) [half-barley](yavārdha) [spread](vistṛte)
+tayoḥ(of-them) ara(half?) mātrā(measure) ardha(half) striyāṃ(woman) yava(barley-grain) ardha(half) vistṛte(spread)
 
 ## mukta-m0-p30-v736
-[ears](karṇau) [eye-length](netradayāyāmau) [their-half](tadardha) [width](vistara) [of-them](tayoḥ)
+karṇau(ears) netra(eye) dayā(mercy?) āyāma(length) tadardha(half-of-that) vistara(breadth) tayoḥ(of-them)
 
 ## mukta-m0-p30-v737
-[half-kalā](kalārdhaṃ) [ear](karṇa) [knots](granthi) [loops](pāśau) [as-desired](yathepsitau)
+kalā(part) ardha(half) pāśau(loops) kuryāt(should-make) yathā(as) īpsitau(desired)
 
 ## mukta-m0-p30-v738
-[indra-number](indrasaṅkhyā) [angula](aṅgulaṃ) [after](paścāt) [ears](karṇayoḥ) [interval](antaraṃ) [know](viduḥ)
+indra(Indra) saṅkhyā(number) aṅgula(angula) paścāt(behind) karṇayoḥ(ears) antaraṃ(space) viduḥ(know)
 
 ## mukta-m0-p30-v739
-[forehead](lalāṭa) [eight-angulas](aṣṭāṅgula) [length](āyāma) [three-angulas](tryaṅgulaḥ) [temple](śaṅkha) [called](ucyate)
+lalāṭa(forehead) aṣṭa(eight) aṅgula(angula) āyāma(length) tri(three) aṅgula(angula) śaṅkha(temples) ucyate(is-called)
 
 ## mukta-m0-p30-v740
-[seven-angulas](saptāṅgulau) [cheeks](kapolau) [tu](tu) [with-angula](sāṅgulau) [with-barley-height](sayavocchrayau)
+sapta(seven) aṅgula(angula) kapolau(cheeks) tu(indeed) sa(with) aṅgula(angula) sa(with) yava(barley-grain) ucchrayau(height)
 
 ## mukta-m0-p30-v741
-[jaws](hanū) [kalā](kalā) [three](tra) [long](dīrghau) [four-kalā](vdikala) [chin-rise](cibukodgamaḥ)
+hanu(jaw) kalā(part) tri(three) dīrghau(long) vdi? kalā(part) cibuka(chin) udgama(rise)
 
 ## mukta-m0-p30-v742
-[shoulder](skandha) [eight-angulas](aṣṭāṅgula) [width](vistāra) [its-length](tadāyāma) [four-kalās](catuṣkalā)
+skandha(shoulder) aṣṭa(eight) aṅgula(angula) vistāra(breadth) tad(that) āyāma(length) catuṣ(four) kalā(part)
 
 ## mukta-m0-p30-v743
-[width](vistāraḥ) [elbow](kūrpara) [from-that](tasmāt) [five-angulas](bhūtāṅgulaiḥ) [barleys](yavaiḥ) [thus](tathā)
+vistāra(breadth) kūrpara(elbow) tasmāt(from-that) bhūta(formed) aṅgulaiḥ(angulas) yavaiḥ(barley-grains) tathā(thus)
 
 ## mukta-m0-p30-v744
-[four-angulas](caturaṅgula) [width](vistāro) [wrist](maṇibandhaḥ) [declared](prakīrtitaḥ)
+catura(four) aṅgula(angula) vistāra(breadth) maṇibandha(wrist) prakīrtitaḥ(is-declared)
 
 ## mukta-m0-p30-v745
-[breasts](stanayoḥ) [interval](antaraṃ) [palm](tālaṃ) [their](tayoḥ) [ends](prāntau) [two-eyes](dvinetrakau)
+stanayoḥ(breasts) antaraṃ(space) tāla(palm) tayoḥ(of-them) prāntau(ends) dvi(two) netrakau(eye-measures)
 
 ## mukta-m0-p30-v746
-[navel](nābhiḥ) [clockwise](pradakṣiṇāvartā) [depressed](nimnata) [half-angula](ardhāṅgula) [raised](uditā)
+nābhi(navel) pradakṣiṇa(clockwise) āvartā(turn) nimnata(depressed) ardha(half) aṅgula(angula) udita(raised)
 
 ## mukta-m0-p30-v747
-[heart](hṛd) [twenty-angulas](viṃśatyaṅgulaṃ) [said](proktaṃ) [navel-region](nābhideśa) [fourteen](caturdaśa)
+hṛd(heart) viṃśati(twenty) aṅgula(angula) proktaṃ(stated) nābhi(navel) deśa(place) caturdaśa(fourteen)
 
 ## mukta-m0-p30-v748
-[fifteen-angulas](pañcādaśāṅgulaṃ) [chest](vakṣo) [heart-region](hṛddeśaḥ) [five](pañcabhiḥ) [without](vinā)
+pañcadaśa(fifteen) aṅgula(angula) vakṣa(chest) hṛd(heart) deśa(place) pañcabhiḥ(five) vinā(without)
 
 ## mukta-m0-p30-v749
-[hips](kaṭiḥ) [girdle](saṃveṣṭana) [said](uktā) [hundred](śatāt) [two-more](dvyadhika) [angulas](aṅgulā)
+kaṭi(hips) saṃveṣṭana(encirclement) ukta(said) śatāt(hundred) ca(and) dvi(two) adhika(more) aṅgulā(angulas)
 
 ## mukta-m0-p30-v750
-[four-eyes](caturnetra) [wide](pravistārau) [elephant-temples](gajakumbha) [like](upamau) [auspicious](śubhau)
+catuḥ(four) netra(eye) pravistārau(breadth) gaja(elephant) kumbha(pot) upamau(like) śubhau(auspicious)
