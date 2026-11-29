@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "akliṣṭatā",
-"quick_gloss": "unafflictedness"
+"quick_gloss": "purity"
 },
 {
 "surface": "puṣṭatā",
@@ -20,7 +20,7 @@
 },
 {
 "surface": "rathanemisamānatā",
-"quick_gloss": "chariot-wheel-rim-sameness"
+"quick_gloss": "wheel-rim-evenness"
 }
 ]
 },
@@ -33,15 +33,15 @@
 "tokens": [
 {
 "surface": "phaṇiśīrṣasamānatvaṃ",
-"quick_gloss": "serpent-head-sameness"
+"quick_gloss": "serpent-head-evenness"
 },
 {
 "surface": "prasannadravatā",
-"quick_gloss": "clear-liquidity"
+"quick_gloss": "clarity"
 },
 {
 "surface": "tathā",
-"quick_gloss": "thus"
+"quick_gloss": "and"
 }
 ]
 },
@@ -62,7 +62,7 @@
 },
 {
 "surface": "kulakṣaṇavihīnatā",
-"quick_gloss": "family-mark-absence"
+"quick_gloss": "bad-mark-absence"
 }
 ]
 },
@@ -75,7 +75,7 @@
 "tokens": [
 {
 "surface": "saṃskārasya",
-"quick_gloss": "refinement"
+"quick_gloss": "of-refinement"
 },
 {
 "surface": "mahimneva",
@@ -145,12 +145,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ānaṃda+bhairavasya",
+"surface": "ānaṃda",
 "quick_gloss": "bliss-bhairava"
 },
 {
-"surface": "arcāsādhanaṃ",
-"quick_gloss": "worship-means"
+"surface": "bhairavasyārcāsādhanaṃ",
+"quick_gloss": "worship"
 },
 {
 "surface": "viśvamohanam",
@@ -167,11 +167,11 @@
 "tokens": [
 {
 "surface": "suśobhadakramagrāsī",
-"quick_gloss": "very-beautiful-gradual-devourer"
+"quick_gloss": "beautiful-step-devouring"
 },
 {
 "surface": "samastāpannikṛṃtanam",
-"quick_gloss": "all-affliction-cutter"
+"quick_gloss": "all-disease-cutting"
 }
 ]
 },
@@ -184,7 +184,7 @@
 "tokens": [
 {
 "surface": "veśmacaṃdrakalānāṃ",
-"quick_gloss": "house-moon-crescents"
+"quick_gloss": "of-house-moon-digits"
 },
 {
 "surface": "ca",
@@ -192,7 +192,7 @@
 },
 {
 "surface": "sadmasaubhāgyasaṃpadām",
-"quick_gloss": "abode-auspiciousness-prosperity"
+"quick_gloss": "abode-auspiciousness-wealth"
 }
 ]
 },
@@ -242,16 +242,8 @@
 "quick_gloss": "foamy"
 },
 {
-"surface": "naṣṭam",
+"surface": "naṣṭamucchiṣṭamapakṛṣṭaṃ",
 "quick_gloss": "lost"
-},
-{
-"surface": "ucchiṣṭam",
-"quick_gloss": "leftover"
-},
-{
-"surface": "apakṛṣṭaṃ",
-"quick_gloss": "degraded"
 },
 {
 "surface": "vicarcitam",
@@ -271,12 +263,8 @@
 "quick_gloss": "inside"
 },
 {
-"surface": "karkkaśacarmāḍhyam",
-"quick_gloss": "rough-skinned"
-},
-{
-"surface": "aṃtargojihvayānvitam",
-"quick_gloss": "inside-go-tongued"
+"surface": "karkkaśacarmāḍhyamaṃtargojihvayānvitam",
+"quick_gloss": "rough-skin-rich"
 }
 ]
 },
@@ -346,12 +334,12 @@
 "quick_gloss": "approaches"
 },
 {
-"surface": "paraḥsākṣād",
+"surface": "paraḥsākṣādānaṃdādvaita",
 "quick_gloss": "supreme-directly"
 },
 {
-"surface": "ānaṃdādvaita+rūpadhṛt",
-"quick_gloss": "bliss-nondual-form-bearing"
+"surface": "rūpadhṛt",
+"quick_gloss": "form-bearing"
 }
 ]
 },
@@ -363,8 +351,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dūtī+mukhasya",
-"quick_gloss": "messenger-mouth"
+"surface": "dūtī",
+"quick_gloss": "messenger"
+},
+{
+"surface": "mukhasya",
+"quick_gloss": "face"
 },
 {
 "surface": "saṃskāraḥ",
@@ -376,7 +368,7 @@
 },
 {
 "surface": "śṛṇusaṃdari",
-"quick_gloss": "listen-beautiful-one"
+"quick_gloss": "listen-beautiful"
 }
 ]
 },
@@ -439,11 +431,11 @@
 },
 {
 "surface": "triphalāmāṃsi",
-"quick_gloss": "three-myrobalans"
+"quick_gloss": "three-fruits"
 },
 {
 "surface": "guḍatvakpatrakesaraiḥ",
-"quick_gloss": "jaggery-bark-filaments-saffron"
+"quick_gloss": "molasses-bark-petals-stamens"
 }
 ]
 },
@@ -476,7 +468,7 @@
 },
 {
 "surface": "dūtikāgilet",
-"quick_gloss": "messenger-should-swallow"
+"quick_gloss": "messenger-swallow"
 }
 ]
 },
@@ -489,11 +481,15 @@
 "tokens": [
 {
 "surface": "malenaivāpa",
-"quick_gloss": "by-impurity-indeed-created"
+"quick_gloss": "by-filth"
+},
+{
+"surface": "sṛṣṭānāṃ",
+"quick_gloss": "created"
 },
 {
 "surface": "sarveṣāṃ",
-"quick_gloss": "of-all"
+"quick_gloss": "all"
 },
 {
 "surface": "śamanaṃ",
@@ -522,7 +518,7 @@
 },
 {
 "surface": "guṭikākārayedbudhaḥ",
-"quick_gloss": "pill"
+"quick_gloss": "pill-make"
 }
 ]
 },
@@ -547,7 +543,7 @@
 },
 {
 "surface": "prakalpayet",
-"quick_gloss": "should-arrange"
+"quick_gloss": "prepare"
 }
 ]
 },
