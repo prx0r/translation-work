@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "vedāṃśapātanāt",
-"quick_gloss": "veda-part-casting"
+"quick_gloss": "veda-portion-falling"
 },
 {
 "surface": "koṇa",
@@ -16,7 +16,7 @@
 },
 {
 "surface": "marṭāśairatha",
-"quick_gloss": "mortal-with"
+"quick_gloss": "mortal-ashes"
 },
 {
 "surface": "kambalam",
@@ -33,7 +33,7 @@
 "tokens": [
 {
 "surface": "tryaṃśapraveśanāt",
-"quick_gloss": "three-part-entry"
+"quick_gloss": "three-portion-entry"
 },
 {
 "surface": "kaṇṭhāt",
@@ -69,8 +69,12 @@
 "quick_gloss": "girdle"
 },
 {
-"surface": "caiva",
+"surface": "ca",
 "quick_gloss": "and"
+},
+{
+"surface": "eva",
+"quick_gloss": "indeed"
 },
 {
 "surface": "kuryāt",
@@ -116,7 +120,7 @@
 "tokens": [
 {
 "surface": "nānāratnasuveśāḍhyā",
-"quick_gloss": "various-gem-beautiful-wealthy"
+"quick_gloss": "various-gems-beautiful-wealthy"
 },
 {
 "surface": "caṇḍatejāḥ",
@@ -227,6 +231,10 @@
 "quick_gloss": "with-smile"
 },
 {
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
 "surface": "piṅgabhrūśmaśrulocanam",
 "quick_gloss": "tawny-brow-beard-eye"
 }
@@ -249,7 +257,7 @@
 },
 {
 "surface": "naranāgārdharūpiṇam",
-"quick_gloss": "man-serpent-half-formed"
+"quick_gloss": "half-man-serpent-formed"
 }
 ]
 },
@@ -261,16 +269,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "etāṃstu",
-"quick_gloss": "these"
-},
-{
-"surface": "dvibhujānsarvān",
-"quick_gloss": "two-armed-all"
+"surface": "etāṃstu dvibhujānsarvān",
+"quick_gloss": "these-all-two-armed"
 },
 {
 "surface": "bhūṣaṇāmbarasaṃyutān",
-"quick_gloss": "ornament-garment-endowed"
+"quick_gloss": "ornament-garment-equipped"
 }
 ]
 },
@@ -290,16 +294,24 @@
 "quick_gloss": "sacrifice"
 },
 {
-"surface": "eteṣāmadho",
-"quick_gloss": "these-below"
+"surface": "eteṣām",
+"quick_gloss": "of-these"
+},
+{
+"surface": "adho",
+"quick_gloss": "below"
 },
 {
 "surface": "yānaṃ",
 "quick_gloss": "vehicle"
 },
 {
-"surface": "kramātsadā",
-"quick_gloss": "in-order-always"
+"surface": "kramāt",
+"quick_gloss": "in-order"
+},
+{
+"surface": "sadā",
+"quick_gloss": "always"
 }
 ]
 },
@@ -324,7 +336,7 @@
 },
 {
 "surface": "kuvalayānvitaḥ",
-"quick_gloss": "blue-lotus-endowed"
+"quick_gloss": "blue-lotus-equipped"
 }
 ]
 },
@@ -341,7 +353,7 @@
 },
 {
 "surface": "karkoṭakaḥ",
-"quick_gloss": "karkotaka"
+"quick_gloss": "karkoṭaka"
 },
 {
 "surface": "kaṇṭhe",
@@ -374,7 +386,7 @@
 },
 {
 "surface": "kṛṣṇaśūladhṛk",
-"quick_gloss": "black-trident-holder"
+"quick_gloss": "black-trident-bearer"
 }
 ]
 },
@@ -420,7 +432,7 @@
 },
 {
 "surface": "kuṇḍikāpucchasaṃyutāḥ",
-"quick_gloss": "pitcher-tail-endowed"
+"quick_gloss": "pitcher-tail-equipped"
 }
 ]
 },
@@ -437,7 +449,7 @@
 },
 {
 "surface": "ekaphaṇāḥ",
-"quick_gloss": "one-hooded"
+"quick_gloss": "single-hooded"
 },
 {
 "surface": "kāryāstadrūpā",
@@ -458,7 +470,7 @@
 "tokens": [
 {
 "surface": "hārakuṇḍalakeyūraiḥ",
-"quick_gloss": "necklace-earring-armlet-etc"
+"quick_gloss": "garland-earring-armlet"
 },
 {
 "surface": "sadābharaṇabhūṣitā",
@@ -479,7 +491,7 @@
 },
 {
 "surface": "manasā",
-"quick_gloss": "by-mind"
+"quick_gloss": "mentally"
 },
 {
 "surface": "kāryā",
@@ -487,7 +499,7 @@
 },
 {
 "surface": "śrīkaṇṭhamanasambhavā",
-"quick_gloss": "srikantha-mind-born"
+"quick_gloss": "śrīkaṇṭha-mind-born"
 }
 ]
 },
@@ -516,7 +528,7 @@
 },
 {
 "surface": "akṣasūtrabhṛt",
-"quick_gloss": "rosary-holder"
+"quick_gloss": "rosary-bearer"
 }
 ]
 },
@@ -529,11 +541,11 @@
 "tokens": [
 {
 "surface": "nānālaṅkārasaṃyuktāv",
-"quick_gloss": "various-ornament-endowed"
+"quick_gloss": "various-ornament-equipped"
 },
 {
-"surface": "utpalamaṇi+bhṛtkarau",
-"quick_gloss": "lotus-gem-holder-hands"
+"surface": "utpalamaṇi bhṛtkarau",
+"quick_gloss": "lotus-gem-bearing-hands"
 }
 ]
 },
@@ -554,15 +566,11 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "ca"
+"quick_gloss": "and"
 },
 {
-"surface": "svotsaṅge",
-"quick_gloss": "own-lap"
-},
-{
-"surface": "putradhāriṇī",
-"quick_gloss": "son-bearing"
+"surface": "svotsaṅge putradhāriṇī",
+"quick_gloss": "own-lap-son-bearing"
 }
 ]
 },
@@ -600,7 +608,7 @@
 "tokens": [
 {
 "surface": "basukokakapidvikṣa",
-"quick_gloss": "basukoka-kapi-two-snake"
+"quick_gloss": "basukoka-kapi-dvi-akṣa"
 },
 {
 "surface": "vyāghravyāghrāsyakaṃ",

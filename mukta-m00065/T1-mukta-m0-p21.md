@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[gloss](granthirūponnatagranthirjaṭharāmayadāyaka)
+[knot+form+elevated+knot+belly+disease+giving](granthirūponnatagranthirjaṭharāmayadāyaka)
 
 ## mukta-m0-p21-v502
-[gloss](tuṣāraṃ tadvijānīyā putraśokārtidāyakam)
+[frost+that+know+son+grief+pain+giving](tuṣāraṃ tadvijānīyā putraśokārtidāyakam)
 
 ## mukta-m0-p21-v503
-[gloss](hemaghoṣāmayaṃ tāmra tadduṣṭaṃ piṅgalāmate)
+[gold+sound+disease+copper+that+bad+yellow+mind](hemaghoṣāmayaṃ tāmra tadduṣṭaṃ piṅgalāmate)
 
 ## mukta-m0-p21-v504
-[gloss](janaṃ hantyāyasākrāntā śilā tāmī ca śilpinam)
+[people+kills+iron+struck+stone+that+also+artisan](janaṃ hantyāyasākrāntā śilā tāmī ca śilpinam)
 
 ## mukta-m0-p21-v505
-[gloss](kṛṣṇaḥ pīto'ruṇo binduḥ sa śokabhayarogadaḥ)
+[black+yellow+red+drop+that+grief+fear+disease+giving](kṛṣṇaḥ pīto'ruṇo binduḥ sa śokabhayarogadaḥ)
 
 ## mukta-m0-p21-v506
-[gloss](pīte dhanakṣayaḥ kartuḥ kṛṣṇe bandho dvayordvidhā)
+[yellow+wealth+loss+doer+black+bond+both+twofold](pīte dhanakṣayaḥ kartuḥ kṛṣṇe bandho dvayordvidhā)
 
 ## mukta-m0-p21-v507
-[gloss](rekhā rekhānubiddhā vā pārthivaṃ sā vināśayet)
+[line+line+pierced+or+earthly+that+destroys](rekhā rekhānubiddhā vā pārthivaṃ sā vināśayet)
 
 ## mukta-m0-p21-v508
-[gloss](svāmidhnī ca catuśchinnā bahucchinnā kulāntakṛt)
+[mistress+and+four+cut+many+cut+family+ender](svāmidhnī ca catuśchinnā bahucchinnā kulāntakṛt)
 
 ## mukta-m0-p21-v509
-[gloss](makṣikā makṣikākārā tayā kuṣṭhaṃ sudāruṇam)
+[fly+fly+shaped+that+leprosy+very+terrible](makṣikā makṣikākārā tayā kuṣṭhaṃ sudāruṇam)
 
 ## mukta-m0-p21-v510
-[gloss](tadā nānā gadān kuryāt kartuścaiva na saṃśayaḥ)
+[then+various+diseases+makes+doer+and+no+doubt](tadā nānā gadān kuryāt kartuścaiva na saṃśayaḥ)
 
 ## mukta-m0-p21-v511
-[gloss](tyājyaṃ tadā tridhā liṅgaṃ nṛparāṣṭraprajārthinā)
+[abandoned+then+three+mark+king+kingdom+subjects+seeking](tyājyaṃ tadā tridhā liṅgaṃ nṛparāṣṭraprajārthinā)
 
 ## mukta-m0-p21-v512
-[gloss](vāmapārśvāśritaḥ kiṃciddhanyādrāṣṭraṃ sarājakam)
+[left+side+seated+somewhat+kills+kingdom+with+king](vāmapārśvāśritaḥ kiṃciddhanyādrāṣṭraṃ sarājakam)
 
 ## mukta-m0-p21-v513
-[gloss](sarvavarṇā bhṛśaṃ nūnaṃ prāṇahṛtkṛṣṇahīrikā)
+[all+colors+strongly+surely+life+taking+black+disgrace](sarvavarṇā bhṛśaṃ nūnaṃ prāṇahṛtkṛṣṇahīrikā)
 
 ## mukta-m0-p21-v514
-[gloss](unnato lakṣyate yaśca viḍālāṅghriḥ sa doṣabhāk)
+[elevated+seen+who+cat+foot+that+fault+bearing](unnato lakṣyate yaśca viḍālāṅghriḥ sa doṣabhāk)
 
 ## mukta-m0-p21-v515
-[gloss](śilāyā rūpamālakṣya tyajettāmaśubhapradām)
+[stone+form+observing+abandon+that+inauspicious+giving](śilāyā rūpamālakṣya tyajettāmaśubhapradām)
 
 ## mukta-m0-p21-v516
-[gloss](svalpadoṣān prakṣyāmi yathā śāstreṣu bhāṣitān)
+[small+faults+will+tell+as+in+scriptures+spoken](svalpadoṣān prakṣyāmi yathā śāstreṣu bhāṣitān)
 
 ## mukta-m0-p21-v517
-[gloss](valmīkoṣaracityutthā koṣṇā kṣārāmbumadhyagā)
+[anthill+arisen+warm+alkaline+water+middle+gone](valmīkoṣaracityutthā koṣṇā kṣārāmbumadhyagā)
 
 ## mukta-m0-p21-v518
-[gloss](kudiksthā sūryasantaptā kadutthāmethyadūṣitā)
+[bad+place+sun+heated+bitter+arisen+thus+unpolluted](kudiksthā sūryasantaptā kadutthāmethyadūṣitā)
 
 ## mukta-m0-p21-v519
-[gloss](duṣṭajīvasvarā yā ca yojitā nānyakarmaṇi)
+[bad+life+voice+that+and+joined+not+other+work](duṣṭajīvasvarā yā ca yojitā nānyakarmaṇi)
 
 ## mukta-m0-p21-v520
-[gloss](yā yopalānulagnā sā snehavicchittikārikāḥ)
+[that+stone+adhering+that+fat+cutting+causing](yā yopalānulagnā sā snehavicchittikārikāḥ)
 
 ## mukta-m0-p21-v521
-[gloss](ūṣarasthārthahṛjjñeyā citisthā duḥkhadāyinī)
+[saline+place+wealth+taking+known+thought+place+pain+giving](ūṣarasthārthahṛjjñeyā citisthā duḥkhadāyinī)
 
 ## mukta-m0-p21-v522
-[gloss](pāṣadāpuṇyadeśasthā vadhakṛdbhilla sevitā)
+[stone+inauspicious+place+seated+killing+tribe+resorted](pāṣadāpuṇyadeśasthā vadhakṛdbhilla sevitā)
 
 ## mukta-m0-p21-v523
-[gloss](dāhaṃ hāniṃ ca śokaṃ ca naiḥsvaṃ rogaṃ tathāvahet)
+[burning+loss+and+grief+and+poverty+disease+thus+brings](dāhaṃ hāniṃ ca śokaṃ ca naiḥsvaṃ rogaṃ tathāvahet)
 
 ## mukta-m0-p21-v524
-[gloss](surāpakṣivasāgandhā udvegajananī śilā)
+[wine+smell+fat+smell+agitation+causing+stone](surāpakṣivasāgandhā udvegajananī śilā)
 
 ## mukta-m0-p21-v525
-[gloss](vajradagdhāgnidagdhā ca rājño'nalabhayapradā)
+[diamond+burnt+fire+burnt+and+king+fire+fear+giving](vajradagdhāgnidagdhā ca rājño'nalabhayapradā)
