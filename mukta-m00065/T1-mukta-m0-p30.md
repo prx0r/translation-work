@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[index-finger+ring-finger+joint](tarjanyanāmikāparva) [with+foot+grain+devoid](sapādayavavarjitam)
+[tarjani](tarjani) [anāmikā](anāmikā) [parva](parva) [with](sa) [foot](pāda) [yava](yava) [devoid](varjitam)
 
 ## mukta-m0-p30-v727
-[two+finger](dvyaṅgulo) [thumb+knot](aṅguṣṭhakagranthi) [of-these](āsāṃ) [joint+half+going](parvārdhagā) [nails](nakhāḥ)
+[two](dvya) [finger](aṅgula) [thumb](aṅguṣṭha) [knot](granthi) [of-these](āsām) [half](ardha) [nail](nakha)
 
 ## mukta-m0-p30-v728
-[nose+height](nāsotsedhaḥ) [with+breadth](savistāra) [two+finger](dvyaṅgulo) [two+fold](dvipuṭaḥ) [auspicious](śubhaḥ)
+[nose](nāsā) [height](utsedha) [with](sa) [breadth](vistāra) [two](dvya) [finger](aṅgula) [double](dvi) [fold](puṭa) [auspicious](śubha)
 
 ## mukta-m0-p30-v729
-[two+half](dvyardhaṃ) [barley](yavaṃ) [in+nostril](puṭe) [thick](sthūle) [middle](madhye) [twenty](viṃśaḥ) [by+three+barley](stribhiryavaḥ)
+[one-and-half](dvyardha) [yava](yava) [in](puṭe) [thick](sthūle) [middle](madhye) [twenty](viṃśa) [by-three](stribhiḥ) [yava](yava)
 
 ## mukta-m0-p30-v730
-[below](adhe) [other](aparo) [finger](aṅgulakaṃ) [tu](tu) [two+finger](dvyaṅgule) [chin+position](cibukasthitiḥ)
+[below](adhe) [other](apara) [finger](aṅgula) [chin](cibuka) [position](sthiti)
 
 ## mukta-m0-p30-v731
-[nose+root+side](nāsikāmūlapārśve) [tu](tu) [eyes](locane) [two+finger+long](dvyaṅgulāyate)
+[nose](nāsikā) [root](mūla) [side](pārśve) [eye](locana) [two](dvya) [finger](aṅgula) [measure](āyate)
 
 ## mukta-m0-p30-v732
-[blue-lotus+petal+resembling](indīvarābjapatrābhā) [cucumber+fruit+like](paṭolaphalavat) [of-women](striyāḥ)
+[blue-lotus](indīvara) [leaf](patra) [like](ābhā) [snake-gourd](paṭola) [fruit](phala) [woman](striyāḥ)
 
 ## mukta-m0-p30-v733
-[fifth+part](pañcamāṃśaṃ) [becomes](bhave) [light](jyotiḥ) [corner+thread+equal](sṛkkaṇīsūtratulyataḥ)
+[fifth](pañcama) [part](aṃśa) [be](bhavet) [light](jyotiḥ) [corner](sṛkkaṇī) [thread](sūtra) [equal](tulyataḥ)
 
 ## mukta-m0-p30-v734
-[half+finger+equal](ardhāṅgulasamā) [trough](droṇī) [with+half+two+finger+long](sārdhadvyaṅguladīrghatā)
+[half](ardha) [finger](aṅgula) [equal](samā) [trough](droṇī) [one-and-half](sārdha) [two](dvya) [finger](aṅgula) [long](dīrghatā)
 
 ## mukta-m0-p30-v735
-[their](tayora) [measure+half](taramātrārdhaṃ) [of-woman](striyāṃ) [barley+half+broad](yavārdhavistṛte)
+[their](tayoḥ) [measure](mātrā) [half](ardha) [woman](striyām) [half-yava](yavārdha) [spread](vistṛte)
 
 ## mukta-m0-p30-v736
-[ears](karṇau) [eye+length](netradayāyāmau) [that+half+breadth+of-them](tadardhādvistarastayoḥ)
+[ears](karṇau) [eye](netra) [measure](māyāmau) [their](tad) [half](ardha) [breadth](vistara) [of-them](tayoḥ)
 
 ## mukta-m0-p30-v737
-[half+art](kalārdhaṃ) [ear+lobes](tuḍhukau) [indeed](khalvau) [make](kuryāt) [as+desired](yathepsitau)
+[half](kalārdha) [knot](tuḍhuka) [loop](khalva) [make](kuryāt) [as-desired](yathepsita)
 
 ## mukta-m0-p30-v738
-[indra+number+finger](indrasaṅkhyāṅgulaṃ) [afterwards](paścāt) [of-ears](karṇayor) [interval](antaraṃ) [know](viduḥ)
+[indra](indra) [number](saṅkhyā) [finger](aṅgula) [after](paścāt) [ear](karṇa) [between](antara) [know](viduḥ)
 
 ## mukta-m0-p30-v739
-[forehead](lalāṭo) [eight+finger+long](aṣṭāṅgulāyāma) [three+finger](tryaṅgulaḥ) [temple](śaṅkha) [called](ucyate)
+[forehead](lalāṭa) [eight](aṣṭa) [finger](aṅgula) [length](āyāma) [three](tri) [finger](aṅgula) [temple](śaṅkha)
 
 ## mukta-m0-p30-v740
-[seven+finger](saptāṅgulau) [cheeks](kapolau) [tu](tu) [with+finger](sāṅgulau) [with+barley+height](sayavocchrayau)
+[seven](sapta) [finger](aṅgula) [cheeks](kapolau) [with](sa) [finger](aṅgula) [with](sa) [yava](yava) [height](ucchrayau)
 
 ## mukta-m0-p30-v741
-[jaws](hanū) [art+three+long](kalātradīrghau) [two+art+chin+rise](vdikalāścibukodgamaḥ)
+[jaw](hanū) [kalā](kalā) [three](tra) [long](dīrghau) [four](catur) [kalā](kalā) [chin](cibuka) [rise](udgama)
 
 ## mukta-m0-p30-v742
-[shoulder](skandho) [eight+finger+breadth](aṣṭāṅgulavistāra) [that+length](tadāyāma) [four+art](catuṣkalā)
+[shoulder](skandha) [eight](aṣṭa) [finger](aṅgula) [breadth](vistāra) [that](tad) [length](āyāma) [four](catuṣ) [kalā](kalā)
 
 ## mukta-m0-p30-v743
-[breadth](vistāraḥ) [elbow](kūrpara) [from+that](tasmāt) [five+finger](bhūtāṅgulaiḥ) [barley+thus](yavaistathā)
+[breadth](vistāra) [elbow](kūrpara) [from-that](tasmāt) [five](pañca) [finger](aṅgula) [yava](yava) [thus](tathā)
 
 ## mukta-m0-p30-v744
-[four+finger+breadth](caturaṅgulavistāro) [wrist](maṇibandhaḥ) [declared](prakīrtitaḥ)
+[four](catur) [finger](aṅgula) [breadth](vistāra) [wrist](maṇibandha) [declared](prakīrtita)
 
 ## mukta-m0-p30-v745
-[of+breasts+interval](stanayorantaraṃ) [palm](tālaṃ) [their](tayoḥ) [ends](prāntau) [two+eye](dvinetrakau)
+[breast](stana) [between](antara) [palm](tāla) [their](tayoḥ) [ends](prāntau) [two](dvi) [eye](netra) [measure](kau)
 
 ## mukta-m0-p30-v746
-[navel](nābhiḥ) [clockwise](pradakṣiṇāvartā) [depressed](nimnato) [half+finger+raised](ardhāṅguloditā)
+[navel](nābhi) [clockwise](pradakṣiṇa) [coil](āvartā) [depressed](nimnata) [half](ardha) [finger](aṅgula) [raised](udita)
 
 ## mukta-m0-p30-v747
-[heart](hṛd) [twenty+finger](viṃśatyaṅgulaṃ) [proclaimed](proktaṃ) [navel+place](nābhideśaḥ) [fourteen](caturdaśa)
+[heart](hṛd) [twenty](viṃśati) [finger](aṅgula) [said](prokta) [navel](nābhi) [place](deśa) [fourteen](caturdaśa)
 
 ## mukta-m0-p30-v748
-[fifteen+finger](pañcādaśāṅgulaṃ) [chest](vakṣo) [heart+place](hṛddeśaḥ) [five+without](pañcabhirvinā)
+[fifteen](pañcādaśa) [finger](aṅgula) [chest](vakṣas) [heart](hṛd) [place](deśa) [five](pañca) [without](vinā)
 
 ## mukta-m0-p30-v749
-[hips](kaṭiḥ) [by+girdle](saṃveṣṭanena) [said](uktā) [hundred+and](śatācca) [two+more+finger](dvyadhikāṅgulā)
+[waist](kaṭi) [girdle](saṃveṣṭana) [said](uktā) [hundred](śata) [two](dvi) [more](adhika) [finger](aṅgula)
 
 ## mukta-m0-p30-v750
-[four+eye+breadth](caturnetrapravistārau) [elephant+temples+like](gajakumbhopamau) [auspicious](śubhau)
+[four](catur) [eye](netra) [spread](pravistārau) [elephant](gaja) [pot](kumbha) [like](upamau) [auspicious](śubhau)

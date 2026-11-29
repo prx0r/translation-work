@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-with-seventeen-parts and-parts circumference would-be equal-parts
+[with-seventeen](sasaptadaśabhiḥ) [and+parts](ca+aṃśaiḥ) [circumference](paridhiḥ) [may-be](syāt) [in-equal-parts](samāṃśake)
 
 ## mukta-m0-p27-v652
-with-half-two-three-arms viṣṇu with-feet-one-three-arms hara
+[with-two-and-a-half+three+sides](sārdha+dvitribhujaiḥ) [viṣṇu](viṣṇuḥ) [with-foot+one+side](sāṅghryeka+tribhujaiḥ) [hara](haraḥ)
 
 ## mukta-m0-p27-v653
-in-barley-womb would-be-nourishment drink-food belly-raised
+[in-barley-womb](yavagarbhe) [may-be](bhavet) [nourishment](puṣṭiḥ) [drink+food](pānānnaṃ) [in-raised-belly](jaṭharonnate)
 
 ## mukta-m0-p27-v654
-equal-belly fear would-destroy thick-root then-health
+[in-equal-belly](samakukṣau) [fear](bhayaṃ) [may-destroy](hanyāt) [in-thick-root](sthūlamūle) [diseaselessness](arogatā)
 
 ## mukta-m0-p27-v655
-in-depression and-plucked would-make wealth-grain-destruction
+[in-depression](nimne) [and](ca) [may-pluck](luñcite) [may-do](kuryāt) [wealth+grain+destruction](dhanadhānyavināśanam)
 
 ## mukta-m0-p27-v656
-hole-endowed and good-wife forehead depressed son
+[with-holes](chidrānvitaṃ) [and](ca) [with-good-fortune](sadbhāyā) [on-forehead](lalāṭe) [depressed](nimnaka) [son](sutam)
 
 ## mukta-m0-p27-v657
-middle thin and sorrow famine-below thin
+[in-middle](madhye) [thin](kṛśaṃ) [and](ca) [for-grief](śokāya) [famine+poverty](dubhikṣadamadhaḥ) [thin](kṛśam)
 
 ## mukta-m0-p27-v658
-wounded-disease-increase and famine and-in-groin
+[wounded+disease+growth](vraṇitāmayavṛddhiḥ) [and](ca) [famine](durbhikṣaṃ) [and](ca) [in-deep-navel](atikoṭare)
 
 ## mukta-m0-p27-v659
-wealth-destroying back-depressed would-be disease side and-belly
+[wealth-destroying](dhanaghnaṃ) [back-depressed](pṛṣṭhanimnaṃ) [may-be](syāt) [disease](rogaṃ) [on-side](pārśve) [and](tathā) [on-belly](udare)
 
 ## mukta-m0-p27-v660
-well fully-unwounded washed then marks should-observe
+[properly](samyak) [well-unwounded](sunirvraṇaṃ) [washed](dhautaṃ) [then](tadā) [marks](cinhāni) [may-observe](lakṣayet)
 
 ## mukta-m0-p27-v661
-crocodile-mirror-bow garland-circle-gateway
+[with-crocodile+mirror+bow](makarādarśacāpobhiḥ) [garland+circle+archway](srakkamaṇḍalutoraṇāḥ)
 
 ## mukta-m0-p27-v662
-śrīvatsa-nandikāvarta-chariot-garland-elephant-ornaments
+[with-śrīvatsa+nandin+swastika+chariot+garland+elephant+ornament](śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
 
 ## mukta-m0-p27-v663
-peacock-horse-clothes tree-vajra-purifiers
+[with-peacock+feather+garment](mayūravājivāsobhiḥ) [tree+vajra+sacred-thread](taruvajrapavitrakāḥ)
 
 ## mukta-m0-p27-v664
-linga-limb where there would-be king-realm-growth-givers
+[on-limb+place](liṅgāṅge) [where](yatra) [there](tatra) [may-be](syāt) [king+realm+growth-giving](nṛparāṣṭravivṛddhidāḥ)
 
 ## mukta-m0-p27-v665
-skull-heron-vulture-snake-hawk-crow-donkey-rat
+[with-skull+vulture+eagle+snake+hawk+crow+donkey+rat](karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
 
 ## mukta-m0-p27-v666
-sacrificer-people-kings lingam fear sometimes-giver
+[of-sacrificer+subjects+kings](yajamānaprajārājñāṃ) [mark](liṅgaṃ) [fear+giving](bhīśa kadāyakam)
 
 ## mukta-m0-p27-v667
-these and earthly colors linga-marks for-prosperity
+[these](ete) [and](ca) [earthly](pārthivā) [colors](varṇā) [marks](liṅgacinhāni) [for-prosperity](bhūtaye)
 
 ## mukta-m0-p27-v668
-these and varuṇa colors progeny-life-wealth-gain-givers
+[these](ete) [and](ca) [watery](vāruṇā) [colors](varṇā) [offspring+life+wealth+gain-giving](prajāyurdhanalābhadāḥ)
 
 ## mukta-m0-p27-v669
-fiery fire-fear famine-disease-increasers
+[fiery](āgneyā) [fire+terror+famine+disease+increasing](agnisantrāsadurbhikṣavyādhivardhanāḥ)
 
 ## mukta-m0-p27-v670
-airy wind-fear quarrel-speed-causers
+[airy](vāyavyā) [wind+terror+quarrel+speed+causing](vāyusantrāsakalahādvegakārakāḥ)
 
 ## mukta-m0-p27-v671
-in-rite and three-linga and direction-linga also will-be-said
+[in-means](sādhane) [and](ca) [three-marked](astriliṅgaṃ) [and](ca) [direction-marked](digliṅgaṃ) [and](ca) [will-be-spoken](vakṣyate)
 
 ## mukta-m0-p27-v672
-triangle and complete-success-purpose veda-corner and desired-giver
+[triangular](tryasraṃ) [and](ca) [for-complete-success](aśeṣasiddhyarthaṃ) [vedic-triangular](vedāsraṃ) [and](ca) [desired-giving](epsitapradam)
 
 ## mukta-m0-p27-v673
-seven-corner hatred-maker known eight-corner fame-increaser
+[seven-cornered](saptāsraṃ) [hatred-causing](dveṣakṛt) [known](khyātam) [eight-cornered](aṣṭāsraṃ) [fame-increasing](kīrtivardhanam)
 
 ## mukta-m0-p27-v674
-rudra-corner disease-increase-purpose fear-destroyer twelve-corner
+[rudra-cornered](rudrāsraṃ) [for-disease-growth](rogavṛddhyarthaṃ) [fear-destroying](bhayaghnaṃ) [twelve-cornered](dvādaśāsrakam)
 
 ## mukta-m0-p27-v675
-tithi-corner merit-maker linga change-corner happiness-giver
+[tithi-cornered](tithyasraṃ) [merit-causing](puṇyakṛt) [mark](liṅgaṃ) [change-cornered](vikārāsraṃ) [happiness-giving](sukhapradam)
