@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[diseases-certainly](rogāṇyavaśyaṃ) [destroy](nighnaṃti) [nature](svabhāvo) [or-of-this](vāsya) [of-thing](vastunaḥ)
+[pada-gloss](rogāṇyavaśyaṃ) [pada-gloss](nighnaṃti) [pada-gloss](svabhāvo) [pada-gloss](vāsya) [pada-gloss](vastunaḥ)
 
 ## mukta-m0-p21-v502
-[that](sa) [virabhadra](vīrabhadraḥ) [beautiful-hipped](suśroṇi) [directly](sākṣāt) [destruction](saṃhāra) [bhairava](bhairavaḥ)
+[pada-gloss](sa) [pada-gloss](vīrabhadraḥ) [pada-gloss](suśroṇi) [pada-gloss](sākṣāt) [pada-gloss](saṃhāra) [pada-gloss](bhairavaḥ)
 
 ## mukta-m0-p21-v503
-[from-daksha's-anger](dakṣakopāt) [blazing](prajvalataḥ) [of-him](tasya) [from-limb](aṃgāt) [from-hair-pore](romakūpataḥ)
+[pada-gloss](dakṣakopātprajvalataḥ) [pada-gloss](tasyāṃgādromakūpataḥ)
 
 ## mukta-m0-p21-v504
-[those](tamanuproddhitāḥ) [all](sarve) [diseases](vyādhayaḥ) [various-orders](vividhakramāḥ)
+[pada-gloss](tamanuproddhitāḥ) [pada-gloss](sarve) [pada-gloss](vyādhayovividhakramāḥ)
 
 ## mukta-m0-p21-v505
-[extremely-unsteady](atyaṃtalolāḥ) [irresistible](urvārāḥ) [blazing](prajvalaṃtaḥ) [always](sadā) [with-him](muṣā)
+[pada-gloss](atyaṃtalolādurvārāḥ) [pada-gloss](prajvalaṃtaḥ) [pada-gloss](sadāmuṣā)
 
 ## mukta-m0-p21-v506
-[him](tam) [resorting](āśritya) [great-being](mahāsatvaṃ) [virabhadra](vīrabhadraṃ) [great-rise](mahodayam)
+[pada-gloss](tamāśritya) [pada-gloss](mahāsatvaṃ) [pada-gloss](vīrabhadraṃ) [pada-gloss](mahodayam)
 
 ## mukta-m0-p21-v507
-[sinful-natured](pāpaśīlān) [bad-conducted](durācārān) [girl-hating](kanyāvidveṣakāriṇaḥ)
+[pada-gloss](pāpaśīlān) [pada-gloss](durācārān) [pada-gloss](kanyāvidveṣakāriṇaḥ)
 
 ## mukta-m0-p21-v508
-[scripture](āgama) [hostile](drohiṇo) [sinners](pāpān) [vain-quarrel-makers](vṛthākalahakāriṇaḥ)
+[pada-gloss](āgama) [pada-gloss](drohiṇo) [pada-gloss](pāpān) [pada-gloss](vṛthākalahakāriṇaḥ)
 
 ## mukta-m0-p21-v509
-[devour](bhakṣayaṃti) [great-diseases](mahārogāḥ) [drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
+[pada-gloss](bhakṣayaṃti) [pada-gloss](mahārogāḥ) [pada-gloss](pibaṃti) [pada-gloss](rudhiraṃ) [pada-gloss](bahu)
 
 ## mukta-m0-p21-v510
-[growth](vṛdhe)
+[pada-gloss](vṛdhe-)
 
 ## mukta-m0-p21-v511
-[vital-point-breaking](marmabheda) [terrible](karālāpāṃ) [righteous-conduct](dhārmikācāra) [blamers](niṃdakān)
+[pada-gloss](marmabheda) [pada-gloss](karālāpāṃ) [pada-gloss](dhārmikācāra) [pada-gloss](niṃdakān)
 
 ## mukta-m0-p21-v512
-[harm](hiṃsaṃti) [diseases](vyādhayaḥ) [severe](tīvrāḥ) [from-his-contact](tatsaṃgāt) [others-too](aparānapi)
+[pada-gloss](hiṃsaṃti) [pada-gloss](vyādhayastīvrāstatsaṃgādaparānapi)
 
 ## mukta-m0-p21-v513
-[fearing](āśaṃkamānaiḥ) [dissolution](vilaya) [great-swan](mahaṃsa) [prayed](saṃprārthitaḥ) [formerly](purā)
+[pada-gloss](āśaṃkamānairvilaya) [pada-gloss](mahaṃsaṃprārthitaḥ)
 
 ## mukta-m0-p21-v514
-[supreme-brahman](parabrahmaḥ) [tasty](sāsvāda) [delight-giving](mayamānaṃdadāyakam)
+[pada-gloss](parabrahmaḥ) [pada-gloss](sāsvādamayamānaṃdadāyakam)
 
 ## mukta-m0-p21-v515
-[that](sa) [drop](biṃdu) [hundred-thousand](śatasāhasra) [flow](pravahaḥ) [wind-struck](pavanāhatam)
+[pada-gloss](sa) [pada-gloss](biṃdu) [pada-gloss](śatasāhasra) [pada-gloss](pravahaḥ) [pada-gloss](pavanāhatam)
 
 ## mukta-m0-p21-v516
-[entered](viveśa) [herbs](oṣadhiḥ) [all](sarvāḥ) [moon-formed](somarūpaḥ) [great-essence](mahārasaḥ)
+[pada-gloss](viveśacauṣadhiḥ) [pada-gloss](sarvāḥ) [pada-gloss](somarūpomahārasaḥ)
 
 ## mukta-m0-p21-v517
-[then](tataḥ) [from](prabhṛti) [herbs](vīrut) [arise](sujāgartti) [supreme-nectar](paramāmṛtam)
+[pada-gloss](tataḥ) [pada-gloss](prabhṛti) [pada-gloss](vīrutsujāgartti) [pada-gloss](paramāmṛtam)
 
 ## mukta-m0-p21-v518
-[various](vividhaṃ) [medical-treatise](vaidyataṃtraṃ) [tu](tu) [for-removal](vinuttaye) [of-fever-etc](jvarādīnāṃ)
+[pada-gloss](vividhaṃ) [pada-gloss](vaidyataṃtraṃ) [pada-gloss](tu) [pada-gloss](jvarādīnāṃ) [pada-gloss](vinuttaye)
 
 ## mukta-m0-p21-v519
-[bodily-medicine](śārīravaidyake) [declared](proktāḥ) [decoctions-pills-etc](prakvāthaghuṭikādayaḥ)
+[pada-gloss](śārīravaidyake) [pada-gloss](proktāḥ) [pada-gloss](prakvāthaghuṭikādayaḥ)
 
 ## mukta-m0-p21-v520
-[as](yathā) [body](dehaḥ) [fever](jvaraṃ) [cold](śītaṃ) [bile](pittaṃ) [phlegm](śleṣma) [waste](malaḥ) [wind](nilaḥ)
+[pada-gloss](yathā) [pada-gloss](dehojvaraṃ) [pada-gloss](śītaṃ) [pada-gloss](pittaṃ) [pada-gloss](śleṣmamalonilaḥ)
 
 ## mukta-m0-p21-v521
-[so](tathā) [in-living-being](jīve) [diseases](gadāḥ) [declared](proktāḥ) [anger](krodha) [aversion](udveṣa) [envy](matsaraḥ)
+[pada-gloss](tathā) [pada-gloss](jīve) [pada-gloss](gadāḥ) [pada-gloss](proktāḥ) [pada-gloss](krodhodveṣaścamatsaraḥ)
 
 ## mukta-m0-p21-v522
-[despair](nirvedaḥ) [ca](ca) [terror](paritrāsaḥ) [doubt](śaṃkā) [contemptible-thought](kutsitaciṃtanam)
+[pada-gloss](nirvedaśca) [pada-gloss](paritrāsaḥ) [pada-gloss](śaṃkākutsitaciṃtanam)
 
 ## mukta-m0-p21-v523
-[boastfulness](vikaṃpatvaṃ) [delusion](vimūḍhatvaṃ) [knowledge-light](vidyāloka) [devoid](navarjitam)
+[pada-gloss](vikaṃpatvaṃ) [pada-gloss](vimūḍhatvaṃ) [pada-gloss](vidyāloka) [pada-gloss](navarjitam)
 
 ## mukta-m0-p21-v524
-[of-all](sarvasya) [blaming](kutsā) [habit](śīlatvaṃ) [everywhere](sarvatra) [api](api) [disgust](jugupsanam)
+[pada-gloss](sarvasyakutsā) [pada-gloss](śīlatvaṃ) [pada-gloss](sarvatrāpi) [pada-gloss](jugupsanam)
 
 ## mukta-m0-p21-v525
-[these](etā) [seen](dṛśā) [one](aika) [kinds](bhedāḥ) [crores](koṭīnām) [of-crores](apikoṭayaḥ)
+[pada-gloss](etā) [pada-gloss](dṛśānaikabhedāḥ) [pada-gloss](koṭīnāmapikoṭayaḥ)
