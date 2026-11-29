@@ -19,12 +19,12 @@
 "quick_gloss": "to-be-done"
 },
 {
-"surface": "hetuḥ",
-"quick_gloss": "cause"
+"surface": "hetu",
+"quick_gloss": "reason"
 },
 {
-"surface": "aṃjanahetavaḥ",
-"quick_gloss": "ointment-cause"
+"surface": "raṃjanahetavaḥ",
+"quick_gloss": "coloring-reasons"
 }
 ]
 },
@@ -36,11 +36,11 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ācāryamāṇaiḥ",
+"surface": "ācāryamāṇair",
 "quick_gloss": "by-teachers"
 },
 {
-"surface": "strīṇāṃ",
+"surface": "yastrīṇāṃ",
 "quick_gloss": "of-women"
 },
 {
@@ -90,24 +90,20 @@
 "quick_gloss": "policy"
 },
 {
-"surface": "na",
-"quick_gloss": "not"
-},
-{
 "surface": "tu",
-"quick_gloss": "tu"
+"quick_gloss": "not"
 },
 {
 "surface": "strīṣu",
 "quick_gloss": "in-women"
 },
 {
-"surface": "prapātayitum",
+"surface": "prapātayitu",
 "quick_gloss": "to-cause-fall"
 },
 {
-"surface": "arhati",
-"quick_gloss": "is-worthy"
+"surface": "marhati",
+"quick_gloss": "may"
 }
 ]
 },
@@ -120,7 +116,7 @@
 "tokens": [
 {
 "surface": "paśya",
-"quick_gloss": "behold"
+"quick_gloss": "see"
 },
 {
 "surface": "sāhasametāsāṃ",
@@ -144,7 +140,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "khedatāḍanapāruṣyaiḥ",
+"surface": "khedatāḍanapāruṣyair",
 "quick_gloss": "by-grief-beating-harshness"
 },
 {
@@ -182,7 +178,7 @@
 },
 {
 "surface": "cittaraṃjanam",
-"quick_gloss": "mind-pleasing"
+"quick_gloss": "mind-coloring"
 }
 ]
 },
@@ -203,11 +199,15 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "ca"
+"quick_gloss": "and"
 },
 {
 "surface": "nayat",
 "quick_gloss": "leading"
+},
+{
+"surface": "cet",
+"quick_gloss": "if"
 },
 {
 "surface": "tāsu",
@@ -239,7 +239,7 @@
 "quick_gloss": "sight"
 },
 {
-"surface": "pradiśat",
+"surface": "pradiśid",
 "quick_gloss": "declared"
 },
 {
@@ -261,7 +261,7 @@
 },
 {
 "surface": "parebhavaṃ",
-"quick_gloss": "to-other-disgrace"
+"quick_gloss": "to-other-disrespect"
 },
 {
 "surface": "yāti",
@@ -269,7 +269,7 @@
 },
 {
 "surface": "paribhūtaḥ",
-"quick_gloss": "disgraced"
+"quick_gloss": "disrespected"
 },
 {
 "surface": "kathaṃ",
@@ -277,7 +277,7 @@
 },
 {
 "surface": "priye",
-"quick_gloss": "beloved"
+"quick_gloss": "dear"
 }
 ]
 },
@@ -290,7 +290,7 @@
 "tokens": [
 {
 "surface": "vṛṣasyaṃtīṣu",
-"quick_gloss": "in-bull-like-ones"
+"quick_gloss": "in-bull-like"
 },
 {
 "surface": "tāsu",
@@ -318,7 +318,7 @@
 },
 {
 "surface": "cārayet",
-"quick_gloss": "should-make-roam"
+"quick_gloss": "should-make-move"
 }
 ]
 },
@@ -335,7 +335,7 @@
 },
 {
 "surface": "api",
-"quick_gloss": "api"
+"quick_gloss": "also"
 },
 {
 "surface": "ca",
@@ -372,14 +372,14 @@
 },
 {
 "surface": "vīrajanādhīnā",
-"quick_gloss": "hero-people-dependent"
+"quick_gloss": "hero-dependent"
 },
 {
 "surface": "dūtikā",
 "quick_gloss": "messenger"
 },
 {
-"surface": "prakṛtiḥ",
+"surface": "prakṛti",
 "quick_gloss": "nature"
 },
 {
@@ -396,7 +396,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "daṃpatyoḥ",
+"surface": "daṃpatyor",
 "quick_gloss": "of-couple"
 },
 {
@@ -409,7 +409,7 @@
 },
 {
 "surface": "puruṣārthaikakāraṇam",
-"quick_gloss": "human-aim-single-cause"
+"quick_gloss": "human-purpose-one-cause"
 }
 ]
 },
@@ -429,12 +429,8 @@
 "quick_gloss": "with-affection"
 },
 {
-"surface": "mahat",
-"quick_gloss": "great"
-},
-{
-"surface": "saukhyaṃ",
-"quick_gloss": "happiness"
+"surface": "mahatsaukhyaṃ",
+"quick_gloss": "great-happiness"
 },
 {
 "surface": "prajāyate",
@@ -455,7 +451,7 @@
 },
 {
 "surface": "tadānukūlyāya",
-"quick_gloss": "for-that-favor"
+"quick_gloss": "for-favor"
 },
 {
 "surface": "svānukūlyaṃ",
@@ -475,16 +471,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "āliṃganacchalena",
+"surface": "āliṃganacchalenaiva",
 "quick_gloss": "by-embrace-pretext"
 },
 {
-"surface": "eva",
-"quick_gloss": "eva"
-},
-{
 "surface": "sukhaṃ",
-"quick_gloss": "happily"
+"quick_gloss": "happiness"
 },
 {
 "surface": "saṃvāhanaṃ",
@@ -505,11 +497,7 @@
 "tokens": [
 {
 "surface": "ādāyalimpec",
-"quick_gloss": "should-anoint-foot"
-},
-{
-"surface": "caraṇe",
-"quick_gloss": "caraṇe"
+"quick_gloss": "should-anoint-feet"
 },
 {
 "surface": "dūtyāḥ",
@@ -521,7 +509,7 @@
 },
 {
 "surface": "nānyagā",
-"quick_gloss": "not-other-goer"
+"quick_gloss": "not-other-going"
 },
 {
 "surface": "bhavet",
@@ -537,8 +525,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "jugupsamānaḥ",
-"quick_gloss": "disgusted"
+"surface": "jugupsamāno",
+"quick_gloss": "being-disgusted"
 },
 {
 "surface": "na",
@@ -571,7 +559,7 @@
 "tokens": [
 {
 "surface": "satilokeṣu",
-"quick_gloss": "in-true-worlds"
+"quick_gloss": "in-worlds"
 },
 {
 "surface": "saṃcāram",
@@ -586,12 +574,8 @@
 "quick_gloss": "ca"
 },
 {
-"surface": "pade",
-"quick_gloss": "step"
-},
-{
-"surface": "pade",
-"quick_gloss": "step"
+"surface": "pade pade",
+"quick_gloss": "at-each-step"
 }
 ]
 },
@@ -603,8 +587,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "vividhaiḥ",
-"quick_gloss": "with-various"
+"surface": "vividaiḥ",
+"quick_gloss": "by-various"
 },
 {
 "surface": "sarasaiḥ",
@@ -637,19 +621,15 @@
 "tokens": [
 {
 "surface": "udvarttanaiḥ",
-"quick_gloss": "with-ointments"
+"quick_gloss": "by-massages"
 },
 {
-"surface": "ca",
-"quick_gloss": "ca"
+"surface": "catāṃbūlair",
+"quick_gloss": "with-betel"
 },
 {
-"surface": "tāṃbūlaiḥ",
-"quick_gloss": "betel"
-},
-{
-"surface": "aṃjanaiḥ",
-"quick_gloss": "anjanas"
+"surface": "aṃjanair",
+"quick_gloss": "with-collyrium"
 },
 {
 "surface": "mukhavāsitaiḥ",
@@ -665,8 +645,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "raṃjayet",
-"quick_gloss": "should-please"
+"surface": "raṃjayed",
+"quick_gloss": "should-color"
 },
 {
 "surface": "ramaṇīṃ",
@@ -677,8 +657,8 @@
 "quick_gloss": "wise"
 },
 {
-"surface": "bhogaiḥ",
-"quick_gloss": "with-enjoyments"
+"surface": "bhogair",
+"quick_gloss": "by-enjoyments"
 },
 {
 "surface": "dīptaiḥ",
@@ -707,7 +687,7 @@
 },
 {
 "surface": "hiramanā",
-"quick_gloss": "cheerful-minded"
+"quick_gloss": "pleased"
 },
 {
 "surface": "eva",
@@ -723,7 +703,7 @@
 },
 {
 "surface": "pācaret",
-"quick_gloss": "should-avoid"
+"quick_gloss": "should-do"
 }
 ]
 },

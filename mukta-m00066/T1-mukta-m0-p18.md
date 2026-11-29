@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p18-v426
-[limbless-powers](anaṃgaśaktayaḥ) [eight](uṣṭau) [indeed](tu) [worship-worthy](pūjanīyāḥ) [by-wise-ones](manīṣibhiḥ)
+[eight+powers](anaṃgaśaktayoṣṭau) [indeed](tu) [to-be-worshipped](pūjanīyā) [by-the-wise](manīṣibhiḥ)
 
 ## mukta-m0-p18-v427
-[limbless-love-limbless](anaṃgamadanānaṃga) [by-love-afflicted](madanāturayā) [with](saha)
+[cupid](anaṃga) [cupid](madana) [cupid](anaṃga) [with-cupid-stricken-woman](madanāturayā) [together](saha)
 
 ## mukta-m0-p18-v428
-[limbless-garlanded](anaṃgamālinī) [and-eight](cāṣṭau) [worship-worthy](pūjanīyā) [by-rite](vidhānataḥ)
+[cupid-garlanded-one](anaṃgamālinī) [and](ca) [eight](aṣṭau) [to-be-worshipped](pūjanīyā) [according-to-rite](vidhānataḥ)
 
 ## mukta-m0-p18-v429
-[bliss-wheel-bliss](ānaṃdacakramānaṃda) [uproar-increasing](kolāhalavivarddhanam)
+[bliss-wheel](ānaṃdacakram) [bliss](ānaṃda) [uproar](kolāhala) [increasing](vivarddhanam)
 
 ## mukta-m0-p18-v430
-[lightning-radiance](taṭitprabhā) [with-joy-cages](samullāsapiṃjaraiḥ) [by-desire-rays](kāmaraśmibhiḥ)
+[lightning-luster](taṭitprabhā) [radiant](samullāsa) [yellowish](piṃjaraiḥ) [with-love-rays](kāmaraśmibhiḥ)
 
 ## mukta-m0-p18-v431
-[limbless-power-agitation](anaṃgaśakti+saṃkṣobhām) [flowed-from-channels](nāḍībhyo+galitaṃ) [new](navam)
+[cupid-power](anaṃgaśakti) [agitation](saṃkṣobhāṃ) [from-channels](nāḍībhyaḥ) [flowing](galitaṃ) [new](navam)
 
 ## mukta-m0-p18-v432
-[love-stream-flood](śṛṃgāravāhinī+pūra) [full-passion](pūrṇarāgāṃ) [red](kurāruṇam)
+[erotic-stream](śṛṃgāravāhinī) [full](pūra) [full-of-passion](pūrṇarāgāṃ) [reddish](kurāruṇam)
 
 ## mukta-m0-p18-v433
-[love-fluid-abundance](manmathadrava+saṃdoha) [enjoyed](juṣṭam) [by-meaning-distinctions](arthaprabhedanaiḥ)
+[cupid-fluid](manmathadrava) [abundance](saṃdoha) [endowed-with](juṣṭam) [meaning-distinctions](arthaprabhedanaiḥ)
 
 ## mukta-m0-p18-v434
-[who](kā) [this](iyaṃ) [named-moon-digit](caṃdrakalā+nāma) [where](kutra) [stands](tiṣṭhati) [O-Śaṅkara](śaṃkara)
+[who](keyaṃ) [is-this](caṃdrakalānāma) [where](kutra) [stands](tiṣṭhati) [śaṃkara](śaṃkara)
 
 ## mukta-m0-p18-v435
-[hear](śṛṇu) [named-desire-digit](kāmakalā+nāma) [channel-enjoyment-water-carrying](nāḍī+bhoga+ambu+vāhinī)
+[listen](śṛṇu) [to-cupid-art](kāmakalānāma) [channel-enjoyment](nāḍībhoga) [water-carrying](aṃbuvāhinī)
 
 ## mukta-m0-p18-v436
-[channel-wheel](nāḍī+cakram) [all](samastaṃ) [and](ca) [by-her](tayā) [pervaded](vyāptaṃ) [O-fair-faced](varānane)
+[channel-wheel](nāḍīcakraṃ) [all](samastaṃ) [ca](ca) [by-her](tayā) [pervaded](vyāptaṃ) [fair-faced-one](varānane)
 
 ## mukta-m0-p18-v437
-[some](kāścit) [bliss-carrying](ānaṃda+vāhinyaḥ) [one](ekā) [indeed](eva) [impurity-carrying](malavāhinī)
+[some](kāścid) [bliss-carrying](ānaṃdavāhinya) [one](eka) [thus](evam) [impurity-carrying](malavāhinī)
 
 ## mukta-m0-p18-v438
-[eight](aṣṭau) [enjoyment-water-carrying](bhoga+ambu+vāhinyaḥ) [among-them](tāsu) [moon-digit](caṃdrakalā) [supreme](parā)
+[eight](aṣṭau) [enjoyment-water-carrying](bhogāṃbuvāhinyaḥ) [in-them](tāsu) [moon-digit](caṃdrakalā) [supreme](parā)
 
 ## mukta-m0-p18-v439
-[moon-streak](caṃdrarekhā) [moon-possessing](caṃdravatī) [and](tathā) [moon-great-rise](caṃdramahodayā)
+[moon-streak](caṃdrarekhā) [moon-possessing](caṃdravatī) [thus](tathā) [moon-rising](caṃdramahodayā)
 
 ## mukta-m0-p18-v440
-[these](etāḥ) [enjoyment-water-carrying](bhoga+ambu+vāhinyaḥ) [by-own-parts](svāṃśaiḥ) [moon-digit-supported](caṃdrakalā+āśritāḥ)
+[these](etāḥ) [enjoyment-water-carrying](bhogāṃbuvāhinyaḥ) [by-their-own-parts](svāṃśaiḥ) [moon-digits](caṃdrakalāḥ) [resorted-to](śritāḥ)
 
 ## mukta-m0-p18-v441
-[principal-being](pradhāna+bhūtā) [shining-lightning-garland](vilasat+vidyut+dāma) [equal-radiance](sama+prabhā)
+[principal](pradhānabhūtā) [shining](vilasad) [lightning-garland](vidyuddāma) [equal-luster](samaprabhā)
 
 ## mukta-m0-p18-v442
-[all-channel-root-being](sarva+nāḍī+mūla+bhūtam) [navel-wheel](nābhi+cakram) [supported](samāśritā)
+[all-channels-root](sarvanāḍīmūlabhūtaṃ) [navel-wheel](nābhicakraṃ) [resorted-to](samāśritā)
 
 ## mukta-m0-p18-v443
-[its-mouth-opening](tan+mukha+udghāṭanam) [in-world](loke) [rare](durlabhaṃ) [O-supreme-lady](parameśvari)
+[its](tan) [mouth](mukha) [opening](udghāṭanaṃ) [in-world](loke) [rare](durlabhaṃ) [supreme-goddess](parameśvari)
 
 ## mukta-m0-p18-v444
-[of-two-three](dvi+trāṇām) [indeed](eva) [arises](jāyeta) [among-thousands](sahasreṣu) [then](atha) [among-Kaulas](kauliṣu)
+[of-two-or-three](dvitrāṇām) [indeed](eva) [would-be-born](jāyeta) [among-thousands](sahasreṣu) [then](atha) [of-kaulikas](kauliṣu)
 
 ## mukta-m0-p18-v445
-[whose](yasya) [linga-lord-union](liṃga+īśvara+āseka) [once](sakṛt) [or](vā) [even](api) [in-birth](janmani)
+[whose](yasya) [liṅga-lord](liṃgesvara) [union](āseka) [once](sakṛt) [or](vā) [birth](janmani)
 
 ## mukta-m0-p18-v446
-[of-ineffable](anirvācyasya) [liberation-path](nirvāṇa+padavī) [unattainable](nadaviyasī)
+[of-the-ineffable](anirvācyasya) [liberation](nirvāṇa) [path](padavī) [unobstructed](nadaviyasī)
 
 ## mukta-m0-p18-v447
-[of-convention](samayasya) [from-knowledge](parijñānāt) [of-courtesy](upacārasya) [from-imagining](kalpanāt)
+[of-convention](samayasya) [knowledge](parijñānāt) [from-ritual](upacārasya) [arrangement](kalpanāt)
 
 ## mukta-m0-p18-v448
-[sometimes](kadācit) [somewhere](kvacid) [opening](unmeṣam) [mouth-opening-mark](mukha+udghāṭana+lakṣaṇam)
+[sometimes](kadācit) [somewhere](kvacid) [manifestation](unmeṣaṃ) [mouth-opening-mark](mukhodghāṭanalakṣaṇam)
 
 ## mukta-m0-p18-v449
-[for-that-purpose](tad+arthāni) [indeed](eva) [scriptures](śāstrāṇi) [for-that-purpose](tad+arthāḥ) [and](ca) [activities](pravṛttayaḥ)
+[for-that-purpose](tadarthāni) [indeed](eva) [scriptures](śāstrāṇi) [for-that-purpose](tadarthāḥ) [ca](ca) [activities](pravṛttayaḥ)
 
 ## mukta-m0-p18-v450
-[therefore](tasmāt) [in-moon-digit-channel](caṃdrakalā+nāḍyām) [enjoyment-nectar-great-ocean](bhoga+amṛta+mahā+udadhim)
+[therefore](tasmāt) [moon-digit-channel](caṃdrakalānāḍyāṃ) [enjoyment-nectar-ocean](bhogāmṛtamahodadhim)
