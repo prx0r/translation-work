@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p23-v551
-[bliss-tantra](ānaṃdataṃtre) [and-in-this](caivāsmin) [four](catvāraḥ) [declared-supreme](paramīritāḥ)
+[bliss-tantra](ānaṃdataṃtre) [and](ca) [in-this](ivāsmin) [four](catvāraḥ) [declared](paramīritāḥ) [variant]( [kh: -taḥ])
 
 ## mukta-m0-p23-v552
-[therefore](tasmāccatvāra) [delights](ullāsā) [here](iha) [proclaimed](proktā) [great-lady](maheśvari)
+[therefore](tasmāccatvāra) [four](ullāsā) [here](iha) [spoken](proktā) [goddess](maheśvari) [variant]( [kh: -rī])
 
 ## mukta-m0-p23-v553
-[therefore](tasmādānaṃda) [worship](pūjāyā) [garlanded](mālaṃvyaṃte) [but](tu) [not](na) [three](trayaḥ)
+[therefore](tasmādānaṃda) [worship](pūjāyā) [garlanded](mālaṃvyaṃte) [not](na) [three](trayaḥ)
 
 ## mukta-m0-p23-v554
-[thus](tathā) [thus](tathā) [supreme-bliss](parānaṃda) [lord-knowledge](nāthavidyāṃ) [reflect](parāmṛśet)
+[thus](tathā) [thus](tathā) [supreme-bliss](parānaṃda) [lord-knowledge](nāthavidyāṃ) [touch](parāmṛśet)
 
 ## mukta-m0-p23-v555
 [messenger](dūtyā) [kindled](saṃdhukṣita) [self](svātmā) [bliss-form](naṃdamūrttiṃ) [guru](guruṃ) [remember](smaret)
 
 ## mukta-m0-p23-v556
-[twelve-end-gone](dvādaśāṃtagate) [red-white-foot](raktaśuklapāde) [place](vinikṣipet)
+[twelve-ended](dvādaśāṃtagate) [red-white](raktaśuklapāde) [place](vinikṣipet)
 
 ## mukta-m0-p23-v557
-[Shiva-state-empire](śivatvasāmrājya) [foot-consecrated](padābhiṣiktaṃ) [own](svaṃ) [contemplate](viciṃtayet)
+[shiva-sovereignty](śivatvasāmrājya) [foot](padābhiṣiktaṃ) [own](svaṃviciṃtayet)
 
 ## mukta-m0-p23-v558
-[seeing](paśyan) [limb-sprout-tooth](pratyaṃgamaṃkūradanaṃ) [mind-rising](gottuṃgamānasaḥ)
+[seeing](paśyan) [limb](pratyaṃgamaṃkūradanaṃ) [gottuṃga](gottuṃgamānasaḥ)
 
 ## mukta-m0-p23-v559
-[as](yathā) [youth-delight](yauvanamullāsaṃ) [obtains](saṃprāpnoti) [mother](aṃba) [messenger](dūtikā)
+[as](yathā) [youth](yauvanamullāsaṃ) [attains](saṃprāpnotyaṃba) [messenger](dūtikā)
 
 ## mukta-m0-p23-v560
-[gazing-pleasure](ālokaneratiḥ) [directly](sākṣāt) [smile](smite) [awakens](jāgarti) [Ganges](jāhnavī)
+[gaze](ālokaneratiḥ) [direct](sākṣāt) [smile](smite) [awakens](jāgarti) [jahnavi](jāhnavī) [variant]( [kh: jāhvavī])
 
 ## mukta-m0-p23-v561
-[Ashvins](aśvinau) [nose-region](nāsikābhāge) [and](tvoṣṭhe) [lip](ca) [supreme-nectar](paramāmṛtam)
+[ashvins](aśvinau) [nose](nāsikābhāge) [lip](tvoṣṭhe) [supreme-nectar](ca paramāmṛtam)
 
 ## mukta-m0-p23-v562
-[sweat](svede) [and](ca) [Varuni](vāruṇī) [goddess](devī) [desire-lord](kāmanāthastvahaṃ) [made](kṛtau)
+[sweat](svede) [varuni](ca vāruṇī) [goddess](devī) [desire-lord](kāmanāthastvahaṃ) [made](kṛtau)
 
 ## mukta-m0-p23-v563
-[breasts-two](stanadvaye) [Meru-mountain](merugirirnniḥ) [soundless](śabdaṃ) [Brahman-middle](brahmamadhyame)
+[breasts](stanadvaye) [meru](merugirirnniḥ) [silent](śabdaṃ) [brahma-middle](brahmamadhyame)
 
 ## mukta-m0-p23-v564
-[three-folds](valitraye) [and](ca) [three-worlds](trailokyaṃ) [navel-womb](nābhigarbhe) [cave-mother](guhāṃbikā)
+[three-folds](valitraye) [three-worlds](ca trailokyaṃ) [navel-womb](nābhigarbhe) [cave-mother](guhāṃbikā)
 
 ## mukta-m0-p23-v565
-[nails](nakheṣu) [cool](śītāṃ) [moon](śu) [arm-root](kalādormmūleṃ) [hook-deity](kuśadevatāḥ)
+[nails](nakheṣu) [cool](śītāṃ) [kalas](śu kalādormmūleṃkuśadevatāḥ)
 
 ## mukta-m0-p23-v566
-[Kaveri](kāverī) [and-indeed](caiva) [exhalation](niśvāse) [cow-service](godāsītkāra) [action](karmaṇi)
+[kaveri](kāverī) [breath](caiva niśvāse) [goda](godāsītkāra) [action](karmaṇi)
 
 ## mukta-m0-p23-v567
-[pure-saliva-actions](amalālāpakṛtyeṣu) [mind-rest](cittaviśrāṃti) [leader](nāyakā)
+[pure](amalālāpakṛtyeṣu) [mind-rest](cittaviśrāṃti) [leader](nāyakā)
 
 ## mukta-m0-p23-v568
-[speech-lord](vākptiḥ) [pleasure-hum](sukhahuṃkāre) [speech-lord](gīṣpatīkā) [sound](kukādhvanau)
+[speech](vākptiḥ) [pleasant](sukhahuṃkāre) [gishpati](gīṣpatīkākukādhvanau)
 
 ## mukta-m0-p23-v569
-[Indra](iṃdraścittasamunnatyāmagnirvastu) [mind-elevation](grasītviṣi)
+[indra](iṃdraścittasamunnatyāmagnirvastu) [variant]( [kh: -tyā-agnir-]) [grasps](grasītviṣi)
 
 ## mukta-m0-p23-v570
-[hand-etc-movement](hastādicālane) [sacrifice](yajñastvāśleṣe) [embrace](yajñapūruṣaḥ)
+[hands](hastādicālane) [sacrifice](yajñastvāśleṣe) [sacrifice-person](yajñapūruṣaḥ)
 
 ## mukta-m0-p23-v571
-[dance](lāsyaṃ) [and](ca) [Tandava](tāṃḍavaṃ) [goddess](devi) [her](tasyā) [body-etc](dehādi) [whirling](ghūrṇane)
+[dance](lāsyaṃ) [tandava](ca tāṃḍavaṃ) [goddess](devi) [her](tasyā) [body](dehādi) [whirling](ghūrṇane)
 
 ## mukta-m0-p23-v572
-[those-all](tānisarvāṇi) [occur](varttate) [her](tasyā) [mouthful-substance](gaṃḍūṣavastuni)
+[those](tānisarvāṇi) [exist](varttate) [variant]( [kh: varttaṃte]) [her](tasyāgaṃḍūṣavastuni)
 
 ## mukta-m0-p23-v573
-[that-fruit](tatphalaṃ) [obtains](labhate) [messenger](dūtī) [nectar-mouthful](sudhāgaṃḍūṣa) [by-taking](sevanāt)
+[that](tatphalaṃ) [obtains](labhate) [messenger](dūtī) [nectar-sip](sudhāgaṃḍūṣa) [drinking](sevanāt) [variant]( [kh: seva * ?])
 
 ## mukta-m0-p23-v574
-[mouthful-first](gaṃḍūṣamādiraṃ) [goddess](devī) [hero's-bliss](vīrasyānaṃda) [increasing](varddhanam)
+[sip](gaṃḍūṣamādiraṃ) [variant]( [kh: gaṃḍūṣaṃ-]) [goddess](devī) [hero](vīrasyānaṃda) [increases](varddhanam)
 
 ## mukta-m0-p23-v575
-[ever-moist-nectar](nityaklinnāsudhā) [goddess](devī) [love](rati) [pleasure](prītiśca) [and-that-lotus](tadbhage)
+[ever-wet](nityaklinnāsudhā) [goddess](devī) [desire](rati) [love](prītiśca) [her-part](tadbhage)
