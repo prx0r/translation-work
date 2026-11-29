@@ -5,73 +5,73 @@
 [sasaptadaśabhiḥ](sasaptadaśabhiḥ) [ca](ca) [aṃśaiḥ](aṃśaiḥ) [paridhiḥ](paridhiḥ) [syāt](syāt) [samāṃśake](samāṃśake)
 
 ## mukta-m0-p27-v652
-[sārdha](sārdha) [dvi](dvi) [tribhujaiḥ](tribhujaiḥ) [viṣṇuḥ](viṣṇuḥ) [sāṅghri](sāṅghri) [eka](eka) [tribhujaiḥ](tribhujaiḥ) [haraḥ](haraḥ)
+[sārdha-dvi-tribhujaiḥ](sārdhadvitribhujaiḥ) [viṣṇuḥ](viṣṇuḥ) [sāṅghri-eka-tribhujaiḥ](sāṅghryekatribhujair) [haraḥ](haraḥ)
 
 ## mukta-m0-p27-v653
-[yava](yava) [garbhe](garbhe) [bhavet](bhavet) [puṣṭiḥ](puṣṭiḥ) [pāna](pāna) [annaṃ](annaṃ) [jaṭhara](jaṭhara) [unnate](unnate)
+[yava-garbhe](yavagarbhe) [bhavet](bhavet) [puṣṭiḥ](puṣṭiḥ) [pāna](pāna) [annaṃ](annaṃ) [jaṭhara-unnate](jaṭharonnate)
 
 ## mukta-m0-p27-v654
-[sama](sama) [kukṣau](kukṣau) [bhayaṃ](bhayaṃ) [hanyāt](hanyāt) [sthūla](sthūla) [mūle](mūle) [tu](tu) [arogatā](arogatā)
+[sama-kukṣau](samakukṣau) [bhayaṃ](bhayaṃ) [hanyāt](hanyāt) [sthūla-mūle](sthūlamūle) [tu](tu) [arogatā](arogatā)
 
 ## mukta-m0-p27-v655
-[nimne](nimne) [ca](ca) [luñcite](luñcite) [kuryāt](kuryāt) [dhana](dhana) [dhānya](dhānya) [vināśanam](vināśanam)
+[nimne](nimne) [ca](ca) [luñcite](luñcite) [kuryāt](kuryāt) [dhana-dhānya-vināśanam](dhanadhānyavināśanam)
 
 ## mukta-m0-p27-v656
-[chidra](chidra) [anvitam](anvitam) [ca](ca) [sadbhāryā](sadbhāryā) [lalāṭe](lalāṭe) [nimnaka](nimnaka) [sutam](sutam)
+[chidra-anvitam](chidrānvitaṃ) [ca](ca) [sad-bhāyā](sadbhāyā) [lalāṭe](lalāṭe) [nimnaka](nimnaka) [sutam](sutam)
 
 ## mukta-m0-p27-v657
-[madhye](madhye) [kṛśaṃ](kṛśaṃ) [ca](ca) [śokāya](śokāya) [durbhikṣa](durbhikṣa) [dama](dama) [adhaḥ](adhaḥ) [kṛśam](kṛśam)
+[madhye](madhye) [kṛśaṃ](kṛśaṃ) [ca](ca) [śokāya](śokāya) [durbhikṣa-dam](durbhikṣadam) [adhaḥ](adhaḥ) [kṛśam](kṛśam)
 
 ## mukta-m0-p27-v658
-[vraṇita](vraṇita) [āmaya](āmaya) [vṛddhiḥ](vṛddhiḥ) [ca](ca) [durbhikṣaṃ](durbhikṣaṃ) [ca](ca) [ati](ati) [koṭare](koṭare)
+[vraṇita-āmaya-vṛddhiḥ](vraṇitāmayavṛddhiśca) [ca](ca) [durbhikṣaṃ](durbhikṣaṃ) [ca](ca) [ati-koṭare](ātikoṭare)
 
 ## mukta-m0-p27-v659
-[dhana](dhana) [ghnaṃ](ghnaṃ) [pṛṣṭha](pṛṣṭha) [nimnaṃ](nimnaṃ) [syāt](syāt) [rogaṃ](rogaṃ) [pārśve](pārśve) [tathā](tathā) [udare](udare)
+[dhana-ghnaṃ](dhanaghnaṃ) [pṛṣṭha-nimnaṃ](pṛṣṭhanimnaṃ) [syāt](syāt) [rogaṃ](rogaṃ) [pārśve](pārśve) [tathā](tathā) [udare](udare)
 
 ## mukta-m0-p27-v660
-[samyak](samyak) [su](su) [nirvraṇaṃ](nirvraṇaṃ) [dhautaṃ](dhautaṃ) [tadā](tadā) [cinhāni](cinhāni) [lakṣayet](lakṣayet)
+[samyak](samyak) [su-nirvraṇaṃ](sunirvraṇaṃ) [dhautaṃ](dhautaṃ) [tadā](tadā) [cinhāni](cinhāni) [lakṣayet](lakṣayet)
 
 ## mukta-m0-p27-v661
-[makara](makara) [ādarśa](ādarśa) [cāpa](cāpa) [ubhiḥ](ubhiḥ) [srak](srak) [maṇḍala](maṇḍala) [toraṇāḥ](toraṇāḥ)
+[makara-ādarśa-cāpobhiḥ](makarādarśacāpobhiḥ) [srak-kamaṇḍalu-toraṇāḥ](srakkamaṇḍalutoraṇāḥ)
 
 ## mukta-m0-p27-v662
-[śrīvatsa](śrīvatsa) [nandikāvarta](nandikāvarta) [ratha](ratha) [hāra](hāra) [ebha](ebha) [bhūṣaṇaiḥ](bhūṣaṇaiḥ)
+[śrīvatsa-nandikā-āvarta-ratha-hāra-ibha-bhūṣaṇaiḥ](śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
 
 ## mukta-m0-p27-v663
-[mayūra](mayūra) [vāji](vāji) [vāsobhiḥ](vāsobhiḥ) [taru](taru) [vajra](vajra) [pavitrakāḥ](pavitrakāḥ)
+[mayūra-vāji-vāsobhiḥ](mayūravājivāsobhiḥ) [taru-vajra-pavitrakāḥ](taruvajrapavitrakāḥ)
 
 ## mukta-m0-p27-v664
-[liṅga](liṅga) [aṅge](aṅge) [yatra tatra](yatra tatra) [syāt](syāt) [nṛpa](nṛpa) [rāṣṭra](rāṣṭra) [vivṛddhi](vivṛddhi) [dāḥ](dāḥ)
+[liṅga-aṅge](liṅgāṅge) [yatra](yatra) [tatra](tatra) [syāt](syāt) [nṛpa-rāṣṭra-vivṛddhi-dāḥ](nṛparāṣṭravivṛddhidāḥ)
 
 ## mukta-m0-p27-v665
-[karaṅka](karaṅka) [kaṅka](kaṅka) [gṛdhra](gṛdhra) [ahi](ahi) [śyena](śyena) [kāka](kāka) [khara](khara) [ākhubhiḥ](ākhubhiḥ)
+[karaṅka-kaṅka-gṛdhra-ahi-śyena-kāka-khara-ākhubhiḥ](karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
 
 ## mukta-m0-p27-v666
-[yajamāna](yajamāna) [prajā](prajā) [rājñāṃ](rājñāṃ) [liṅgaṃ](liṅgaṃ) [bhī](bhī) [śoka](śoka) [kadāyakam](kadāyakam)
+[yajamāna-prajā-rājñāṃ](yajamānaprajārājñāṃ) [liṅgaṃ](liṅgaṃ) [bhīḥ](bhīḥ) [śoka](śoka) [kadāyakam](kadāyakam)
 
 ## mukta-m0-p27-v667
-[ete](ete) [ca](ca) [pārthivā](pārthivā) [varṇā](varṇā) [liṅga](liṅga) [cinhāni](cinhāni) [bhūtaye](bhūtaye)
+[ete](ete) [ca](ca) [pārthivāḥ](pārthivā) [varṇāḥ](varṇā) [liṅga-cinhāni](liṅgacinhāni) [bhūtaye](bhūtaye)
 
 ## mukta-m0-p27-v668
-[ete](ete) [ca](ca) [vāruṇā](vāruṇā) [varṇā](varṇā) [prajā](prajā) [āyur](āyur) [dhana](dhana) [lābha](lābha) [dāḥ](dāḥ)
+[ete](ete) [ca](ca) [vāruṇāḥ](vāruṇā) [varṇāḥ](varṇā) [prajā-āyuḥ-dhana-lābha-dāḥ](prajāyurdhanalābhadāḥ)
 
 ## mukta-m0-p27-v669
-[āgneyā](āgneyā) [agni](agni) [santrāsa](santrāsa) [durbhikṣa](durbhikṣa) [vyādhi](vyādhi) [vardhanāḥ](vardhanāḥ)
+[āgneyāḥ](āgneyā) [agni-santrāsa-durbhikṣa-vyādhi-vardhanāḥ](agnisantrāsadurbhikṣavyādhivardhanāḥ)
 
 ## mukta-m0-p27-v670
-[vāyavyā](vāyavyā) [vāyu](vāyu) [santrāsa](santrāsa) [kalaha](kalaha) [ādvega](ādvega) [kārakāḥ](kārakāḥ)
+[vāyavyāḥ](vāyavyā) [vāyu-santrāsa-kalaha-ādvega-kārakāḥ](vāyusantrāsakalahādvegakārakāḥ)
 
 ## mukta-m0-p27-v671
-[sādhane](sādhane) [ca](ca) [astra](astra) [liṅgaṃ](liṅgaṃ) [ca](ca) [dig](dig) [liṅgaṃ](liṅgaṃ) [ca](ca) [eva](eva) [vakṣyate](vakṣyate)
+[sādhane](sādhane) [ca](ca) [astra-liṅgaṃ](astriliṅgaṃ) [ca](ca) [dig-liṅgaṃ](digliṅgaṃ) [ca](ca) [eva](eva) [vakṣyate](vakṣyate)
 
 ## mukta-m0-p27-v672
-[tryasraṃ](tryasraṃ) [ca](ca) [aśeṣa](aśeṣa) [siddhi](siddhi) [arthaṃ](arthaṃ) [vedāsraṃ](vedāsraṃ) [ca](ca) [īpsita](īpsita) [pradam](pradam)
+[tryasraṃ](tryasraṃ) [ca](ca) [aśeṣa-siddhi-artham](aśeṣasiddhyarthaṃ) [veda-asraṃ](vedāsraṃ) [ca](ca) [īpsita-pradam](īpsitapradam)
 
 ## mukta-m0-p27-v673
-[saptāsraṃ](saptāsraṃ) [dveṣa](dveṣa) [kṛt](kṛt) [khyātam](khyātam) [aṣṭāsraṃ](aṣṭāsraṃ) [kīrti](kīrti) [vardhanam](vardhanam)
+[saptāsraṃ](saptāsraṃ) [dveṣa-kṛt](dveṣakṛt) [khyātam](khyātam) [aṣṭāsraṃ](aṣṭāsraṃ) [kīrti-vardhanam](kīrtivardhanam)
 
 ## mukta-m0-p27-v674
-[rudrāsraṃ](rudrāsraṃ) [roga](roga) [vṛddhi](vṛddhi) [arthaṃ](arthaṃ) [bhaya](bhaya) [ghnaṃ](ghnaṃ) [dvādaśāsrakam](dvādaśāsrakam)
+[rudra-asraṃ](rudrāsraṃ) [roga-vṛddhi-artham](rogavṛddhyarthaṃ) [bhaya-ghnaṃ](bhayaghnaṃ) [dvādaśa-asrakam](dvādaśāsrakam)
 
 ## mukta-m0-p27-v675
-[tithi](tithi) [asraṃ](asraṃ) [puṇya](puṇya) [kṛt](kṛt) [liṅgaṃ](liṅgaṃ) [vikāra](vikāra) [asraṃ](asraṃ) [sukha](sukha) [pradam](pradam)
+[tithi-asraṃ](tithyasraṃ) [puṇya-kṛt](puṇyakṛt) [liṅgaṃ](liṅgaṃ) [vikāra-asraṃ](vikārāsraṃ) [sukha-pradam](sukhapradam)
