@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p04-v76
-[on-ground](sthaṇḍile) [in-circle](maṇḍale) [worshipable](pūjya) [may-be](syāt) [initiation+establishment+etc](dīkṣāsthāpanādike)
+[sthaṇḍile](sthaṇḍile) [maṇḍale](maṇḍale) [pūjya](pūjya) [syāddīkṣāsthāpanādike](syāddīkṣāsthāpanādike)
 
 ## mukta-m0-p04-v77
-[lord-honoring](prabhumānapradaṃ) [conch](śāṅkhaṃ) [army+cut+tusk-born](sainyacchinnāgadantajam)
+[prabhumānapradaṃ](prabhumānapradaṃ) [śāṅkhaṃ](śāṅkhaṃ) [sainyacchinnāgadantajam](sainyacchinnāgadantajam)
 
 ## mukta-m0-p04-v78
-[atom-etc-king-born](aṇimādinṛkulyottham) [mutual+half-month](anyonyabdārdhataḥ) [always](sadā)
+[aṇimādinṛkulyotthamanyonyabdārdhataḥ](aṇimādinṛkulyotthamanyonyabdārdhataḥ) [sadā](sadā)
 
 ## mukta-m0-p04-v79
-[rice-flour-born](śālipiṣṭodbhavaṃ) [for-nourishment](puṣṭyai) [sixty-day-rice](ṣāṣṭikaṃ) [nourishment-increasing](puṣṭivardhanam)
+[śālipiṣṭodbhavaṃ](śālipiṣṭodbhavaṃ) [puṣṭyai](puṣṭyai) [ṣāṣṭikaṃ](ṣāṣṭikaṃ) [puṣṭivardhanam](puṣṭivardhanam)
 
 ## mukta-m0-p04-v80
-[enemy-splitting](ripubhedakaraṃ) [mung-born](maudgaṃ) [woman-giving](strīdaṃ) [shyamaka-born](śyāmākasambhavam)
+[ripubhedakaraṃ](ripubhedakaraṃ) [maudgaṃ](maudgaṃ) [strīdaṃ](strīdaṃ) [śyāmākasambhavam](śyāmākasambhavam)
 
 ## mukta-m0-p04-v81
-[pleasure-making](sukhakṛt) [not-churned](nāvanītaṃ) [then](tu) [cow-dung](gomayaṃ) [disease-destroying](roganāśanam)
+[sukhakṛnnāvanītaṃ](sukhakṛnnāvanītaṃ) [tu](tu) [gomayaṃ](gomayaṃ) [roganāśanam](roganāśanam)
 
 ## mukta-m0-p04-v82
-[various-fruit-born](nānāphalodbhavaṃ) [linga](liṅgaṃ) [various-desire-giving](nānākāmapradāyakam)
+[nānāphalodbhavaṃ](nānāphalodbhavaṃ) [liṅgaṃ](liṅgaṃ) [nānākāmapradāyakam](nānākāmapradāyakam)
 
 ## mukta-m0-p04-v83
-[for-uprooting](uccāṭane) [dust-born](pāṃśavyaṃ) [root](maulaṃ) [enemy-destruction-bringing](śatrukṣayāvaham)
+[uccāṭane](uccāṭane) [tu](tu) [pāṃśavyaṃ](pāṃśavyaṃ) [maulaṃ](maulaṃ) [śatrukṣayāvaham](śatrukṣayāvaham)
 
 ## mukta-m0-p04-v84
-[city-agitating](purakṣobhakaraṃ) [citizen](pauraṃ) [asafoetida](rāmaṭhaṃ) [harshness-making](caugryakārakam)
+[purakṣobhakaraṃ](purakṣobhakaraṃ) [pauraṃ](pauraṃ) [rāmaṭhaṃ](rāmaṭhaṃ) [caugryakārakam](caugryakārakam)
 
 ## mukta-m0-p04-v85
-[clay-image-born](mṛdbimbodbhavam) [desired-aim](iṣṭārthaṃ) [anointing](lepāt) [may-be](syuḥ) [all-prosperities](sarvasaṃpadaḥ)
+[mṛdbimbodbhavamiṣṭārthaṃ](mṛdbimbodbhavamiṣṭārthaṃ) [lepātsyuḥ](lepātsyuḥ) [sarvasaṃpadaḥ](sarvasaṃpadaḥ)
 
 ## mukta-m0-p04-v86
-[so-long](tāvat) [time](kāla) [then](tu) [worshiping](saṃpūya) [releasing](visṛjya) [those](tāni) [who](ke) [throws](kṣipet)
+[tāvatkāla](tāvatkāla) [tu](tu) [saṃpūya](saṃpūya) [visṛjya](visṛjya) [tāni](tāni) [ke](ke) [kṣipet](kṣipet)
 
 ## mukta-m0-p04-v87
-[boiling-down](niṣkvāthya) [cloth](paṭam) [anointing](ālepya) [drying](saṃśoṣya) [wiping](pārimārjya) [and](ca)
+[niṣkvāthya](niṣkvāthya) [paṭamālepya](paṭamālepya) [saṃśoṣya](saṃśoṣya) [pārimārjya](pārimārjya) [ca](ca)
 
 ## mukta-m0-p04-v88
-[metals+bilva+juices](dhātubilvarasair) [drawing](lekhyaṃ) [threefold](tridhā) [linga](liṅgaṃ) [on-cloth-etc](paṭādike)
+[dhātubilvarasairlekhyaṃ](dhātubilvarasairlekhyaṃ) [tridhā](tridhā) [liṅgaṃ](liṅgaṃ) [paṭādike](paṭādike)
 
 ## mukta-m0-p04-v89
-[strength-revolution-desire](balasaṃvartanīcchāyā) [sight](dṛṣṭi) [being](bhāvāśritā) [always](sadā)
+[balasaṃvartanīcchāyā](balasaṃvartanīcchāyā) [dṛṣṭi](dṛṣṭi) [bhāvāśritā](bhāvāśritā) [sadā](sadā)
 
 ## mukta-m0-p04-v90
-[compassionate](karuṇā) [wonderful](adbhuta) [peaceful](śāntāḥ) [and](ca) [nine-moods-possessed](navabhāvātmikāḥ) [sometimes](kvacit)
+[karuṇādbhutaśāntāśca](karuṇādbhutaśāntāśca) [navabhāvātmikāḥ](navabhāvātmikāḥ) [kvacit](kvacit)
 
 ## mukta-m0-p04-v91
-[by-own-will](svecchayā) [worship](pūjayed) [this](etan) [clay-made](mṛnmayāni) [is-said](ucyate) [now](adhunā)
+[svecchayā](svecchayā) [pūjayedetanmṛnmayānyucyate](pūjayedetanmṛnmayānyucyate) [adhunā](adhunā)
 
 ## mukta-m0-p04-v92
-[immediate-mantra](sadyomantreṇa) [and](ca) [unripe](apakvaṃ) [in-order](kramāt) [nine-finger-etc](navakarādikam)
+[sadyomantreṇa](sadyomantreṇa) [cāpakvaṃ](cāpakvaṃ) [kramānnavakarādikam](kramānnavakarādikam)
 
 ## mukta-m0-p04-v93
-[by-brahmin-etc-castes](dvijādijātibhiḥ) [clays](mṛdbhiḥ) [unmanifest-etc](avyaktādi) [by-desire](ca) [kāmataḥ]
+[dvijādijātibhirmṛdbhiravyaktādi](dvijādijātibhirmṛdbhiravyaktādi) [ca](ca) [kāmataḥ](kāmataḥ)
 
 ## mukta-m0-p04-v94
-[in-wells-tanks-lakes](vāpīkūpataḍāgeṣu) [from-pond](dīrghikāyāḥ) [should-collect](samāharet)
+[vāpīkūpataḍāgeṣu](vāpīkūpataḍāgeṣu) [dīrghikāyāḥ](dīrghikāyāḥ) [samāharet](samāharet)
 
 ## mukta-m0-p04-v95
-[for-nourishment](puṣṭyai) [three-metals-womb](trilohagarbhaṃ) [and](ca) [for-treasury-increase](dhanakoṣavivṛddhaye)
+[puṣṭyai](puṣṭyai) [trilohagarbhaṃ](trilohagarbhaṃ) [ca](ca) [dhanakoṣavivṛddhaye](dhanakoṣavivṛddhaye)
 
 ## mukta-m0-p04-v96
-[left-named](vāmākhyena) [pyre](citāṃ) [having-made](kṛtvā) [fierce](ghoreṇa) [having-burned](paridāhya) [and](ca)
+[vāmākhyena](vāmākhyena) [citāṃ](citāṃ) [kṛtvā](kṛtvā) [ghoreṇa](ghoreṇa) [paridāhya](paridāhya) [ca](ca)
 
 ## mukta-m0-p04-v97
-[by-ishana](īśānena) [having-taken](gṛhītvā) [then](tu) [having-purified](saṃskṛtya) [worship](pūjayet)
+[īśānena](īśānena) [gṛhītvā](gṛhītvā) [tu](tu) [tataḥ](tataḥ) [saṃskṛtya](saṃskṛtya) [pūjayet](pūjayet)
 
 ## mukta-m0-p04-v98
-[sarja+asafoetida+guggulu+gandharasa](sarjahiṅgupuraṃbolam) [sesame-oil](matasītailam) [indeed](eva) [and](ca)
+[sarjahiṅgupuraṃbola](sarjahiṅgupuraṃbola) [matasītailameva](matasītailameva) [ca](ca)
 
 ## mukta-m0-p04-v99
-[in-clay](mṛdi) [having-thrown](kṣiptvā) [having-set](vyavasthāpya) [month](māsaṃ) [that](tāṃ) [having-rubbed](parimṛdya) [and](ca)
+[mṛdi](mṛdi) [kṣiptvā](kṣiptvā) [vyavasthāpya](vyavasthāpya) [māsaṃ](māsaṃ) [tāṃ](tāṃ) [parimṛdya](parimṛdya) [ca](ca)
 
 ## mukta-m0-p04-v100
-[hemp-fiber-possessed](śaṇatatvanvitaṃ) [having-made](katvā) [clay-made](mṛnmayaṃ) [should-form](ghaṭayet) [auspicious](śubham)
+[śaṇatatvanvitaṃ](śaṇatatvanvitaṃ) [katvā](katvā) [mṛnmayaṃ](mṛnmayaṃ) [ghaṭayecchubham](ghaṭayecchubham)
