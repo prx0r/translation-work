@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-[of-most-sinful](pāpiṣṭhānām) [here-conduct](ihācāro) [as](yathā) [by-all-despised](sarvajugupsitam)
+[of-most-sinful](pāpiṣṭhānām) [here](ihācāro) [conduct](yathā) [as](sarvajugupsitam) [universally-abhorred](sarvajugupsitam)
 
 ## mukta-m0-p07-v152
-[does](karoti) [thus-after-death-too](tadvatpretyāpi) [supreme-bliss-happiness](parānaṃdasukhaṃ) [may-be](bhavet)
+[does](karoti) [likewise](tadvatpretyāpi) [after-death](pretyāpi) [even](api) [supreme-bliss-happiness](parānaṃdasukhaṃ) [may-be](bhavet)
 
 ## mukta-m0-p07-v153
-[of-happiness](sukhasya) [origin-not-other](saṃbhavonānya) [by-path](vartmanā) [lotus-eyed](padmalocane)
+[of-happiness](sukhasya) [origin](saṃbhavonānya) [no-other](vartmanā) [by-path](padmalocane) [O-lotus-eyed](padmalocane)
 
 ## mukta-m0-p07-v154
-[that](sa) [indeed](eva) [path-wrong-path](mārgodumārgo) [other](aparaḥ) [is-called](parikīrtitaḥ)
+[that](sa) [indeed](eva) [path](mārgodumārgo) [wrong-path](aparaḥ) [another](parikīrtitaḥ) [declared](parikīrtitaḥ)
 
 ## mukta-m0-p07-v155
-[among-them](teṣu) [everywhere](sarvatra) [by-equality](sāmyena) [linga-bliss](liṃgānaṃdaḥ) [proceeds](pravartate)
+[in-those](teṣu) [everywhere](sarvatra) [with-equality](sāmyena) [liṅga-bliss](liṃgānaṃdaḥ) [proceeds](pravartate)
 
 ## mukta-m0-p07-v156
-[not](na) [indeed](vai) [caste](jātiṃ) [without-corrupt](vināduṣṭām) [in-other-castes](anyajātiṣu) [is-found](vidyate)
+[not](na) [indeed](vai) [caste](jātiṃ) [without](vināduṣṭāmanyajātiṣu) [corrupt](duṣṭām) [in-other-castes](anyajātiṣu) [exists](vidyate)
 
 ## mukta-m0-p07-v157
-[false-pride-arrogance-blind](mithyābhimānadarpāndhā) [false-fault-excess](mithyādoṣāti) [suspicious](śaṃkinī)
+[blinded-by-false-pride](mithyābhimānadarpāndhāmithyādoṣāti) [excessively-suspecting-false-faults](śaṃkinī)
 
 ## mukta-m0-p07-v158
-[animals-birds-beasts-etc](paśupakṣimṛgādyeṣu) [not-such-sequence](naitādṛkkrama) [origin](saṃbhavaḥ)
+[among-animals-birds-beasts-etc](paśupakṣimṛgādyeṣu) [not](naitādṛkkrama) [such](saṃbhavaḥ) [order](saṃbhavaḥ) [origin](saṃbhavaḥ)
 
 ## mukta-m0-p07-v159
-[not](na) [all-castes](sarvajātir) [existing-dependent](vartamānāvalaṃbinī)
+[not](na) [rava-rjā](ravarjā) [all-castes](sarvajātirvarta) [present-dependent](mānāvalaṃbinī)
 
 ## mukta-m0-p07-v160
-[not](na) [word-and-meaning-form](vācyavācakākāra) [scripture-discussion](śāstracarcā) [demonic](piśācikā)
+[not](na) [word-signifier-form](vācyavācakākāra) [scripture-discussion](śāstracarcā) [demonic](piśācikā)
 
 ## mukta-m0-p07-v161
-[not](na) [crookedness](kauṭilyaṃ) [and](ca) [of-mind](manaso) [not](na) [treachery](droho) [not](na) [pride](abhimānatā)
+[not](na) [crookedness](kauṭilyaṃ) [and](ca) [of-mind](manaso) [not](na) [hostility](droho) [not](nābhimānatā) [pride](nābhimānatā)
 
 ## mukta-m0-p07-v162
-[in-sleep-desire](suṣupsāyāṃ) [supreme](paraṃ) [sleep](nidrā) [not-other](nānyaḥ) [any](ko'pi) [mind-fever](manojvaraḥ)
+[in-drowsiness](suṣupsāyāṃ) [supreme](paraṃ) [sleep](nidrā) [not](nānyaḥ) [other](ko'pi) [any](manojvaraḥ) [mental-fever](manojvaraḥ)
 
 ## mukta-m0-p07-v163
-[various-paths-ascent](nānāmārgakṛtārohaḥ) [anywhere](kutrāpya) [firm-support](dṛdalaṃbanaḥ)
+[ascent-made-by-various-paths](nānāmārgakṛtārohaḥ) [anywhere](kutrāpya) [firm-support](dṛdalaṃbanaḥ)
 
 ## mukta-m0-p07-v164
-[therefore](ataḥ) [in-all-castes](sarvāsu jātiṣv) [unbroken](apyakhaṃḍita) [valor](parākramam)
+[therefore](ataḥ) [in-all](sarvāsu) [castes](jātiṣvapyakhaṃḍita) [even](parākramam) [unbroken](parākramam) [valor](parākramam)
 
 ## mukta-m0-p07-v165
-[bliss-lord](ānaṃdanātham) [ruler](īśānaṃ) [not](na) [find](viṃdaṃti) [evil-minded](durāśayāḥ)
+[lord-of-bliss](ānaṃdanāthamīśānaṃ) [ruler](na) [not](viṃdaṃtidurāśayāḥ) [find](viṃdaṃtidurāśayāḥ) [evil-minded](viṃdaṃtidurāśayāḥ)
 
 ## mukta-m0-p07-v166
-[thus-in-bliss-tantra](ityānaṃdatantre) [fourth](caturthaḥ) [chapter](paṭalaḥ)
+[thus](ityānaṃdatantre) [in-Ānanda-Tantra](caturthaḥ) [fourth](paṭalaḥ) [chapter](paṭalaḥ)
 
 ## mukta-m0-p07-v167
-[mantra-bliss](maṃtramānaṃda) [of-goddess](devyāśca) [hear](śruṇu) [hero-served](vīraniṣevite)
+[mantra-bliss](maṃtramānaṃda) [of-goddess](devyāśca) [and](śruṇuvīraniṣevite) [hear](śruṇuvīraniṣevite) [served-by-heroes](śruṇuvīraniṣevite)
 
 ## mukta-m0-p07-v168
-[all-accomplishments-causing](samastasiddhijanaka) [dense-bliss](sāṃdrānaṃda) [great-rise](mahodayaḥ)
+[causing-all-accomplishments](samastasiddhijanakasāṃdrānaṃda) [dense-bliss](mahodayaḥ) [great-rise](mahodayaḥ)
 
 ## mukta-m0-p07-v169
-[lord-thus](nāthāyeti) [word](padaṃ) [after](paścāt) [speak](procyabrūyāṃ) [nine-souled](navātmikām)
+[to-lord](nāthāyeti) [thus](padaṃ) [word](paścāt) [afterwards](procyabrūyāṃ) [said](navātmikām) [I-would-say](navātmikām) [nine-syllabled](navātmikām)
 
 ## mukta-m0-p07-v170
-[om-beginning](praṇavādirmahāmaṃtraḥ) [declared](prokto) [twenty](viṃśati) [letters-possessing](varṇavān)
+[beginning-with-praṇava](praṇavādirmahāmaṃtraḥ) [great-mantra](prokto) [declared](viṃśati) [twenty](varṇavān) [having-letters](varṇavān)
 
 ## mukta-m0-p07-v171
-[nine-soul-couple-named](navātmamithunākhyā) [and](ca) [great-bliss-digit-souled](mahānaṃdakalātmikā)
+[named-nine-soul-couple](navātmamithunākhyā) [and](ca) [consisting-of-great-bliss-digit](mahānaṃdakalātmikā)
 
 ## mukta-m0-p07-v172
-[by-this-similar](anayāsadṛśo) [mantra](maṃtrastv) [by-this-similar](anayāsadṛśaṃ) [austerity](tapaḥ)
+[by-this](anayāsadṛśo) [similar](maṃtrastvanayāsadṛśaṃ) [mantra](tapaḥ) [but](anayāsadṛśaṃ) [by-this](anayāsadṛśaṃ) [similar](tapaḥ) [austerity](tapaḥ)
 
 ## mukta-m0-p07-v173
-[linga-yoni](liṃgayoni) [always-union](sadāsaṃgā) [by-act](kāreṇa) [constantly](satataṃ) [by-me](mayā)
+[liṅga-yoni](liṃgayoni) [always-united](sadāsaṃgā) [by-action](kāreṇasatataṃ) [constantly](mayā) [by-me](mayā)
 
 ## mukta-m0-p07-v174
-[me](māṃ) [without-not-know](vinānaivajānaṃti) [knowledge](vidyāmetāṃ) [great-rise](mahodayām)
+[me](māṃ) [without](vinānaivajānaṃti) [not-indeed](vidyāmetāṃ) [know](mahodayām) [vidyā](mahodayām) [this](mahodayām) [great-rise](mahodayām)
 
 ## mukta-m0-p07-v175
-[taught](upadiṣṭaṃ) [by-me](mayā) [before](pūrvameṣā) [not](sā) [and](ca) [to-Mura-enemy](muradviṣe)
+[taught](upadiṣṭaṃ) [by-me](mayā) [before](pūrvameṣā) [this](sā) [that](ca) [and](muradviṣe) [to-enemy-of-Mura](muradviṣe)
