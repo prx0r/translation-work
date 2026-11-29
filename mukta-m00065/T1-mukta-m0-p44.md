@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-[gloss](rakṣodvitayakumbhīra) [gloss](sarpacakrāsyakaṃ) [gloss](ca) [gloss](bham)
+[rakṣaḥ-two-crocodile](rakṣodvitayakumbhīra) [serpent-wheel-mouth](sarpacakrāsyakaṃ) [and](ca) [bham](bham)
+
 ## mukta-m0-p44-v1077
-[gloss](aśvinau) [gloss](ca) [gloss](yamo) [gloss](vahniḥ) [gloss](prajendrenduharo'ditiḥ)
+[aśvins](aśvinau) [and](ca) [yama](yamo) [fire](vahniḥ) [prajāpati-indra-moon-aditi](prajendrenduharo'ditiḥ)
+
 ## mukta-m0-p44-v1078
-[gloss](tvaṣṭā) [gloss](vāyuḥ) [gloss](surendro'gnirmitrendrau) [gloss](yāvatpāmpatiḥ)
+[tvaṣṭā](tvaṣṭā) [vāyu](vāyuḥ) [surendra](surendro'gnirmitrendrau) [yātudhāna-lord](yāvatpāmpatiḥ)
+
 ## mukta-m0-p44-v1079
-[gloss](viṣṇurvasurajaikādipādahirbudhna) [gloss](pūṣakāḥ)
+[viṣṇu](viṣṇurvasurajaikādipādahirbudhna) [vasu](vasurajaikādipādahirbudhna) [aja-eka-ādi-pāda-ahirbudhna](rajaikādyahirbudhna) [pūṣan](pūṣakāḥ)
+
 ## mukta-m0-p44-v1080
-[gloss](pumān) [gloss](gadī) [gloss](savīṇā) [gloss](ca) [gloss](yoṣitta) [gloss](nmithunaṃ) [gloss](dhanuḥ)
+[puruṣa](pumān) [gadī](gadī) [with-vīṇā](savīṇā) [and](ca) [woman](yoṣitta) [pair](nmithunaṃ) [bow](dhanuḥ)
+
 ## mukta-m0-p44-v1081
-[gloss](strī) [gloss](naustholkāsibhṛtkanyā) [gloss](tulādhāro) [gloss](narastulā)
+[woman](strī) [boat](naustholkāsibhṛtkanyā) [meteor](tholkā) [sword-bearer](sibhṛt) [maiden](kanyā) [scale-holder](tulādhāro) [man](narastulā) [scale](tulā)
+
 ## mukta-m0-p44-v1082
-[gloss](meṣādyāḥ) [gloss](pañca) [gloss](caivānye) [gloss](svanāmatulyarūpakāḥ)
+[aries-etc](meṣādyāḥ) [five](pañca) [also](caivānye) [same-named-forms](svanāmatulyarūpakāḥ)
+
 ## mukta-m0-p44-v1083
-[gloss](hemābhaḥ) [gloss](sakirīṭaśca) [gloss](devarājaḥ) [gloss](surāvṛtaḥ)
+[golden](hemābhaḥ) [with-crown](sakirīṭaśca) [devarāja](devarājaḥ) [surrounded-by-gods](surāvṛtaḥ)
+
 ## mukta-m0-p44-v1084
-[gloss](chāgasthaḥ) [gloss](sākṣasūtrograḥ) [gloss](saptārciḥ) [gloss](śaktidhārakaḥ)
+[goat-standing](chāgasthaḥ) [with-akṣa-sūtra-fierce](sākṣasūtrograḥ) [seven-flames](saptārciḥ) [śakti-holder](śaktidhārakaḥ)
+
 ## mukta-m0-p44-v1085
-[gloss](raktahṛkpāśabhṛtkṛṣṇo) [gloss](mahiṣasthogradūtavān)
+[red-heart](raktahṛkpāśabhṛtkṛṣṇo) [noose-bearer](pāśabhṛt) [black](kṛṣṇo) [buffalo-standing](mahiṣasthogradūtavān) [fierce-messenger](ugradūtavān)
+
 ## mukta-m0-p44-v1086
-[gloss](puṃsthita) [gloss](khaḍgahastaśca) [gloss](nīlābho) [gloss](rākṣasāvṛtaḥ)
+[male-standing](puṃsthita) [sword-handed](khaḍgahastaśca) [blue](nīlābho) [rākṣasa-surrounded](rākṣasāvṛtaḥ)
+
 ## mukta-m0-p44-v1087
-[gloss](sarvābharaṇasaṃyukto) [gloss](varūṇaḥ) [gloss](pītavastrabhṛt)
+[all-ornaments](sarvābharaṇasaṃyukto) [varuṇa](varūṇaḥ) [yellow-garment-bearer](pītavastrabhṛt)
+
 ## mukta-m0-p44-v1088
-[gloss](raktakṣo) [gloss](raktavāsaśca) [gloss](mṛgasthaścaṅkuśī) [gloss](dhvajī)
+[red-eyed](raktakṣo) [red-garment](raktavāsaśca) [deer-standing](mṛgasthaścaṅkuśī) [ankuśa](caṅkuśī) [bannered](dhvajī)
+
 ## mukta-m0-p44-v1089
-[gloss](dhaneśo) [gloss](varadaḥ) [gloss](kāryo) [gloss](nānābharaṇamaṇḍitaḥ)
+[dhaneśa](dhaneśo) [boon-giver](varadaḥ) [to-be-made](kāryo) [various-ornaments](nānābharaṇamaṇḍitaḥ)
+
 ## mukta-m0-p44-v1090
-[gloss](īśāno'hīndubhṛccaite) [gloss](lokapālā) [gloss](dvibāhavaḥ)
+[īśāna](īśāno'hīndubhṛccaite) [snake-moon-bearer](hīndubhṛt) [these](caite) [lokapālas](lokapālā) [two-armed](dvibāhavaḥ)
+
 ## mukta-m0-p44-v1091
-[gloss](viśvakarmā) [gloss](sadā) [gloss](gauro) [gloss](jñānamudrākṣasūtrabhṛt)
+[viśvakarmā](viśvakarmā) [always](sadā) [white](gauro) [knowledge-mudrā-akṣa-sūtra-bearer](jñānamudrākṣasūtrabhṛt)
+
 ## mukta-m0-p44-v1092
-[gloss](ālīḍhakaraṇāsaktaṃ) [gloss](mahākāyaṃ) [gloss](subhīṣaṇam)
+[ālīḍha-posture](ālīḍhakaraṇāsaktaṃ) [attached](āsaktaṃ) [great-bodied](mahākāyaṃ) [very-terrifying](subhīṣaṇam)
+
 ## mukta-m0-p44-v1093
-[gloss](pītadhvajadharaṃ) [gloss](vāme) [gloss](tarjanīṃ) [gloss](vā) [gloss](hṛdagrataḥ)
+[yellow-banner-bearer](pītadhvajadharaṃ) [left](vāme) [threatening-gesture](tarjanīṃ) [or](vā) [heart-before](hṛdagrataḥ)
+
 ## mukta-m0-p44-v1094
-[gloss](saṃpīḍya) [gloss](rākasān) [gloss](padbhyāṃ) [gloss](muñcannādaṃmarutsutam)
+[pressing](saṃpīḍya) [rākṣasas](rākasān) [with-feet](padbhyāṃ) [releasing](muñcannādaṃ) [marutsuta](marutsutam)
+
 ## mukta-m0-p44-v1095
-[gloss](skandhayakṣānvitā) [gloss](nityaṃ) [gloss](kartavyā) [gloss](yoṣidanvitāḥ)
+[skanda-yakṣa-endowed](skandhayakṣānvitā) [always](nityaṃ) [to-be-made](kartavyā) [woman-endowed](yoṣidanvitāḥ)
+
 ## mukta-m0-p44-v1096
-[gloss](mālābhṛto'thavā) [gloss](hṛṣṭāḥ) [gloss](khasthā) [gloss](vidyādharāḥ) [gloss](sadā)
+[garland-bearer](mālābhṛto'thavā) [or](athavā) [delighted](hṛṣṭāḥ) [sky-dwelling](khasthā) [vidyādharas](vidyādharāḥ) [always](sadā)
+
 ## mukta-m0-p44-v1097
-[gloss](piṅgavarvara) [gloss](keśāśva) [gloss](vetālā) [gloss](vikṛtānanāḥ)
+[tawny-varvara](piṅgavarvara) [hair](keśāśva) [vetālas](vetālā) [distorted-faces](vikṛtānanāḥ)
+
 ## mukta-m0-p44-v1098
-[gloss](kapālamālinaḥ) [gloss](śūladhārīṇaḥ) [gloss](kṣetrapālakāḥ)
+[skull-garlanded](kapālamālinaḥ) [trident-bearers](śūladhārīṇaḥ) [kṣetrapālas](kṣetrapālakāḥ)
+
 ## mukta-m0-p44-v1099
-[gloss](kṛśā) [gloss](mahodarāḥ) [gloss](pretā) [gloss](khalva) [gloss](gallāśca) [gloss](lomaśāḥ)
+[lean](kṛśā) [big-bellied](mahodarāḥ) [pretas](pretā) [khalu-galla](khalva) [hairy](lomaśāḥ)
+
 ## mukta-m0-p44-v1100
-[gloss](svāṅgavarṇadharāḥ) [gloss](sarvā) [gloss](yathoktaṃ) [gloss](brahmayāmale)
+[own-limb-color-bearing](svāṅgavarṇadharāḥ) [all](sarvā) [as-stated](yathoktaṃ) [brahmayāmala](brahmayāmale)
