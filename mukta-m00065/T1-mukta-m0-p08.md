@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p08-v176
-this-accomplished always shaiva guru-form-unborn
+[this](etat) [accomplished](siddham) [always](sadā) [Śaiva](śaivam) [teacher+form+unborn](gururūpamajanmakam)
 
 ## mukta-m0-p08-v177
-all shaiva-named ash-smeared brahmacharins
+[Śiva-ending+named](śivāntanāmakāḥ) [all](sarve) [ash-smeared](bhasmāṅgā) [celibates](brahmacāriṇaḥ)
 
 ## mukta-m0-p08-v178
-distinction-general guru-also-thus-indeed
+[distinction](viśeṣayātu) [common](sāmānyā) [teacher+also+thus+thus](gururapyevameva) [but](tu)
 
 ## mukta-m0-p08-v179
-lotus mud-born just-so shaiva not others
+[lotus](ambhojam) [mud-born](paṅkajam) [as](yadvat) [thus](tadvat) [Śaiva](śaivāḥ) [not](na) [others](cetare)
 
 ## mukta-m0-p08-v180
-thus-also shiva-lingas shaivas pashupatas-etc
+[thus+also](tathaiva) [of-Śiva-liṅgas](śivaliṅgānām) [Śaivas](śaivāḥ) [Pāśupatas+etc](pāśupatādayaḥ)
 
 ## mukta-m0-p08-v181
-linga-difference-fruits-joined goes he raurava certainly
+[liṅga+difference+fruit](liṅgabhedaphalaiḥ) [joined](yukto) [goes](yāti) [he](asau) [to-Raurava](rauravam) [certainly](dhruvam)
 
 ## mukta-m0-p08-v182
-otherwise sinner would-be thus-command supreme-lordly
+[otherwise](anyathā) [sinner](pāpakārī) [would-be](syāt) [thus-command](ityājñā) [supreme-lordly](pārameśvarī)
 
 ## mukta-m0-p08-v183
-brahmachari-householder-distinction-divided twofold situated
+[celibate+householder+difference+divided](brahmacārīgṛhasthatvabhedabhinnaṃ) [twofold](dvidhā) [established](sthitam)
 
 ## mukta-m0-p08-v184
-desire-desired-action now speak distinctly
+[desireful+desireless+rites](kāmyakāmikriyām) [I-speak](vacmi) [now](sāmprataṃ) [with-distinction](saṃprabhedataḥ)
 
 ## mukta-m0-p08-v185
-enjoyment-liberation-desiring desirer should-do initiation-etc by-command
+[enjoyment+liberation+desiring](bhuktimuktīcchukaḥ) [desirous](kāmī) [should-do](kuryāt) [initiation+etc](dīkṣādim) [by-command](ājñayā)
 
 ## mukta-m0-p08-v186
-consecration-etc-actions remainder that-done praised
+[consecration+etc+rites+remainder](pratiṣṭhādikriyāśeṣā) [by-him-done](tatkṛtā) [praised](saṃpraśasyate)
 
 ## mukta-m0-p08-v187
-shiva-authority-conduct he householder-called
+[Śiva-authority+conduct](śivādhikāravṛttiḥ) [who](yaḥ) [he](sa) [Sāntānika](sāntānikaḥ) [called](ucyate)
 
 ## mukta-m0-p08-v188
-afterwards should-do marriage householder he offering
+[afterwards](paścāt) [should-do](kuryāt) [marriage](vivāham) [ca](ca) [householder](gṛhasthaḥ) [he](sa) [Vatārpaka](vatārpakaḥ)
 
 ## mukta-m0-p08-v189
-alms-eating restrained-soul ascetic he proclaimed
+[alms-eating](bhaikṣyāśī) [restrained-self](saṃyatātmā) [ca](ca) [vowed](vratī) [he](sa) [proclaimed](parikīrtitaḥ)
 
 ## mukta-m0-p08-v190
-flower-fall-named mathi mudras desired
+[flower-fall+named](puṣpapātābhidhānam) [tu](tu) [maṭhī](maṭhī) [with-mudrās](mudrābhiḥ) [desired](iṣyate)
 
 ## mukta-m0-p08-v191
-good-cloth collyrium oil takes delights indeed him
+[good-cloth](sadvastram) [collyrium](añjanam) [oil](tailam) [leads](nayate) [delights](ramate) [indeed](hi) [him](tam)
 
 ## mukta-m0-p08-v192
-for-honey ascetic also indeed choose wise-man
+[for-honey](mākṣāya) [vowed-one](vratinaṃ) [ca](ca) [eva](eva) [should-choose](varayet) [wise-man](matimān) [man](naraḥ)
 
 ## mukta-m0-p08-v193
-worldly property-sharer knowledge-sharer otherworldly
+[worldly](laukikaḥ) [substance-sharer](dravyabhāgī) [syāt](syāt) [knowledge-sharer](vidyābhāk) [transcendent](pāralaukikaḥ)
 
 ## mukta-m0-p08-v194
-brothers guru-absence householder-son
+[of-brothers](bhrātṛṇām) [in-teacher's-absence](gurvabhāve) [syāt](syāt) [of-householders](gṛhasthānām) [own-son](svaputrakam)
 
 ## mukta-m0-p08-v195
-unfit shiva-works bell-related remove
+[unfit](ayogyāḥ) [for-Śiva-works](śivakāryeṣu) [bell-connected](ghaṇṭāsambandhinaḥ) [should-remove](haret)
 
 ## mukta-m0-p08-v196
-debt property lump he alone praised
+[in-debt](ṛṇe) [in-substance](dravye) [ca](ca) [in-piṇḍa](piṇḍe) [ca](ca) [he](sa) [eva](eva) [ekaḥ](ekaḥ) [praised](praśasyate)
 
 ## mukta-m0-p08-v197
-four-cow-range middle shaiva eldest supreme
+[among-four-cows](caturgocaramadhye) [ca](ca) [Śaiva](śaivaḥ) [eldest](jyeṣṭhāyate) [param](param)
 
 ## mukta-m0-p08-v198
-shaiva-teacher then best establish all-deities
+[Śaiva-teacher](śaivācāryaḥ) [tataḥ](tataḥ) [best](śreṣṭhaḥ) [should-establish](sthāpayet) [all-deities](sarvadevatāḥ)
 
 ## mukta-m0-p08-v199
-enjoyment-liberation-giver not other indeed world-maker guru
+[enjoyment+liberation+giver](bhuktimuktipradātā) [ca](ca) [not](nānyaḥ) [vai](vai) [world-maker](viśvakṛt) [teacher](guruḥ)
 
 ## mukta-m0-p08-v200
-that-absence then should-do own-deity-vow-observer
+[in-his-absence](tadabhāve) [tu](tu) [should-be-done](kartavyāḥ) [own-deity-vow-performers](svadevavratacāriṇaḥ)
