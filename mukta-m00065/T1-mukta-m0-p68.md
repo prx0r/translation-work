@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p68-v1676
-ebhiḥ-tu paṃcabhiḥ-yuktaiḥ snānam-arcā-ādi-śodhanam
+[by-these](ebhistu) [five](paṃcabhiryuktaiḥ) [joined](yuktaiḥ) [bathing](snānam) [worship-etc-purification](arcādiśodhanam)
 
 ## mukta-m0-p68-v1677
-īśāna-vaktra-ghora-āhva-guhya-ajāta-ākhya-mantritaiḥ
+[īśāna-face-ghora-etc-mantra-empowered](-) [mantra-empowered](īśānavaktraghorāhvaguhyājātākhyamantritaiḥ)
 
 ## mukta-m0-p68-v1678
-vṛṣa-śṛṅga-samutkhātāḥ pavaka-āśraya-sambhavāḥ
+[ox-horn-dug-up](vṛṣaśṛṅgasamutkhātāḥ) [fire-abode-born](pavakāśrayasambhavāḥ)
 
 ## mukta-m0-p68-v1679
-ajena kṣālanāt-pṛthvī-kramataḥ-tu kalāvatā
+[by-goat](ajena) [washing](kṣālanāt) [earth](pṛthvī) [step-by-step](kramatastu) [with-parts](kalāvatā)
 
 ## mukta-m0-p68-v1680
-kavoṣṇaiḥ-tu tṛtīyena snānam ṭaṅka-kṣata-apaham
+[lukewarm](kavoṣṇaistu) [third](tṛtīyena) [bathing](snānaṃ) [axe-wound-removing](ṭaṅkakṣatāpaham)
 
 ## mukta-m0-p68-v1681
-nidigdhikā balā-mūlaiḥ snānam guhyena doṣa-hṛt
+[nidigdhikā](nidigdhikā) [balā-roots](balāmūlaiḥ) [bathing](snānaṃ) [secret](guhyena) [fault-removing](doṣahṛt)
 
 ## mukta-m0-p68-v1682
-dhātryā snānāt-mahī-tyakte sadyojātena śuddhyati
+[by-dhātrī](dhātryā) [bathing](snānāt) [earth](mahī) [clear](tyakte) [sadyojāta](sadyojātena) [purified](śuddhyati)
 
 ## mukta-m0-p68-v1683
-samudvartya mahādevam tīrtha-utthaiḥ snāpayet-jalaiḥ
+[having-rubbed](samudvartya) [great-god](mahādevaṃ) [tīrtha-born](tīrthotthaiḥ) [bathe](snāpayejjalaiḥ)
 
 ## mukta-m0-p68-v1684
-puṣkaram naimiṣa-araṇyam tīrtham ca varūṇam tathā
+[puṣkara](puṣkaraṃ) [naimiṣa-forest](naimiṣāraṇyaṃ) [tīrtha](tīrthaṃ) [varuṇa](ca varūṇaṃ) [also](tathā)
 
 ## mukta-m0-p68-v1685
-jāhnavī yamunā kauśī sarayū śoṇa-narmadā
+[jāhnavī](jāhnavī) [yamunā](yamunā) [kauśī](kauśī) [sarayū](sarayū) [śoṇa](śoṇa) [narmadā](narmadā)
 
 ## mukta-m0-p68-v1686
-sapta-godāvarī-iti-etāḥ puṇya-nadyaḥ mahā-jalaiḥ
+[seven-godāvarī](saptagodāvarī) [these](tyetāḥ) [holy-rivers](puṇyanadyo) [great-waters](mahājalaiḥ)
 
 ## mukta-m0-p68-v1687
-kṣāra-kṣīra-dadhi-sneha-ikṣu-rasa-uda-sura-udakāḥ
+[alkali-milk-curd-ghee-sugarcane-juice-sura-water](kṣārakṣīradadhisnehekṣurasodasurodakāḥ)
 
 ## mukta-m0-p68-v1688
-sphāṭikam padya-rāgam ca rājāvartaḥ-suvidrumam
+[crystal](sphāṭikaṃ) [padmarāga](padyarāgaṃ) [ca](ca) [rājāvarta](rājāvartaḥ) [suvidruma](suvidrumam)
 
 ## mukta-m0-p68-v1689
-etat-ratna-udakaiḥ snānam mahā-bhūti-karam param
+[this-gem-water-bathing](etadratnodakaiḥ) [great-element-making](snānaṃ) [supreme](mahābhūtikaraṃ) [param](param)
 
 ## mukta-m0-p68-v1690
-karpūra-aguru-kastūrī-kāśmarī-candana-ādikaiḥ
+[camphor-aguru-musk-kāśmarī-sandal-etc](karpūrāgurukastūrīkāśmarīcandanādikaiḥ)
 
 ## mukta-m0-p68-v1691
-snāpayet-gandha-toyena ajātena-abhimantritam
+[bathe](snāpayedgandhatoyena) [ajāta-mantra-empowered](ajātenābhimantritam)
 
 ## mukta-m0-p68-v1692
-puṇḍarīka-abja-mālūra-nīla-rakta-utpala-arka-jam
+[puṇḍarīka-lotus-mālūra-blue-red-lotus-sun-born](puṇḍarīkābjamālūranīlaraktotpalārkajam)
 
 ## mukta-m0-p68-v1693
-sahakāra-aśvamāram ca punnāga-bakulāni ca
+[sahakāra-aśvamāra](sahakārāśvamāraṃ) [ca](ca) [punnāga-bakula](punnāgabakulāni) [ca](ca)
 
 ## mukta-m0-p68-v1694
-pāṭalā-droṇa-nepālī kuśa-kiṃśuka-siṃhikāḥ
+[pāṭalā-droṇa-nepālī](pāṭalādroṇanepālī) [kuśa-kiṃśuka-siṃhikā](kuśakiṃśukasiṃhikāḥ)
 
 ## mukta-m0-p68-v1695
-mṛdu-kunda-abja-patrī ca vṛṣa-ṛṣi-buka-puṣpakam
+[soft-kunda-lotus-leaf](mṛdukundābjapatrī) [ca](ca) [vṛṣa-ṛṣi-buka-flower](vṛṣarṣibukapuṣpakam)
 
 ## mukta-m0-p68-v1696
-bilāmra-mocana-āraṅga panasam nālikerakam
+[bilva-āmra-mocana-āraṅga](bilāmramocanāraṅga) [panasa](panasaṃ) [coconut](nālikerakam)
 
 ## mukta-m0-p68-v1697
-vadarī-bījapūram ca kara-mardam satindukam
+[jujube-citron](vadarībījapūraṃ) [ca](ca) [kara-marda](kavamardaṃ) [with-tinduka](satindukam)
 
 ## mukta-m0-p68-v1698
-phala-snānam-idam pupyam kartuḥ-icchā-phala-pradam
+[fruit-bathing](phalasnānamidaṃ) [auspicious](pupyaṃ) [doer-desire-fruit-giving](karturicchāphalapradam)
 
 ## mukta-m0-p68-v1699
-tila-godhuma-sugdā-ādi yava-dhānya-priyaṅgubhiḥ
+[sesame-wheat-sugdā-etc](tilagodhumasugdādi) [barley-grain-priyaṅgu](yavadhānyapriyaṅgubhiḥ)
 
 ## mukta-m0-p68-v1700
-pañca-brahma-udbhavaiḥ-mantraiḥ-mahā-snānam śubha-pradam
+[five-brahma-born-mantras](pañcabrahmodbhavairmantrairmahāsnānaṃ) [auspicious-giving](śubhapradam)
