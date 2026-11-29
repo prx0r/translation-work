@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-by-hero [vīreṇa] among-them [tāsu] to-be-done [karttavyo] cause-of-pleasing [heturaṃjanahetavaḥ]
+[by-hero](vīreṇa) [in-them](tāsu) [to-be-done](karttavyo) [cause-of-pleasure](heturaṃjanahetavaḥ)
+
 ## mukta-m0-p46-v1127
-by-teaching [ācāryamāṇaiḥ] of-women [strīṇāṃ] not-other-refuge [ananyaśaraṇaṃ] mind [manaḥ]
+[by-teachers](ācāryamāṇairyastrīṇāṃ) [not-other-refuge](ananyaśaraṇaṃ) [mind](manaḥ)
+
 ## mukta-m0-p46-v1128
-in-slips [skhalaneṣu] patience [titikṣā] and [ca] of-fault [doṣasya] re-examination [punarīkṣaṇam]
+[in-slips](skhalaneṣu) [forbearance](titikṣā) [of-fault](doṣasya) [re-examination](punarīkṣaṇam)
+
 ## mukta-m0-p46-v1129
-policy-of-punishment [daṇḍanītiḥ] not [na] tu [tu] in-women [strīṣu] to-ruin [prapātayitum] deserves [arhati]
+[policy-of-punishment](daṇḍanītirnna) [not](tu) [in-women](strīṣu) [to-cast-down](prapātayitu) [worthy](marhati)
+
 ## mukta-m0-p46-v1130
-see-boldness-with [paśyasāhasametāsāṃ] gone-to-heaven [svargate] own-husband [nijabharttari]
+[see](paśyasāhasametāsāṃ) [gone-to-heaven](svargate) [own-husband](nijabharttari)
+
 ## mukta-m0-p46-v1131
-by-grief-beating-harshness [khedatāḍanapāruṣyaiḥ] release-indeed [muṃcantyeva] own-life [svajīvitam]
+[by-grief-striking-harshness](khedatāḍanapāruṣyairmuṃcantyeva) [own-life](svajīvitam)
+
 ## mukta-m0-p46-v1132
-therefore [ataḥ] ca [ca] gentleness [mārdavaṃ] in-them [tāsu] first [prathamaṃ] mind-pleasing [cittaraṃjanam]
+[therefore](ataścamārdavaṃtāsu) [first](prathamaṃ) [mind-pleasing](cittaraṃjanam)
+
 ## mukta-m0-p46-v1133
-extreme-growth [atyantamabhivṛddhiṃ] and [ca] leading [nayat] if [cet] in-them [tāsu] accomplisher [sādhakaḥ]
+[extreme](atyaṃtamabhivṛddhiṃ) [and](ca) [leading](nayaccettāsusādhakaḥ)
+
 ## mukta-m0-p46-v1134
-by-middle [madhyamena] manner [prakāreṇa] seeing [darśanaṃ] taught [pradiśat] wise [budhaḥ]
+[middle](madhyamena) [manner](prakāreṇa) [sight](darśanaṃ) [declared](pradiśidbudhaḥ)
+
 ## mukta-m0-p46-v1135
-attached [raktaḥ] to-other's-becoming [parebhavaṃ] goes [yāti] despised [paribhūtaḥ] how [kathaṃ] beloved [priye]
+[attached](raktaḥ) [to-other's-disgrace](parebhavaṃ) [goes](yāti) [disgraced](paribhūtaḥ) [how](kathaṃ) [beloved](priye)
+
 ## mukta-m0-p46-v1136
-in-desiring [vṛṣasyantīṣu] them [tāsu] mother [amba] not [na] indeed [vai] chief [mukhyaṃ] and [ca] should-make-roam [cārayet]
+[in-menstruating](vṛṣasyaṃtīṣu) [them](tāsvaṃba) [not](na) [indeed](vai) [chief](mukhyaṃ) [ca](ca) [should-make-move](cārayet)
+
 ## mukta-m0-p46-v1137
-morsels [grāsān] api [api] and [ca] garments [vāsāṃsi] according-to [yathā] ability [śakti] should-offer [nivedayet]
+[morsels](grāsānapi) [and](ca) [garments](vāsāṃsi) [as](yathā) [ability](śakti) [should-offer](nivedayet)
+
 ## mukta-m0-p46-v1138
-therefore [tasmāt] hero-people-dependent [vīrajanādhīnā] female-messenger [dūtikā] nature [prakṛti] auspicious-one [śive]
+[therefore](tasmād) [hero-dependent](vīrajanādhīnā) [female-messenger](dūtikā) [nature](prakṛti) [auspicious](śive)
+
 ## mukta-m0-p46-v1139
-of-couple [daṃpatyoḥ] union [ghaṭanaṃ] should-say [brūyat] human-aim-single-cause [puruṣārthaikakāraṇam]
+[of-couple](daṃpatyorghaṭanaṃ) [should-say](brūyat) [human-aim](puruṣārthaikakāraṇam)
+
 ## mukta-m0-p46-v1140
-mutual-affection [anyonyamanurāgeṇa] great-happiness [mahatsaukhyaṃ] arises [prajāyate]
+[mutually](anyonyamanurāgeṇa) [great](mahatsaukhyaṃ) [arises](prajāyate)
+
 ## mukta-m0-p46-v1141
-therefore [tasmāt] for-that-favor [tadānukūlyāya] own-favor [svānukūlyaṃ] should-manifest [prakāśayet]
+[therefore](tasmāt) [for-favor](tadānukūlyāya) [own-favor](svānukūlyaṃ) [should-show](prakāśayet)
+
 ## mukta-m0-p46-v1142
-by-embrace-pretext [āliṃganacchalenaiva] pleasure [sukhaṃ] massage [saṃvāhanaṃ] should-practice [caret]
+[by-embrace-pretext](āliṃganacchalenaiva) [happily](sukhaṃ) [massaging](saṃvāhanaṃ) [should-do](caret)
+
 ## mukta-m0-p46-v1143
-taking [ādāya] anoint [limpet] foot [caraṇe] of-messenger [dūtyāḥ] she [sā] not-other-goer [nānyagā] becomes [bhavet]
+[should-anoint](ādāyalimpeccaraṇe) [of-messenger](dūtyāḥ) [she](sā) [not-other-goer](nānyagābhavet)
+
 ## mukta-m0-p46-v1144
-feeling-disgust [jugupsamāno] not [na] becomes [bhavet] dispassion [vairāgyaṃ] by-that [tena] arises [jāyate]
+[disgusted](jugupsamāno) [not](na) [would-be](bhavedvairāgyaṃ) [by-that](tena) [arises](jāyate)
+
 ## mukta-m0-p46-v1145
-in-true-worlds [satilokeṣu] movement [saṃcāram] festival [utsavaṃ] and [ca] step-by-step [pade pade]
+[in-worlds](satilokeṣu) [movement](saṃcāramutsavaṃ) [and](ca) [at-every-step](pade) [pade](pade)
+
 ## mukta-m0-p46-v1146
-various [vividaiḥ] juicy [sarasaiḥ] ripe [pakvaiḥ] fruits [phalaiḥ] flowers [puṣpaiḥ] fragrant [sugaṃdhibhiḥ]
+[with-various](vividaiḥ) [juicy](sarasaiḥ) [ripe](pakvaiḥ) [fruits](phalaiḥ) [flowers](puṣpaiḥ) [fragrant](sugaṃdhibhiḥ)
+
 ## mukta-m0-p46-v1147
-with-unctions [udvarttanaiḥ] and-betel [catāmbūlaiḥ] collyriums [añjanaiḥ] mouth-perfumes [mukhavāsitaiḥ]
+[with-unctions](udvarttanaiścatāṃbūlairaṃjanairmukhavāsitaiḥ)
+
 ## mukta-m0-p46-v1148
-should-please [raṃjayed] beloved [ramaṇīṃ] wise [dhīmān] enjoyments [bhogaiḥ] bright [dīptaiḥ] ca [ca] Pārvatī [pārvati]
+[should-please](raṃjayedramaṇīṃ) [wise](dhīmānbhogairdīptaiśca) [pārvati](pārvati)
+
 ## mukta-m0-p46-v1149
-so-long-pleased [tāvaddhiramanā] eva [eva] enjoyment-differences [bhogabhedā] tu [tu] should-practice [pācaret]
+[so-long](tāvaddhiramanā) [indeed](eva) [enjoyment-difference](bhogabhedā) [but](tu) [should-do](pācaret)
+
 ## mukta-m0-p46-v1150
-by-praise [ślāghayā] arises [jāyate] that [tat] ca [ca] proud-unfruitful-women [sadarpāviphalāstriyaḥ]
+[by-praise](ślāghayājāyate) [that](tacca) [proud-fruitless-women](sadarpāviphalāstriyaḥ)
