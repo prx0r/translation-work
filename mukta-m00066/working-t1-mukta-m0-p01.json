@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "ānaṃdadevatāsthānam",
-"quick_gloss": "bliss-deity-abode"
+"quick_gloss": "bliss+deity+abode"
 },
 {
 "surface": "asmin",
@@ -20,7 +20,7 @@
 },
 {
 "surface": "maheśvari",
-"quick_gloss": "great-lady"
+"quick_gloss": "O-great-lady"
 }
 ]
 },
@@ -74,19 +74,19 @@
 },
 {
 "surface": "śaivyā",
-"quick_gloss": "by-Shaiva"
+"quick_gloss": "by-Śaivī"
 },
 {
 "surface": "dṛṣṭyā",
-"quick_gloss": "view"
+"quick_gloss": "by-vision"
 },
 {
 "surface": "tasya",
-"quick_gloss": "of-that"
+"quick_gloss": "of-him"
 },
 {
 "surface": "navātmanaḥ",
-"quick_gloss": "new-self"
+"quick_gloss": "of-new-self"
 }
 ]
 },
@@ -103,7 +103,7 @@
 },
 {
 "surface": "punarbhūyāt",
-"quick_gloss": "again-become"
+"quick_gloss": "again-may-become"
 },
 {
 "surface": "kaulikasya",
@@ -111,7 +111,7 @@
 },
 {
 "surface": "mahātmanaḥ",
-"quick_gloss": "great-soul"
+"quick_gloss": "of-great-soul"
 }
 ]
 },
@@ -157,11 +157,11 @@
 "tokens": [
 {
 "surface": "tasya",
-"quick_gloss": "of-that"
+"quick_gloss": "of-him"
 },
 {
 "surface": "bhaktasya",
-"quick_gloss": "devotee"
+"quick_gloss": "of-devotee"
 },
 {
 "surface": "sakalaṃ",
@@ -172,8 +172,12 @@
 "quick_gloss": "body"
 },
 {
-"surface": "sukṣetramucyate",
-"quick_gloss": "good-field-called"
+"surface": "sukṣetram",
+"quick_gloss": "good-field"
+},
+{
+"surface": "ucyate",
+"quick_gloss": "is-called"
 }
 ]
 },
@@ -186,7 +190,7 @@
 "tokens": [
 {
 "surface": "śāktiḥ",
-"quick_gloss": "Shakti"
+"quick_gloss": "Śākti"
 },
 {
 "surface": "śaktyunmīlanena",
@@ -215,11 +219,11 @@
 },
 {
 "surface": "tisṛbhiścaiva",
-"quick_gloss": "three-and-indeed"
+"quick_gloss": "by-three-and-indeed"
 },
 {
 "surface": "dīkṣābhiḥ",
-"quick_gloss": "initiations"
+"quick_gloss": "by-initiations"
 },
 {
 "surface": "dīkṣito",
@@ -239,20 +243,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "bodha",
-"quick_gloss": "cognition"
-},
-{
-"surface": "liṃga",
-"quick_gloss": "linga"
-},
-{
-"surface": "svarūpaḥ",
-"quick_gloss": "nature"
-},
-{
-"surface": "asau",
-"quick_gloss": "he"
+"surface": "bodhaliṃgasvarūpo'sau",
+"quick_gloss": "cognition-linga-nature-he"
 },
 {
 "surface": "jāyate",
@@ -260,7 +252,7 @@
 },
 {
 "surface": "vāsanākṣayāt",
-"quick_gloss": "from-vasana-destruction"
+"quick_gloss": "from-impression-destruction"
 }
 ]
 },
@@ -281,7 +273,7 @@
 },
 {
 "surface": "ālasyaṃ",
-"quick_gloss": "laziness"
+"quick_gloss": "sloth"
 },
 {
 "surface": "caiva",
@@ -309,8 +301,12 @@
 "quick_gloss": "and"
 },
 {
-"surface": "paradrohasya ciṃtanam",
-"quick_gloss": "other's-harm-thinking"
+"surface": "paradrohasya",
+"quick_gloss": "of-other's-harm"
+},
+{
+"surface": "ciṃtanam",
+"quick_gloss": "thinking"
 }
 ]
 },
@@ -327,11 +323,11 @@
 },
 {
 "surface": "atidainyam",
-"quick_gloss": "excessive-misery"
+"quick_gloss": "excessive-poverty"
 },
 {
 "surface": "atigrahaḥ",
-"quick_gloss": "excessive-grasping"
+"quick_gloss": "excessive-greed"
 }
 ]
 },
@@ -422,7 +418,7 @@
 },
 {
 "surface": "kañcukāṭamabhiḥ",
-"quick_gloss": "jackets"
+"quick_gloss": "by-coverings"
 }
 ]
 },
@@ -439,11 +435,11 @@
 },
 {
 "surface": "jivatvamāpannaḥ",
-"quick_gloss": "jiva-hood-obtained"
+"quick_gloss": "jīva-hood-obtained"
 },
 {
 "surface": "saṃsārīva",
-"quick_gloss": "like-samsarin"
+"quick_gloss": "like-saṃsārin"
 },
 {
 "surface": "viceṣṭate",
@@ -468,7 +464,7 @@
 },
 {
 "surface": "jīvaḥ",
-"quick_gloss": "jiva"
+"quick_gloss": "jīva"
 },
 {
 "surface": "svayameva",
@@ -476,7 +472,7 @@
 },
 {
 "surface": "svamāmṛśan",
-"quick_gloss": "its-own-reflection"
+"quick_gloss": "its-own-touching"
 }
 ]
 },
@@ -530,7 +526,7 @@
 },
 {
 "surface": "śivatāpattikāraṇā",
-"quick_gloss": "Shiva-state-attainment-cause"
+"quick_gloss": "Śiva-state-attainment-cause"
 }
 ]
 },
@@ -564,7 +560,7 @@
 "tokens": [
 {
 "surface": "kālāgnikoṭivaddīptāṃ",
-"quick_gloss": "time-fire-crore-like-blazing"
+"quick_gloss": "time-fire-million-like-blazing"
 },
 {
 "surface": "dahaṃtīṃ",
@@ -601,7 +597,7 @@
 },
 {
 "surface": "guruvīkṣaṇanirmalām",
-"quick_gloss": "guru-seeing-pure"
+"quick_gloss": "guru-vision-pure"
 }
 ]
 },
@@ -626,7 +622,7 @@
 },
 {
 "surface": "sarvadurmalakartanam",
-"quick_gloss": "all-bad-impurity-cutting"
+"quick_gloss": "all-bad-impurity-destroying"
 }
 ]
 },

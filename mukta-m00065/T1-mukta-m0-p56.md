@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p56-v1376
-hemante=in-winter jñānadaṃ=knowledge-giving liṅgaṃ=liṅga śiśire=in-cool-season sarvabhūtidam=all-beings-giving
+[in-winter](hemante) [knowledge-giving](jñānadaṃ) [linga](liṅgaṃ) [in-cool-season](śiśire) [all-beings-giving](sarvabhūtidam)
 
 ## mukta-m0-p56-v1377
-yatīnāṃ=of-ascetics sarvakāleṣu=at-all-times liṅgasya=of-liṅga āropaṇaṃ=installation matam=opinion
+[yogis-gen](yatīnāṃ) [all-times-loc](sarvakāleṣu) [linga-installation](liṅgasyāropaṇaṃ) [opinion](matam)
 
 ## mukta-m0-p56-v1378
-dakṣiṇe=in-southern ayane=path apūjyaṃ=not-to-be-worshipped trivarṣa=three-years ūrdhvaṃ=above bhayāvaham=fear-bringing
+[in-southern-ayana](dakṣiṇetvayane) [not-worship](apūjyaṃ) [beyond-three-years](trivarṣordhvaṃ) [fear-causing](bhayāvaham)
 
 ## mukta-m0-p56-v1379
-kṣayāya=for-decay bṛddhaye=for-growth syāt=may-be ca=and yāmye=southern saumye=auspicious apare=other ravau=sun
+[for-decay](kṣayāya) [for-growth](bṛddhaye) [and-is](syācca) [southern](yāmye) [gentle](saumye) [other](apare) [sun](ravau)
 
 ## mukta-m0-p56-v1380
-ṣaṭṣaṇmāsa=six-six-months uttarān=after tryabdān=three-years mayamata=mayamata phalaṃ=result kramāt=gradually
+[six-six-months-beyond](ṣaṭṣaṇmāsottarāṃs) [three-years](tryabdān) [my-opinion-from](mayamatāt) [fruit](phalaṃ) [in-order](kramāt)
 
 ## mukta-m0-p56-v1381
-abhicāraḥ=black-magic bhavet=occurs tatra=there sthāpite=installed dakṣiṇe=southern ayane=path
+[abhicara](abhicāro) [becomes](bhavet) [there](tatra) [installed](sthāpite) [southern](dakṣiṇe) [ayana](ayane)
 
 ## mukta-m0-p56-v1382
-kumārāḥ=boys saṃprapīḍyante=are-oppressed kanyā=girls nāśaḥ=loss ca=and jāyate=arises
+[boys](kumārāḥ) [are-oppressed](saṃprapīḍyante) [girl-loss-and](kanyānāśaśca) [arises](jāyate)
 
 ## mukta-m0-p56-v1383
-kartuḥ=of-maker kṣayaḥ=decay sadāśokaḥ=constant-sorrow gṛhe=in-house bhavati=occurs dāruṇaḥ=terrible
+[doer-gen](kartuḥ) [decay](kṣayaḥ) [constant-sorrow](sadāśoko) [house-loc](gṛhe) [becomes](bhavati) [terrible](dāruṇaḥ)
 
 ## mukta-m0-p56-v1384
-śubha=auspicious arthī=seeker na=not pravarteta=should-act devyā=of-goddess mantra=mantra ādi=etc śāstrataḥ=according-to-scripture
+[auspicious-seeker](śubhārthī) [not](na) [should-act](pravarteta) [goddess-gen](devyā) [mantra-etc-scripture-from](mantrādiśāstrataḥ)
 
 ## mukta-m0-p56-v1385
-tasmāt=therefore sthānaṃ=place guruṃ=teacher prāpya=obtaining rakṣaye=for-protection dābhicārikam=from-black-magic
+[therefore](tasmāt) [place](sthānaṃ) [guru](guruṃ) [obtaining](prāpya) [for-protection](rakṣaye) [abhicarika](dābhicārikam)
 
 ## mukta-m0-p56-v1386
-sthāpanaṃ=installation tu=but prakartavyaṃ=should-be-done śiśira=cool-season ādi=beginning ṛtutraye=three-seasons
+[installation](sthāpanaṃ) [but](tu) [should-do](prakartavyaṃ) [from-cool-season](śiśirādau) [three-seasons](ṛtutraye)
 
 ## mukta-m0-p56-v1387
-sacandra=with-moon tāraka=star yoga=conjunction su-lagna=good-ascendant karaṇa=karana anvitam=endowed
+[with-moon-star-yoga](sacandratārakāyoge) [good-lagna-karana-endowed](sulagnakaraṇānvitate)
 
 ## mukta-m0-p56-v1388
-advaite=non-dual ca=and eva=indeed kṛsṇe=dark api=also mantramūrti=mantra-form prabhedataḥ=by-distinction
+[non-dual](advaite) [and-indeed](caiva) [dark-fortnight](kṛsṇe) [also](api) [mantra-form](mantramūrti) [by-difference](prabhedataḥ)
 
 ## mukta-m0-p56-v1389
-pāñcarātra=pāñcarātra arha=worthy miśrā=mixed pañcāśat=fifty varṣa=years saṃsthitiḥ=duration
+[pancaratra-worthy](pāñcarātrārharet) [mixed](miśrā) [fifty-years-duration](pañcāśadvarṣasaṃsthitiḥ)
 
 ## mukta-m0-p56-v1390
-śātābdorvbaṃ=hundred-years tu=but sā=that tiṣṭhet=stands vāṇaliṅgaṃ=stone-liṅga svayambhubat=like-self-born
+[hundred-years-or](śātābdorvbaṃ) [but](tu) [that](sā) [stands](tiṣṭhet) [bana-linga](vāṇaliṅgaṃ) [like-self-born](svayambhubat)
 
 ## mukta-m0-p56-v1391
-bahvarthatva=many-meanings nipātānāṃ=of-particles saṃskāra=consecration ādau=beginning pratiṣṭhitiḥ=establishment
+[much-meaning-fall](bahvarthatvānipātānāṃ) [purification-beginning](saṃskārādau) [installation](pratiṣṭhitiḥ)
 
 ## mukta-m0-p56-v1392
-saṃskṛtā=consecrated dravya=materials san=with mantra=mantra saṃskṛtiḥ=consecration yā=which suragya=divine ca=and
+[purified](saṃskṛtā) [substance-with-mantra-purification](dravyasanmantrasaṃskṛtiḥ) [which](yā) [divine-worthy](suragya) [and](ca)
 
 ## mukta-m0-p56-v1393
-pratimāṃ=image pañca=five bhedaiḥ=types tu=but pratiṣṭhā=installation pañcadhā=fivefold uditā=declared
+[image](pratimāṃ) [five-divisions-with](pañcabhedaistu) [installation](pratiṣṭhā) [fivefold-declared](pañcadhoditā)
 
 ## mukta-m0-p56-v1394
-dvitīyā=second āyu=life mati=intention dadyāt=gives tṛtīyā=third putra=son saṃpadaḥ=prosperity
+[second-life](dvitīyāyumati) [gives](dadyāt) [third](tṛtīyā) [son-wealth](putrasaṃpadaḥ)
 
 ## mukta-m0-p56-v1395
-daśamī=tenth bhūmi=land lābhaṃ=gain ca=and saubhāgyaṃ=good-fortune ca=and trayodaśī=thirteenth
+[tenth](daśamī) [land-gain](bhūmilābhaṃ) [and](ca) [good-fortune](saubhāgyaṃ) [and](ca) [thirteenth](trayodaśī)
 
 ## mukta-m0-p56-v1396
-ekartu=one-maker śaṅkara=Śiva nandā=nandā bhadrā=bhadrā pakṣa=fortnight ṛṣi=sage bhānu=sun
+[one-doer-shankara](ekartuśaṅkarair) [nanda](nandā) [auspicious](bhadrā) [fortnight-seer-sun](pakṣarṣibhānubhiḥ)
 
 ## mukta-m0-p56-v1397
-bāṇa=arrow dik=tithi pūrṇā=full hīna=deficient tulya=equal hitāḥ=auspicious kramāt=gradually
+[bana-direction-tithi](bāṇadiktithibhiḥ) [full](pūrṇā) [deficient-equal-harmful](hīnatulyāhitāḥ) [in-order](kramāt)
 
 ## mukta-m0-p56-v1398
-vṛhaspati=Jupiter dvipañca=ten āyu=life budha=Mercury jaya=victory dhana=wealth ca=and
+[jupiter](vṛhaspatiḥ) [two-five-age](dvipañcāyuḥ) [budha](budyo) [victory-wealth](jayadhanāni) [and](ca)
 
 ## mukta-m0-p56-v1399
-karka=Cancer vṛṣa=Taurus tulā=Libra cāpa=Sagittarius strī=female siṃha=Leo grāha=planet yugmake=pair
+[cancer](karka) [taurus-libra-sagittarius](vṛṣatulācāpa) [woman-lion-planet-pair](strīsiṃhagrāhayugmake)
 
 ## mukta-m0-p56-v1400
-ṣaḍ=six aṣṭa=eight catura=four yāma=watch catu=four rāśi=sign krameṇa=order tu=but
+[six-eight-four-yama](ṣaḍaṣṭacaturoyāmāt) [four](catū) [zodiac-in-order](rāśikrameṇa) [but](tu)
