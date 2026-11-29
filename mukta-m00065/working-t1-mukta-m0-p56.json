@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "hemante",
-"quick_gloss": "winter"
+"quick_gloss": "in-winter"
 },
 {
 "surface": "jñānadaṃ",
@@ -20,7 +20,7 @@
 },
 {
 "surface": "śiśire",
-"quick_gloss": "in-winter"
+"quick_gloss": "in-cold-season"
 },
 {
 "surface": "sarvabhūtidam",
@@ -53,7 +53,7 @@
 },
 {
 "surface": "matam",
-"quick_gloss": "held"
+"quick_gloss": "is-held"
 }
 ]
 },
@@ -99,7 +99,7 @@
 },
 {
 "surface": "syāt",
-"quick_gloss": "becomes"
+"quick_gloss": "may-be"
 },
 {
 "surface": "ca",
@@ -140,7 +140,7 @@
 },
 {
 "surface": "mayamatāt",
-"quick_gloss": "by-maya"
+"quick_gloss": "from-me"
 },
 {
 "surface": "phalaṃ",
@@ -198,7 +198,7 @@
 },
 {
 "surface": "saṃprapīḍyante",
-"quick_gloss": "are-afflicted"
+"quick_gloss": "are-oppressed"
 },
 {
 "surface": "kanyānāśaḥ",
@@ -259,12 +259,8 @@
 "quick_gloss": "auspicious-seeker"
 },
 {
-"surface": "na",
-"quick_gloss": "not"
-},
-{
-"surface": "pravarteta",
-"quick_gloss": "should-act"
+"surface": "na+pravarteta",
+"quick_gloss": "not-should-act"
 },
 {
 "surface": "devyāḥ",
@@ -284,7 +280,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tasmātsthānaṃ",
+"surface": "tasmāt+sthānaṃ",
 "quick_gloss": "therefore-place"
 },
 {
@@ -325,8 +321,12 @@
 "quick_gloss": "should-be-done"
 },
 {
-"surface": "śiśirādāvṛtutraye",
-"quick_gloss": "from-winter"
+"surface": "śiśirādau",
+"quick_gloss": "from-cold-season"
+},
+{
+"surface": "ṛtutraye",
+"quick_gloss": "in-three-seasons"
 }
 ]
 },
@@ -380,7 +380,7 @@
 },
 {
 "surface": "prabhedataḥ",
-"quick_gloss": "by-distinction"
+"quick_gloss": "by-difference"
 }
 ]
 },
@@ -393,15 +393,15 @@
 "tokens": [
 {
 "surface": "pāñcarātrārharet",
-"quick_gloss": "pāñcarātrika"
+"quick_gloss": "pañcarātra-worthy"
 },
 {
 "surface": "miśrā",
-"quick_gloss": "miśrā"
+"quick_gloss": "mixed"
 },
 {
 "surface": "pañcāśadvarṣasaṃsthitiḥ",
-"quick_gloss": "fifty-years"
+"quick_gloss": "fifty-years-establishment"
 }
 ]
 },
@@ -426,7 +426,7 @@
 },
 {
 "surface": "tiṣṭhet",
-"quick_gloss": "stands"
+"quick_gloss": "would-stand"
 },
 {
 "surface": "vāṇaliṅgaṃ",
@@ -447,7 +447,7 @@
 "tokens": [
 {
 "surface": "bahvarthatvānipātānāṃ",
-"quick_gloss": "of-many-meanings"
+"quick_gloss": "of-many-meanings-fall"
 },
 {
 "surface": "saṃskārādau",
@@ -471,12 +471,12 @@
 "quick_gloss": "purified"
 },
 {
-"surface": "dravyasan",
-"quick_gloss": "substances"
+"surface": "dravyasanmantrasaṃskṛtiḥ",
+"quick_gloss": "substance-mantra-purification"
 },
 {
-"surface": "mantrasaṃskṛtiryā",
-"quick_gloss": "mantra-purification"
+"surface": "yā",
+"quick_gloss": "yā"
 },
 {
 "surface": "suragya",
@@ -530,7 +530,7 @@
 },
 {
 "surface": "dadyāt",
-"quick_gloss": "gives"
+"quick_gloss": "would-give"
 },
 {
 "surface": "tṛtīyā",
@@ -563,7 +563,7 @@
 },
 {
 "surface": "saubhāgyaṃ",
-"quick_gloss": "fortune"
+"quick_gloss": "good-fortune"
 },
 {
 "surface": "ca",
@@ -583,12 +583,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ekartuśaṅkarairnandā",
+"surface": "ekartuśaṅkarair",
 "quick_gloss": "one-maker-śaṅkara"
 },
 {
+"surface": "nandā",
+"quick_gloss": "nandā"
+},
+{
 "surface": "bhadrā",
-"quick_gloss": "bhadrā"
+"quick_gloss": "bhadra"
 },
 {
 "surface": "pakṣarṣibhānubhiḥ",
@@ -605,7 +609,7 @@
 "tokens": [
 {
 "surface": "bāṇadiktithibhiḥ",
-"quick_gloss": "bāṇa-dik-tithi"
+"quick_gloss": "vāṇa-dik-tithi"
 },
 {
 "surface": "pūrṇā",
@@ -630,7 +634,7 @@
 "tokens": [
 {
 "surface": "vṛhaspatiḥ",
-"quick_gloss": "jupiter"
+"quick_gloss": "Jupiter"
 },
 {
 "surface": "dvipañcāyuḥ",
@@ -638,7 +642,7 @@
 },
 {
 "surface": "budyo",
-"quick_gloss": "budha"
+"quick_gloss": "Budha"
 },
 {
 "surface": "jayadhanāni",
@@ -659,11 +663,15 @@
 "tokens": [
 {
 "surface": "karka",
-"quick_gloss": "cancer"
+"quick_gloss": "Cancer"
 },
 {
-"surface": "vṛṣatulācāpastrīsiṃhagrāhayugmake",
-"quick_gloss": "taurus-libra-sagittarius"
+"surface": "vṛṣatulācāpa",
+"quick_gloss": "Taurus-Libra-Sagittarius"
+},
+{
+"surface": "strīsiṃhagrāhayugmake",
+"quick_gloss": "woman-Lion-planet-pair"
 }
 ]
 },
@@ -675,12 +683,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ṣaḍaṣṭacaturoyāmāccatū",
+"surface": "ṣaḍaṣṭacaturoyāmāt",
 "quick_gloss": "six-eight-four-yāma"
 },
 {
+"surface": "catū",
+"quick_gloss": "four"
+},
+{
 "surface": "rāśikrameṇa",
-"quick_gloss": "rāśi-order"
+"quick_gloss": "zodiac-in-order"
 },
 {
 "surface": "tu",
