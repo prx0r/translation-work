@@ -5,73 +5,73 @@
 [bliss-deity-abode](ānaṃdadevatāsthānam) [in-this](asmin) [linga](liṃge) [O-great-goddess](maheśvari)
 
 ## mukta-m0-p01-v2
-[when](yadā) [by-own-power-descent](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [reflective](vimarśavān)
+[when](yadā) [by-fall-of-own-power](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [reflective](vimarśavān)
 
 ## mukta-m0-p01-v3
-[then](tadā) [he](sa) [teacher](deśikaḥ) [by-Shiva's-view](śaivyā+dṛṣṭyā) [of-his](tasya) [new-self](navātmanaḥ)
+[then](tadā) [he](sa) [teacher](deśikaḥ) [by-Shakti-glance](śaivyā+dṛṣṭyā) [of-that](tasya) [new-self](navātmanaḥ)
 
 ## mukta-m0-p01-v4
-[another](anyadeva) [indeed](punarbhūyāt) [of-Kaulika](kaulikasya) [great-soul](mahātmanaḥ)
+[another-indeed](anyadeva) [may-become](punarbhūyāt) [of-Kaulika](kaulikasya) [great-soul](mahātmanaḥ)
 
 ## mukta-m0-p01-v5
-[clan](kulaṃ) [birth](jātiśca) [and](ca) [character](śīlaṃ) [and](cāpyaṣṭau) [eight](aṣṭau) [fetters](pāśāḥ) [declared](prakīrtitāḥ)
+[family](kulaṃ) [caste](jātiḥ)+[and](ca) [conduct](śīlaṃ) [and](ca)+[also](api) [eight](aṣṭau) [bonds](pāśāḥ) [declared](prakīrtitāḥ)
 
 ## mukta-m0-p01-v6
-[of-his](tasya) [devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good-field](sukṣetram) [called](ucyate)
+[of-that](tasya) [devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good-field](sukṣetram)+[is-called](ucyate)
 
 ## mukta-m0-p01-v7
-[Shakti](śāktiḥ) [by-power-unfolding](śaktyunmīlanena) [mantric](māṃtrī) [by-mantra-instruction](maṃtropadeśataḥ)
+[Shakti-initiation](śāktiḥ) [by-awakening-of-power](śaktyunmīlanena) [Mantra-initiation](māṃtrī) [by-instruction-of-mantra](maṃtropadeśataḥ)
 
 ## mukta-m0-p01-v8
-[by-these](etābhiḥ) [three](tisṛbhiścaiva) [and-indeed](caiva) [initiations](dīkṣābhir) [initiated](dīkṣito) [man](naraḥ)
+[by-these](etābhiḥ) [three](tisṛbhiḥ)+[and-indeed](caiva) [initiations](dīkṣābhiḥ)+[initiated](dīkṣitaḥ) [man](naraḥ)
 
 ## mukta-m0-p01-v9
-[knowledge-linga-form](bodhaliṃgasvarūpo'sau) [he](asau) [becomes](jāyate) [by-vasana-destruction](vāsanākṣayāt)
+[awakened-linga-form](bodhaliṃgasvarūpaḥ)+[he](asau) [arises](jāyate) [from-destruction-of-latent-impressions](vāsanākṣayāt)
 
 ## mukta-m0-p01-v10
-[woman-hated](stridviṣṭaṃ) [world-hated](lokavidviṣṭamālasyaṃ) [laziness](ālasyaṃ) [and](caiva) [fickleness](cāpalam)
+[hatred-of-women](stridviṣṭaṃ) [hated-by-world](lokavidviṣṭam)+[laziness](ālasyaṃ) [and-indeed](caiva) [fickleness](cāpalam)
 
 ## mukta-m0-p01-v11
-[other-wife-touching](paradārāvamarśaṃ) [and](ca) [other-harm-thinking](paradrohasya+ciṃtanam)
+[touching-another-wife](paradārāvamarśaṃ) [and](ca) [thinking-of-harming-another](paradrohasya+ciṃtanam)
 
 ## mukta-m0-p01-v12
-[excessive-harsh-character](atiniṣṭuraśīlatvam) [excessive-poverty](atidainyam) [excessive-grasping](atigrahaḥ)
+[excessive-harsh-conduct](atiniṣṭuraśīlatvam)+[excessive-wretchedness](atidainyam)+[excessive-grasping](atigrahaḥ)
 
 ## mukta-m0-p01-v13
-[such](ityādayo) [great-faults](mahādoṣāḥ) [of-teacher](deśikasyaiva) [indeed](eva) [by-looking](vīkṣaṇāt)
+[such-etc](ityādayaḥ) [great-faults](mahādoṣāḥ) [of-teacher-indeed](deśikasyaiva) [by-seeing](vīkṣaṇāt)
 
 ## mukta-m0-p01-v14
-[arts](kalā) [knowledge](vidyā) [and](ca) [attachment](rāgaśca) [and](ca) [destiny](niyatiḥ) [time](kāla) [indeed](eva) [and](ca)
+[limitation](kalā) [knowledge](vidyā) [and](ca) [attachment](rāgaḥ)+[and](ca) [destiny](niyatiḥ) [time](kālaḥ) [indeed](eva) [and](ca)
 
 ## mukta-m0-p01-v15
-[by-these](etābhireva) [indeed](eva) [intense](tīvrābhiḥ) [powers](śaktibhiḥ) [by-coverings](kañcukāṭamabhiḥ)
+[by-these-indeed](etābhireva) [intense](tīvrābhiḥ) [powers](śaktibhiḥ) [by-coverings](kañcukāṭamabhiḥ)
 
 ## mukta-m0-p01-v16
-[by-them](tābhir) [jiva-hood](jjivatvam) [attained](āpannaḥ) [like-samsarin](saṃsārīva) [moves](viceṣṭate)
+[by-those](tābhiḥ)+[jiva-hood](jīvatvam)+[attained](āpannaḥ) [like-samsarin](saṃsārīva) [moves](viceṣṭate)
 
 ## mukta-m0-p01-v17
-[here-there](itastato) [taken](hṛtaṃ) [jiva](jīvaḥ) [by-himself](svayameva) [own-reflecting](svamāmṛśan)
+[hither-thither](itastataḥ) [stolen](hṛtam) [jiva](jīvaḥ) [by-itself](svayameva) [reflecting-on-itself](svamāmṛśan)
 
 ## mukta-m0-p01-v18
-[reflection](pratibimba) [not](na) [by-capacity](sāmarthyān) [in-dirty](maline) [mirror](darpaṇe) [as](yathā)
+[reflection](pratibimba) [not](na) [due-to-capacity](sāmarthyān) [in-impure](maline) [mirror](darpaṇe) [as](yathā)
 
 ## mukta-m0-p01-v19
-[therefore](tasmān) [by-impurity-destruction](malapraṇāśena) [Shiva-state-attainment-cause](śivatāpattikāraṇā)
+[therefore](tasmāt)+[by-destruction-of-impurity](malapraṇāśena) [cause-of-becoming-Shiva](śivatāpattikāraṇā)
 
 ## mukta-m0-p01-v20
-[beginningless-ignorance-subject](anādyavidyāvaśato) [impurity-mass](malarāśirmahān) [great](mahān) [if](yadi)
+[from-beginningless-ignorance](anādyavidyāvaśato) [mass-of-impurity](malarāśiḥ)+[great](mahān) [if](yadi)
 
 ## mukta-m0-p01-v21
-[time-fire-million-like](kālāgnikoṭivaddīptāṃ) [blazing](dahaṃtīṃ) [burning](pāśam) [fetter](pāśam) [blazing](ujvalām)
+[like-crores-of-kalagni](kālāgnikoṭivaddīptāṃ) [burning](dahaṃtīṃ) [bond](pāśam)+[radiant](ujvalām)
 
 ## mukta-m0-p01-v22
-[own](nijāṃ) [power-mantra](śaktimanuṃ) [meditate](dhyāyed) [guru-view-pure](guruvīkṣaṇanirmalām)
+[own](nijāṃ) [Shakti-mantra](śaktimanuṃ) [meditate](dhyāyed) [purified-by-guru-glance](guruvīkṣaṇanirmalām)
 
 ## mukta-m0-p01-v23
-[so-long](tāvad) [meditation](dhyānamidaṃ) [this](idaṃ) [to-be-done](kāryaṃ) [all-bad-impurity-cutting](sarvadurmalakartanam)
+[until](tāvad) [meditation](dhyānam)+[this](idaṃ) [to-be-done](kāryaṃ) [cutting-all-bad-impurity](sarvadurmalakartanam)
 
 ## mukta-m0-p01-v24
-[by-himself](svayameva) [shines](prakāśeta) [own-self](svātmā) [fortune-vessel](saubhāgyabhājanam)
+[by-itself](svayameva) [shines](prakāśeta) [own-self](svātmā) [vessel-of-good-fortune](saubhāgyabhājanam)
 
 ## mukta-m0-p01-v25
 [shines](bhāsate)

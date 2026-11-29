@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p52-v1276
-[thread-middle](sūtra-madhye) [by-half-thread](ardha-sūtreṇa) [fish](matsyān) [corners](koṇeṣu) [all-around](sarvataḥ)
+[sutra-in-middle](sūtramadhye) [half-sutra](ardhasūtreṇa) [fishes](matsyān) [in-corners](koṇeṣu) [everywhere](sarvataḥ)
 
 ## mukta-m0-p52-v1277
-[veda-corner](vedāsraṃ) [altar-field](piṇḍikā-kṣetraṃ) [of-pits](kuṇḍānām-api) [always](sarvadā)
+[veda-corner](vedāsraṃ) [pedestal-field](piṇḍikākṣetraṃ) [of-kundas](kuṇḍānāmapi) [always](sarvadā)
 
 ## mukta-m0-p52-v1278
-[from-middle](madhyāt) [middle-gone](madhya-gataṃ) [thread](sūtraṃ) [corner](koṇaṃ) [encircling](saṃveṣṭya) [and-another](ca-aparam)
+[from-middle](madhyānmadhyagataṃ) [sutra](sūtraṃ) [corner](koṇaṃ) [encircling](saṃveṣdya) [another](cāparam)
 
 ## mukta-m0-p52-v1279
-[that-thread-pair-union](tat-sūtra-dvaya-saṃyogāt) [accomplish](sādhayet) [or](vā) [three-leafed](tri-parṇikām)
+[by-union-of-two-sutras](tatsūtradvayasaṃyogāt) [accomplish](sādhayed) [triparnika](triparṇikām)
 
 ## mukta-m0-p52-v1280
-[revolving](saṃbhrāmya) [from-middle](madhyataḥ) [thread](sūtraṃ) [accomplish-half-moon](sādhayed-ardha-candrikām)
+[revolving](saṃbhrāmya) [from-middle](madhyataḥ) [sutra](sūtraṃ) [accomplish](sādhayed) [half-moon](ardhacandrikām)
 
 ## mukta-m0-p52-v1281
-[demon-fire-moon-wood-directions](rakṣo-agni-saumya-kāṣṭhāsu) [there](tatra) [three-thread](tri-sūtrya) [triangle](tri-koṇikām)
+[in-raksha-agni-saumya-wood-directions](rakṣo'gnisaumyakāṣṭhāsu) [there](ta) [three-sutra-triangle](trisūtrya+trikoṇikām)
 
 ## mukta-m0-p52-v1282
-[middle-lower-thread-revolving](madhyādha-sūtra-saṃbhrāntaiḥ) [altar](piṇḍikā) [round](vartulā) [becomes](bhavet)
+[by-middle-lower-sutra-revolving](madhyādhasūtrasaṃbhrāntaiḥ) [pedestal](piṇḍikā) [round](vartulā) [becomes](bhavet)
 
 ## mukta-m0-p52-v1283
-[fourth-corner-circle](turya-asra-vṛttayoḥ) [between](madhye) [yama-and-two](yamandvoḥ) [thread-falling](sūtra-pātanam)
+[between-fourth-corner-and-circle](turyāsravṛttayormadhye) [of-two](yamandvoḥ) [sutra-falling](sūtrapātanam)
 
 ## mukta-m0-p52-v1284
-[becomes-six-cornered-altar](bhavet-ṣaḍ-asrikā-piṇḍī) [remainder-line-erasure](śeṣa-rekhā-vilopanāt)
+[becomes-six-cornered-pedestal](bhavetṣaḍasrikāpiṇḍī) [by-remaining-line-removal](śeṣarekhāvithopanāt)
 
 ## mukta-m0-p52-v1285
-[thread-middle-half](sūtra-madhyārdha) [circle-lotus](sabṛttād-abjā) [becomes](syāt) [previously-stated](pūrva-coditā)
+[from-sutra-middle-half](sūtramadhyārdha) [round](sabṛttādabjā) [syāt](syāt) [previously-stated](pūrvacoditā)
 
 ## mukta-m0-p52-v1286
-[middle-thread-half](madhya-sūtrārdha) [portion](bhāgena) [corners](koṇāni) [diminish](hrāsayet) [then](atha)
+[by-middle-sutra-half-portion](madhyasūtrārdha+bhāgena) [corners](koṇāni) [reduce](hrāsayedatha)
 
 ## mukta-m0-p52-v1287
-[corners](koṇaiḥ) [thread-delimited](sūtra-paricchinnaiḥ) [make-eight-cornered](kuryād-aṣṭāsrikāṃ) [always](sadā)
+[by-corners](koṇaiḥ) [sutra-bounded](sūtraparicchinnaiḥ) [make-eight-cornered](kuryādaṣṭāsrikāṃ) [always](sadā)
 
 ## mukta-m0-p52-v1288
-[cutting-corners](saṃchidya-asrīṃś-ca) [cutting](saṃchidya) [make-ten-cornered](kṛtvā-tu-daśamāstrikam)
+[cutting-corners](saṃchidyāsrīṃśca) [cutting](saṃchidya) [making-ten-parted](kṛtvā+tu+daśamāstrikam)
 
 ## mukta-m0-p52-v1289
-[to-be-made](kartavyā) [sixteen-parts](ṣoḍaśa-aṃśaiḥ-tu) [altar](piṇḍikā) [keśava-refuge](keśava-āśrayā)
+[should-be-made](kartavyā) [by-sixteen-parts](ṣoḍakāṃśaistu) [pedestal](piṇḍikā) [kesava-refuge](keśavāśrayā)
 
 ## mukta-m0-p52-v1290
-[as-before](pūrvavat) [sixteen-parts](ṣoḍaśa-aṃśaiḥ-tu) [make-thirty-two-cornered](kuryād-dvātriṃśad-asrikām)
+[as-before](pūrvavat) [by-thirty-two-parts](yoḍaśaṃśaistu) [make-thirty-two-cornered](kuryād+dvātriṃśadasrikām)
 
 ## mukta-m0-p52-v1291
-[southeast](āgneyī) [bodhi-leaf-like](bodhi-patrābhā) [disease-fire-burning-causing](pīḍā-roga-agni-dāha-kṛt)
+[agni-direction](āgneyī) [bodhi-leaf-like](bodhipatrābhā) [pintaroga-fire-burning](pintarogāgnidāhakṛt)
 
 ## mukta-m0-p52-v1292
-[triangle](tri-koṇā) [demon-born](rākṣasā-jāṃ) [region](deśaḥ) [covering](chadakarī) [always](sadā)
+[triangle](trikoṇā) [rakshasa-born](rākṣasājāṃ) [tu](tu) [region](deśo) [covering](cchadakarī) [always](sadā)
 
 ## mukta-m0-p52-v1293
-[northwest](vāyavyā) [and](ca) [six-cornered-stated](ṣaḍ-asra-uktā) [enemy-expulsion-causing](śatru-uccāṭana-kārikā)
+[northwest](vāyavyā) [ca](ca) [six-cornered](ṣaḍasroktā) [enemy-expulsion-causing](śatrūccāṭanakārikā)
 
 ## mukta-m0-p52-v1294
-[fiery](raudrī) [eight-cornered](aṣṭāsrikā) [known](jñeyā) [liberation-giving](mukti-dā) [sin-destroying](sāri-nāśinī)
+[raudri](raudrī) [eight-cornered](tvaṣṭāsrikā) [known](jñeyā) [liberation-giving](muktidā) [sin-destroying](sārināśinī)
 
 ## mukta-m0-p52-v1295
-[thirty-two-cornered](dvātriṃśad-asrikā) [fiery](vāhnī) [heaven-named-fruit-giving](svarga-ākhya-phala-dāyinī)
+[thirty-two-cornered](dvātriṃśadasrikā) [vahni](vāhnī) [heaven-named-fruit-giving](svargākhyāphaladāyinī)
 
 ## mukta-m0-p52-v1296
-[half-moon-like](ardha-candra-upamā) [blue](nīlaṃ) [remainder](śeṣaḥ) [bow-like](kodaṇḍa-vat-bhavet)
+[half-moon-like](ardhacandropamā) [blue](nīlaṃ) [remainder](śeṣaḥ) [bow-like](kodaṇḍavadbhavet)
 
 ## mukta-m0-p52-v1297
-[altar-head-etc](piṇḍī-māmastakādīnāṃ) [makes](karoti) [thus](evaṃ) [kind](vidhaṃ) [fruit](phalam)
+[of-pedestal-head-etc](piṇḍīmāmastakādīnāṃ) [does-such](karotyevaṃ) [kind](vidhaṃ) [fruit](phalam)
 
 ## mukta-m0-p52-v1298
-[bhaga-liṅga-marked](bhaga-liṅga-aṅkita) [all](sarvaṃ) [three-worlds](trailokyaṃ) [with-moving-immoving](sa-cara-acaram)
+[marked-with-bhaga-linga](bhagaliṅgāṅkita) [all](sarvaṃ) [three-worlds](trailokyaṃ) [moving-immoving](sacarācaram)
 
 ## mukta-m0-p52-v1299
-[śiva-liṅga](śiva-liṅgaṃ) [supreme](paraṃ) [that](tat) [union](tayoḥ-yogāt) [great-fruit](mahat-phalam)
+[shiva-linga](śivaliṅgaṃ) [supreme](paraṃ) [taccaṃ](taccaṃ) [by-their-union](tayoryogā) [great-fruit](mahatphalam)
 
 ## mukta-m0-p52-v1300
-[petal-foot-pit](dala-aṅghri-gartikā) [tortoise](kūrmaḥ) [veda-corner](vedāsrā) [liṅga-pit](liṅga-gartinī)
+[petal-foot-pit](dalāṅghrigartikā) [tortoise](kūrmoṃ) [veda-corner](vedāsrā) [valinga-holding](valiṅgartinī)
