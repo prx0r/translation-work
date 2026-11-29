@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p68-v1676
-ebhiḥ-tu paṃcabhiḥ-yuktaiḥ snānam arcā-ādi-śodhanam
-
+with-these five-associated bathing worship-etc-purification
 ## mukta-m0-p68-v1677
-īśāna-vaktra-ghora-āhvaguhyā-jāta-ākhya-mantritaiḥ
-
+īśāna-vaktra-ghora-āhva-guhya-ajāta-named-mantras
 ## mukta-m0-p68-v1678
-vṛṣa-śṛṅga-samutkhātāḥ pavaka-āśraya-sambhavāḥ
-
+bull-horn-excavated fire-refuge-born
 ## mukta-m0-p68-v1679
-ajena kṣālanāt pṛthvī-kramataḥ tu kalāvatā
-
+goat washing-from earth-step-by kalā-possessing
 ## mukta-m0-p68-v1680
-kavoṣṇaiḥ tu tṛtīyena snānam ṭaṅka-kṣata-apaham
-
+lukewarm-by third bathing chisel-wound-removing
 ## mukta-m0-p68-v1681
-nidigdhikā balā-mūlaiḥ snānam guhyena doṣa-hṛt
-
+nidigdhikā balā-roots bathing secret sin-removing
 ## mukta-m0-p68-v1682
-dhātryā snānāt mahī-tyakte sadyojātena śuddhyati
-
+dhātrī bathing earth-thus-spoken sadyojāta purified
 ## mukta-m0-p68-v1683
-samudvartya mahādevam tīrtha-utthaiḥ snāpayet jalaiḥ
-
+rubbing great-god tīrtha-born waters bathe
 ## mukta-m0-p68-v1684
-puṣkaram naimiṣa-araṇyam tīrtham ca varūṇam tathā
-
+puṣkara naimiṣa-forest tīrtha and varuṇa so
 ## mukta-m0-p68-v1685
 jāhnavī yamunā kauśī sarayū śoṇa-narmadā
-
 ## mukta-m0-p68-v1686
-sapta-godāvarī iti etāḥ puṇya-nadyaḥ mahā-jalaiḥ
-
+seven-godāvarī thus these holy-rivers great-waters
 ## mukta-m0-p68-v1687
-kṣāra-kṣīra-dadhi-sneha-ikṣu-rasa-uda-sura-udakāḥ
-
+alkaline-milk-curd-oil-sugarcane-juice-sura-water
 ## mukta-m0-p68-v1688
-sphāṭikam padya-rāgam ca rājāvartaḥ suvidrumam
-
+crystal padmarāga and rājāvarta coral
 ## mukta-m0-p68-v1689
-etat ratna-udakaiḥ snānam mahā-bhūti-karam param
-
+these-jewel-waters bathing great-prosperity-causing supreme
 ## mukta-m0-p68-v1690
-karpūra-aguru-kastūrī-kāśmarī-candana-ādikaiḥ
-
+camphor-aguru-musk-kāśmarī-sandal-etc
 ## mukta-m0-p68-v1691
-snāpayet gandha-toyena ajātena abhimantritam
-
+bathe fragrant-water ajāta-mantra-consecrated
 ## mukta-m0-p68-v1692
-puṇḍarīka-abja-mālūra-nīla-rakta-utpala-arka-jam
-
+puṇḍarīka-lotus-mālūra blue-red-lotus arka-born
 ## mukta-m0-p68-v1693
-sahakāra-aśvamāram ca punnāga-bakulāni ca
-
+sahakāra aśvamāra and punnāga bakula and
 ## mukta-m0-p68-v1694
-pāṭalā-droṇa-nepālī kuśa-kiṃśuka-siṃhikāḥ
-
+pāṭalā droṇa nepālī kuśa kiṃśuka siṃhikā
 ## mukta-m0-p68-v1695
-mṛdu-kunda-abja-patrī ca vṛṣa-ṛṣi-buka-puṣpakam
-
+soft-kunda-lotus-leaf and vṛṣa-ṛṣi-buka-flower
 ## mukta-m0-p68-v1696
-bilāmra-mocana-āraṅga panasam nālikerakam
-
+bilva-āmra-moca-nāraṅga jackfruit coconut
 ## mukta-m0-p68-v1697
-vadarī-bīja-pūram ca kara-mardam satindukam
-
+badarī bījapūra and kara marda satinduka
 ## mukta-m0-p68-v1698
-phala-snānam idam pupyam kartuḥ icchā-phala-pradam
-
+fruit-bathing this meritorious doer-desire-fruit-giving
 ## mukta-m0-p68-v1699
-tila-godhuma-sugdā-ādi yava-dhānya-priyaṅgubhiḥ
-
+sesame-wheat-sugarcane-etc barley-grains priyaṅgu
 ## mukta-m0-p68-v1700
-pañca-brahma-udbhavaiḥ mantraiḥ mahā-snānam śubha-pradam
+five-brahma-born mantras great-bathing auspicious-giving
