@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p16-v376
-[untroubledness](akliṣṭatā) [nourishment](puṣṭatā) [and](ca) [wheel-rim+evenness](rathanemi+samānatā)
+[unafflictedness](akliṣṭatā) [nourishment](puṣṭatā) [and](ca) [wheel-rim-evenness](rathanemisamānatā)
 
 ## mukta-m0-p16-v377
-[snake+head+evenness](phaṇi+śīrṣa+samānatvaṃ) [clear+fluidity](prasanna+dravatā) [so](tathā)
+[snake-head-evenness](phaṇiśīrṣasamānatvaṃ) [clear-fluidity](prasannadravatā) [thus](tathā)
 
 ## mukta-m0-p16-v378
-[all+marks+possessedness](sarva+lakṣaṇa+yuktatvaṃ) [family+marks+absence](kula+lakṣaṇa+vihīnatā)
+[all-marks](sarvalakṣaṇa) [endowedness](yuktatvaṃ) [family-mark-absence](kulakṣaṇavihīnatā)
 
 ## mukta-m0-p16-v379
-[of-refinement](saṃskārasya) [by-glory+as-if](mahimnā+iva) [shine](bhāsaṃte) [those](te) [qualities](guṇāḥ) [beloved](priye)
+[refinement's](saṃskārasya) [greatness-as-if](mahimneva) [shine](bhāsaṃte) [those](te) [qualities](guṇāḥ) [beloved](priye)
 
 ## mukta-m0-p16-v380
-[refinement+even](saṃskāra+api) [all](samastāni) [things](vastūni) [arrange](nyāvaset) [beloved](priye)
+[refinement-too](saṃskāropi) [all](samastāni) [things](vastūni) [arranges](nyāvaset) [beloved](priye)
 
 ## mukta-m0-p16-v381
-[all+auspiciousness+causing](sarva+saubhāgya+janakaṃ) [all+accomplishment+great+foot](sarva+siddhi+mahā+padaṃ)
+[all-fortune-causing](sarvasaubhāgyajanakaṃ) [all-accomplishment-great-status](sarvasiddhimahāpadaṃ)
 
 ## mukta-m0-p16-v382
-[bliss+bhairava+worship+means](ānanda+bhairava+arcā+sādhanaṃ) [world+enchanting](viśva+mohanaṃ)
+[bliss-bhairava](ānaṃda+bhairavasya) [worship-means](arcāsādhanaṃ) [world-deluding](viśvamohanam)
 
 ## mukta-m0-p16-v383
-[very+beauty+giving+sequence+devouring](su+śobha+da+krama+agrāsī) [all+affliction+cutting](samasta+āpana+nikṛṃtanaṃ)
+[very-beautiful-step-devouring](suśobhadakramagrāsī) [all-fever-cutting](samastāpannikṛṃtanam)
 
 ## mukta-m0-p16-v384
-[house+moon+crescents](veśma+caṃdra+kalānāṃ) [and](ca) [abode+auspiciousness+wealth](sadma+saubhāgya+saṃpadām)
+[house-moon-digit's](veśmacaṃdrakalānāṃ) [and](ca) [abode-fortune-wealth's](sadmasaubhāgyasaṃpadām)
 
 ## mukta-m0-p16-v385
-[all+disease+causing](samasta+roga+janakaṃ) [misfortune+promoting](daurbhāgyasya+pravartakaṃ)
+[all-disease-causing](samastarogajanakaṃ) [misfortune-promoting](daurbhāgyasyapravartakam)
 
 ## mukta-m0-p16-v386
-[world+scandal+causing](loka+upakrośa+janakaṃ) [world+contempt+giving](loka+dhikkāra+dāyakaṃ)
+[world-reproach-causing](lokopakrośajanakaṃ) [world-condemnation-giving](lokadhikkāradāyakam)
 
 ## mukta-m0-p16-v387
-[foamy](phelinaṃ) [lost](naṣṭaṃ) [leftover](ucchiṣṭaṃ) [degraded](apakṛṣṭaṃ) [rubbed](vicarcitaṃ)
+[foamy](phelinaṃ) [lost](naṣṭam) [leftover](ucchiṣṭam) [degraded](apakṛṣṭaṃ) [rubbed](vicarcitam)
 
 ## mukta-m0-p16-v388
-[inside](aṃtar) [rough+skin-rich](karkaśa+carmāḍhyaṃ) [inside+cow+tongue+endowed](aṃtar+go+jihvayā+anvitaṃ)
+[inside](aṃtaḥ) [rough-skin-rich](karkkaśacarmāḍhyam) [inside-go-tongue-possessed](aṃtargojihvayānvitam)
 
 ## mukta-m0-p16-v389
-[scab+itch+abundant](pāma+kaṇḍū+pracuritaṃ) [most-sinful](pāpiṣṭaṃ) [said](kathitaṃ) [liquid](dravaṃ)
+[scab-itch-abundant](pāmakaṇḍūpracuritaṃ) [most-sinful](pāpiṣṭaṃ) [called](kathitaṃ) [liquid](dravam)
 
 ## mukta-m0-p16-v390
-[own](svakīya) [body](vapuḥ) [indeed](vai) [that](tat) [worship+means](pūjā+sādhanaṃ) [is-desired](iṣyate)
+[own](svakīya) [body](vapure) [indeed](vai) [that](tat) [worship-means](pūjāsādhanam) [is-desired](iṣyate)
 
 ## mukta-m0-p16-v391
-[approaches](sannidhatte) [supreme+directly+bliss+nondual+form+bearing](paraḥ+sākṣāt+ānanda+advaita+rūpa+dhṛt)
+[approaches](sannidhatte) [supreme-directly](paraḥsākṣād) [bliss-nondual](ānaṃdādvaita) [form-bearing](rūpadhṛt)
 
 ## mukta-m0-p16-v392
-[messenger+of-face](dūtī+mukhasya) [refinement](saṃskāraḥ) [is-told](kathyate) [listen+beautiful](śṛṇu+suṃdari)
+[messenger's](dūtī) [face's](mukhasya) [refinement](saṃskāraḥ) [is-said](kathyate) [listen-beautiful](śṛṇusaṃdari)
 
 ## mukta-m0-p16-v393
 [stimulation](uttejanaṃ) [and](ca) [by-instrument](śastreṇa) [purification](nirmalīkaraṇaṃ) [again](punaḥ)
 
 ## mukta-m0-p16-v394
-[oil+gargling](taila+gaṇḍūṣaṇāt) [radiance](kāṃtiḥ) [of-teeth](daṃtānām) [arises](upajāyate)
+[oil-gargling](tailagaṇḍuṣaṇāt) [beauty](kāṃtiḥ) [of-teeth](daṃtānām) [arises](upajāyate)
 
 ## mukta-m0-p16-v395
-[three-pungents](trikaṭu) [three-fruits+flesh](triphalā+māṃsi) [jaggery+bark+leaf+filaments](guḍa+tvak+patra+kesaraiḥ)
+[three-pungents](trikaṭu) [three-fruits-flesh](triphalāmāṃsi) [with-jaggery-bark-leaf-filaments](guḍatvakpatrakesaraiḥ)
 
 ## mukta-m0-p16-v396
-[having-made](kṛtvā) [die+like](akṣa+sadṛśān) [balls](piṇḍān) [that](taṃ) [first](pūrvaṃ) [messenger+swallows](dūtikā+gilet)
+[making](kṛtvā) [eye-like](akṣa+sadṛśān) [balls](piṇḍān) [that](taṃ) [first](pūrvaṃ) [messenger-swallows](dūtikāgilet)
 
 ## mukta-m0-p16-v397
-[by-filth+as-if+water+created](malena+iva+āpa+sṛṣṭānāṃ) [of-all](sarveṣāṃ) [pacification](śamanaṃ) [becomes](bhavet)
+[by-filth-indeed](malenaivāpa) [of-created](sṛṣṭānāṃ) [all](sarveṣāṃ) [pacification](śamanaṃ) [becomes](bhavet)
 
 ## mukta-m0-p16-v398
-[to-be-ground](mardaniyaṃ) [with-effort](prayatnena) [pill+should-make+wise](guṭikā+kārayet+budhaḥ)
+[to-be-rubbed](mardaniyaṃ) [with-effort](prayatnena) [pill-make](guṭikākārayet) [wise](budhaḥ)
 
 ## mukta-m0-p16-v399
-[messenger+mind](pūtikā+mati) [fragrance](saurabhya) [rice+mouth](śāli+vaktraṃ) [should-arrange](prakalpayet)
+[messenger-mind](pūtikāmati) [fragrance](saurabhya) [saliva-mouth](śālivaktraṃ) [provide](prakalpayet)
 
 ## mukta-m0-p16-v400
-[thus](itthaṃ) [body+refinement](śarīra+saṃskāraḥ) [external+internal](bāhya+ābhyantara) [declared](īritaḥ)
+[thus](itthaṃ) [body-refinement](śarīrasaṃskāro) [external-internal](bāhyābhyaṃtara) [declared](īritaḥ)
