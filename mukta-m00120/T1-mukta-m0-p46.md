@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-worlds' auspicious-increase-giving this vessel second homage
+worlds-of + auspicious-increase-giving-this + vessel + second + salutation
 
 ## mukta-m0-p46-v1127
-protect fifth-makara-tattva-accompanied vessel third homage
+protect + five-m-letter-principle-accompanied + vessel + third + salutation
 
 ## mukta-m0-p46-v1128
-that-vessel-and all-merit-happiness-giving vessel fourth homage
+that-vessel-and + all-merit-happiness-giving + vessel + fourth + salutation
 
 ## mukta-m0-p46-v1129
-drunk-brahma-nectar always-raised-hand vessel worship fifth
+drunk-brahma-essence + always-raised-hand + vessel + worship + five
 
 ## mukta-m0-p46-v1130
-auspicious beautiful oblation liquid-nectar vessel-and sixth worship
+glorious + beautiful + satisfying + liquid-essence + vessel-and + sixth + worship
 
 ## mukta-m0-p46-v1131
-vessel seventh-filling worldly-fear-bliss-more protect me
+vessel + seventh-filling + worldly-fear-joy-excessive + protect + me
 
 ## mukta-m0-p46-v1132
-vessel-and eighth eight-siddhi-causing mature serene always
+vessel-and-eighth + eight-accomplishments-making + mature + pleased + always
 
 ## mukta-m0-p46-v1133
-vessel which nine-natha-shakti-accompanied all-aims-accomplishment-giving
+vessel + which-ninth-lord-power-accompanied + all-purpose-accomplishment-giving
 
 ## mukta-m0-p46-v1134
-thus auspicious-sarvananda-natha-composed sarvollasa-thirty-five-ullasa
+thus + glorious-all-bliss-lord-composed + all-ecstasy-thirty-five-ecstasy
 
 ## mukta-m0-p46-v1135
-option not-here to-be-done done and death would-be
+option + not-here + to-be-done + done-and + death + may-be
 
 ## mukta-m0-p46-v1136
-being-given great-mantra I-tell listen dear
+being-given + great-mantra + I-tell + hear + dear
 
 ## mukta-m0-p46-v1137
-having-accepted auspicious goddess victory give again again
+having-accepted + auspicious + goddess + victory + give + again + again
 
 ## mukta-m0-p46-v1138
-own-vessel cause mixed drink for-bliss-cause
+own-vessel + cause + mixed + drink + bliss-for-sake
 
 ## mukta-m0-p46-v1139
-shakti-form great-goddess pure-bliss-increasing
+power-formed + great-goddess + only-bliss-increasing
 
 ## mukta-m0-p46-v1140
-practitioner's action-bliss radiant form-bearing
+practitioner's + action-bliss + radiant + form-bearing
 
 ## mukta-m0-p46-v1141
-so woman man's-also all-works-manifesting
+so + woman + of-man-also + all-works-manifesting
 
 ## mukta-m0-p46-v1142
-having-accepted cause goddess afterwards works accomplish
+having-accepted + cause + goddess + afterwards + works + accomplish
 
 ## mukta-m0-p46-v1143
-pranayama third and fourth japa-should-be-done
+breath-control + second? + and + fourth + mantra-recitation-bring
 
 ## mukta-m0-p46-v1144
-fifth vessel-accompanied cakra's characteristic O-Shiva
+fifth + vessel-accompanied + circle's + characteristic + O-Shiva
 
 ## mukta-m0-p46-v1145
-sexual-union supreme-goddess tenth-bliss-should-practice
+sexual-union + supreme-goddess + tenth-bliss-practice
 
 ## mukta-m0-p46-v1146
-nada-bindu-made seat swan-pair manifested
+sound-dot-made + seat + swan-pair + manifested
 
 ## mukta-m0-p46-v1147
-heart meditate-god two-armed shakti-united
+heart + meditate-god + two-armed + power-united
 
 ## mukta-m0-p46-v1148
-truth-consciousness happiness-desired-boon-giving
+truth-consciousness + happiness-desired-boon-giving
 
 ## mukta-m0-p46-v1149
-gentle-smile full-compassion-treasury
+gentle-smile + full-compassion-treasury
 
 ## mukta-m0-p46-v1150
-auspicious-guru always I bow
+glorious-guru + always-I + bow
