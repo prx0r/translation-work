@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-[scent](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense-etc](dhūpādyaṃ) [with-unbroken-rice](sākṣataṃ) [and](ca) [sacred-thread](pavitrakam)
+[fragrance](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense-etc](dhūpādyaṃ) [with-unbroken-rice](sākṣataṃ) [and](ca) [purifier](pavitrakam)
 
 ## mukta-m0-p123-v3052
-[Shiva](śivaṃ) [offer](nivedayen) [on-head](mūrdhni) [by-exhalation-made-nectar](recakenāmṛtīkṛtam)
+[to-śiva](śivaṃ) [should-offer](nivedayen) [on-head](mūrdhni) [by-exhalation](recakena) [made-nectar](āmṛtīkṛtam)
 
 ## mukta-m0-p123-v3053
-[morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [clean](śuddhaḥ) [worship](pūjāṃ) [do](kuryāt) [according-to-wealth](svavittataḥ)
+[in-morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [clean](śuddhaḥ) [worship](pūjāṃ) [should-do](kuryāt) [according-to-wealth](svavittataḥ)
 
 ## mukta-m0-p123-v3054
-[with-five-sweets](pañcabhirmadhuraiḥ) [bathing](snānaṃ) [with-water-intervals](jalāntarair) [drying](virukṣaṇam)
+[with-five](pañcabhiḥ) [sweet-substances](madhuraiḥ) [bathing](snānaṃ) [with-water-intervals](jalāntaraiḥ) [drying](virukṣaṇam)
 
 ## mukta-m0-p123-v3055
-[eight-limbed](aṣṭāṅgo) [argha](rghaṃ) [offering](pradāya) [then](atha) [anointing](samālabhya) [worship](prapūjayet)
+[eight-limbed](aṣṭāṅgaḥ) [arghya](arghaṃ) [having-given](pradāya) [then](atha) [having-anointed](samālabhya) [should-worship](prapūjayet)
 
 ## mukta-m0-p123-v3056
-[with-cloths](vastraiḥ) [covered](saṃchāditaṃ) [house](veśma) [with-pots-fans-ornaments](ghaṭācāmarabhūṣaṇaiḥ)
+[with-cloths](vastraiḥ) [covered](saṃchāditaṃ) [house](veśma) [jar](ghaṭa) [chowrie](cāmara) [ornaments](bhūṣaṇaiḥ)
 
 ## mukta-m0-p123-v3057
-[with-banana-mango-garlands](kadalīcūtamālābhir) [with-born-seed-ornaments](jātabījasarocakaiḥ)
+[banana](kadalī) [mango](cūta) [with-garlands](mālābhiḥ) [begotten](jāta) [seed](bīja) [with-delights](sarocakaiḥ)
 
 ## mukta-m0-p123-v3058
-[with-dance-song](nṛtyagītaiḥ) [arts](kalaiḥ) [instruments](vādyaiḥ) [spend-night](nayedrātriṃ) [great-festivals](mahotsavaiḥ)
+[dance](nṛtya) [songs](gītaiḥ) [arts](kalaiḥ) [instruments](vādyaiḥ) [should-spend](nayet) [night](rātriṃ) [with-great-festivals](mahotsavaiḥ)
 
 ## mukta-m0-p123-v3059
-[with-devotion](bhakttyā) [satisfy](santoṣayet) [all](sarvān) [with-cloth-gifts-etc-food](vastradānādibhojanaiḥ)
+[with-devotion](bhaktyā) [should-please](santoṣayet) [all](sarvān) [cloth](vastra) [gift](dāna) [etc](ādi) [feasts](bhojanaiḥ)
 
 ## mukta-m0-p123-v3060
-[all-sin-freed](sarvapāpavinirmukto) [Rudra-world](rudraloke) [exalted](mahīyate)
+[all](sarva) [sin](pāpa) [freed](vinirmuktaḥ) [in-rudra-world](rudraloke) [is-honored](mahīyate)
 
 ## mukta-m0-p123-v3061
-[bed-sleeping](khaṭvāśayana) [false-speech](mithyokti) [woman-travel](strīyātrā) [meat-avoider](miṣavarjakaḥ)
+[bed](khaṭvā) [sleeping](śayana) [false](mithyā) [speech](ukti) [woman](strī) [travel](yātrā) [meat](miṣa) [avoider](varjakaḥ)
 
 ## mukta-m0-p123-v3062
-[worship](pūjāṃ) [doing](kṛtvā) [Shiva](śivaṃ) [bowing](natvā) [sacred-thread](pavitraṃ) [and](ca) [release](visarjayet)
+[worship](pūjām) [having-done](kṛtvā) [śiva](śivaṃ) [having-bowed](natvā) [purifier](pavitraṃ) [and](ca) [should-dismiss](visarjayet)
 
 ## mukta-m0-p123-v3063
-[doing](kṛtvā) [throw](kṣipet) [sacred-threads](pavitrāṇi) [Shiva-fire](śivāgnau) [or](vā) [always-water](sadāmbhasi)
+[having-done](kṛtvā) [should-throw](kṣipet) [purifiers](pavitrāṇi) [in-śiva-fire](śivāgnau) [or](vā) [always](sadā) [in-water](ambhasi)
 
 ## mukta-m0-p123-v3064
-[becomes](syāt) [penance-descending](prāyaścityadhogāmī) [done](kṛto) [Rudra](rudro) [million-fold](koṭiśaḥ)
+[would-be](syāt) [penance](prāyaścitta) [downward-going](adhogāmī) [done](kṛtaḥ) [rudra](rudraḥ) [year](abda) [by-crores](koṭiśaḥ)
 
 ## mukta-m0-p123-v3065
-[copper-linga-worship](tāmraliṅgārcanāt) [sun](arkaḥ) [piśāca](piśāco) [bamboo-born](vaṃśasambhavāt)
+[copper](tāmra) [liṅga](liṅga) [by-worship](arcanāt) [sun](arkaḥ) [piśāca](piśācaḥ) [bamboo](vaṃśa) [from-birth](sambhavāt)
 
 ## mukta-m0-p123-v3066
-[lead-born](sīsajā) [yakshas](yakṣāḥ) [all](sarve) [iron](lohāt) [rakshasa](rakṣo) [asura-ender](asurāntakāḥ)
+[lead](sīsa) [born](jā) [guhyakas](guhyakāḥ) [all](sarve) [iron](loha) [rākṣasa](rakṣaḥ) [asura](asura) [destroyers](antakāḥ)
 
 ## mukta-m0-p123-v3067
-[ruby](padmarāgāt) [fire](hutāśaḥ) [and](ca) [sapphire-worship](indranīlārcanāt) [Hari](hariḥ)
+[ruby](padmarāga) [fire](hutāśaḥ) [and](ca) [sapphire](indranīla) [by-worship](arcanāt) [viṣṇu](hariḥ)
 
 ## mukta-m0-p123-v3068
-[coral-mouth-worship](vaidrumāsyārcanāt) [nagas](nāgāḥ) [Venus](śukraḥ) [carnelian](kārketanāt) [always](sadā)
+[coral](vaidruma) [face](āsya) [by-worship](arcanāt) [serpents](nāgāḥ) [venus](śukraḥ) [agate](kārketana) [always](sadā)
 
 ## mukta-m0-p123-v3069
-[Paulastya](paulastyo) [Jupiter-born](jīvajātibhyaḥ) [eight](aṣṭaiḥ) [siddha-kinnaras](siddhakinnarāḥ)
+[paulastya](paulastya) [life](jīva) [class](jāti) [eight](aṣṭa) [perfected](siddha) [kinnaras](kinnarāḥ)
 
 ## mukta-m0-p123-v3070
-[Ashvins](aśvinau) [baked-clay-born](pakvamṛdbhūtāt) [gandharvas](gandharvāḥ) [wife-born](dārasambhavāt)
+[aśvins](aśvinau) [cooked](pakva) [clay](mṛd) [from-being](bhūtāt) [gandharvas](gandharvāḥ) [wife](dāra) [from-birth](sambhavāt)
 
 ## mukta-m0-p123-v3071
-[turtle](kūrmakauśi) [Vasuki-leader](vāsukinayināyakaḥ)
+[tortoise](kūrma) [kauśika](kauśi) [leader](nāyakaḥ) [vāsuki](vāsuki)
 
 ## mukta-m0-p123-v3072
-[linga-installation-worship](liṅgasaṃsthāpanārcanāt)
+[liṅga](liṅga) [installation](saṃsthāpana) [by-worship](arcanāt)
 
 ## mukta-m0-p123-v3073
 [soma-drinkers](somapāḥ)
 
 ## mukta-m0-p123-v3074
-[various-fruit-born-lingas](nānāphalotthaliṅgāni) [by-rite](vidhinā) [served](sevitāni) [and](ca)
+[various](nānā) [fruit](phala) [arisen](uttha) [liṅgas](liṅgāni) [by-rite](vidhinā) [worshipped](sevitāni) [and](ca)
 
 ## mukta-m0-p123-v3075
-[sand-born](saikatāt) [Vishvakarma](viśvakarmā) [and](ca) [Indra](śacīśo) [salt-born](lavaṇodbhavāt)
+[sand](saikata) [viśvakarma](viśvakarmā) [and](ca) [indra](śacīśa) [salt](lavaṇa) [from-birth](bhavāt)

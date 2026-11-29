@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-from-veda-part-falling(vedāṃśapātanāt) corner(koṇa) and-with-mortals(marṭāśairatha) blanket(kambalam)
+[vedāṃśapātanāt](vedāṃśapātanāt) [koṇa](koṇa) [marṭāśairatha](marṭāśairatha) [kambalam](kambalam)
 
 ## mukta-m0-p43-v1052
-three-part-entering(tryaṃśapraveśanāt) throat(kaṇṭhāt) one-by-one-exit(ekaikanirgamaṃ) hoof(khuram)
+[tryaṃśapraveśanāt](tryaṃśapraveśanāt) [kaṇṭhāt](kaṇṭhāt) [ekaika-nirgamaṃ](ekaikanirgamaṃ) [khuram](khuram)
 
 ## mukta-m0-p43-v1053
-bell(ghaṇṭāṃ) and-me (ca) girdle(mekhalāṃ) and-eva (caiva) make(kuryāt) horns(śṛṅgāṇi) from-corner(koṇataḥ)
+[ghaṇṭāṃ](ghaṇṭāṃ) [ca](ca) [mekhalāṃ](mekhalāṃ) [caiva](caiva) [kuryāt](kuryāt) [śṛṅgāṇi](śṛṅgāṇi) [koṇataḥ](koṇataḥ)
 
 ## mukta-m0-p43-v1054
-pendant-attached(prālambyāsakta) revanta(revanta) umbrella-bearer(śchatradhārādibhir) with(yutaḥ)
+[prālambyāsakta](prālambyāsakta) [revanta](revanta) [chatradhārādibhir](chatradhārādibhir) [yutaḥ](yutaḥ)
 
 ## mukta-m0-p43-v1055
-various-gem-beautifully-adorned(nānāratnasuveśāḍhyāḥ) fierce-radiance(caṇḍatejāḥ) innate(svabhāvajāḥ)
+[nānāratnasuveśāḍhyāḥ](nānāratnasuveśāḍhyāḥ) [caṇḍatejāḥ](caṇḍatejāḥ) [svabhāvajāḥ](svabhāvajāḥ)
 
 ## mukta-m0-p43-v1056
-moon(somaṃ) gentle(saumyaṃ) and(tathā) white(śvetaṃ) waterpot-japa-mālā(kuṇḍikājāpyamālinam)
+[somaṃ](somaṃ) [saumyaṃ](saumyaṃ) [tathā](tathā) [śvetaṃ](śvetaṃ) [kuṇḍikājāpyamālinam](kuṇḍikājāpyamālinam)
 
 ## mukta-m0-p43-v1057
-mercury(budhaṃ) dark(śyāmaṃ) youthful(yuvānaṃ) and(ca) formed(rūpiṇaṃ) bow-handed(cāpapāṇinam)
+[budhaṃ](budhaṃ) [śyāmaṃ](śyāmaṃ) [yuvānaṃ](yuvānaṃ) [ca](ca) [rūpiṇaṃ](rūpiṇaṃ) [cāpapāṇinam](cāpapāṇinam)
 
 ## mukta-m0-p43-v1058
-south-one-eyed(yāmyekākṣaṃ) white(sitaṃ) venus(śukraṃ) waterpot-mantra-mālā(kuṇḍikāmantramālikam)
+[yāmya](yāmya) [ekākṣaṃ](ekākṣaṃ) [sitaṃ](sitaṃ) [śukraṃ](śukraṃ) [kuṇḍikāmantramālikam](kuṇḍikāmantramālikam)
 
 ## mukta-m0-p43-v1059
-turned-face(vyāvṛttāsyaṃ) with-smile(sahāsyaṃ) and(ca) tawny-brow-beard-eye(piṅgabhrūśmaśrulocanam)
+[vyāvṛttāsyaṃ](vyāvṛttāsyaṃ) [sahāsyaṃ](sahāsyaṃ) [ca](ca) [piṅgabhrūśmaśrulocanam](piṅgabhrūśmaśrulocanam)
 
 ## mukta-m0-p43-v1060
-three-hooded(triphaṇaṃ) smoke-colored(dhūmravarṇābhaṃ) man-serpent-half-formed(naranāgārdharūpiṇam)
+[triphaṇaṃ](triphaṇaṃ) [dhūmravarṇābhaṃ](dhūmravarṇābhaṃ) [naranāgārdharūpiṇam](naranāgārdharūpiṇam)
 
 ## mukta-m0-p43-v1061
-these(etāṃs) two-armed(dvibhujān) all(sarvān) ornament-garment-endowed(bhūṣaṇāmbarasaṃyutān)
+[etāṃs](etāṃs) [tu](tu) [dvibhujān](dvibhujān) [sarvān](sarvān) [bhūṣaṇāmbarasaṃyutān](bhūṣaṇāmbarasaṃyutān)
 
 ## mukta-m0-p43-v1062
-cart(śakaṭaṃ) medha(medham) of-these(eteṣām) below(adho) vehicle(yānaṃ) in-order(kramāt) always(sadā)
+[śakaṭaṃ](śakaṭaṃ) [medham](medham) [eteṣām](eteṣām) [adho](adho) [yānaṃ](yānaṃ) [kramāt](kramāt) [sadā](sadā)
 
 ## mukta-m0-p43-v1063
-white(sitaḥ) thousand-hooded(sahasrabhogaḥ) lord(īśvaraḥ) blue-lotus-endowed(kuvalayānvitaḥ)
+[sitaḥ](sitaḥ) [sahasrabhogaḥ](sahasrabhogaḥ) [hīśvaraḥ](hīśvaraḥ) [kuvalayānvitaḥ](kuvalayānvitaḥ)
 
 ## mukta-m0-p43-v1064
-black(kṛṣṇaḥ) karkoṭaka(karkoṭakaḥ) at-throat(kaṇṭhe) three-stripe-marked(śulkarekhātrayānvitaḥ)
+[kṛṣṇaḥ](kṛṣṇaḥ) [karkoṭakaḥ](karkoṭakaḥ) [kaṇṭhe](kaṇṭhe) [śulkarekhātrayānvitaḥ](śulkarekhātrayānvitaḥ)
 
 ## mukta-m0-p43-v1065
-conch-colored(śaṅkhavarṇaḥ) great-lotus(mahāpadmaḥ) on-head(mastake) black-trident-bearing(kṛṣṇaśūladhṛk)
+[śaṅkhavarṇaḥ](śaṅkhavarṇaḥ) [mahāpadmaḥ](mahāpadmaḥ) [mastake](mastake) [kṛṣṇaśūladhṛk](kṛṣṇaśūladhṛk)
 
 ## mukta-m0-p43-v1066
-kulika(kulikaḥ) red-bodied(raktadehaḥ) tu(tu) half-moon(candrārdha) marked-head(kṛtamastakaḥ)
+[kulikaḥ](kulikaḥ) [raktadehaḥ](raktadehaḥ) [tu](tu) [candrārdha](candrārdha) [kṛtamastakaḥ](kṛtamastakaḥ)
 
 ## mukta-m0-p43-v1067
-rosary-holding(akṣasūtradharāḥ) all(sarve) waterpot-tail-endowed(kuṇḍikāpucchasaṃyutāḥ)
+[akṣasūtradharāḥ](akṣasūtradharāḥ) [sarve](sarve) [kuṇḍikāpucchasaṃyutāḥ](kuṇḍikāpucchasaṃyutāḥ)
 
 ## mukta-m0-p43-v1068
-servants(bhṛtyāḥ) and(ca) one-hooded(ekaphaṇāḥ) to-be-made(kāryāḥ) that-form(tadrūpā) gem-less(maṇivarjitāḥ)
+[bhṛtyāḥ](bhṛtyāḥ) [ca](ca) [ekaphaṇāḥ](ekaphaṇāḥ) [kāryāḥ](kāryāḥ) [tadrūpāḥ](tadrūpāḥ) [maṇivarjitāḥ](maṇivarjitāḥ)
 
 ## mukta-m0-p43-v1069
-necklace-earring-armlet(hārakuṇḍalakeyūraiḥ) always-ornamented(sadābharaṇabhūṣitā)
+[hārakuṇḍalakeyūraiḥ](hārakuṇḍalakeyūraiḥ) [sadābharaṇabhūṣitā](sadābharaṇabhūṣitā)
 
 ## mukta-m0-p43-v1070
-such(īdṛśī) by-mind(manasa) to-be-made(kāryā) śrīkaṇṭha-mind-born(śrīkaṇṭhamanasambhavā)
+[īdṛśī](īdṛśī) [manasā](manasā) [kāryā](kāryā) [śrīkaṇṭhamanasambhavā](śrīkaṇṭhamanasambhavā)
 
 ## mukta-m0-p43-v1071
-yoga-band-covered(yogapaṭṭāvṛtaḥ) lotus-seated(abjasthaḥ) waterpot(kuṇḍikā) and(ca) rosary-bearing(cākṣasūtrabhṛt)
+[yogapaṭṭāvṛtaḥ](yogapaṭṭāvṛtaḥ) [abjasthaḥ](abjasthaḥ) [kuṇḍikā](kuṇḍikā) [cākṣasūtrabhṛt](cākṣasūtrabhṛt)
 
 ## mukta-m0-p43-v1072
-various-ornament-endowed(nānālaṅkārasaṃyuktāv) utpala-gem-bearing(utpalamaṇi) hand(karau)
+[nānālaṅkārasaṃyuktāv](nānālaṅkārasaṃyuktāv) [utpalamaṇi](utpalamaṇi) [bhṛtkarau](bhṛtkarau)
 
 ## mukta-m0-p43-v1073
-well-seen(sudṛṣṭā) speaking(jalpamānā) and(ca) on-lap(utsaṅge) son-bearing(putradhāriṇī)
+[sudṛṣṭā](sudṛṣṭā) [jalpamānā](jalpamānā) [ca](ca) [svotsaṅge](svotsaṅge) [putradhāriṇī](putradhāriṇī)
 
 ## mukta-m0-p43-v1074
-lotus(padma) nandana-lotus-seated(nandanapadmastha) own-limb-goddess(svāṅgādevī) proclaimed(prakīrtitā)
+[padmā](padmā) [nandanapadmastha](nandanapadmastha) [svāṅgādevī](svāṅgādevī) [prakīrtitā](prakīrtitā)
 
 ## mukta-m0-p43-v1075
-basukoka-kapi-two-vyāghra-vyāghrāsya(basukokakapidvikṣa) in-order(kramāt)
+[basukokakapidvikṣa](basukokakapidvikṣa) [vyāghravyāghrāsyakaṃ](vyāghravyāghrāsyakaṃ) [kramāt](kramāt)
