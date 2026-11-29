@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p34-v826
-[pada](haraśca) [pada](bahurūpaśca) [pada](tryambakaśca) [pada](sureśvaraḥ)
+[hara-and](haraśca) [many-formed-and](bahurūpaśca) [three-eyed-and](tryambakaśca) [lord-of-gods](sureśvaraḥ)
 
 ## mukta-m0-p34-v827
-[pada](sadyaḥ) [pada](prabhṛtijau) [pada](dvau) [pada](dvau) [pada](tadvatkuḍyabjasaṃyutāḥ)
+[suddenly-born-two](sadyaḥ prabhṛtijau) [two-two](dvau dvau) [thus-wall-lotus-joined](tadvatkuḍyabjasaṃyutāḥ)
 
 ## mukta-m0-p34-v828
-[pada](vṛṣasthā) [pada](varadāḥ) [pada](kuṇḍīśūlapaṅkajapāṇayaḥ)
+[bull-seated](vṛṣasthā) [boon-givers](varadāḥ) [kundī-trident-lotus-handed](kuṇḍīśūlapaṅkajapāṇayaḥ)
 
 ## mukta-m0-p34-v829
-[pada](śaṅkhacakrabhṛtaṃ) [pada](vāme) [pada](śeṣe) [pada](śāntigadābhṛtam)
+[conch-disc-bearer-left](śaṅkhacakrabhṛtaṃ) [remaining-peace-mace-bearer](vāme śeṣe śāntigadābhṛtam)
 
 ## mukta-m0-p34-v830
-[pada](śrīvatsakaustubhoraskaṃ) [pada](pīnāṅgaṃ) [pada](pṛthuvakṣasam)
+[śrīvatsa-kaustubha-chested](śrīvatsakaustubhoraskaṃ) [broad-limbed](pīnāṅgaṃ) [broad-chested](pṛthuvakṣasam)
 
 ## mukta-m0-p34-v831
-[pada](prasannavadanaṃ) [pada](saumyaṃ) [pada](sarvābharaṇabhūṣitam)
+[pleased-faced](prasannavadanaṃ) [gentle](saumyaṃ) [all-ornament-adorned](sarvābharaṇabhūṣitam)
 
 ## mukta-m0-p34-v832
-[pada](śaṅkhacakradhare) [pada](kārye) [pada](tatsaumyāgneyapārśvataḥ)
+[conch-disc-holder-for-work](śaṅkhacakradhare kārye) [that-gentle-fiery-side](tatsaumyāgneyapārśvataḥ)
 
 ## mukta-m0-p34-v833
-[pada](vāme'bhayapradaṃ) [pada](śeṣe) [pada](śaṅkhahastaṃ) [pada](dvibhāhukam)
+[left-abhaya-giver-remaining-conch-handed-two-armed](vāme'bhayapradaṃ śeṣe śaṅkhahastaṃ dvibhāhukam)
 
 ## mukta-m0-p34-v834
-[pada](kruddha) [pada](udyatahastaśca) [pada](prāsādasthaḥ) [pada](sadā) [pada](mataḥ)
+[angry-raised-hand](kruddha udyatahastaśca) [temple-seated-always-considered](prāsādasthaḥ sadā mataḥ)
 
 ## mukta-m0-p34-v835
-[pada](sandaṣṭauṣṭhapuṭaḥ) [pada](kruddho) [pada](viṣṇuraṣṭabhujo) [pada](mataḥ)
+[bitten-lip-angry](sandaṣṭauṣṭhapuṭaḥ kruddho) [viṣṇu-eight-armed-considered](viṣṇuraṣṭabhujo mataḥ)
 
 ## mukta-m0-p34-v836
-[pada](cakraṃ) [pada](cāpaṃ) [pada](ca) [pada](khetaṃ) [pada](ca) [pada](śaṅkhaṃ) [pada](vāmakare) [pada](tathā)
+[disc-bow-sword-conch-left-hand-thus](cakraṃ cāpaṃ ca khetaṃ ca śaṅkhaṃ vāmakare tathā)
 
 ## mukta-m0-p34-v837
-[pada](ekāsyaścaturāsyaśca) [pada](trimukho) [pada](vā) [pada](maye) [pada](mate)
+[one-faced-or-four-faced-or-three-faced-maybe-mine-opinion](ekāsyaścaturāsyaśca trimukho vā maye mate)
 
 ## mukta-m0-p34-v838
-[pada](tattryaṃśavistaraṃ) [pada](caiva) [pada](puccho'dhaṃ) [pada](saptabhāgaśaḥ)
+[that-three-part-extension-and-tail-below-seven-parts](tattryaṃśavistaraṃ caiva puccho'dhaṃ saptabhāgaśaḥ)
 
 ## mukta-m0-p34-v839
-[pada](hastau) [pada](kroḍasamīpasthau) [pada](pādau) [pada](jaṭharapārśvataḥ)
+[hands-near-boar-feet-belly-side](hastau kroḍasamīpasthau pādau jaṭharapārśvataḥ)
 
 ## mukta-m0-p34-v840
-[pada](ardhāṅgulaṃ) [pada](tu) [pada](tannetraṃ) [pada](dvisārdhaikārdhabhāgataḥ)
+[half-angula-that-eye-twice-one-and-half-one-half-parts](ardhāṅgulaṃ tu tannetraṃ dvisārdhaikārdhabhāgataḥ)
 
 ## mukta-m0-p34-v841
-[pada](śeṣaṃ) [pada](rohitavatkuryānmatsyarūpadhare) [pada](vibhau)
+[rest-like-rohita-make-fish-form-lord](śeṣaṃ rohitavatkuryānmatsyarūpadhare vibhau)
 
 ## mukta-m0-p34-v842
-[pada](taddvyaṃśamadhyato) [pada](vṛttaṃ) [pada](kalāhīnaṃ) [pada](tu) [pada](pārśvayoḥ)
+[that-two-part-middle-round-less-art-side](taddvyaṃśamadhyato vṛttaṃ kalāhīnaṃ tu pārśvayoḥ)
 
 ## mukta-m0-p34-v843
-[pada](dviguṇaṃ) [pada](pādato) [pada](dairghyādgrīvāṃ) [pada](mastakasaṃyutām)
+[twice-from-feet-length-neck-head-joined](dviguṇaṃ pādato dairghyādgrīvāṃ mastakasaṃyutām)
 
 ## mukta-m0-p34-v844
-[pada](nāsākṣinakhakarṇādi) [pada](jñātvā) [pada](kūrmaṃ) [pada](vivartayet)
+[nose-eye-nail-ear-etc-knowing-tortoise-turn](nāsākṣinakhakarṇādi jñātvā kūrmaṃ vivartayet)
 
 ## mukta-m0-p34-v845
-[pada](hanū) [pada](tadvaktrabhāge) [pada](ca) [pada](dairghyātsaptāṅgulau) [pada](matau)
+[jaw-that-mouth-part-length-seven-angulas-considered](hanū tadvaktrabhāge ca dairghyātsaptāṅgulau matau)
 
 ## mukta-m0-p34-v846
-[pada](daṃṣṭre) [pada](ca) [pada](tryaṅgule) [pada](vaktre) [pada](sitarṣikalikopame)
+[tusks-three-angulas-mouth-white-nectar-sprout-like](daṃṣṭre ca tryaṅgule vaktre sitarṣikalikopame)
 
 ## mukta-m0-p34-v847
-[pada](prāṅmānādyavahīnaṃ) [pada](tu) [pada](cakragāruṇalocanam)
+[front-measure-devoid-disc-garuḍa-eyed](prāṅmānādyavahīnaṃ tu cakragāruṇalocanam)
 
 ## mukta-m0-p34-v848
-[pada](gadācakrābjaśaṅkhāḍhyamālīḍhakaraṇe) [pada](sthitam)
+[mace-disc-lotus-conch-rich-half-seated](gadācakrābjaśaṅkhāḍhyamālīḍhakaraṇe sthitam)
 
 ## mukta-m0-p34-v849
-[pada](evaṃ) [pada](varāharūpaṃ) [pada](syādvanamālāvibhūṣitam)
+[thus-varaha-form-be-vanamala-adorned](evaṃ varāharūpaṃ syādvanamālāvibhūṣitam)
 
 ## mukta-m0-p34-v850
-[pada](narāṅgaṃ) [pada](siṃhavaktraṃ) [pada](ca) [pada](vṛttākṣaṃ) [pada](bhrukuṭīyutam)
+[man-limb-lion-faced-round-eyed-brow-contracted](narāṅgaṃ siṃhavaktraṃ ca vṛttākṣaṃ bhrukuṭīyutam)

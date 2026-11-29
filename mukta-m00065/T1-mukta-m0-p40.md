@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p40-v976
-[secondary](gauṇaḥ) [in-field](kṣetre) [or](athavā) [six-door-one-faced](ṣaḍdorekavaktraḥ) [is-praised](praśasyate)
+[gauṇaḥ](gauṇaḥ) [kṣetre](kṣetre) [athavā](athavā) [ṣaḍdoreka-vaktraḥ](ṣaḍdorekavaktraḥ) [praśasyate](praśasyate)
 
 ## mukta-m0-p40-v977
-[according-to-order](yathākramaṃ) [always](sadā) [with-six](ṣaḍbhiḥ) [right-left-hands](dakṣiṇottara+pāṇibhiḥ)
+[yathākramaṃ](yathākramaṃ) [sadā](sadā) [ṣaḍbhiḥ](ṣaḍbhiḥ) [dakṣiṇa-uttara-pāṇibhiḥ](dakṣiṇottarapāṇibhiḥ)
 
 ## mukta-m0-p40-v978
-[bearing](bibhrat) [power](śaktiṃ) [in-right-hand](kare+yāmye) [copper-crested](tāmracūḍaṃ) [and](tathā) [in-other](itare)
+[bibhrat](bibhrachaktiṃ) [śaktiṃ](bibhrachaktiṃ) [kare](kare) [yāmye](yāmye) [tāmracūḍaṃ](tāmracūḍaṃ) [tathā](tathā) [itare](itare)
 
 ## mukta-m0-p40-v979
-[peacock-mounted](śikhyārūḍhaḥ) [but](tu) [śarva-this](śārvo'yaṃ) [with-all-ornaments](sarvālaṅkāra+bhaṣitaḥ)
+[śikhyārūḍhaḥ](śikhyārūḍhastu) [tu](śikhyārūḍhastu) [śārvaḥ](śārvo'yaṃ) [ayam](śārvo'yaṃ) [sarva-alaṅkāra-bhaṣitaḥ](sarvālaṅkārabhaṣitaḥ)
 
 ## mukta-m0-p40-v980
-[with-stone-gold-etc-metals](śilā+hemādi+lohaiḥ+vā) [bull](vṛṣaṃ) [should-make](kuryāt) [as-desired](yathepsitam)
+[śilā](śilāhemādilohairvā) [hema](śilāhemādilohairvā) [ādi](śilāhemādilohairvā) [lohaiḥ](śilāhemādilohairvā) [vā](śilāhemādilohairvā) [vṛṣaṃ](vṛṣaṃ) [kuryāt](kuryādyathepsitam) [yathepsitam](kuryādyathepsitam)
 
 ## mukta-m0-p40-v981
-[in-common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [from-context](prastāvāt) [prescribed](vihito) [bull](vṛṣaḥ)
+[sādhāraṇeṣu](sādhāraṇeṣu) [liṅgeṣu](liṅgeṣu) [prastāvāt](prastāvādvihito) [vihitaḥ](prastāvādvihito) [vṛṣaḥ](vṛṣaḥ)
 
 ## mukta-m0-p40-v982
-[liṅga-three-parts-less](liṅga+trayaṃśa+ujhitaḥ) [should-be-made](kāryaḥ) [that-twice-measure-image](tad+dvirāyati+vigrahaḥ)
+[liṅga](liṅgatryaṃśojhitaḥ) [tryaṃśa](liṅgatryaṃśojhitaḥ) [ujhitaḥ](liṅgatryaṃśojhitaḥ) [kāryaḥ](kāryastaddvirāyativigrahaḥ) [tat](kāryastaddvirāyativigrahaḥ) [dvirāyati](kāryastaddvirāyativigrahaḥ) [vigrahaḥ](kāryastaddvirāyativigrahaḥ)
 
 ## mukta-m0-p40-v983
-[auspicious-opened-eye-mark](śubha+unmolita+dṛg+lakṣma) [liṅga-top](liṅga+mastaka) [head](mastakaḥ)
+[śubha](śubhonmolitadṛglakṣma) [unmolita](śubhonmolitadṛglakṣma) [dṛg](śubhonmolitadṛglakṣma) [lakṣma](śubhonmolitadṛglakṣma) [liṅga](liṅgamastakamastakaḥ) [mastaka](liṅgamastakamastakaḥ) [mastaka](liṅgamastakamastakaḥ)
 
 ## mukta-m0-p40-v984
-[by-length](dairghyāt) [square-plus-etc-angulas](caturaśa+utyaśāḥ+cāṅgulaṃ) [by-that](tena) [measurement](kalpanam)
+[dairghyāt](dairghyāccaturaśotyaśāscāṅgulaṃ) [caturaśa](dairghyāccaturaśotyaśāscāṅgulaṃ) [utyaśa](dairghyāccaturaśotyaśāscāṅgulaṃ) [aṅgulaṃ](dairghyāccaturaśotyaśāscāṅgulaṃ) [tena](tena) [kalpanam](kalpanam)
 
 ## mukta-m0-p40-v985
-[eight-eyes-breadth](aṣṭa+netra+pṛthutvaṃ) [should-be](syāt) [high](proccaiḥ) [that-mouth-length](tad+vaktra+dīrghatā)
+[aṣṭa](aṣṭanetrapṛthutvaṃ) [netra](aṣṭanetrapṛthutvaṃ) [pṛthutvaṃ](aṣṭanetrapṛthutvaṃ) [syāt](syāproccaistadvaktradīrghatā) [proccaiḥ](syāproccaistadvaktradīrghatā) [tat](syāproccaistadvaktradīrghatā) [vaktra](syāproccaistadvaktradīrghatā) [dīrghatā](syāproccaistadvaktradīrghatā)
 
 ## mukta-m0-p40-v986
-[string-part](tantri+bhāgaṃ) [but](tu) [star](tārā) [should-be](syāt) [light](jyotiḥ) [that-fifth-part](tat+pañcama+aṃśataḥ)
+[tantrī](tantribhāgaṃ) [bhāgaṃ](tantribhāgaṃ) [tu](tu) [tārā](tārā) [syāt](syājjyotistatpañcamāṃśataḥ) [jyotiḥ](syājjyotistatpañcamāṃśataḥ) [tat](syājjyotistatpañcamāṃśataḥ) [pañcama](syājjyotistatpañcamāṃśataḥ) [aṃśataḥ](syājjyotistatpañcamāṃśataḥ)
 
 ## mukta-m0-p40-v987
-[nose-angula-circumference](nāsā+aṅgula+pramā+vṛttā) [two-eyes](dvinetraṃ) [hollow-interval](śuṣira+antaram)
+[nāsā](nāsāṅgulapramāvṛttā) [aṅgula](nāsāṅgulapramāvṛttā) [pramā](nāsāṅgulapramāvṛttā) [vṛttā](nāsāṅgulapramāvṛttā) [dvinetraṃ](dvinetraṃ) [śuṣira](śuṣirāntaram) [antaram](śuṣirāntaram)
 
 ## mukta-m0-p40-v988
-[five-eyes](pañcanetraṃ) [but](tu) [breadth](vistāraṃ) [that-above](tad+ūrdhva) [then](tu) [increases](vivardhate)
+[pañca](pañcanetraṃ) [netraṃ](pañcanetraṃ) [tu](tu) [vistāraṃ](vistāraṃ) [tat](tadūrdhva) [ūrdhva](tadūrdhva) [tu](tu) [vivardhate](vivardhate)
 
 ## mukta-m0-p40-v989
-[four-eyes-both-sides](caturnetra+ubhayoḥ) [side](pārśve) [mouth-measure](vaktra+mānaṃ) [but](tu) [joined](sandhitaḥ)
+[catur](caturnetrobhayoḥ) [netra](caturnetrobhayoḥ) [ubhayoḥ](caturnetrobhayoḥ) [pārśve](pārśve) [vaktra](vaktramānaṃ) [mānaṃ](vaktramānaṃ) [tu](tu) [sandhitaḥ](sandhitaḥ)
 
 ## mukta-m0-p40-v990
-[that-base](tan+mūle) [seven-breadth](saptavistāraṃ) [ear-base-included](karṇa+mūla+samanvitam)
+[tat](tanmūle) [mūle](tanmūle) [sapta](saptavistāraṃ) [vistāraṃ](saptavistāraṃ) [karṇa](karṇamūlasamanvitam) [mūla](karṇamūlasamanvitam) [samanvitam](karṇamūlasamanvitam)
 
 ## mukta-m0-p40-v991
-[half-angula](aṅgula+ardha+samaṃ) [until](yāvat) [base](mūlaṃ) [five-round](pañcaka+vartulaṃ)
+[aṅgula](aṅgulārdhasamaṃ) [ardha](aṅgulārdhasamaṃ) [samaṃ](aṅgulārdhasamaṃ) [yāvat](yāvanmūlaṃ) [mūlaṃ](yāvanmūlaṃ) [pañcaka](pañcakavartulam) [vartulaṃ](pañcakavartulam)
 
 ## mukta-m0-p40-v992
-[from-ear-base](karṇa+mūlāt) [but](tu) [half-nose](nāsā+ardhaṃ) [thread-line](sūtra+hāsāt) [bring-even](nayet+samaṃ)
+[karṇa](karṇamūlāttu) [mūlāt](karṇamūlāttu) [tu](karṇamūlāttu) [nāsā](nāsārdhaṃ) [ardhaṃ](nāsārdhaṃ) [sūtra](sūtrahāsānnayetsamam) [hāsa](sūtrahāsānnayetsamam) [nayet](sūtrahāsānnayetsamam) [samam](sūtrahāsānnayetsamam)
 
 ## mukta-m0-p40-v993
-[conch-base](śaṅkha+mūla) [two-eyes](dvinetraṃ) [should-be](syāt) [as-before](yathā+agre) [eye-foot](netra+pādakam)
+[śaṅkha](śaṅkhamūla) [mūla](śaṅkhamūla) [dvinetraṃ](dvinetraṃ) [syāt](syādyathāgre) [yathā](syādyathāgre) [agre](syādyathāgre) [netra](netrapādakam) [pādakam](netrapādakam)
 
 ## mukta-m0-p40-v994
-[side-lump](pārśva+piṇḍī) [half-two-eyes](dvinetra+ardhaṃ) [six-eyes-front-occiput](ṣaḍnetra+agra+avaṭuḥ) [remembered](smṛtaḥ)
+[pārśva](pārśvapiṇḍī) [piṇḍī](pārśvapiṇḍī) [dvinetra](dvinetrārdhaṃ) [ardhaṃ](dvinetrārdhaṃ) [ṣaḍ](ṣaḍnetrāgrāvaṭuḥ) [netra](ṣaḍnetrāgrāvaṭuḥ) [agra](ṣaḍnetrāgrāvaṭuḥ) [avaṭuḥ](ṣaḍnetrāgrāvaṭuḥ) [smṛtaḥ](smṛtaḥ)
 
 ## mukta-m0-p40-v995
-[two-eyes-height-above](dvinetra+ucchraya+tūrdhvaṃ) [should-be](syāt) [round-above](vṛtta+mūrdhvaṃ) [as](yathā) [becomes](bhavet)
+[dvinetra](dvinetrocchrayatordhvaṃ) [ucchraya](dvinetrocchrayatordhvaṃ) [ūrdhvaṃ](dvinetrocchrayatordhvaṃ) [syāt](syādvṛttamūrdhvaṃ) [vṛtta](syādvṛttamūrdhvaṃ) [ūrdhvaṃ](syādvṛttamūrdhvaṃ) [yathā](yathā) [bhavet](bhavet)
 
 ## mukta-m0-p40-v996
-[joint](sandhiḥ) [more-than-eyes](netra+adhikaḥ) [declared](proktaḥ) [four-eyes-calf](caturnetra+upajaṅghikā)
+[sandhiḥ](sandhirnetrādhikaḥ) [netra](sandhirnetrādhikaḥ) [adhikaḥ](sandhirnetrādhikaḥ) [proktaḥ](proktaścaturnetropajaṅghikā) [catur](proktaścaturnetropajaṅghikā) [netra](proktaścaturnetropajaṅghikā) [upajaṅghikā](proktaścaturnetropajaṅghikā)
 
 ## mukta-m0-p40-v997
-[half-ankle](gulpha+ardhaṃ) [hoof-eye](khurikā+netraṃ) [of-foot](pādasya) [by-measure](parimāṇataḥ)
+[gulpha](gulphārdhaṃ) [ardhaṃ](gulphārdhaṃ) [khurikā](khurikānetraṃ) [netraṃ](khurikānetraṃ) [pādasya](pādasyātparimāṇataḥ) [parimāṇataḥ](pādasyātparimāṇataḥ)
 
 ## mukta-m0-p40-v998
-[fourteen-etc](caturdaśādi) [that-word](tad+vaca) [three-less](trihīne) [calf](upajaṅghrikā)
+[caturdaśa](caturdaśādi) [ādi](caturdaśādi) [tat](tadvaca) [vaca](tadvaca) [tri](trihīne) [hīne](trihīne) [ca](copajaṅghrikā) [upajaṅghrikā](copajaṅghrikā)
 
 ## mukta-m0-p40-v999
-[six-eyes-inside](ṣaḍnetra+antaḥ) [thus](tathā) [should-know](jñeyā) [from-that](tasmāt) [tail-continuity](puccha+santatiḥ)
+[ṣaḍ](ṣaḍnetrāntastathājñeyā) [netra](ṣaḍnetrāntastathājñeyā) [antaḥ](ṣaḍnetrāntastathājñeyā) [tathā](ṣaḍnetrāntastathājñeyā) [jñeyā](ṣaḍnetrāntastathājñeyā) [tasmāt](tasmātsyātpucchasantatiḥ) [syāt](tasmātsyātpucchasantatiḥ) [puccha](tasmātsyātpucchasantatiḥ) [santatiḥ](tasmātsyātpucchasantatiḥ)
 
 ## mukta-m0-p40-v1000
-[three-palms](tāla+trayaṃ) [very-long](pradīrghaṃ) [should-be](syāt) [half-palm](tāla+ardhaṃ) [hair-mass](keśa+saṃhatiḥ)
+[tāla](tālatrayaṃ) [trayaṃ](tālatrayaṃ) [pradīrghaṃ](pradīrghaṃ) [syāt](syāttālārdhaṃ) [tāla](syāttālārdhaṃ) [ardhaṃ](syāttālārdhaṃ) [keśa](keśasaṃhatiḥ) [saṃhatiḥ](keśasaṃhatiḥ)
