@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-worlds' auspicious-increase-giving this vessel second salutation
+[worlds](lokānāṃ) [auspicious-increase-giving](śubhavṛddhidāyakam) [vessel](pātraṃ) [second](dvitīyaṃ) [salutation](namaḥ)
+
 ## mukta-m0-p46-v1127
-may-protect fifth-makara-tattva-accompanied vessel third salutation
+[protect](pāyāt) [five-m-letter-principle-accompanied](pañcamakāratattvasahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [salutation](namaḥ)
+
 ## mukta-m0-p46-v1128
-that-vessel-and all-merit-happiness-giving vessel fourth salutation
+[that-vessel](tatpātrañca) [all-merit-happiness-giving](samastapuṇyasukhadaṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [salutation](namaḥ)
+
 ## mukta-m0-p46-v1129
-drunk-brahma-nectar always-raised-hand vessel I-worship fifth
+[yellow-brahma-essence](pītabrahmarasaṃ) [always-raised-hand](sadodyatakaraṃ) [vessel](pātraṃ) [worship](bhaje) [fivefold](pañcakam)
+
 ## mukta-m0-p46-v1130
-auspicious beautiful satisfying liquid-nectar vessel-and sixth I-worship
+[glorious](śrīmat) [beautiful](sundarī) [libation](tarpaṇaṃ) [liquid-essence](dravarasaṃ) [vessel](pātrañca) [sixth](ṣaṣṭhaṃ) [worship](bhaje)
+
 ## mukta-m0-p46-v1131
-vessel seventh-filling worldly-fear-bliss-more may-protect me
+[vessel](pātraṃ) [seventh-filling](saptamapūraṇe) [world-fear-joy-excess](bhavabhayānando'dhikaḥ) [protect](pātu) [me](mām)
+
 ## mukta-m0-p46-v1132
-vessel-and eighth eight-siddhi-making mature serene always
+[vessel](pātrañcāṣṭamam) [eight-siddhi-making](aṣṭasiddhikaraṇaṃ) [mature](prauḍha) [pleased](prasannaṃ) [always](sadā)
+
 ## mukta-m0-p46-v1133
-vessel which nine-lord-shakti-accompanied all-aims-accomplishment-giving
+[vessel](pātraṃ) [which](yannavanāthaśaktisahitaṃ) [all-purpose-accomplishment-giving](sarvārthasiddhipradam)
+
 ## mukta-m0-p46-v1134
-thus by-sri-sarvananda-natha-composed all-joy thirty-five-chapter
+[thus](iti) [glorious-all-bliss-lord-composed](śrīsarvānandanāthaviracite) [all-joy-thirty-five-joy](sarvvollāsepañcatriṃśadullāsaḥ)
+
 ## mukta-m0-p46-v1135
-doubt not-here to-be-done if-done death may-happen
+[alternative](vikalpo) [not](nātra) [to-be-done](kartavyaḥ) [done](kṛte) [and](ca) [death](maraṇaṃ) [would-be](bhavet)
+
 ## mukta-m0-p46-v1136
-being-given great-mantra I-tell listen dear
+[given](dīyamānaṃ) [great-mantra](mahāmantraṃ) [tell](kathayāmi) [listen](śṛṇu) [beloved](priye)
+
 ## mukta-m0-p46-v1137
-having-accepted auspicious goddess victory give again again
+[accepting](svīkṛtya) [auspicious](subhage) [goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
+
 ## mukta-m0-p46-v1138
-in-own-vessel cause mixed drink for-bliss
+[own-vessel](svapātre) [cause](kāraṇe) [mixed](miśraṃ) [drink](pived) [bliss-cause](ānandahetave)
+
 ## mukta-m0-p46-v1139
-shakti-formed great-goddess pure-bliss-increasing
+[power-form](śaktirūpā) [great-goddess](mahādevī) [pure-bliss-increasing](kevalānandavarddhinī)
+
 ## mukta-m0-p46-v1140
-of-practitioner action-bliss radiant form-bearing
+[adept's](sādhakasya) [action-bliss](kriyānande) [radiant](tejīyo) [form-bearing](rūpadhāriṇī)
+
 ## mukta-m0-p46-v1141
-so woman of-man too all-works-revealing
+[thus](tathā) [woman](nārī) [of-man](narasyāpi) [all-works-revealing](sarvakāryaprakāśikā)
+
 ## mukta-m0-p46-v1142
-having-accepted cause goddess afterwards works accomplish
+[accepting](svīkṛtya) [cause](kāraṇaṃ) [goddess](devi) [afterwards](paścāt) [works](kāryāṇi) [accomplish](sādhayet)
+
 ## mukta-m0-p46-v1143
-pranayama in-third and fourth japa-should-do
+[breath-control](prāṇāyāmaṃ) [third](gṛtīye) [and](ca) [fourth](caturthe) [japa](japam) [take](āharet)
+
 ## mukta-m0-p46-v1144
-fifth vessel-accompanied of-circle characteristic O-Shiva
+[fifth](pañcamaṃ) [vessel-accompanied](pātrasahitaṃ) [circle's](cakrasya) [mark](lakṣaṇaṃ) [auspicious](śive)
+
 ## mukta-m0-p46-v1145
-sexual-union supreme-goddess tenth-bliss should-practice
+[sexual-union](maithunaṃ) [supreme-goddess](parameśāni) [tenth](daśamānandam) [enjoy](ācaret)
+
 ## mukta-m0-p46-v1146
-nada-bindu-made seat swan-pair manifested
+[sound-bindu-seat](nādabindumayaṃ) [pīṭhaṃ](pīṭhaṃ) [haṃsa-pair](haṃsayugmaṃ) [manifested](prakāśitam)
+
 ## mukta-m0-p46-v1147
-in-heart meditate-god two-armed shakti-united
+[heart](hṛdaye) [meditate](cintayed) [god](devaṃ) [two-armed](dvibhujaṃ) [power-united](śaktisaṃyutam)
+
 ## mukta-m0-p46-v1148
-truth-consciousness happiness-desired-boon-giving
+[being-consciousness-bliss-desired-boon-giving](saccit+sukhābhīṣṭavarāpradānam)
+
 ## mukta-m0-p46-v1149
-gentle-smile full-compassion-treasury
+[gentle-smile](mandasmitaṃ) [full-compassion-treasury](pūrṇakṛpānidhānam)
+
 ## mukta-m0-p46-v1150
-to-sri-guru always I-salute
+[glorious-guru](śrīdguruṃ) [always](nityamahaṃ) [salute](namāmi)
