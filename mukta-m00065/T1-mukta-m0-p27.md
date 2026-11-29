@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-[with-seventeen-parts](sasaptadaśabhiś) [and-parts](cāṃśaiḥ) [circumference](paridhiḥ) [would-be](syāt) [equal-parts](samāṃśake)
+[sasaptadaśabhiḥ](sasaptadaśabhiḥ) [ca](ca) [aṃśaiḥ](aṃśaiḥ) [paridhiḥ](paridhiḥ) [syāt](syāt) [samāṃśake](samāṃśake)
 
 ## mukta-m0-p27-v652
-[with-two-and-half-arms](sārdhadvitribhujair) [viṣṇu](viṣṇuḥ) [with-one-arm-and-leg](sāṅghryekatribhujair) [hara](haraḥ)
+[sārdha](sārdha) [dvi](dvi) [tribhujaiḥ](tribhujaiḥ) [viṣṇuḥ](viṣṇuḥ) [sāṅghri](sāṅghri) [eka](eka) [tribhujaiḥ](tribhujaiḥ) [haraḥ](haraḥ)
 
 ## mukta-m0-p27-v653
-[in-barley-womb](yavagarbhe) [would-be](bhavet) [nourishment](puṣṭiḥ) [drink-food](pānānnaṃ) [belly-raised](jaṭharonnate)
+[yava](yava) [garbhe](garbhe) [bhavet](bhavet) [puṣṭiḥ](puṣṭiḥ) [pāna](pāna) [annaṃ](annaṃ) [jaṭhara](jaṭhara) [unnate](unnate)
 
 ## mukta-m0-p27-v654
-[equal-belly](samakukṣau) [fear](bhayaṃ) [would-destroy](hanyāt) [thick-root](sthūlamūle) [then-health](tvarogatā)
+[sama](sama) [kukṣau](kukṣau) [bhayaṃ](bhayaṃ) [hanyāt](hanyāt) [sthūla](sthūla) [mūle](mūle) [tu](tu) [arogatā](arogatā)
 
 ## mukta-m0-p27-v655
-[in-depression](nimne) [and](ca) [plucked](luñcite) [would-do](kuryād) [wealth-grain-destruction](dhanadhānyavināśanam)
+[nimne](nimne) [ca](ca) [luñcite](luñcite) [kuryāt](kuryāt) [dhana](dhana) [dhānya](dhānya) [vināśanam](vināśanam)
 
 ## mukta-m0-p27-v656
-[with-holes](chidrānvitaṃ) [and](ca) [good-wife](sadbhāyā) [on-forehead](lalāṭe) [depressed](nimnaka) [son](sutam)
+[chidra](chidra) [anvitam](anvitam) [ca](ca) [sadbhāryā](sadbhāryā) [lalāṭe](lalāṭe) [nimnaka](nimnaka) [sutam](sutam)
 
 ## mukta-m0-p27-v657
-[in-middle](madhye) [thin](kṛśaṃ) [and](ca) [for-grief](śokāya) [famine-below](dubhikṣadamadhaḥ) [thin](kṛśam)
+[madhye](madhye) [kṛśaṃ](kṛśaṃ) [ca](ca) [śokāya](śokāya) [durbhikṣa](durbhikṣa) [dama](dama) [adhaḥ](adhaḥ) [kṛśam](kṛśam)
 
 ## mukta-m0-p27-v658
-[wounded-disease-increase](vraṇitāmayavṛddhiś) [and](ca) [famine](durbhikṣaṃ) [and-in-deep-navel](cātikoṭare)
+[vraṇita](vraṇita) [āmaya](āmaya) [vṛddhiḥ](vṛddhiḥ) [ca](ca) [durbhikṣaṃ](durbhikṣaṃ) [ca](ca) [ati](ati) [koṭare](koṭare)
 
 ## mukta-m0-p27-v659
-[wealth-destroying](dhanaghnaṃ) [back-depressed](pṛṣṭhanimnaṃ) [would-be](syād) [disease](rogaṃ) [at-side](pārśve) [and-in-belly](tathodare)
+[dhana](dhana) [ghnaṃ](ghnaṃ) [pṛṣṭha](pṛṣṭha) [nimnaṃ](nimnaṃ) [syāt](syāt) [rogaṃ](rogaṃ) [pārśve](pārśve) [tathā](tathā) [udare](udare)
 
 ## mukta-m0-p27-v660
-[properly](samyak) [well-healed](sunirvraṇaṃ) [washed](dhautaṃ) [then](tadā) [marks](cinhāni) [should-observe](lakṣayet)
+[samyak](samyak) [su](su) [nirvraṇaṃ](nirvraṇaṃ) [dhautaṃ](dhautaṃ) [tadā](tadā) [cinhāni](cinhāni) [lakṣayet](lakṣayet)
 
 ## mukta-m0-p27-v661
-[with-crocodile-mirror-bow](makarādarśacāpobhiḥ) [garlands-circles-arches](srakkamaṇḍalutoraṇāḥ)
+[makara](makara) [ādarśa](ādarśa) [cāpa](cāpa) [ubhiḥ](ubhiḥ) [srak](srak) [maṇḍala](maṇḍala) [toraṇāḥ](toraṇāḥ)
 
 ## mukta-m0-p27-v662
-[with-śrīvatsa-nandī-āvarta-chariot-garland-elephant-ornaments](śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
+[śrīvatsa](śrīvatsa) [nandikāvarta](nandikāvarta) [ratha](ratha) [hāra](hāra) [ebha](ebha) [bhūṣaṇaiḥ](bhūṣaṇaiḥ)
 
 ## mukta-m0-p27-v663
-[with-peacock-feather-garments](mayūravājivāsobhis) [tree-vajra-pavitra](taruvajrapavitrakāḥ)
+[mayūra](mayūra) [vāji](vāji) [vāsobhiḥ](vāsobhiḥ) [taru](taru) [vajra](vajra) [pavitrakāḥ](pavitrakāḥ)
 
 ## mukta-m0-p27-v664
-[on-linga-limb](liṅgāṅge) [where](yatra) [there](tatra) [would-be](syān) [king-realm-growth-giving](nṛparāṣṭravivṛddhidāḥ)
+[liṅga](liṅga) [aṅge](aṅge) [yatra tatra](yatra tatra) [syāt](syāt) [nṛpa](nṛpa) [rāṣṭra](rāṣṭra) [vivṛddhi](vivṛddhi) [dāḥ](dāḥ)
 
 ## mukta-m0-p27-v665
-[with-skull-vulture-garuda-snake-hawk-crow-donkey-rat](karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
+[karaṅka](karaṅka) [kaṅka](kaṅka) [gṛdhra](gṛdhra) [ahi](ahi) [śyena](śyena) [kāka](kāka) [khara](khara) [ākhubhiḥ](ākhubhiḥ)
 
 ## mukta-m0-p27-v666
-[of-sacrificer-people-kings](yajamānaprajārājñāṃ) [linga](liṅgaṃ) [fear](bhīśa) [giving](kadāyakam)
+[yajamāna](yajamāna) [prajā](prajā) [rājñāṃ](rājñāṃ) [liṅgaṃ](liṅgaṃ) [bhī](bhī) [śoka](śoka) [kadāyakam](kadāyakam)
 
 ## mukta-m0-p27-v667
-[these](ete) [and](ca) [earthly](pārthivā) [colors](varṇā) [linga-marks](liṅgacinhāni) [for-prosperity](bhūtaye)
+[ete](ete) [ca](ca) [pārthivā](pārthivā) [varṇā](varṇā) [liṅga](liṅga) [cinhāni](cinhāni) [bhūtaye](bhūtaye)
 
 ## mukta-m0-p27-v668
-[these](ete) [and](ca) [varuṇa](vāruṇā) [colors](varṇā) [people-life-wealth-gain-giving](prajāyurdhanalābhadāḥ)
+[ete](ete) [ca](ca) [vāruṇā](vāruṇā) [varṇā](varṇā) [prajā](prajā) [āyur](āyur) [dhana](dhana) [lābha](lābha) [dāḥ](dāḥ)
 
 ## mukta-m0-p27-v669
-[āgneya](āgneyā) [fire-terror-famine-disease-increasing](agnisantrāsadurbhikṣavyādhivardhanāḥ)
+[āgneyā](āgneyā) [agni](agni) [santrāsa](santrāsa) [durbhikṣa](durbhikṣa) [vyādhi](vyādhi) [vardhanāḥ](vardhanāḥ)
 
 ## mukta-m0-p27-v670
-[vāyavya](vāyavyā) [wind-terror-strife-speed-causing](vāyusantrāsakalahādvegakārakāḥ)
+[vāyavyā](vāyavyā) [vāyu](vāyu) [santrāsa](santrāsa) [kalaha](kalaha) [ādvega](ādvega) [kārakāḥ](kārakāḥ)
 
 ## mukta-m0-p27-v671
-[in-rite](sādhane) [and](ca) [three-linga](astriliṅgaṃ) [and](ca) [direction-linga](digliṅgaṃ) [and-indeed](caiva) [will-be-described](vakṣyate)
+[sādhane](sādhane) [ca](ca) [astra](astra) [liṅgaṃ](liṅgaṃ) [ca](ca) [dig](dig) [liṅgaṃ](liṅgaṃ) [ca](ca) [eva](eva) [vakṣyate](vakṣyate)
 
 ## mukta-m0-p27-v672
-[three-cornered](tryasraṃ) [and](ca) [for-complete-success](aśeṣasiddhyarthaṃ) [four-cornered](vedāsraṃ) [and](ca) [desired-giving](cepsitapradam)
+[tryasraṃ](tryasraṃ) [ca](ca) [aśeṣa](aśeṣa) [siddhi](siddhi) [arthaṃ](arthaṃ) [vedāsraṃ](vedāsraṃ) [ca](ca) [īpsita](īpsita) [pradam](pradam)
 
 ## mukta-m0-p27-v673
-[seven-cornered](saptāsraṃ) [hatred-causing](dveṣakṛtkhyātam) [eight-cornered](aṣṭāsraṃ) [fame-increasing](kīrtivardhanam)
+[saptāsraṃ](saptāsraṃ) [dveṣa](dveṣa) [kṛt](kṛt) [khyātam](khyātam) [aṣṭāsraṃ](aṣṭāsraṃ) [kīrti](kīrti) [vardhanam](vardhanam)
 
 ## mukta-m0-p27-v674
-[rudra-cornered](rudrāsraṃ) [for-disease-increase](rogavṛddhyarthaṃ) [fear-destroying](bhayaghnaṃ) [twelve-cornered](dvādaśāsrakam)
+[rudrāsraṃ](rudrāsraṃ) [roga](roga) [vṛddhi](vṛddhi) [arthaṃ](arthaṃ) [bhaya](bhaya) [ghnaṃ](ghnaṃ) [dvādaśāsrakam](dvādaśāsrakam)
 
 ## mukta-m0-p27-v675
-[tithi-cornered](tithyasraṃ) [merit-causing-linga](puṇyakṛlliṅgaṃ) [change-cornered](vikārāsraṃ) [happiness-giving](sukhapradam)
+[tithi](tithi) [asraṃ](asraṃ) [puṇya](puṇya) [kṛt](kṛt) [liṅgaṃ](liṅgaṃ) [vikāra](vikāra) [asraṃ](asraṃ) [sukha](sukha) [pradam](pradam)

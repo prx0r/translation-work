@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p20-v476
-[thus+eighteen](ityaṣṭādaśa) [images](bimbāni) [told](kathitāni) [here](atra) [by-count](saṃkhyayā)
+thus-eighteen-images-told-here-by-number
 
 ## mukta-m0-p20-v477
-[become](bhaveyuḥ) [worms](kṛmayaḥ) [in-womb](garbhe) [destruction](nāśaḥ) [of-body-and-wealth](dehārthayoḥ) [therefrom](tataḥ)
+worms-would-be-in-womb-destruction-of-body-and-purpose-thereafter
 
 ## mukta-m0-p20-v478
-[by-that](tena) [king](rājā) [and](ca) [minister](mantrī) [and](ca) [maker](kārakaḥ) [dies](mriyate) [in-order](kramāt)
+by-that-king-and-minister-and-maker-dies-in-order
 
 ## mukta-m0-p20-v479
-[red-pictured](raktacitre) [and](ca) [horned](śṛṅgī) [would-be](syāt) [by-that](tayā) [grief-fear](śokabhayaṃ) [often](muhuḥ)
+in-red-picture-and-horned-would-be-by-that-grief-fear-often
 
 ## mukta-m0-p20-v480
-[black-pictured](kṛṣṇacitre) [and](ca) [cow-destruction](gonāśaḥ) [he](saḥ) [many-disease-causing](anekavyādhikārakaḥ)
+in-black-picture-and-cow-destruction-he-many-disease-causing
 
 ## mukta-m0-p20-v481
-[seven](sapta) [these](etāni) [but](tu) [pictures](citrāṇi) [to-be-known](jñeyāni) [by-external-marks](bāhyalakṣaṇaiḥ)
+seven-these-but-pictures-known-by-external-marks
 
 ## mukta-m0-p20-v482
-[four-modification-difference](caturvikārabhedena) [womb](garbhaṃ) [know](vidyāt) [by-plaster](pralepataḥ)
+by-four-modification-difference-womb-know-by-plaster
 
 ## mukta-m0-p20-v483
-[saurashtri](saurāṣṭrī) [palm-joined](tālasaṃyuktam) [with-sauvira](sauvīreṇa) [and](ca) [grind](peṣayet)
+saurashtri-with-palm-and-sauvira-and-grind
 
 ## mukta-m0-p20-v484
-[bhṛṅgāhī](bhṛṅgāhī) [black-fish](kṛṣṇamatsyam) [or](vā) [knowing](jñātvā) [those](tāḥ) [fault-giving](doṣadāḥ) [abandon](tyajet)
+bhṛṅgāhī-black-fish-or-knowing-those-fault-giving-abandon
 
 ## mukta-m0-p20-v485
-[ground-thus](piṣṭavā) [equal-part](samabhāgam) [but](tu) [woman](nārī) [with-milk](kṣīreṇa) [anoint](lepayet)
+ground-thus-equal-part-but-woman-with-milk-anoint
 
 ## mukta-m0-p20-v486
-[by-that](tena) [of-maker](kartuḥ) [becomes-death](bhavenmṛtyuḥ) [therefore](tasmāt) [her](tām) [in-water](salile) [throw](kṣipet)
+by-that-of-maker-becomes-death-therefore-her-in-water-throw
 
 ## mukta-m0-p20-v487
-[day-night-stayed](ahorātroṣite) [blood](raktaṃ) [to-be-abandoned](tyājyam) [with-waves](ūrmānvitam) [and](ca) [which](yat)
+overnight-stood-blood-abandonable-wave-possessing-and-which
 
 ## mukta-m0-p20-v488
-[sharp](tīkṣṇam) [rudrajaṭā-joined](rudrajaṭāyuktam) [with-sheep-milk](avikṣīraiḥ) [grind-well](prapeṣya) [and](ca)
+sharp-rudrajaṭā-possessing-with-goat-milk-grind-and
 
 ## mukta-m0-p20-v489
-[of-two](dvayoḥ) [two-formed](dvirūpakam) [in-womb](garbhe) [knowing](jñātvā) [earlier-fault-giving](prāgdoṣadān) [abandon](tyajet)
+of-two-double-form-in-womb-knowing-before-fault-giving-abandon
 
 ## mukta-m0-p20-v490
-[of-maker](kartuḥ) [that-family-heart](tatkulahṛt) [certainly](nūnam) [to-teacher](guroḥ) [give](dadyāt) [wasting-disease](kṣayāmayam)
+of-maker-that-family-destroyer-certainly-to-teacher-give-decay-disease
 
 ## mukta-m0-p20-v491
-[by-chisel-strike](ṭaṅkāghātāt) [split-formed](bhidākārī) [joint](sandhiḥ) [maker-destroying](kartṛvināśakaḥ)
+by-hammer-blow-splitting-joint-maker-destroying
 
 ## mukta-m0-p20-v492
-[blister](sphoṭam) [cracked](sphuṭitakam) [know](vidyāt) [weapon-strike-end-giving](śastraghātāntadāyakam)
+blister-cracked-know-weapon-blow-end-giving
 
 ## mukta-m0-p20-v493
-[sky-shaped](vyomākāraḥ) [becomes](bhavet) [sky](vyomaḥ) [he](saḥ) [soon](acirāt) [maker-destroying](kartṛnāśakaḥ)
+sky-shaped-becomes-sky-he-soon-maker-destroying
 
 ## mukta-m0-p20-v494
-[by-that](tayā) [maker-progeny-destruction](kartṛprajānāśaḥ) [quickly](śīghram) [indeed](eva) [no](na) [doubt](saṃśayaḥ)
+by-that-maker-offspring-destruction-quickly-indeed-no-doubt
 
 ## mukta-m0-p20-v495
-[by-that](tena) [make](kuryāt) [not](na) [marks](liṅgāni) [done](kṛte) [and](ca) [two](dvau) [perish](vinaśyataḥ)
+by-that-make-not-marks-done-and-two-perish
 
 ## mukta-m0-p20-v496
-[yellow](pītam) [white](sitam) [and](tathā) [black](kṛṣṇam) [red](raktam) [blue](nīlam) [and](ca) [mixed](miśrakam)
+yellow-white-and-black-red-blue-and-mixed
 
 ## mukta-m0-p20-v497
-[nine-and-half](navatyardham) [great-faults](mahādoṣāḥ) [difference-distinct](bhedabhinnaḥ) [thus](iti) [remembered](smṛtāḥ)
+nine-half-great-faults-difference-distinct-thus-remembered
 
 ## mukta-m0-p20-v498
-[brahma-upendra-division-placed](brahmopendravibhāgasthān) [threefold](tridhā) [in-marks](liṅgeṣu) [no-fault-giving](adoṣadān)
+brahma-upendra-division-standing-threefold-in-marks-non-fault-giving
 
 ## mukta-m0-p20-v499
-[vein](śirā) [knots-frost](granthituṣāraiḥ) [and](ca) [pure](vimalam) [give](dadu) [with-drops](bindubhiḥ)
+vein-knots-chaff-and-pure-give-drops
 
 ## mukta-m0-p20-v500
-[cat-horse-camel-jackal-crow-foot-marked](viḍālāśvoṣṭragomāyukākapādāṅkitān) [abandon](tyajet)
+cat-horse-camel-jackal-crow-foot-marked-abandon
