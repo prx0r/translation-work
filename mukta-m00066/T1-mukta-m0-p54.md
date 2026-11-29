@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p54-v1326
-[then](atho) [he](sa) [indeed](eva) [clay-lump](mṛtpiṇḍaṃ) [potter-hand-turning-instr](kulālakaravarttanaiḥ)
+then indeed he clay-lump potter-hand-wheel-by
 
 ## mukta-m0-p54-v1327
-[deep-loc](gabhīrite) [middle-region-loc](madhyadeśe) [there-indeed](tatraiva) [made-hollow](kuharīkṛtaḥ)
+deep in-middle-region there-indeed hollowed
 
 ## mukta-m0-p54-v1328
-[pot](kuṃbha) [thus](iti) [of-this](asya) [word-gen](śabdasya) [meaning-acc](vācyatām) [enters](avagāhate)
+pot thus its word's denotation enters
 
 ## mukta-m0-p54-v1329
-[ground-loc](bhūmau) [broken](viśīrṇa) [all-limbs](sarvāṃgaḥ) [potsherd-mass](kāpālaugha) [you-desire](tvamīhate)
+on-ground broken all-limbed potsherd-mass you-desire
 
 ## mukta-m0-p54-v1330
-[crushed](kuṭṭitaḥ) [being](san) [breaks](prabhajate) [dust-word-gen](dhūliśabdasya) [meaning-acc](vācyatām)
+pounded being breaks dust-word's denotation
 
 ## mukta-m0-p54-v1331
-[broken-broken](śīrṇaśīrṇaḥ) [again](punar) [by-force](vegāt) [dust-ness-acc](sareṇutvam) [desires](icchati)
+broken-broken again by-speed limb dust-ness desires
 
 ## mukta-m0-p54-v1332
-[extremely](atyaṃta) [fine](sūkṣma) [hard-to-perceive](durlakṣā) [whirls](ghūrṇate) [wind-circle-loc](vāyumaṇḍale)
+extremely subtle-hard-to-perceive whirls in-wind-orb
 
 ## mukta-m0-p54-v1333
-[mutual](anyonya) [word](śabda) [not-expressible](nirvācyāḥ) [those](te) [superimpositions](āropāḥ) [declared](prakīrttitāḥ)
+mutually-word-undenotable those superimpositions declared
 
 ## mukta-m0-p54-v1334
-[there](tatra) [superimposed](āropita) [form-ness](rūpatvam) [pot-etc-gen](ghaṭādeḥ) [causing](kārayan) [wise](budhaḥ)
+there-superimposed-form-ness pot-etc causing wise
 
 ## mukta-m0-p54-v1335
-[other-quality](guṇāntara) [conjunction](samāsaṃga) [by-measure-only](mātrād) [indeed](eva) [how](kathaṃ) [clay-loc](mṛdi)
+quality-other-association measure-only how in-clay
 
 ## mukta-m0-p54-v1336
-[vain](vṛthā) [its](tasya) [superimposition-acc](samāropaṃ) [vain](vṛthā) [its](tasya) [again](punar) [dissolution](layaḥ)
+vain his superimposition vain his again dissolution
 
 ## mukta-m0-p54-v1337
-[such](īdṛśāḥ) [indeed](eva) [dispute-loc](kalahe) [causes](hetavaḥ) [established](pratipāditāḥ)
+such indeed in-dispute causes established
 
 ## mukta-m0-p54-v1338
-[sound-nature](varṇātmakāḥ) [but](tu) [which](ye) [words](śabdāḥ) [there](tatra) [eternity](nityatvam) [one](ekakaḥ)
+letter-natured indeed which words there eternality one
 
 ## mukta-m0-p54-v1339
-[therefore](ataḥ) [grown](pravṛddha) [hostile-gen](vairāṇāṃ) [disputants-gen](vādinām) [leaping](abhivalgatām)
+therefore increased-hostility of-disputants boasting
 
 ## mukta-m0-p54-v1340
-[more-abundant](prabhūtatar) [blind-with-pride](darpāṃdhāḥ) [learning](pāṇḍitya) [planet](graha) [evil-minded](durdhiyām)
+abundant-pride-blinded scholarship planet-bad-minds
 
 ## mukta-m0-p54-v1341
-[that](tad) [search](gaveṣaṇa) [path-instr](mārgeṇa) [that](tat) [equal](samāna) [concentration-instr](samādhinā)
+that-search-path by that equal concentration
 
 ## mukta-m0-p54-v1342
-[contradictory](viruddha) [speech-loc](bhāṣaṇe) [genus](jāti) [restraint](nigraha) [place](sthāna) [conceptions-instr](kalpanaiḥ)
+contradictory-speech genus refutation place-inventions
 
 ## mukta-m0-p54-v1343
-[after](paścāt) [anger-loc](kope) [being](sati) [dry-throat](galocchoṣa) [cause](kāraṇa) [shouts-instr](ghoṣaṇaiḥ)
+afterwards anger being neck-drying-cause proclamations
 
 ## mukta-m0-p54-v1344
-[again](punar) [by-that](tena) [manner-instr](prakāreṇa) [hair-pulling](keśākeśi) [done](kṛte) [battle-loc](raṇe)
+again by-that manner hair-pulling done battle
 
 ## mukta-m0-p54-v1345
-[from-foot](pādāt) [restrained](saṃvṛta) [speed-gen](vegānām) [disputants-gen](vādinām) [hatred](dveṣa) [houses-loc](veśmasu)
+from-foot concealed-speed disputants hatred-houses
 
 ## mukta-m0-p54-v1346
-[concluded](siddhāntitaiḥ) [and](ca) [own-mind](svamanaḥ) [pure-instr](śuddhaiḥ) [others-instr](anyaiḥ) [and](ca) [blamed-instr](ninditaiḥ)
+concluded-and own-mind pure others-and blamed
 
 ## mukta-m0-p54-v1347
-[confused-acc](vyāmūḍhān) [doing-gen](kurvatām) [this](eṣa) [their](teṣām) [path-nom](panthānir) [goad](aṅkuśaḥ)
+bewildered making this their path-unrestrained
 
 ## mukta-m0-p54-v1348
-[proof](pramāṇa) [blind](āṃdhāḥ) [sixteen](ṣoḍaśa) [which](ye) [categories-instr](padārthaiḥ) [those](taiḥ) [great-Kali](mahākālīḥ)
+proof-blinded sixteen-there categories by-those great-Kali
 
 ## mukta-m0-p54-v1349
-[dispute](kalahaḥ) [only](kevalaṃ) [there](tatra) [hard-to-end](duḥsamāpa) [autumn-hundreds-instr](śaracchataiḥ)
+dispute only there hard-to-end arrow-hundreds
 
 ## mukta-m0-p54-v1350
-[attainment](saṃprāpti) [form](rūpaḥ) [will-be](bhavitā) [then](tadā) [left-instr](vāmena) [decision](nirṇayaḥ)
+attainment-form will-be then by-left decision
