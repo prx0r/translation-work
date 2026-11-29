@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p26-v626
-kvacit (sometimes) kaṇa (drop) praveśena (by-entry) lāñchayitvā (having-marked) asi (sword) śātanam (destruction)
+sometimes(kvachit) particle(kaṇaṃ) by-entry(praveśena) marking(lāñchayitvā) sword(asi) destruction(śātanam)
 
 ## mukta-m0-p26-v627
-tan (that) madhye (in-middle) sūtra (thread) sambhrānte (confused) rudraḥ (rudra) bhavati (becomes) vartulaḥ (round)
+therein(tanmadhye) thread-confusion(sūtrasambhrānte) rudra(rudro) becomes(bhavati) round(vartulaḥ)
 
 ## mukta-m0-p26-v628
-kṣipet (throw) vā (or) śūnya (void) doṣa (fault) ghnam (destroying) hastāt (from-hand) eka (one) aṅgulam (finger) kramāt (gradually)
+throw(kṣipedvā) void-defect-destroying(śūnyadoṣaghnaṃ) from-hand(hastāt) one-finger(ekāṅgulaṃ) gradually(kramāt)
 
 ## mukta-m0-p26-v629
-ṣoḍaśa (sixteen) aṃśa (part) kṣipet (throw) ādye (first) veda (veda) aṃśam (part) amara (immortal) arcite (worshipped)
+sixteenth-part(ṣoḍaśāṃśa) throw(kṣiped) first(ādye) veda-part(vedāṃśam) god-worshipped(amarorcite)
 
 ## mukta-m0-p26-v630
-piṅgalā (pingala) yā (of) mate (opinion) proktam (stated) ādya (first) amara (immortal) arcitena (worshipped) tu (but)
+of-piṅgalā(piṅgalāyā) opinion(mate) declared(proktam) first-god-worshipped(ādyāmarārcitena) but(tu)
 
 ## mukta-m0-p26-v631
-bhaveyuḥ (become) vardhamānāni (increasing) vasu (eight) dvi (two) ṣaṭ (six) śatāni (hundreds) ca (and)
+would-be(bhaveyuḥ) increasing(vardhamānāni) earth-two-six(vasudviṣaṭ) hundreds(śatāni) and(ca)
 
 ## mukta-m0-p26-v632
-viśvakarma (vishvakarma) matam (opinion) dṛṣṭvā (seeing) vaktavyam (to-be-said) pīṭha (pedestal) vartanam (rotation)
+viśvakarma's-opinion(viśvakarmamataṃ) seeing(dṛṣṭvā) speak(vaktavyaṃ) pedestal-turning(pīṭhavartanam)
 
 ## mukta-m0-p26-v633
-tat (that) ca (and) savasamam (equal) liṅgam (linga) prāsāde (temple) vā (or) gṛhe (house) hitam (suitable)
+that(tacca) equal(savasamaṃ) liṅga(liṅgaṃ) in-temple(prāsāde) or(vā) in-house(gṛhe) suitable(hitam)
 
 ## mukta-m0-p26-v634
-dvau (two) pādau (feet) jānu (knee) paryantam (up-to) caturasra (square) pitāmahaḥ (grandfather)
+two-feet(dvau+pādau) up-to-knee(jānuparyantaṃ) four-cornered(caturasra) pitāmaha(pitāmahaḥ)
 
 ## mukta-m0-p26-v635
-ā (up-to) mūrdham (head) nābhi (navel) taḥ (from) ca (and) ūrdhvam (upward) vṛtta (round) bhāge (part) haraḥ (hara) svayam (himself)
+up-to-head(āmūrdhaṃ) from-navel(nābhitaśca) upward(ūrdhvaṃ) round-part(vṛttabhāge) hara(haraḥ) himself(sgayam)
 
 ## mukta-m0-p26-v636
-pañcadhā (fivefold) vyakta (manifest) liṅgāni (lingas) sama (equal) pīṭhāni (pedestals) tāni (those) ca (and)
+fivefold(pañcadhā) manifest-liṅgas(vyaktaliṅgāni) equal-pedestals(samapīṭhāni) those(tāni) and(ca)
 
 ## mukta-m0-p26-v637
-pañca (five) liṅga (linga) vyavasthā (arrangement) iyam (this) śiraḥ (head) vartini (rotating) atha (then) ucyate (is-said)
+five-liṅga-arrangement(pañcaliṅgavyavastheyaṃ) head-turning(śirovartinyathocyate)
 
 ## mukta-m0-p26-v638
-ekaikasya (of-each) catur (four) bhedaiḥ (divisions) kāmya (desired) rūpāt (form) phalam (fruit) vadet (should-say)
+of-each(ekaikasya) by-four-types(caturbhedaiḥ) desired-form(kāmyarūpāt) fruit(phala) would-say(vadet)
 
 ## mukta-m0-p26-v639
-cira (long) rājya (kingdom) prada (giving) khyātam (famous) chatra (umbrella) bhedāḥ (types) caturvidhāḥ (fourfold)
+long-reign-giving(cirarājyaprada) known(khyātaṃ) umbrella-types(chatrabhedāś) fourfold(caturvidhāḥ)
 
 ## mukta-m0-p26-v640
-mānada (measure-giving) pakṣa (wing) lopāt (loss) ca (and) vipulam (large) khyātidaṃ (fame-giving) bhavet (becomes)
+measure-giving(mānada) wing(padma) loss(lopācca) extensive(vipulaṃ) fame-giving(khyātidaṃ) becomes(bhavet)
 
 ## mukta-m0-p26-v641
-śrīvāsam (abode-of-prosperity) putradaṃ (son-giving) kurtu (kurtu) dakṣa (daksha) aṇḍam (egg) syāt (becomes) caturvidham (fourfold)
+śrīvāsa(śrīvāsaṃ) son-giving(putradaṃ) kurtu(kurtur) dakṣa-egg(dakṣāṇḍaṃ) fourfold(syāccaturvidham)
 
 ## mukta-m0-p26-v642
-puṣṭidaṃ (nourishing) dvi (two) kṣayāt (decay) pūrṇam (full) mahā (great) hlāda (joy) kara (making) sadā (always)
+nourishing(puṣṭidaṃ) by-two-decay(dvikṣayāt) full(pūrṇaṃ) always-great-delight(mahāhlādakarasadā)
 
 ## mukta-m0-p26-v643
-āyudam (weapon) kumudam (kumuda) jñeyam (to-be-known) candraṃ (moon) caturvidham (fourfold) matam (opinion)
+weapon(āyudaṃ) kumuda(kumudaṃ) known(jñeyaṃ) moon(candaṃ) fourfold(caturvidhaṃ) opinion(matam)
 
 ## mukta-m0-p26-v644
-sarva (all) kāma (desire) pradam (giving) proktam (stated) vināśam (destruction) dvi (two) kṣayāt (decay) śriye (for-prosperity)
+all-desires-giving(sarvakāmapradaṃ) declared(proktaṃ) destruction(vināśaṃ) by-two-decay(dvikṣayāc) for-prosperity(śriye)
 
 ## mukta-m0-p26-v645
-ballabha (beloved) tva (ness) prada (giving) tat (that) ca (and) caturdhā (fourfold) trapuṣam (tin) bhavet (becomes)
+ballabha-giving(ballabhatvaprada) that(tacca) fourfold(caturdhā) lead(trapuṣaṃ) becomes(bhavet)
 
 ## mukta-m0-p26-v646
-kuryāt (should-do) vipra (brahmin) ādi (etc) kārya (work) artham (for) ekam (one) vā (or) kukkuṭa (cock) aṇḍakam (egg)
+do(kuryād) for-brāhmaṇa-etc-works(viprādikāryārtham) one(ekaṃ) or(vā) cock-egg(kukkuṭāṇḍakam)
 
 ## mukta-m0-p26-v647
-dīrgha (long) āyuṣṭvam (longevity) atha (then) candra (moon) kṛkavāku (cock) aṇḍataḥ (from-egg) prajñāḥ (wisdom)
+long-life(dīrghāyuṣṭvam) then(atha) of-moon(cendoḥ) from-kṛkavāku-egg(kṛkavākvaṇḍataḥ) wisdom(prajñāḥ)
 
 ## mukta-m0-p26-v648
-jina (jina) viṃśati (twenty) śārdūlaiḥ (tigers) ādye (first) brahmā (brahma) ādi (etc) veṣṭanam (enclosure)
+twenty-jinas(viṃśatiśārdūlairādye) brahmā-etc-enclosure(brahmādiveṣṭanam)
 
 ## mukta-m0-p26-v649
-vikāreṇa (by-modification) smareṇa (by-memory) aṃśa (part) tṛtīya (third) aṃśa (part) yutena (joined) ca (and)
+by-variation(vikāreṇa) by-desire(smaraṇāṃśatṛtīyāṃśayutena) and(ca)
 
 ## mukta-m0-p26-v650
-bhāga (part) tṛtīya (third) bhāgena (by-part) nakha (nail) candra (moon) anvitena (accompanied) ca (and)
+by-third-part(bhāgatṛtīyabhāgena) with-nail-moon(nakhacandrānvitena) and(ca)

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-[dīkṣā-yogāt](dīkṣāyogāt) [tathā](tathā) [īśasya](īśasya) [śūdrādiḥ](śūdrādiḥ) [śivatāṃ](śivatāṃ) [vrajet](vrajet)
+[dīkṣā-yoga-at] (dīkṣāyogāt) [tathā-īśasya] (tatheśasya) [śūdra-ādiḥ] (śūdrādiḥ) [śivatām] (śivatāṃ) [vrajet] (vrajet)
 
 ## mukta-m0-p07-v152
-[yathā](yathā) [kulāla-cakra-sthaḥ](kulālacakrastho) [avicchinnam](avicchinnaṃ) [bhramate](bhramate) [ghaṭaḥ](ghaṭaḥ)
+[yathā] (yathā) [kulāla-cakra-sthaḥ] (kulālacakrastho) [avicchinnam] (avicchinnaṃ) [bhramate] (bhramate) [ghaṭaḥ] (ghaṭaḥ)
 
 ## mukta-m0-p07-v153
-[malaṃ](malaṃ) [viṣamadam](viṣamadaṃ) [yadvat](yadvat) [hanti](hanti) [vai](vai) [mantra-tejasā](mantratejasā)
+[malam] (malaṃ) [viṣamadam] (viṣamadaṃ) [yadvat] (yadvat) [hanti] (hanti) [vai] (vai) [mantra-tejasā] (mantratejasā)
 
 ## mukta-m0-p07-v154
-[syāt](syāt) [katakaphalaiḥ](katakaphalaiḥ) [yogāt](yogāt) [tadvat](tadvat) [mantraiḥ](mantraiḥ) [tu](tu) [mānavaḥ](mānavaḥ)
+[syāt] (syāt) [kataka-phalaiḥ] (katakaphalaiḥ) [yogāt] (yogāt) [tadvat] (tadvat) [mantraiḥ] (mantraiḥ) [tu] (tu) [mānavaḥ] (mānavaḥ)
 
 ## mukta-m0-p07-v155
-[tathā-eva](tathaiva) [mantra-sāmarthyāt](mantrasāmarthyāt) [malaṃ](malaṃ) [hatvā](hatvā) [śivī](śivī) [bhavet](bhavet)
+[tathā-eva] (tathaiva) [mantra-sāmarthyāt] (mantrasāmarthyāt) [malam] (malaṃ) [hatvā] (hatvā) [śivī] (śivī) [bhavet] (bhavet)
 
 ## mukta-m0-p07-v156
-[tathā](tathā) [īśa-mantra-saṃparkāt](īśamantrasaṃparkā) [śivatvaṃ](śivatvaṃ) [jāyate](jāyate) [paśoḥ](paśoḥ)
+[tathā-īśa-mantra-saṃparkāt] (tatheśamantrasaṃparkā) [śivatvam] (śivatvaṃ) [jāyate] (jāyate) [paśoḥ] (paśoḥ)
 
 ## mukta-m0-p07-v157
-[śaiva-ācāryāḥ](śaivācāryāḥ) [prayacchanti](prayacchanti) [śivatvaṃ](śivatvaṃ) [sa](sa) [carācare](carācare)
+[śaiva-ācāryāḥ] (śaivācāryāḥ) [prayacchanti] (prayacchanti) [śivatvam] (śivatvaṃ) [sa] (sa) [carācare] (carācare)
 
 ## mukta-m0-p07-v158
-[ācāryaḥ](ācāryo) [api](pi) [tathā-eva](tathaivātra) [atra](atra) [śivatvaṃ](śivatvaṃ) [yāti](yāti) [mantra-vit](mantravit)
+[ācāryaḥ] (ācāryo) [api] (api) [tathā-eva] (tathaiva) [atra] (atra) [śivatvam] (śivatvaṃ) [yāti] (yāti) [mantra-vit] (mantravit)
 
 ## mukta-m0-p07-v159
-[saṃskriyante](saṃskriyante) [hi](hi) [mantraiḥ](mantraiśca) [ca](ca) [deva-ācārya-tapasvinaḥ](devācāryatapasvinaḥ)
+[saṃskriyante] (saṃskriyante) [hi] (hi) [mantraiḥ] (mantraiḥ) [ca] (ca) [deva-ācārya-tapasvinaḥ] (devācāryatapasvinaḥ)
 
 ## mukta-m0-p07-v160
-[yathā](yathā) [pūjya-veda-jñaḥ](pūjyaveda) [tathā](tathā) [śūdraḥ](śudro) [api](pi) [daiśikaḥ](daiśikaḥ)
+[yathā] (yathā) [pūjya-veda-jñaḥ] (pūjyavedajñaḥ) [tathā] (tathā) [śudraḥ] (śudraḥ) [api] (api) [daiśikaḥ] (daiśikaḥ)
 
 ## mukta-m0-p07-v161
-[sa](sa) [śivaḥ](śivaḥ) [svayam](svayameva) [eva](eva) [syāt](syāt) [na](nā) [anya-rūpaḥ](nyarūpaḥ) [kadācana](kadācana)
+[saḥ] (sa) [śivaḥ] (śivaḥ) [svayam-eva] (svayameva) [syāt] (syāt) [na-anya-rūpaḥ] (nānyarūpaḥ) [kadācana] (kadācana)
 
 ## mukta-m0-p07-v162
-[mantra-yogāt](mantrayogāt) [vibudhyante](vibudhyante) [naṣṭa](naṣṭā) [aniṣṭaṃ](niṣṭaṃ) [tathā](tathā) [śive](śive)
+[mantra-yogāt] (mantrayogāt) [vibudhyante] (vibudhyante) [naṣṭa-aniṣṭam] (naṣṭāniṣṭaṃ) [tathā] (tathā) [śive] (śive)
 
 ## mukta-m0-p07-v163
-[śaiva-ācāryaḥ](śaivācāryaḥ) [paraṃ](paraṃ) [sthānaṃ](sthānaṃ) [tadvat](tadvattā) [tattvataḥ](tattvato) [mantra-naukayā](nmantranaukayā)
+[śaiva-ācāryaḥ] (śaivācāryaḥ) [param] (paraṃ) [sthānam] (sthānaṃ) [tadvat] (tadvat) [mantra-naukayā] (mantranaukayā)
 
 ## mukta-m0-p07-v164
-[śeṣe](śeṣe) [tu](tve) [ekaika-hāniḥ](kaikahāniḥ) [syāt](syāt) [sahasre](sahasre) [ca](ca) [śata-kramāt](śatakramāt)
+[śeṣe] (śeṣe) [tu] (tu) [ekaika-hāniḥ] (ekaikahāniḥ) [syāt] (syāt) [sahasre] (sahasre) [ca] (ca) [śata-kramāt] (śatakramāt)
 
 ## mukta-m0-p07-v165
-[pitāmaha-śataṃ](pitāmahaśataṃ) [yāvat](yāvad) [viṣṇoḥ](viṣṇormānaṃ) [mānaṃ](mānaṃ) [vidhīyate](vidhīyate)
+[pitāmaha-śatam] (pitāmahaśataṃ) [yāvat] (yāvat) [viṣṇoḥ] (viṣṇoḥ) [mānam] (mānaṃ) [vidhīyate] (vidhīyate)
 
 ## mukta-m0-p07-v166
-[vinaśyanti](vinaśyanti) [tathā](tathā) [upendrāḥ](upendrā) [asaṃkhyātāḥ](asaṃkhyātāḥ) [pitāmahāḥ](pitāmahāḥ)
+[vinaśyanti] (vinaśyanti) [tathā] (tathā) [upendrāḥ] (upendrā) [asaṃkhyātāḥ] (asaṃkhyātāḥ) [pitāmahāḥ] (pitāmahāḥ)
 
 ## mukta-m0-p07-v167
-[sādākhya-nimiṣeṇa](sādākhyanimiṣeṇeśo) [īśaḥ](īśo) [layaṃ](layaṃ) [yāti](yāti) [na](na) [saṃśayaḥ](saṃśayḥ)
+[sādākhya-nimiṣeṇa] (sādākhyanimiṣeṇa) [īśaḥ] (īśo) [layam] (layaṃ) [yāti] (yāti) [na] (na) [saṃśayaḥ] (saṃśayḥ)
 
 ## mukta-m0-p07-v168
-[śivāt](śivātparataraṃ) [parataraṃ](parataraṃ) [na](nāsti) [asti](asti) [iti](iti) [śāstreṣu](śāstreṣu) [niścayaḥ](niścayaḥ)
+[śivāt] (śivāt) [parataram] (parataraṃ) [na-asti] (nāsti) [iti] (iti) [śāstreṣu] (śāstreṣu) [niścayaḥ] (niścayaḥ)
 
 ## mukta-m0-p07-v169
-[tasmāt](tasmācchivadito) [śivaditaḥ](śivadito) [mantraḥ](mantraḥ) [siddhi-mukti-phala-pradaḥ](siddhimuktiphalapradaḥ)
+[tasmāt] (tasmāt) [śivaditaḥ] (śivaditaḥ) [mantraḥ] (mantraḥ) [siddhi-mukti-phala-pradaḥ] (siddhimuktiphalapradaḥ)
 
 ## mukta-m0-p07-v170
-[mantraiḥ](mantraiḥ) [śivādhvare](śivādhvare) [jātaḥ](jātaḥ) [sa](sa) [śūdraḥ](śūdraḥ) [syāt](syātkathaṃ) [kathaṃ](kathaṃ) [punaḥ](punaḥ)
+[mantraiḥ] (mantraiḥ) [śiva-adhvare] (śivādhvare) [jātaḥ] (jātaḥ) [saḥ] (sa) [śūdraḥ] (śūdraḥ) [syāt] (syāt) [katham] (kathaṃ) [punaḥ] (punaḥ)
 
 ## mukta-m0-p07-v171
-[tathā-eva](tathaiva) [pāpa-hānaṃ](pāpahānaṃ) [ca](ca) [prākṛtāḥ](prākṛtāstu) [tu](tu) [prajāyate](prajāyate)
+[tathā-eva] (tathaiva) [pāpa-hānam] (pāpahānaṃ) [ca] (ca) [prākṛtāḥ] (prākṛtāḥ) [tu] (tu) [prajāyate] (prajāyate)
 
 ## mukta-m0-p07-v172
-[lakṣyā](lakṣyā) [vipra-ādi-kācārāt](viprādikācārānnārakīṇo) [nārakīṇaḥ](nārakīṇo) [na](na) [tārakāḥ](tārakāḥ)
+[lakṣyāḥ] (lakṣyā) [vipra-ādi-kācārāt] (viprādikācārāt) [nārakīṇaḥ] (nārakīṇo) [na] (na) [tārakāḥ] (tārakāḥ)
 
 ## mukta-m0-p07-v173
-[na](na) [bhaveyuḥ](bhaveyustadā) [tadā](tadā) [nūnaṃ](nūnaṃ) [dvijāḥ](dvijā) [deva-ādi-daiśikāḥ](devādidaiśikāḥ)
+[na] (na) [bhaveyuḥ] (bhaveyuḥ) [tadā] (tadā) [nūnam] (nūnaṃ) [dvijāḥ] (dvijā) [deva-ādi-daiśikāḥ] (devādidaiśikāḥ)
 
 ## mukta-m0-p07-v174
-[viṣa-bhūta-graha-ādyāḥ](viṣabhūtagrahādyāśca) [ca](ca) [nigṛhyante](nigṛhyante) [hi](hi) [mantrataḥ](mantrataḥ)
+[viṣa-bhūta-graha-ādyāḥ] (viṣabhūtagrahādyāḥ) [ca] (ca) [nigṛhyante] (nigṛhyante) [hi] (hi) [mantrataḥ] (mantrataḥ)
 
 ## mukta-m0-p07-v175
-[carācaraṃ](carācaraṃ) [prapadyeta](prapadyeta) [śivatvaṃ](śivatvaṃ) [tat-kṣaṇāt](tatkṣaṇāddhruvam) [dhruvam](dhruvam)
+[carācaram] (carācaraṃ) [prapadyeta] (prapadyeta) [śivatvam] (śivatvaṃ) [tat-kṣaṇāt] (tatkṣaṇāt) [dhruvam] (dhruvam)

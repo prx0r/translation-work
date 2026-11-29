@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p29-v701
-[should-be-made](kartavyā) [by-that-division](taddvibhāgena) [image](pratimā) [with-excellent](sottamā) [considered](matā)
+should-be-done by-that-division image with-excellent considered
 
 ## mukta-m0-p29-v702
-[ending-in-nine](navāntaṃ) [in-triple-triangle-ends](tritrikānteṣu) [youngest-etc](kanyasādyāḥ) [declared](prakīrtitāḥ)
+nine-end in-three-three-ends youngest-etc proclaimed
 
 ## mukta-m0-p29-v703
-[pedestal](pīṭha) [door-expansion](dvārapravistāraṃ) [Maya](mayaḥ) [made](cakre) [in-own](svake) [opinion](mate)
+pedestal door-expansion maya-made in-own-opinion
 
 ## mukta-m0-p29-v704
-[lunar-day](tithi) [seat](āsana) [like](vat) [half](ardha) [deficient](hīna) [middle](madhya) [excellent](uttamāḥ) [threefold](tridhā)
+tithi-seat-like-half-less-middle-excellent threefold
 
 ## mukta-m0-p29-v705
-[lame-forms](paṅgurūpāḥ) [pumpkin-like](kūṣmāṇḍāḥ) [sevenfold](saptadhā) [images](arcāḥ) [should-make](vartayet)
+lame-forms-and kushmanda sevenfold-images-and should-make
 
 ## mukta-m0-p29-v706
-[dividing](vibhajya) [by-power-thread](śaktisūtreṇa) [from-stars-etc](ṛkṣādibhyaḥ) [auspicious](śubhe) [day](dine)
+dividing by-power-thread from-stars-etc on-auspicious-day
 
 ## mukta-m0-p29-v707
-[pedestal-soul-refuge-life-parts](pīṭhātmāśrayajīvāṃś) [effulgence-etc](prabhādīn) [should-arrange](prakalpayet)
+pedestal-soul-refuge-life-parts-and radiance-etc-and should-arrange
 
 ## mukta-m0-p29-v708
-[having-made](kṛtvā) [down-gone](adho-gataḥ) [pedestal](pīṭhaṃ) [in-third-part](tribhāge) [life-arrangement](jīvakalpanā)
+having-made lower-part pedestal in-third-part life-arrangement
 
 ## mukta-m0-p29-v709
-[with-soul-refuge](sātmāśrayāṃ) [with-messenger](sadūtīṃ) [image](pratimāṃ) [should-make](vartayet) [then](tataḥ)
+with-soul-refuge with-messenger-and image should-make-then
 
 ## mukta-m0-p29-v710
-[one-part-inch](bhāgaikamaṅgula) [having-made](kṛtvā) [great-image](mahārcāṃ) [should-make](vatayed) [wise](budhaḥ)
+one-part-angula having-made great-image should-make-wise
 
 ## mukta-m0-p29-v711
-[one](eka) [part](bhāge) [finger](aṅgulaṃ) [in-it](tasyāṃ) [stolen-limb](stenāṅgaṃ) [should-arrange](parikalpayet)
+one part-angula of-her thief-limb should-arrange
 
 ## mukta-m0-p29-v712
-[Maya](maye) [thread](sūtraṃ) [even](samaṃ) [placing](nyasya) [straight-image](ṛjvarcāṃ) [should-make](kārayet) [auspicious](śubhām)
+by-maya thread evenly placing straight-image should-make-auspicious
 
 ## mukta-m0-p29-v713
-[of-life](jīvasya) [by-length-measure](āddairghyamānena) [limbs](pratyaṅgāni) [now](adhunā) [I-speak](vruve)
+of-life length-measure by-part-limbs now I-speak
 
 ## mukta-m0-p29-v714
-[by-measures](mātrābhiḥ) [by-lunar-day-numbers](tithisaṃkhyābhiḥ) [in-crown](mukuṭe) [wrapping](veṣṭanaṃ) [becomes](bhavet)
+by-measures tithi-numbers crown wrapping should-be
 
 ## mukta-m0-p29-v715
-[palm-measure](tālamānaṃ) [becomes](bhavet) [curved](vakraṃ) [neck](grīvā) [and](ca) [four-fingers](caturaṅgulā)
+tala-measure should-be curved neck and four-angulas
 
 ## mukta-m0-p29-v716
-[one-palm-measure](tālaikaikapramāṇaṃ) [should-be](syāt) [thighs](ūrū) [palm-exits](tālavinirgamau)
+tala-one-one-measure should-be thighs tala-exit
 
 ## mukta-m0-p29-v717
-[to-be-known](jñeyau) [ankles](gulphau) [two-eyes](dvinetrau) [and](ca) [heels](pārṣṇī) [two-fingers](dvyaṅgulake) [opinion](mate)
+knowable ankles two-eyes and heels-two-angulas in-opinion
 
 ## mukta-m0-p29-v718
-[in-middle](madhye) [two-parts-height](kalādvayocchrāya) [front](agre) [one-and-half-half](sārdhārdha) [measures](mātrakau)
+in-middle two-kala-height front-half-half measure
 
 ## mukta-m0-p29-v719
-[five-fingers](pañcāṅgulau) [by-wrapping](veṣṭanena) [one-and-half-finger-two-joints](sārdhāṅgaladviparvaṇī)
+five-angulas by-wrapping half-angula-two-joints
 
 ## mukta-m0-p29-v720
-[three-fingers](tryaṅgulā) [circumference](pariṇāhena) [are-told](kathyante) [but](tu) [now](adhunā) [others](aparāḥ)
+three-angulas by-circumference are-spoken now-others
 
 ## mukta-m0-p29-v721
-[toe-fingers](pādāṅgulyaḥ) [three-jointed](triparvāṇaḥ) [joint-half-nail-adorned](parvārdhanakhaśobhitāḥ)
+toe-fingers three-joints joint-half-nail-adorned
 
 ## mukta-m0-p29-v722
-[hand-foot](kārāṅghri) [sole](talakaṃ) [red](raktaṃ) [nails](nakhāḥ) [with-raised-red](savonnatāruṇāḥ)
+hand-foot sole red nails with-raised-red
 
 ## mukta-m0-p29-v723
-[forearms](upabāhū) [ten-eight-parts](daśāṣṭāṃśau) [sixteen-fingers](ṣoḍaśāṅgulakau) [arms](bhujau)
+forearms ten-eight-parts sixteen-angulas arms
 
 ## mukta-m0-p29-v724
-[element-finger](bhūtāṅgulā) [becomes](bhaven) [middle](madhyā) [half-deficient](ardhahīnā) [but](tu) [ring-finger](anāmikā)
+five-angulas should-be middle half-less ring-finger
 
 ## mukta-m0-p29-v725
-[middle-etc](madhyamādyāḥ) [three-jointed](triparvāṇaḥ) [two-joint-thumb](dviparvāṅguṣṭhakaḥ) [opinion](mataḥ)
+middle-etc three-joints two-joint-thumb considered
