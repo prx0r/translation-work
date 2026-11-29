@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-[not](na) [anything](kiṃcidapi) [know](jānāmi) [lord](nātha) [awaken](bodhaya) [awaken](bodhaya)
+na[not] kiṃcidapi[anything-at-all] jānāmi[I-know] nātha[lord] bodhaya[awaken] bodhaya[awaken]
 
 ## mukta-m0-p36-v877
-[this](etat) [happiness](saukhya) [cause](nidānāya) [wellbeing](svasti) [liṅga](liṃgāya) [śambhu](śaṃbhave)
+etat[this] saukhyanidānāya[for-cause-of-happiness] svastiliṃgāya[for-auspicious-linga] śaṃbhave[to-Shambhu]
 
 ## mukta-m0-p36-v878
-[śiva](śivā) [offering](arpaṇam) [this](idaṃ) [be](bhūyāt) [again](punar) [be](astu) [śiva](śivā) [offering](arpaṇam)
+śivārpaṇam[offering-to-Shiva] idaṃ[this] bhūyāt[may-become] punar[again] astu[let-it-be] śivārpaṇam[offering-to-Shiva]
 
 ## mukta-m0-p36-v879
-[withered](mlānā) [lotus](padma) [stalk](mṛṇālī) [and](va) [garland](mālikā) [like](iva) [his](asya) [chest](vakṣasi)
+mlānā[faded] padmamṛṇālī[lotus-stalk] va[or] mālikā[garland] iva[like] asya[his] vakṣasi[on-chest]
 
 ## mukta-m0-p36-v880
-[dissolved](līna) [dissolved](līna) [syllable](akṣaraṃ) [afterwards](paścāt) [slow](maṃda) [slow](maṃda) [syllable](akṣaraṃ) [again](punaḥ)
+līnalīna[absorbed-absorbed] akṣaraṃ[syllable] paścāt[afterwards] maṃdamaṃda[slow-slow] akṣaraṃ[syllable] punaḥ[again]
 
 ## mukta-m0-p36-v881
-[such](evamādi) [quality](guṇa) [messenger](dūtyāḥ) [six](ṣaḍ) [offering](āhuti) [festival](mahotsave)
+evamādi[and-so-forth] guṇa[quality] dūtyāḥ[of-messenger] ṣaḍāhuti[six-oblations] mahotsave[at-great-festival]
 
 ## mukta-m0-p36-v882
-[sixth](ṣaṣṭhi) [six](ṣaḍ) [taste](rasa) [endowed](saṃpannā) [much](bahu) [food](bhojana) [giving](dāyinī)
+ṣaṣṭhi[sixth] ṣaḍrasa[six-tastes] saṃpanna[endowed] bahubhojana[much-food] dāyinī[giving]
 
 ## mukta-m0-p36-v883
-[six](ṣaḍ) [limb](aṃga) [deity](devatā) [form](rūpā) [all](sarva) [let-be-done](kriyatāṃ) [wise](budhaiḥ)
+ṣaḍaṃga[six-limbs] devatā[deity] rūpā[form] sarvadā[always] kriyatāṃ[let-be-done] budhaiḥ[by-wise]
 
 ## mukta-m0-p36-v884
-[heroine](nāyikāyāḥ) [and](ca) [expansion](vidṛtyā) [pleasure](sukha) [rest](śrāṃtiḥ) [arises](pravartate)
+nāyikāyāḥ[of-heroine] ca[and] vidṛtyā[by-opening] sukha[pleasure] śrāṃtiḥ[rest] pravartate[proceeds]
 
 ## mukta-m0-p36-v885
-[sugar](śarkarā) [nectar](amṛta) [mixed](saṃmiśraṃ) [purity](śuddhi) [soup](yūṣa) [prepared](sanādhitaṃ)
+śarkarā[sugar] mṛta[nectar] saṃmiśraṃ[mixed] śuddhi[purity] yūṣa[broth] sanādhitam[seasoned]
 
 ## mukta-m0-p36-v886
-[self](svayam) [that](tat) [remainder](avaśiṣṭaṃ) [and](ca) [drink](pibet) [devotion](bhakti) [bowed](bharānataḥ)
+svayaṃ[oneself] tad[that] avaśiṣṭaṃ[remainder] ca[and] pibed[should-drink] bhakti[devotion] bhara[full] ānataḥ[bowed]
 
 ## mukta-m0-p36-v887
-[mantra](maṃtram) [and](ca) [ānanda](ānanda) [god](devasya) [hundreds](śataśaḥ) [or](vā) [thousands](sahasraśaḥ)
+maṃtraṃ[mantra] ca[and] ānaṃdadevasya[of-bliss-god] śataśaḥ[hundreds] vā[or] sahasraśaḥ[thousands]
 
 ## mukta-m0-p36-v888
-[improper](ayukta) [instrument](yantraḥ) [recite](prajaped) [deity](devatā) [curse](śāpam) [obtain](āpnuyāt)
+ayukta[improper] yaṃtraḥ[yantra] prajaped[should-recite] devatā[deity] śāpam[curse] āpnuyāt[would-obtain]
 
 ## mukta-m0-p36-v889
-[thus](evam) [recited](japte) [supreme](parā) [bliss](ānanda) [form](rūpi) [liṅga](liṃga) [maheśvara](maheśvaraḥ)
+evaṃ[thus] japte[recited] parānaṃda[supreme-bliss] rūpi[form] liṃga[linga] maheśvaraḥ[great-lord]
 
 ## mukta-m0-p36-v890
-[as-long-as](yāvat) [recites](japati) [hero](vīra) [this](yam) [messenger](dūti) [rest](viśrāṃti) [for](hetave)
+yāvat[as-long-as] japati[recites] vīra[hero] ayaṃ[this] dūti[messenger] viśrāṃti[rest] hetave[for-cause]
 
 ## mukta-m0-p36-v891
-[thus](iththam) [order](krameṇa) [rest](viśrāṃtim) [gone](gatāyām) [messenger](dūtikā) [body](tanau)
+iththaṃ[thus] krameṇa[by-stages] viśrāṃtiṃ[rest] gatāyāṃ[having-gone] dūtikā[messenger] tanau[in-body]
 
 ## mukta-m0-p36-v892
-[moon](caṃdra) [line](rekhā) [for](artham) [gula](gulinā) [raised](pronnatā) [moon](caṃdra) [moonlight](caṃdrikā)
+caṃdrarekhā[moon-crescent] arthāṃ[for-sake] gulinā[by-gula] pronnatā[raised] caṃdracaṃdrikā[moonlight]
 
 ## mukta-m0-p36-v893
-[flax](atasī) [flower](puṣpa) [resembling](saṃkāśā) [triangle](trikoṇa) [form](ākāratām) [gone](gatā)
+atasī[flax] puṣpa[flower] saṃkāśā[resembling] trikoṇa[triangle] ākāratāṃ[form-ness] gatā[gone]
 
 ## mukta-m0-p36-v894
-[long-flowing](ciradravā) [also](api) [lord](nātha) [one](eka) [prepared](kluptaiḥ) [thumb](aṃguṣṭha) [kisses](cuṃbanaiḥ)
+ciradravā[long-flowing] api[even] nātha[lord] eka[one] kluptaiḥ[arranged] aṃguṣṭha[thumb] cuṃbanaiḥ[by-kisses]
 
 ## mukta-m0-p36-v895
-[navel](nābhai) [slap](capeṭa) [falls](patanaiḥ) [hips](nitaṃbe) [hand](hasta) [massages](mardanaiḥ)
+nābhau[on-navel] capeṭa[slap] patanaiḥ[by-falls] nitaṃbe[on-buttocks] hasta[hand] mardanaiḥ[by-rubbings]
 
 ## mukta-m0-p36-v896
-[own](nijam) [juice](rasaṃ) [flowing](sravantī) [indeed](eva) [heroine](nāyikā) [moon](caṃdra) [moonlight](caṃdrikā)
+nijaṃ[own] rasaṃ[juice] sravaṃtyeva[flowing-indeed] nāyikā[heroine] caṃdracaṃdrikā[moonlight]
 
 ## mukta-m0-p36-v897
-[grain](paiṣṭi) [wine](madya) [fragrance](samāmodaṃ) [arrow](bāṇa) [flower](puṣpa) [intense](ulbaṇa) [splendor](dyuti)
+paiṣṭi[flour] madya[wine] samāmodaṃ[equal-fragrance] bāṇa[arrow] puṣpa[flower] ulbaṇa[abundant] dyuti[radiance]
 
 ## mukta-m0-p36-v898
-[attainment](prāpti) [accomplishment](siddhi) [procreation](prajananam) [all](sarva) [sovereignty](aiśvarya) [called](ākhya) [speech](vāṅmayam)
+prāpti[attainment] siddhi[accomplishment] prajananam[generation] sarvaiśvarya[all-sovereignty] ākhya[called] vāṅmaya[speech]
 
 ## mukta-m0-p36-v899
-[all](samasta) [disease](vyādhi) [pacification](śamanam) [light](laghu) [cool](śītala) [pure](nirmalam)
+samasta[all] vyādhi[disease] śamanaṃ[pacifying] laghu[light] śītala[cool] nirmalam[pure]
 
 ## mukta-m0-p36-v900
-[then](tadā) [recited](japeditam) [mantra](maṃtram) [and](ca) [palāmbā](palāmbā) [presiding-deity](adhidaivatam)
+tadā[then] japeditaṃ[recited] maṃtraṃ[mantra] ca[and] palāṃbā[Palamba] adhidaivatam[presiding-deity]

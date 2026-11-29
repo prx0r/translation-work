@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[diseases-necessarily](rogāṇyavaśyaṃ) [destroy](nighnaṃti) [nature](svabhāvo) [of-it](vāsya) [of-thing](vastunaḥ)
+diseases-surely-destroy nature-of-thing
 
 ## mukta-m0-p21-v502
-[he-is-virabhadra](sa) [virabhadra](vīrabhadraḥ) [beautiful-hipped](suśroṇi) [directly](sākṣāt) [destruction](saṃhāra) [bhairava](bhairavaḥ)
+he-virabhadra beautiful-hipped direct destruction-bhairava
 
 ## mukta-m0-p21-v503
-[from-daksha-anger](dakṣakopātprajvalataḥ) [from-his-limb-hair-pore](tasyāṃgādromakūpataḥ)
+from-daksha-anger blazing from-his-limb-hair-pores
 
 ## mukta-m0-p21-v504
-[by-him-agitated](tamanuproddhitāḥ) [all](sarve) [diseases-various-orders](vyādhayovividhakramāḥ)
+all-diseases-various-orders aroused-by-him
 
 ## mukta-m0-p21-v505
-[extremely-unsteady-uncontrollable](atyaṃtalolādurvārāḥ) [blazing](prajvalaṃtaḥ) [always-by-him](sadāmuṣā)
+extremely-unsteady uncontrollable blazing always-enjoying
 
 ## mukta-m0-p21-v506
-[having-recourse-to](tamāśritya) [great-being](mahāsatvaṃ) [virabhadra](vīrabhadraṃ) [great-rise](mahodayam)
+resorting-to great-being virabhadra great-rise
 
 ## mukta-m0-p21-v507
-[sinful-natured](pāpaśīlān) [evil-conducted](durācārān) [girl-hating](kanyāvidveṣakāriṇaḥ)
+sinful-charactered bad-conducted maiden-hating
 
 ## mukta-m0-p21-v508
-[scripture](āgama) [hostile](drohiṇo) [sinners](pāpān) [vain-quarrel-makers](vṛthākalahakāriṇaḥ)
+scripture-hostile sinners vain-quarrel-makers
 
 ## mukta-m0-p21-v509
-[devour](bhakṣayaṃti) [great-diseases](mahārogāḥ) [drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
+great-diseases-devour drink-much-blood
 
 ## mukta-m0-p21-v510
-[verse-fragment](vṛdhe-)
+vrdhe
 
 ## mukta-m0-p21-v511
-[vital-point-breaking](marmabheda) [fierce-faced](karālāpāṃ) [righteous-conduct](dhārmikācāra) [blamers](niṃdakān)
+vital-point-piercing terrible-faced dharma-conduct-blaming
 
 ## mukta-m0-p21-v512
-[harm](hiṃsaṃti) [diseases-severe](vyādhayastīvrāḥ) [from-his-contact-others-too](statsaṃgādaparānapi)
+diseases-severe-harm them-association-others-too
 
 ## mukta-m0-p21-v513
-[fearing](āśaṃkamānairvilaya) [great-swan](mahaṃsaṃprārthitaḥ) [formerly](purā)
+fearing-dissolution great-swan-prayed formerly
 
 ## mukta-m0-p21-v514
-[supreme-brahman](parabrahmaḥ) [taste-filled](sāsvādamayamānaṃdadāyakam)
+supreme-brahman taste-nectar-giving
 
 ## mukta-m0-p21-v515
-[he](sa) [bindu-hundred-thousand](biṃdu śatasāhasra) [flow](pravahaḥ) [wind-struck](pavanāhatam)
+he-bindu hundred-thousand-stream wind-driven
 
 ## mukta-m0-p21-v516
-[entered](viveśacauṣadhiḥ) [all](sarvāḥ) [moon-formed](somarūpomahārasaḥ)
+entered-all-herbs moon-formed great-essence
 
 ## mukta-m0-p21-v517
-[thence](tataḥ) [from-beginning](prabhṛti) [herbs](vīrutsujāgartti) [supreme-nectar](paramāmṛtam)
+thence-onward herbs-arise supreme-nectar
 
 ## mukta-m0-p21-v518
-[various](vividhaṃ) [medical-treatise](vaidyataṃtraṃ) [tu](tu) [for-fever-etc-removal](jvarādīnāṃ vinuttaye)
+various-medical-treatises fever-etc-for-removal
 
 ## mukta-m0-p21-v519
-[bodily-medicine](śārīravaidyake) [stated](proktāḥ) [decoctions-pills-etc](prakvāthaghuṭikādayaḥ)
+bodily-medicine stated decoctions-pills-etc
 
 ## mukta-m0-p21-v520
-[as](yathā) [body](dehojvaraṃ) [fever](śītaṃ) [cold](pittaṃ) [bile](śleṣmamalonilaḥ) [phlegm-waste-wind](nilaḥ)
+as-body-fever-cold bile-phlegm-wind-impurity
 
 ## mukta-m0-p21-v521
-[so](tathā) [in-living-being](jīve) [diseases](gadāḥ) [stated](proktāḥ) [anger](krodhodveṣaścamatsaraḥ) [aversion-jealousy](matsaraḥ)
+so-in-living-beings-diseases stated anger-aversion-envy
 
 ## mukta-m0-p21-v522
-[disgust](nirvedaśca) [terror](paritrāsaḥ) [doubt](śaṃkākutsitaciṃtanam) [contemptuous-thought](kutsitaciṃtanam)
+despair-terror suspicion-contemptible-thought
 
 ## mukta-m0-p21-v523
-[unsteadiness](vikaṃpatvaṃ) [delusion](vimūḍhatvaṃ) [knowledge-light](vidyāloka) [deprived](navarjitam)
+instability confusion knowledge-light-deprived
 
 ## mukta-m0-p21-v524
-[of-all-contempt](sarvasyakutsā) [habit](śīlatvaṃ) [everywhere](sarvatrāpi) [disgust](jugupsanam)
+all-contempt-character all-everywhere-disgust
 
 ## mukta-m0-p21-v525
-[these](etā) [seen](dṛśānaikabhedāḥ) [one-kind](ekabhedāḥ) [crores-of-crores](koṭīnāmapikoṭayaḥ)
+these-seen-one-difference crores-of-crores
