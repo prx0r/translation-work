@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-[vīreṇa](vīreṇa) [karttavyaḥ](karttavyo) [hetuḥ](hetuḥ) [raṃjanahetavaḥ](raṃjanahetavaḥ)
+hero-by(vīreṇa) among-them(tāsu) to-be-done(karttavyo) cause(hetuḥ) for-coloring(raṃjana) causes(hetavaḥ)
 
 ## mukta-m0-p46-v1127
-[ācāryamāṇaiḥ](ācāryamāṇair) [yaḥ](yaḥ) [strīṇām](strīṇāṃ) [ananya-śaraṇam](ananyaśaraṇaṃ) [manaḥ](manaḥ)
+by-teachers(ācāryamāṇaiḥ) of-women(strīṇāṃ) not-other(ananya) refuge(śaraṇaṃ) mind(manaḥ)
 
 ## mukta-m0-p46-v1128
-[skhalaneṣu](skhalaneṣu) [titikṣā](titikṣā) [ca](ca) [doṣasya](doṣasya) [punar-īkṣaṇam](punarīkṣaṇam)
+in-slips(skhalaneṣu) patience(titikṣā) and(ca) of-fault(doṣasya) re-examination(punarīkṣaṇam)
 
 ## mukta-m0-p46-v1129
-[daṇḍanītiḥ](daṇḍanītir) [na](na) [tu](tu) [strīṣu](strīṣu) [prapātayitum](prapātayitu) [arhati](marhati)
+policy(daṇḍanītiḥ) not(na) tu(tu) toward-women(strīṣu) to-cast-down(prapātayitum) is-worthy(arhati)
 
 ## mukta-m0-p46-v1130
-[paśya](paśya) [sāhasam](sāhasam) [etāsām](etāsāṃ) [svargate](svargate) [nija-bharttari](nijabharttari)
+behold(paśya) violence(sāhasam) with-them(etāsāṃ) heaven-gone(svargate) own-husband(nijabharttari)
 
 ## mukta-m0-p46-v1131
-[kheda-tāḍana-pāruṣyaiḥ](khedatāḍanapāruṣyair) [muṃcanti](muṃcantyeva) [eva](eva) [sva-jīvitam](svajīvitam)
+by-grief(khedena) beating(tāḍanena) harshness(pāruṣyaiḥ) release(muṃcanti) indeed(eva) own-life(svajīvitam)
 
 ## mukta-m0-p46-v1132
-[ataḥ](ataś) [ca](ca) [mārdavam](mārdavaṃ) [tāsu](tāsu) [prathamam](prathamaṃ) [citta-raṃjanam](cittaraṃjanam)
+therefore(ataḥ) ca(ca) gentleness(mārdavaṃ) toward-them(tāsu) first(prathamaṃ) mind-coloring(cittaraṃjanam)
 
 ## mukta-m0-p46-v1133
-[atyaṃtam](atyaṃtam) [abhivṛddhim](abhivṛddhiṃ) [ca](ca) [nayat](nayat) [cet](cet) [tāsu](tāsu) [sādhakaḥ](sādhakaḥ)
+extreme(atyaṃtam) growth(abhivṛddhiṃ) and(ca) leads(nayat) if(cet) among-them(tāsu) accomplisher(sādhakaḥ)
 
 ## mukta-m0-p46-v1134
-[madhyamena](madhyamena) [prakāreṇa](prakāreṇa) [darśanam](darśanaṃ) [pradiśet](pradiśid) [budhaḥ](budhaḥ)
+by-middle(madhyamena) manner(prakāreṇa) seeing(darśanaṃ) is-taught(pradiśati) wise(budhaḥ)
 
 ## mukta-m0-p46-v1135
-[raktaḥ](raktaḥ) [parebhavam](parebhavaṃ) [yāti](yāti) [paribhūtaḥ](paribhūtaḥ) [katham](kathaṃ) [priye](priye)
+attached(raktaḥ) other's-disgrace(parebhavaṃ) goes(yāti) disgraced(paribhūtaḥ) how(kathaṃ) beloved(priye)
 
 ## mukta-m0-p46-v1136
-[vṛṣasyantīṣu](vṛṣasyaṃtīṣu) [tāsu](tāsvaṃba) [amba](amba) [na](na) [vai](vai) [mukhyam](mukhyaṃ) [ca](ca) [cārayet](cārayet)
+in-heat(vṛṣasyantīṣu) in-them(tāsu) mother(amba) not(na) vai(vai) chief(mukhyaṃ) ca(ca) should-make-wander(cārayet)
 
 ## mukta-m0-p46-v1137
-[grāsān](grāsān) [api](api) [ca](ca) [vāsāṃsi](vāsāṃsi) [yathā](yathā) [śakti](śakti) [nivedayet](nivedayet)
+morsels(grāsān) also(api) ca(ca) garments(vāsāṃsi) as(yathā) ability(śakti) should-offer(nivedayet)
 
 ## mukta-m0-p46-v1138
-[tasmāt](tasmād) [vīra-janādhīnā](vīrajanādhīnā) [dūtikā](dūtikā) [prakṛtiḥ](prakṛti) [śive](śive)
+therefore(tasmāt) hero-dependent(vīrajanādhīnā) messenger(dūtikā) nature(prakṛtiḥ) śiva(śive)
 
 ## mukta-m0-p46-v1139
-[daṃpatyor](daṃpatyor) [ghaṭanam](ghaṭanaṃ) [brūyat](brūyat) [puruṣārtha-eka-kāraṇam](puruṣārthaikakāraṇam)
+of-couple(daṃpatyoḥ) union(ghaṭanaṃ) should-say(brūyat) human-aim(puruṣārtha) sole-cause(ekakāraṇam)
 
 ## mukta-m0-p46-v1140
-[anyonyam](anyonyam) [anurāgeṇa](anurāgeṇa) [mahat](mahat) [saukhyaṃ](saukhyaṃ) [prajāyate](prajāyate)
+mutual(anyonya) affection(anurāgeṇa) great(mahat) happiness(saukhyaṃ) arises(prajāyate)
 
 ## mukta-m0-p46-v1141
-[tasmāt](tasmāt) [tadānukūlyāya](tadānukūlyāya) [sva-anukūlyaṃ](svānukūlyaṃ) [prakāśayet](prakāśayet)
+therefore(tasmāt) for-their-favor(tadānukūlyāya) own-favor(svānukūlyaṃ) should-show(prakāśayet)
 
 ## mukta-m0-p46-v1142
-[āliṃgana-chalena](āliṃganacchalena) [eva](eva) [sukhaṃ](sukhaṃ) [saṃvāhanam](saṃvāhanaṃ) [caret](caret)
+by-embrace(āliṃgana) pretext(chalena) eva(eva) pleasure(sukhaṃ) massage(saṃvāhanaṃ) should-do(caret)
 
 ## mukta-m0-p46-v1143
-[ādāya](ādāya) [limpet](limpe) [caraṇe](caraṇe) [dūtyāḥ](dūtyāḥ) [sā](sā) [na](na) [anya-gā](anya-gā) [bhavet](bhavet)
+should-anoint(ādāya+limpet) foot(caraṇe) of-messenger(dūtyāḥ) she(sā) not-other(nānya) gone(gā) becomes(bhavet)
 
 ## mukta-m0-p46-v1144
-[jugupsamānaḥ](jugupsamāno) [na](na) [bhavet](bhaved) [vairāgyaṃ](vairāgyaṃ) [tena](tena) [jāyate](jāyate)
+disgusted(jugupsamānaḥ) not(na) becomes(bhavet) aversion(vairāgyaṃ) by-that(tena) arises(jāyate)
 
 ## mukta-m0-p46-v1145
-[satilokeṣu](satilokeṣu) [saṃcāram](saṃcāram) [utsavaṃ](utsavaṃ) [ca](ca) [pade](pade) [pade](pade)
+in-worlds(satilokeṣu) movement(saṃcāram) festival(utsavaṃ) ca(ca) step-by-step(pade+pade)
 
 ## mukta-m0-p46-v1146
-[vividaiḥ](vividaiḥ) [sarasaiḥ](sarasaiḥ) [pakvaiḥ](pakvaiḥ) [phalaiḥ](phalaiḥ) [puṣpaiḥ](puṣpaiḥ) [sugaṃdhibhiḥ](sugaṃdhibhiḥ)
+with-various(vividaiḥ) juicy(sarasaiḥ) ripe(pakvaiḥ) fruits(phalaiḥ) flowers(puṣpaiḥ) fragrant(sugaṃdhibhiḥ)
 
 ## mukta-m0-p46-v1147
-[udvarttanaiḥ](udvarttanaiś) [ca](ca) [tāṃbūlaiḥ](tāṃbūlairaṃjanair) [aṃjanaiḥ](aṃjanaiḥ) [mukha-vāsitaiḥ](mukhavāsitaiḥ)
+with-massages(udvarttanaiḥ) betel(catāṃbūlaiḥ) collyrium(aṃjanaiḥ) mouth-perfumes(mukhavāsitaiḥ)
 
 ## mukta-m0-p46-v1148
-[raṃjayet](raṃjayed) [ramaṇīm](ramaṇīṃ) [dhīmān](dhīmān) [bhogaiḥ](bhogair) [dīptaiḥ](dīptaiś) [ca](ca) [pārvati](pārvati)
+should-color(raṃjayet) beloved(ramaṇīṃ) wise(dhīmān) with-enjoyments(bhogaiḥ) bright(dīptaiḥ) ca(ca) pārvatī(pārvati)
 
 ## mukta-m0-p46-v1149
-[tāvat](tāvad) [hiramanā](hiramanā) [eva](eva) [bhoga-bhedāḥ](bhogabhedā) [tu](tu) [pācaret](pācaret)
+so-long(tāvat) cheerful(ramanāḥ) eva(eva) enjoyment-difference(bhogabhedāḥ) tu(tu) should-do(pācaret)
 
 ## mukta-m0-p46-v1150
-[ślāghayā](ślāghayā) [jāyate](jāyate) [tat](tat) [ca](ca) [sa-darpā](sadarpā) [aviphalāḥ](aviphalāḥ) [striyaḥ](striyaḥ)
+by-praise(ślāghayā) arises(jāyate) that(tat) ca(ca) proud(sadarpāḥ) unfruitful(aviphalāḥ) women(striyaḥ)
