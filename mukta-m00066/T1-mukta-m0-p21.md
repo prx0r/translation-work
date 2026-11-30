@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[diseases](rogāṇi) [necessarily](avaśyaṃ) [destroy](nighnaṃti) [nature](svabhāvaḥ) [or+of-this](vāsya) [of-thing](vastunaḥ)
+rogāṇi-diseases avaśyaṃ-necessarily nighnaṃti-destroy svabhāvaḥ-nature vā-or asya-its vastunaḥ-of-thing
 
 ## mukta-m0-p21-v502
-[he-is-virabhadra](sa) [virabhadra](vīrabhadraḥ) [beautiful-hipped](suśroṇi) [directly](sākṣāt) [destruction](saṃhāra) [bhairava](bhairavaḥ)
+sa-he vīrabhadraḥ-vīrabhadra suśroṇi-fair-hipped sākṣāt-directly saṃhāra-destruction bhairavaḥ-bhairava
 
 ## mukta-m0-p21-v503
-[from-daksha's-anger](dakṣakopāt) [blazing](prajvalataḥ) [of-him](tasya) [from-limb](aṃgāt) [from-hair-pore](romakūpataḥ)
+dakṣakopāt-from-dakṣa's-anger prajvalataḥ-blazing tasya-his aṃgāt-from-limb roma-kūpataḥ-from-hair-pores
 
 ## mukta-m0-p21-v504
-[by-him](tamanu) [provoked](proddhitāḥ) [all](sarve) [diseases](vyādhayaḥ) [various-orders](vividhakramāḥ)
+tam-him anuproddhitāḥ-risen sarve-all vyādhayaḥ-diseases vividha-kramāḥ-various-orders
 
 ## mukta-m0-p21-v505
-[extremely-unsteady](atyaṃtalolāḥ) [irresistible](urvārāḥ) [blazing](prajvalaṃtaḥ) [always](sadā) [with-him](muṣā)
+atyaṃta-extreme lolāḥ-unsteady durvārāḥ-irresistible prajvalaṃtaḥ-blazing sadāmuṣā-always-with
 
 ## mukta-m0-p21-v506
-[him-refuge](tamāśritya) [great-being](mahāsatvaṃ) [virabhadra](vīrabhadraṃ) [great-rise](mahodayam)
+tam-him āśritya-resorting mahāsatvaṃ-great-being vīrabhadraṃ-vīrabhadra mahodayam-great-rise
 
 ## mukta-m0-p21-v507
-[sinful-natured](pāpaśīlān) [bad-conducted](durācārān) [girl-hating](kanyāvidveṣakāriṇaḥ)
+pāpaśīlān-sinful-natured durācārān-evil-conducted kanyāvidveṣakāriṇaḥ-girl-hating
 
 ## mukta-m0-p21-v508
-[scripture](āgama) [hostile](drohiṇaḥ) [sinners](pāpān) [vain-quarrel-makers](vṛthākalahakāriṇaḥ)
+āgama-drohiṇaḥ-scripture-hostile pāpān-sinners vṛthākalahakāriṇaḥ-frivolous-quarrelers
 
 ## mukta-m0-p21-v509
-[devour](bhakṣayaṃti) [great-diseases](mahārogāḥ) [drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
+bhakṣayaṃti-devour mahārogāḥ-great-diseases pibaṃti-drink rudhiraṃ-blood bahu-much
 
 ## mukta-m0-p21-v510
-[verse-fragment](vṛdhe-)
+vṛdhe-growth
 
 ## mukta-m0-p21-v511
-[vital-point-breaking](marmabheda) [terrible-faced](karālāpāṃ) [righteous-conduct](dhārmikācāra) [blamers](niṃdakān)
+marmabheda-vital-point-piercing karālāpāṃ-fierce-speech dhārmikācāra-pious-conduct niṃdakān-slanderers
 
 ## mukta-m0-p21-v512
-[harm](hiṃsaṃti) [diseases](vyādhayaḥ) [severe](tīvrāḥ) [from-his-contact](tatsaṃgāt) [others-too](aparānapi)
+hiṃsaṃti-harm vyādhayaḥ-diseases tīvrāḥ-severe tatsaṃgāt-from-contact aparānapi-others-too
 
 ## mukta-m0-p21-v513
-[fearing](āśaṃkamānaiḥ) [dissolution](vilaya) [great-swan](mahaṃsa) [prayed](prārthitaḥ) [formerly](purā)
+āśaṃkamānaiḥ-fearing vilaya-dissolution mahaṃsaṃprārthitaḥ-great-swan-invoked purā-formerly
 
 ## mukta-m0-p21-v514
-[supreme-brahman](parabrahmaḥ) [with-taste](sāsvāda) [nectar-giving](mayamānaṃdadāyakam)
+parabrahmaḥ-supreme-brahman sāsvādamayamānaṃdadāyakam-bliss-giving
 
 ## mukta-m0-p21-v515
-[he](sa) [drop](biṃdu) [hundred-thousand](śatasāhasra) [flow](pravahaḥ) [wind-struck](pavanāhatam)
+sa-he biṃdu-drop śatasāhasra-hundred-thousand pravahaḥ-flow pavanāhatam-wind-struck
 
 ## mukta-m0-p21-v516
-[entered](viveśa) [herbs](oṣadhiḥ) [all](sarvāḥ) [moon-formed](somarūpaḥ) [great-essence](mahārasaḥ)
+viveśa-entered cauṣadhiḥ-all-herbs sarvāḥ-all somarūpaḥ-moon-formed mahārasaḥ-great-essence
 
 ## mukta-m0-p21-v517
-[then](tataḥ) [from](prabhṛti) [plants](vīrut) [awaken](sujāgartti) [supreme-nectar](paramāmṛtam)
+tataḥ-thence prabhṛti-from-onward vīrut-herb sujāgartti-arises paramāmṛtam-supreme-nectar
 
 ## mukta-m0-p21-v518
-[various](vividhaṃ) [medical-treatise](vaidyataṃtraṃ) [tu](tu) [for-fever-etc-removal](jvarādīnāṃ) [vinuttaye](vinuttaye)
+vividhaṃ-various vaidyataṃtraṃ-medical-treatise tu-indeed jvarādīnāṃ-fevers-etc vinuttaye-for-removal
 
 ## mukta-m0-p21-v519
-[bodily-medicine](śārīravaidyake) [stated](proktāḥ) [decoctions-pills-etc](prakvāthaghuṭikādayaḥ)
+śārīravaidyake-in-body-medicine proktāḥ-declared prakvāthaghuṭikādayaḥ-decoctions-pills-etc
 
 ## mukta-m0-p21-v520
-[as](yathā) [body](dehaḥ) [fever](jvaraṃ) [cold](śītaṃ) [bile](pittaṃ) [phlegm](śleṣma) [waste](malaḥ) [wind](nilaḥ)
+yathā-as dehaḥ-body jvaraṃ-fever śītaṃ-cold pittaṃ-bile śleṣmamalaḥ-phlegm-waste nilaḥ-wind
 
 ## mukta-m0-p21-v521
-[so](tathā) [in-soul](jīve) [diseases](gadāḥ) [stated](proktāḥ) [anger](krodhaḥ) [aversion](udveṣaḥ) [envy](matsaraḥ)
+tathā-so jīve-in-living-being gadāḥ-diseases proktāḥ-declared krodhaḥ-anger udveṣaḥ-hatred ca-and matsaraḥ-envy
 
 ## mukta-m0-p21-v522
-[despair](nirvedaḥ) [terror](paritrāsaḥ) [doubt](śaṃkā) [contemptible-thought](kutsitaciṃtanam)
+nirvedaḥ-despair ca-and paritrāsaḥ-terror śaṃkā-doubt kutsitaciṃtanam-vile-thought
 
 ## mukta-m0-p21-v523
-[instability](vikaṃpatvaṃ) [delusion](vimūḍhatvaṃ) [knowledge-light](vidyāloka) [devoid](navarjitam)
+vikaṃpatvaṃ-boasting vimūḍhatvaṃ-delusion vidyāloka-knowledge-light navarjitam-devoid
 
 ## mukta-m0-p21-v524
-[of-all](sarvasya) [blame-nature](kutsā) [habit](śīlatvaṃ) [everywhere](sarvatrāpi) [disgust](jugupsanam)
+sarvasyakutsā-universal-contempt śīlatvaṃ-nature sarvatrāpi-everywhere jugupsanam-disgust
 
 ## mukta-m0-p21-v525
-[these](etāḥ) [seen](dṛśā) [one-kind](naikabhedāḥ) [crores](koṭīnām) [of-crores](apikoṭayaḥ)
+etā-these dṛśānaikabhedāḥ-seen-various-differences koṭīnām-of-crores api-even koṭayaḥ-crores
