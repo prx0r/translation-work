@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[thus-of-these](ityeteṣām) [absence](abhāve) [but](tu) [mercury](rasendraṃ) [diamond-joined](vajrasaṃyutam)
-
+thus-of-these-absence-but mercury diamond-united
 ## mukta-m0-p05-v102
-[ghee-resin-joined](gavyasarjayutaiḥ) [and-indeed](caiva) [plaster](lepyaṃ) [color-nourishment](varṇakapuṣṭaye)
-
+with-cow-gum-and indeed plastered color-nourishment-for
 ## mukta-m0-p05-v103
-[good-door-constellation-season-joined](sadvārarkṣartuyuktena) [indeed](hi) [beautiful-ascendant-endowed](cārulagnasamanvite)
-
+good-door-constellation-season-united-indeed beautiful-adhered-endowed
 ## mukta-m0-p05-v104
-[celestial-atmospheric-terrestrial](divyāntarikṣabhaumāni) [auspicious-inauspicious-fruit-obtaining](śubhāśubhaphalāptaye)
-
+divine-celestial-terrestrial auspicious-inauspicious-fruit-obtaining-for
 ## mukta-m0-p05-v105
-[etc](ityādi) [auspicious-doing-divine](śubhakṛddivyam) [therefore](ato) [inauspicious-doing](aśubhakaraṃ) [but](tu) [this](idam)
-
+thus-etc auspicious-doing-divine therefore inauspicious-doing this
 ## mukta-m0-p05-v106
-[direction-burning](digdāhaḥ) [intense-wind](tīvravātaḥ) [and](ca) [moon-sun-eclipse](candrasūryopamardanam)
-
+direction-burning fierce-wind-and moon-sun-eclipse
 ## mukta-m0-p05-v107
-[dwelling-tree-top-situated](vāsavṛkṣāgrasaṃsthāyi) [offering-eater](balibhuṅ) [sweet-sound](madhurārutiḥ)
-
+Indra-tree-top-situated offering-eating sweet-cry
 ## mukta-m0-p05-v108
-[dust-blood-raining](pāṃśvasṛgvarṣaṇaṃ) [terrible](ghoram) [atmospheric](āntarikṣam) [inauspicious](aśobhanam)
-
+dust-blood-raining terrible celestial-inauspicious
 ## mukta-m0-p05-v109
-[curd-unbroken-rice](dadhyakṣatayavā) [dūrvā-grass](dūrvā) [lamp](dīpaḥ) [gorocana](gorocanā) [banner](dhvajaḥ)
-
+curd-rice-barley durva lamp gorochana banner
 ## mukta-m0-p05-v110
-[cow-bull](govṛṣaḥ) [and](ca) [donkey](kharaḥ) [horse](vājī) [ash-eyed](bhasmākṣaḥ) [king](bhūpatiḥ) [elephant](dvipaḥ)
-
+cow-bull-and donkey horse ash-eyed king elephant
 ## mukta-m0-p05-v111
-[Shiva](śivaḥ) [Shiva-water-pot-situated](śivodakuṃbhasthaḥ) [owl](kauśikaḥ) [left](vāmataḥ) [auspicious](śubhaḥ)
-
+Shiva Shiva-water-pot-situated Kushika left auspicious
 ## mukta-m0-p05-v112
-[loose-haired](muktakeśaḥ) [throwing](parākṣepaḥ) [alkali](kṣāraḥ) [charcoal](aṅgāraḥ) [and](ca) [wood](dāru) [and](ca)
-
+loose-haired throwing alkali charcoal-and wood-and
 ## mukta-m0-p05-v113
-[cut-limbed](chinnāṅgaḥ) [eyeless](alocanaḥ) [sick](rogī) [skull-bearer](kapālī) [earth-tremor](bhūprakampanaḥ)
-
+cut-limbed eyeless diseased skull-bearer earth-tremor
 ## mukta-m0-p05-v114
-[hunger-emaciated-mad](kṣutkṣāmonmattakau) [thread](tantuḥ) [and](ca) [herb-search-collection](auṣadhīṣaṇasañcayaḥ)
-
+hunger-thirst-mad two thread-and herbs-search-collection
 ## mukta-m0-p05-v115
-[fortnight-half-half](pakṣārdhārdhaṃ) [but](tu) [abandoning](saṃtyajya) [departure](prasthānaṃ) [done](kriyate) [auspicious](śubhe)
-
+half-half indeed abandoning departure done auspicious
 ## mukta-m0-p05-v116
-[Veda](vedase) [may-be](syāt) [two](vite) [travelers](yātā) [but](tu) [fire-stick-not-crossing](agnidaṇḍānatikramāt)
-
+Veda-for be two travelers fire-stick-not-crossing
 ## mukta-m0-p05-v117
-[desired-beginning](iṣṭādau) [Shankara](śaṅkaraṃ) [praised](śastaṃ) [east-lord-moon-forest](prāgīśenduvanaṃ) [go](vrajet)
-
+desired-beginning Shankara auspicious east-lord-moon-forest go
 ## mukta-m0-p05-v118
-[Mercury-Sun-Moon-Venus](budhārkendusite) [Jupiter](jīve) [tree](vārkṣe) [east-north-situated](prāguttarasthite)
-
+Mercury-Sun-Moon-Venus Jupiter or tree east-north-situated
 ## mukta-m0-p05-v119
-[one-interval](ekāntarāsu) [stars](tārāsu) [remainder](śeṣe) [and](ca) [inauspicious-action](aniṣṭakarmaṇi)
-
+one-interval stars remaining and inauspicious-work
 ## mukta-m0-p05-v120
-[Nishadha](niṣadho) [blue-scent-named](nīlagandhākhyaḥ) [Shankha-ketu](śaṅgīketurnagādhipāḥ)
-
+Nishadha blue-sandal-named Shankha-banner mountain-lords
 ## mukta-m0-p05-v121
-[Nanda-named](nandākhyo) [Malaya](malayo) [Vindhya](vindhya) [Ujjayanta](ujjayanto) [then](atha) [Rishyaka](ṛkṣakaḥ)
-
+Nanda-named Malaya Vindhya Ujjayanta then Rikshaka
 ## mukta-m0-p05-v122
-[yojanas](yojanāni) [ten](daśa) [of-these](eteṣāṃ) [mountains](girīṇāṃ) [near](nikaṭe) [forest](vanam)
-
+yojanas ten these mountains near forest
 ## mukta-m0-p05-v123
-[this-field-born](etatkṣetrotthitā) [those](ye) [but](tu) [stones](pāṣāṇāḥ) [trees](taravaḥ) [auspicious](śubhāḥ)
-
+this-field-born who indeed stones trees auspicious
 ## mukta-m0-p05-v124
-[with-teacher](sācāryaḥ) [practitioner](sādhakaḥ) [artisan-people](śilpijanaiḥ) [surrounded](parivataḥ) [auspicious](śubhaiḥ)
-
+with-teacher practitioner artisan-people surrounded auspicious
 ## mukta-m0-p05-v125
-[meditating](dhyātvā) [below](adhaḥ) [material-principle](prākṛtaṃ) [principle](tattvaṃ) [Shiva-principle-filled](śivatattvamayīṃ) [earth](mahīm)
+meditating below material principle Shiva-principle-made earth
