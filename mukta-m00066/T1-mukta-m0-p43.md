@@ -2,10 +2,10 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[prāpya](prāpya) [tatra](tatra) [bala+sthānaṃ](balasthānaṃ) [dīpta+ratneṣu](dīptaratneṣu) [veśmasu](veśmasu)
+[prāpya](prāpya) [tatra](tatra) [balasthānaṃ](balasthānaṃ) [dīpta+ratneṣu](dīptaratneṣu) [veśmasu](veśmasu)
 
 ## mukta-m0-p43-v1052
-[tasmāt+idam](tasmādidaṃ) [mahā+yāgaṃ](mahāyāgaṃ) [durllabhaṃ](durllabhaṃ) [marutām+api](marutāmapi)
+[tasmāt+idam](tasmādidaṃ) [mahā+yāgam](mahāyāgaṃ) [durllabham](durllabhaṃ) [marutām+api](marutāmapi)
 
 ## mukta-m0-p43-v1053
 [anyathā+karaṇāt](anyathākaraṇād) [devī](devī) [vinipātaḥ](vinipātaḥ) [prajāyate](prajāyate)
@@ -20,10 +20,10 @@
 [vṛdhā](vṛdhā)
 
 ## mukta-m0-p43-v1057
-[paśya+viśvāsa+māhātmyaṃ](paśyaviśvāsamāhātmyaṃ) [śilā+dāru+mṛd+ādikam](śilādārumṛdādikam)
+[paśya+viśvāsa+māhātmyam](paśyaviśvāsamāhātmyaṃ) [śilā+dāru+mṛd+ādikam](śilādārumṛdādikam)
 
 ## mukta-m0-p43-v1058
-[acetanaṃ](acetanaṃ) [jaḍa+dravyaṃ](jaḍadravyaṃ) [kena](kena) [siddhiṃ](siddhiṃ) [prayacchati](prayacchati)
+[acetanam](acetanaṃ) [jaḍa+dravyam](jaḍadravyaṃ) [kena](kena) [siddhim](siddhiṃ) [prayacchati](prayacchati)
 
 ## mukta-m0-p43-v1059
 [karma+śraddhā](karmaśraddhā) [saṃpradāyā](saṃpradāyā) [ubhau+etau](vubhāvetau) [pravarttakau](pravarttakau)
@@ -32,40 +32,40 @@
 [sadā+amalīmasā](sadāmalīmasā) [mūrkhāḥ](mūrkhāḥ) [caṃḍāla+ādyāḥ+ca](caṃḍālādyāśca) [jātayaḥ](jātayaḥ)
 
 ## mukta-m0-p43-v1061
-[na+ācāraḥ](nācāro) [na](na) [ca](ca) [vā](vā) [śaucaṃ](śaucaṃ) [na](na) [vaiduṣyaṃ](vaiduṣyaṃ) [na](na) [dhī+guṇāḥ](dhīguṇāḥ)
+[na+ācāraḥ](nācāro) [na](na) [ca](ca) [vā](vā) [śaucam](śaucaṃ) [na](na) [vaiduṣyam](vaiduṣyaṃ) [na](na) [dhī+guṇāḥ](dhīguṇāḥ)
 
 ## mukta-m0-p43-v1062
 [viśvāsaḥ](viśvāso) [nāma+manasaḥ](nāmamanaso) [dṛḍhatā](dṛḍhatā) [maṃtra+sādhane](maṃtrasādhane)
 
 ## mukta-m0-p43-v1063
-[evaṃ](evaṃ) [viśvāsa+māpannaḥ](viśvāsamāpannaḥ) [phala+arthi+phala+vigrahaḥ](phalārthiphalavigrahaḥ)
+[evam](evaṃ) [viśvāsam+āpannaḥ](viśvāsamāpannaḥ) [phala+arthi+phala+vigrahaḥ](phalārthiphalavigrahaḥ)
 
 ## mukta-m0-p43-v1064
-[brāhmaṇa+kṣatriya](brāhmaṇakṣatriya) [viśā+madhikāraḥ+atra+śāsanam](viśāmadhikāro'traśāsanam)
+[brāhmaṇa+kṣatriya](brāhmaṇakṣatriya) [viśām+adhikāraḥ+atra+śāsanam](viśāmadhikāro'traśāsanam)
 
 ## mukta-m0-p43-v1065
-[vīra+śuśrūṣaṇaṃ](vīraśuśrūṣaṇaṃ) [teṣām+abhiṣṭa+phala+siddhayaḥ](teṣāmabhiṣṭaphalasiddhayaḥ)
+[vīra+śuśrūṣaṇam](vīraśuśrūṣaṇaṃ) [teṣām+abhiṣṭa+phala+siddhayaḥ](teṣāmabhiṣṭaphalasiddhayaḥ)
 
 ## mukta-m0-p43-v1066
-[vaiśyasya](vaiśyasya) [paṇya+lābha+ardhaṃ](paṇyalābhārdhaṃ) [sūdrāder+na+kadācana](sudrādernakadācana)
+[vaiśyasya](vaiśyasya) [paṇya+lābha+ardham](paṇyalābhārdhaṃ) [śūdrāt+erna+kadācana](sudrādernakadācana)
 
 ## mukta-m0-p43-v1067
-[eka+eva+jātiḥ+nārī+iti](ekaivajātirnārīti) [grāhyā](grāhyā) [lakṣaṇa+saṃbhave](lakṣaṇasaṃbhave)
+[ekā+eva+jātiḥ+nārī+iti](ekaivajātirnārīti) [grāhyā](grāhyā) [lakṣaṇa+saṃbhave](lakṣaṇasaṃbhave)
 
 ## mukta-m0-p43-v1068
-[pūjā+sādhanaṃ+etāḥ](pūjāsādhanametā) [hi](hi) [mayā+sṛṣṭā](mayāsṛṣṭā) [mṛgī+dṛśaḥ](mṛgīdṛśaḥ)
+[pūjā+sādhanam+etāḥ](pūjāsādhanametā) [hi](hi) [mayā+sṛṣṭāḥ](mayāsṛṣṭā) [mṛgī+dṛśaḥ](mṛgīdṛśaḥ)
 
 ## mukta-m0-p43-v1069
-[gāvaḥ+tu](gāvastu) [pṛṣṭhataḥ+medhyā](pṛṣṭhatomedhyā) [medhyā+vaktreṇa](medhyāvaktreṇa) [vādinaḥ](vādinaḥ)
+[gāvaḥ+tu](gāvastu) [pṛṣṭhataḥ+medhyāḥ](pṛṣṭhatomedhyā) [medhyāḥ+vaktreṇa](medhyāvaktreṇa) [vādinaḥ](vādinaḥ)
 
 ## mukta-m0-p43-v1070
-[strī+mukhaṃ](strīmukhaṃ) [tu](tu) [sadā](sadā) [śuddhiḥ+na+ucciṣṭaṃ](śuddhirnocciṣṭaṃ) [tatra](tatra) [vidyate](vidyate)
+[strī+mukham](strīmukhaṃ) [tu](tu) [sadā](sadā) [śuddhiḥ+na+ucciṣṭam](śuddhirnocciṣṭaṃ) [tatra](tatra) [vidyate](vidyate)
 
 ## mukta-m0-p43-v1071
 [tābhiḥ+vinā](tābhirvinā) [na](na) [yajñaḥ+asti](yajño'sti) [na](na) [tapaḥ+asti+na](tapo'stina) [vā](vā) [vratam](vratam)
 
 ## mukta-m0-p43-v1072
-[aṣṭā+hutiḥ+mahā+yāge](aṣṭāhutirmahāyāge) [pradhānaṃ](pradhānaṃ) [dūtikāḥ](dūtikāḥ) [smṛtāḥ](smṛtāḥ)
+[aṣṭa+āhutiḥ](aṣṭāhutiḥ) [mahā+yāge](mahāyāge) [pradhānam](pradhānaṃ) [dūtikāḥ](dūtikāḥ) [smṛtāḥ](smṛtāḥ)
 
 ## mukta-m0-p43-v1073
 [ānīya+ghaṭayati+eṣā](ānīyaghaṭiyatyeṣā) [tasmāt](tasmād) [dūtī](dūti) [prakīrtitā](prakīrtitā)
