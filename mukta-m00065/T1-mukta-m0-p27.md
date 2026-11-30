@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-by-seventeen-parts (sasaptadaśabhiś) and-parts (cāṃśaiḥ) circumference (paridhiḥ) may-be (syāt) equal-parts (samāṃśake)
+with-seventeen-parts(sasaptadaśabhiḥ) and-parts(cāṃśaiḥ) circumference(paridhiḥ) would-be(syāt) in-equal-parts(samāṃśake)
 
 ## mukta-m0-p27-v652
-with-two-and-a-half-triangles (sārdhadvitribhujaiḥ) viṣṇu (viṣṇuḥ) with-one-triangle-and-foot (sāṅghryekatribhujaiḥ) hara (haraḥ)
+viṣṇu(viṣṇuḥ) with-half-three-arms(sārdhadvitribhujaiḥ) śiva(haraḥ) with-foot-one-arm(sāṅghryekatribhujaiḥ)
 
 ## mukta-m0-p27-v653
-in-grain-cavity (yavagarbhe) becomes (bhavet) nourishment (puṣṭiḥ) drink-food (pānānnaṃ) belly-raised (jaṭharonnate)
+in-barley-womb(yavagarbhe) would-be-nourishment(bhavetpuṣṭiḥ) drink-food(pānānnaṃ) in-raised-belly(jaṭharonnate)
 
 ## mukta-m0-p27-v654
-equal-belly (samakukṣau) fear (bhayaṃ) destroys (hanyāt) thick-root (sthūlamūle) freedom-from-disease (arogatā)
+in-equal-belly(samakukṣau) fear(bhayaṃ) would-destroy(hanyāt) at-thick-root(sthūlamūle) then-health(tvarogatā)
 
 ## mukta-m0-p27-v655
-in-depression (nimne) and (ca) plucked (luñcite) makes (kuryāt) wealth-grain-destruction (dhanadhānyavināśanam)
+in-depression(nimne) and(ca) in-plucked(luñcite) would-make(kuryāt) wealth-grain-destruction(dhanadhānyavināśanam)
 
 ## mukta-m0-p27-v656
-perforated (chidrānvitaṃ) and (ca) with-good-fortune (sadbhāyā) forehead (lalāṭe) depressed (nimnaka) son (sutam)
+perforated(chidrānvitaṃ) and(ca) with-good-wife(sadbhāyā) on-forehead(lalāṭe) depressed(nimnaka) son(sutam)
 
 ## mukta-m0-p27-v657
-middle (madhye) thin (kṛśaṃ) and (ca) for-grief (śokāya) famine (durbhikṣam) below (adhaḥ) thin (kṛśam)
+in-middle(madhye) thin(kṛśaṃ) and(ca) for-grief(śokāya) famine-below(dubhikṣadamadhaḥ) thin(kṛśam)
 
 ## mukta-m0-p27-v658
-wounded-disease-increase (vraṇitāmayavṛddhiḥ) and (ca) famine (durbhikṣaṃ) and (ca) in-navel (cātikoṭare)
+wound-disease-increase(vraṇitāmayavṛddhiḥ) and(ca) famine(durbhikṣaṃ) and(ca) in-excess-navel(ātikoṭare)
 
 ## mukta-m0-p27-v659
-wealth-destroying (dhanaghnaṃ) back-depressed (pṛṣṭhanimnaṃ) may-be (syāt) disease (rogaṃ) side (pārśve) and (tathā) belly (udare)
+wealth-destroying(dhanaghnaṃ) back-depressed(pṛṣṭhanimnaṃ) would-be(syāt) disease(rogaṃ) at-side(pārśve) and-in-belly(tathodare)
 
 ## mukta-m0-p27-v660
-properly (samyak) well-unwounded (sunirvraṇaṃ) washed (dhautaṃ) then (tadā) marks (cinhāni) observe (lakṣayet)
+properly(samyak) well-healed(sunirvraṇaṃ) washed(dhautaṃ) then(tadā) marks(cinhāni) should-observe(lakṣayet)
 
 ## mukta-m0-p27-v661
-crocodile-mirror-bow (makarādarśacāpobhiḥ) garland-circle-gateway (srakkamaṇḍalutoraṇāḥ)
+crocodile-mirror-bow-garland-circle-gateway(makarādarśacāpobhisrakkamaṇḍalutoraṇāḥ)
 
 ## mukta-m0-p27-v662
-śrīvatsa-nandī-āvarta-chariot-garland-elephant-ornaments (śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
+śrīvatsa-nandī-āvarta-ratha-hāra-elephant-ornaments(śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
 
 ## mukta-m0-p27-v663
-peacock-feather-garments (mayūravājivāsobhiḥ) tree-vajra-purifier (taruvajrapavitrakāḥ)
+peacock-feather-garments(mayūravājivāsobhiḥ) tree-vajra-purifiers(taruvajrapavitrakāḥ)
 
 ## mukta-m0-p27-v664
-in-limb-place (liṅgāṅge) where (yatra) there (tatra) may-be (syāt) king-realm-increase-giving (nṛparāṣṭravivṛddhidāḥ)
+on-linga-limb(liṅgāṅge) wherever(yatra) there(tatra) would-be(syāt) king-realm-growth-givers(nṛparāṣṭravivṛddhidāḥ)
 
 ## mukta-m0-p27-v665
-skull-vulture-garuda-snake-hawk-crow-donkey-mouse (karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
+skull-heron-vulture-snake-hawk-crow-donkey-mouse(karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
 
 ## mukta-m0-p27-v666
-of-sacrificer-people-king (yajamānaprajārājñāṃ) mark (liṅgaṃ) fear (bhī) sometimes (kadā) giving (āyakam)
+of-sacrificer-people-kings(yajamānaprajārājñāṃ) mark(liṅgaṃ) fear(bhīśa) giver(kadāyakam)
 
 ## mukta-m0-p27-v667
-these (ete) and (ca) royal (pārthivā) colors (varṇā) marks-signs (liṅgacinhāni) for-prosperity (bhūtaye)
+these(ete) and(ca) earthly(pārthivā) colors(varṇā) linga-marks(liṅgacinhāni) for-prosperity(bhūtaye)
 
 ## mukta-m0-p27-v668
-these (ete) and (ca) varuṇa (vāruṇā) colors (varṇā) people-life-wealth-gain-giving (prajāyurdhanalābhadāḥ)
+these(ete) and(ca) water-colors(vāruṇā varṇā) people-life-wealth-gain-givers(prajāyurdhanalābhadāḥ)
 
 ## mukta-m0-p27-v669
-āgneya (āgneyā) fire-terror-famine-disease-increasing (agnisantrāsadurbhikṣavyādhivardhanāḥ)
+fiery(āgneyā) fire-fear-famine-disease-increasers(agnisantrāsadurbhikṣavyādhivardhanāḥ)
 
 ## mukta-m0-p27-v670
-vāyavya (vāyavyā) wind-terror-strife-speed-causing (vāyusantrāsakalahādvegakārakāḥ)
+windy(vāyavyā) wind-fear-strife-speed-causers(vāyusantrāsakalahādvegakārakāḥ)
 
 ## mukta-m0-p27-v671
-in-remedy (sādhane) and (ca) three-marked (astriliṅgaṃ) and (ca) direction-marked (digliṅgaṃ) and (ca) indeed (caiva) will-be-spoken (vakṣyate)
+in-accomplishment(sādhane) and(ca) three-linga(astriliṅgaṃ) and(ca) direction-linga(digliṅgaṃ) and-indeed(caiva) will-be-spoken(vakṣyate)
 
 ## mukta-m0-p27-v672
-triangular (tryasraṃ) and (ca) for-complete-success (aśeṣasiddhyarthaṃ) veda-four (vedāsraṃ) and (ca) desired-giving (cepsitapradam)
+three-cornered(tryasraṃ) and(ca) for-complete-success(aśeṣasiddhyarthaṃ) four-cornered(vedāsraṃ) and(ca) desired-giver(cepsitapradam)
 
 ## mukta-m0-p27-v673
-seven-angled (saptāsraṃ) hatred-causing (dveṣakṛt) known (khyātam) eight-angled (aṣṭāsraṃ) fame-increasing (kīrtivardhanam)
+seven-cornered(saptāsraṃ) hatred-maker(dveṣakṛt) known(khyātam) eight-cornered(aṣṭāsraṃ) fame-increaser(kīrtivardhanam)
 
 ## mukta-m0-p27-v674
-rudra-angled (rudrāsraṃ) disease-increasing (rogavṛddhyarthaṃ) fear-destroying (bhayaghnaṃ) twelve-angled (dvādaśāsrakam)
+rudra-cornered(rudrāsraṃ) for-disease-increase(rogavṛddhyarthaṃ) fear-destroyer(bhayaghnaṃ) twelve-cornered(dvādaśāsrakam)
 
 ## mukta-m0-p27-v675
-tithi-angled (tithyasraṃ) merit-causing (puṇyakṛt) mark (liṅgaṃ) transformation-angled (vikārāsraṃ) happiness-giving (sukhapradam)
+tithi-cornered(tithyasraṃ) merit-maker(puṇyakṛt) linga(liṅgaṃ) change-cornered(vikārāsraṃ) happiness-giver(sukhapradam)
