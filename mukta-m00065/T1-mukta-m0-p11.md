@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p11-v251
-[skull-bowl](karoṭaṃ) [garland-of-skulls](muṇḍamālaṃ) [and](ca) [hook](kaṅkoṭaṃ) [sword-roar](khaḍgarāvaṇam)
+[karoṭaṃ](karoṭaṃ) [muṇḍamālaṃ](muṇḍamālaṃ) [ca](ca) [kaṅkoṭaṃ](kaṅkoṭaṃ) [khaḍgarāvaṇam](khaḍgarāvaṇam)
 
 ## mukta-m0-p11-v252
-[terrible+laughter+remnant](ghorāṭṭahāsamucchiṣṭaṃ) [growling](ghurghuraṃ) [fear-causing](duṣṭatrāsakam)
+[ghorāṭṭahāsamucchiṣṭaṃ](ghorāṭṭahāsamucchiṣṭaṃ) [ghurghuraṃ](ghurghuraṃ) [duṣṭatrāsakam](duṣṭatrāsakam)
 
 ## mukta-m0-p11-v253
-[yama-bell](yamaghaṇṭaṃ) [and](ca) [bhūta-invocation](bhūtāhvaṃ) [poison-difference](viṣabhedam) [unborn-born](ajātajam)
+[yamaghaṇṭaṃ](yamaghaṇṭaṃ) [ca](ca) [bhūtāhvaṃ](bhūtāhvaṃ) [viṣabhedam](viṣabhedam) [ajātajam](ajātajam)
 
 ## mukta-m0-p11-v254
-[again-lakṣa-difference](punarlakṣavibhedana) [broken](grabhinnaḥ) [scripture-collection](śāstrasaṅgrahaḥ)
+[punarlakṣavibhedana](punarlakṣavibhedana) [grabhinnāḥ](grabhinnāḥ) [śāstrasaṅgrahaḥ](śāstrasaṅgrahaḥ)
 
 ## mukta-m0-p11-v255
-[from-sages](ṛṣibhyo) [humans](mānuṣāḥ) [disciples](śiṣyāḥ) [all-scriptures-descenders](sarvaśāstrāvatārakāḥ)
+[ṛṣibhyaḥ](ṛṣibhyaḥ) [mānuṣāḥ](mānuṣāḥ) [śiṣyāḥ](śiṣyāḥ) [sarvaśāstrāvatārakāḥ](sarvaśāstrāvatārakāḥ)
 
 ## mukta-m0-p11-v256
-[thus](iti) [conventional](sāmayikaṃ) [spoken](proktaṃ) [by-Śambhu-Nāga-five](śambhunāgamapañcakam)
+[iti](iti) [sāmayikaṃ](sāmayikaṃ) [proktaṃ](proktaṃ) [śambhunāgamapañcakam](śambhunāgamapañcakam)
 
 ## mukta-m0-p11-v257
-[single-bowl-eating](ekatrabhojanaṃ) [terrible](ghore) [left](vāme) [left-nectar](vāmāmṛtaṃ) [thus](tathā)
+[ekatrabhojanaṃ](ekatrabhojanaṃ) [ghore](ghore) [vāme](vāme) [vāmāmṛtaṃ](vāmāmṛtaṃ) [tathā](tathā)
 
 ## mukta-m0-p11-v258
-[should-practice](ācaret) [vows](samayān) [five](pañca) [who](yaḥ) [he](sa) [teacher](ācārya) [is-called](ucyate)
+[ācaret](ācaret) [samayān](samayān) [pañca](pañca) [yaḥ](yaḥ) [sa](sa) [ācāryaḥ](ācāryaḥ) [ucyate](ucyate)
 
 ## mukta-m0-p11-v259
-[that](tad) [necessary](avaśyaṃ) [indeed](hi) [to-be-done](kartavyam) [otherwise](anyathā) [fall](patanaṃ) [becomes](bhavet)
+[tad](tad) [avaśyaṃ](avaśyaṃ) [hi](hi) [kartavyam](kartavyam) [anyathā](anyathā) [patanaṃ](patanaṃ) [bhavet](bhavet)
 
 ## mukta-m0-p11-v260
-[six-acts](ṣaṭkarmāṇi) [indeed](tu) [to-be-done](kāryāṇi) [by-Śiva-teacher](śivācāryeṇa) [not](no) [by-others](paraiḥ)
+[ṣaṭkarmāṇi](ṣaṭkarmāṇi) [tu](tu) [kāryāṇi](kāryāṇi) [śivācāryeṇa](śivācāryeṇa) [na](na) [paraiḥ](paraiḥ)
 
 ## mukta-m0-p11-v261
-[initiation](dīkṣāṃ) [and](ca) [installation](sthāpanaṃ) [ceti](ceti) [six-acts](ṣaṭkarmāṇi) [always](sadā) [of-teacher](guroḥ)
+[dīkṣāṃ](dīkṣāṃ) [ca](ca) [sthāpanaṃ](sthāpanaṃ) [ca](ca) [iti](iti) [ṣaṭkarmāṇi](ṣaṭkarmāṇi) [sadā](sadā) [guroḥ](guroḥ)
 
 ## mukta-m0-p11-v262
-[leagues](krośān) [five](pañca) [abandoning](parityajya) [by-teacher-command](gurvādeśāt) [then](tadā) [should-do](ācaret)
+[krośān](krośān) [pañca](pañca) [parityajya](parityajya) [gurvādeśāt](gurvādeśāt) [tadā](tadā) [ācaret](ācaret)
 
 ## mukta-m0-p11-v263
-[practitioner](sādhakaḥ) [should-accomplish](sādhayet) [perfection](siddhiḥ) [teacher](ācāryaḥ) [should-initiate](dīkṣayet) [beasts](paśūn)
+[sādhakaḥ](sādhakaḥ) [sādhayet](sādhayet) [siddhim](siddhim) [ācāryaḥ](ācāryaḥ) [dīkṣayet](dīkṣayet) [paśūn](paśūn)
 
 ## mukta-m0-p11-v264
-[installation-etc-rite](pratiṣṭhādikriyā) [of-him](tasya) [not](na) [from-recitation-only](pāṭhādagra) [birth](janmanaḥ)
+[pratiṣṭhādikriyā](pratiṣṭhādikriyā) [tasya](tasya) [na](na) [pāṭhāt](pāṭhāt) [agra](agra) [janmanaḥ](janmanaḥ)
 
 ## mukta-m0-p11-v265
-[method](yuktiḥ) [is-indicated](saṃsūcyate) [some](kācid) [which](yā) [spoken](uktā) [in-supreme](pārameśvare)
+[yuktiḥ](yuktiḥ) [saṃsūcyate](saṃsūcyate) [kācit](kācit) [yā](yā) [ca](ca) [uktā](uktā) [pārameśvare](pārameśvare)
 
 ## mukta-m0-p11-v266
-[not-from-stone-etc](nāśmādau) [Śiva-ness](śivatā) [there](tatra) [indeed](hi) [in-ray](āṃśave) [far](dūrataḥ) [Śiva](śivaḥ)
+[na](na) [aśmādau](aśmādau) [śivatā](śivatā) [tatra](tatra) [hi](hi) [āṃśave](āṃśave) [dūrataḥ](dūrataḥ) [śivaḥ](śivaḥ)
 
 ## mukta-m0-p11-v267
-[outcaste](cāṇḍālo) [that](asau) [not-eatable-food](abhojyānnaḥ) [sinner](pātakī) [no](nātra) [doubt](saṃśayaḥ)
+[cāṇḍālaḥ](cāṇḍālaḥ) [asau](asau) [abhojyānnaḥ](abhojyānnaḥ) [pātakī](pātakī) [na](na) [atra](atra) [saṃśayaḥ](saṃśayaḥ)
 
 ## mukta-m0-p11-v268
-[other-gotra](anyagotre) [kuśa](kuśā) [fallen](pātān) [hell-dweller](nārakī) [would-be](syād) [twice-born-lowest](dvijādhamaḥ)
+[anyagotre](anyagotre) [kuśā](kuśā) [pātāt](pātāt) [nārakī](nārakī) [syāt](syāt) [dvijādhamaḥ](dvijādhamaḥ)
 
 ## mukta-m0-p11-v269
-[page-34](p.) [linga-etc-establishers](liṅgādisthāpakā) [who](ye) [and](ca) [those](te) [outcaste-equal](cāṇḍālasamā) [twice-born](dvijāḥ)
+[liṅgādisthāpakāḥ](liṅgādisthāpakāḥ) [ye](ye) [ca](ca) [te](te) [cāṇḍālasamāḥ](cāṇḍālasamāḥ) [dvijāḥ](dvijāḥ)
 
 ## mukta-m0-p11-v270
-[to-be-considered](mantavyo) [brāhmaṇa-like](vipravat) [śūdra](śūdraḥ) [from-śūdra-more-sinful](śūdrātpāpatarastu) [he](saḥ)
+[mantavyaḥ](mantavyaḥ) [vipravat](vipravat) [śūdraḥ](śūdraḥ) [śūdrāt](śūdrāt) [pāpataraḥ](pāpataraḥ) [tu](tu) [saḥ](saḥ)
 
 ## mukta-m0-p11-v271
-[by-conduct-siddhas](vṛttātsiddhā) [Vasiṣṭha-etc](vasiṣṭhādyā) [by-Vyāsa-spoken](vyāsenoktaṃ) [and](ca) [in-Bhārata](bhārate)
+[vṛttāt](vṛttāt) [siddhāḥ](siddhāḥ) [vasiṣṭhādyāḥ](vasiṣṭhādyāḥ) [vyāsena](vyāsena) [uktam](uktam) [ca](ca) [bhārate](bhārate)
 
 ## mukta-m0-p11-v272
-[into-hell](narake) [falls](patati) [quickly](kṣipraṃ) [doer](kartā) [with-ancestors](svapitṛbhiḥ) [saha](saha)
+[narake](narake) [patati](patati) [kṣipraṃ](kṣipraṃ) [kartā](kartā) [svapitṛbhiḥ](svapitṛbhiḥ) [saha](saha)
 
 ## mukta-m0-p11-v273
-[own-brāhmaṇhood](svabrāhmaṇyaṃ) [gone](gataṃ) [their](teṣāṃ) [brahmahatyā](brahmahatyāṃ) [and](ca) [established](saṃsthitam)
+[svabrāhmaṇyaṃ](svabrāhmaṇyaṃ) [gataṃ](gataṃ) [teṣāṃ](teṣāṃ) [brahmahatyāṃ](brahmahatyāṃ) [ca](ca) [saṃsthitam](saṃsthitam)
 
 ## mukta-m0-p11-v274
-[they](te) [cruel](krūrā) [destroyers](dhvaṃsakā) [to-be-known](jñeyā) [sacrificer-destruction-causing](yajamānakṣayāvahāḥ)
+[te](te) [krūrāḥ](krūrāḥ) [dhvaṃsakāḥ](dhvaṃsakāḥ) [jñeyāḥ](jñeyāḥ) [yajamānakṣayāvahāḥ](yajamānakṣayāvahāḥ)
 
 ## mukta-m0-p11-v275
-[gift-worship-etc-unworthy](dānārcanādyanarhaḥ) [would-be](syād) [destroyed](vinaṣṭā) [brāhmaṇī](brāhmaṇī) [like](yathā)
+[dānārcanādyanarhaḥ](dānārcanādyanarhaḥ) [syāt](syāt) [vinaṣṭā](vinaṣṭā) [brāhmaṇī](brāhmaṇī) [yathā](yathā)

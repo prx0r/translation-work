@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p34-v826
-[gloss](haraḥ) [gloss](ca) [gloss](bahurūpaḥ) [gloss](ca) [gloss](tryambakaḥ) [gloss](ca) [gloss](sureśvaraḥ)
+[hara](haraśca) [ca](ca) [bahurūpa](bahurūpaśca) [ca](ca) [tryambaka](tryambakaśca) [ca](ca) [sureśvara](sureśvaraḥ)
 
 ## mukta-m0-p34-v827
-[gloss](sadyaḥ) [gloss](prabhṛtijau) [gloss](dvau) [gloss](dvau) [gloss](tadvat) [gloss](kuḍyabjasaṃyutāḥ)
+[sadya](sadyaḥ) [prabhṛti](prabhṛtijau) [dvau](dvau) [dvau](dvau) [tadvat](tadvat) [kuḍya](kuḍyabjasaṃyutāḥ) [abja](abja) [saṃyuta](saṃyutāḥ)
 
 ## mukta-m0-p34-v828
-[gloss](vṛṣasthā) [gloss](varadāḥ) [gloss](kuṇḍīśūlapaṅkajapāṇayaḥ)
+[vṛṣa](vṛṣasthā) [sthā](sthā) [varada](varadāḥ) [kuṇḍī](kuṇḍī) [śūla](śūla) [paṅkaja](paṅkaja) [pāṇi](pāṇayaḥ)
 
 ## mukta-m0-p34-v829
-[gloss](śaṅkhacakrabhṛtam) [gloss](vāme) [gloss](śeṣe) [gloss](śāntigadābhṛtam)
+[śaṅkha](śaṅkhacakrabhṛtaṃ) [cakra](cakra) [bhṛta](bhṛtaṃ) [vāme](vāme) [śeṣe](śeṣe) [śānti](śāntigadābhṛtam) [gadā](gadā) [bhṛta](bhṛtam)
 
 ## mukta-m0-p34-v830
-[gloss](śrīvatsakaustubhoraskam) [gloss](pīnāṅgam) [gloss](pṛthuvakṣasam)
+[śrīvatsa](śrīvatsakaustubhoraskaṃ) [kaustubha](kaustubha) [uraska](uraskaṃ) [pīna](pīnāṅgaṃ) [aṅga](aṅgaṃ) [pṛthu](pṛthuvakṣasam) [vakṣasa](vakṣasam)
 
 ## mukta-m0-p34-v831
-[gloss](prasannavadanam) [gloss](saumyaṃ) [gloss](sarvābharaṇabhūṣitam)
+[prasanna](prasannavadanaṃ) [vadana](vadanaṃ) [saumya](saumyaṃ) [sarva](sarvābharaṇabhūṣitam) [ābharaṇa](ābharaṇa) [bhūṣita](bhūṣitam)
 
 ## mukta-m0-p34-v832
-[gloss](śaṅkhacakradhare) [gloss](kārye) [gloss](tatsaumyāgneyapārśvataḥ)
+[śaṅkha](śaṅkhacakradhare) [cakra](cakra) [dhare](dhare) [kārye](kārye) [tatsaumya](tatsaumyāgneyapārśvataḥ) [āgneya](āgneya) [pārśvataḥ](pārśvataḥ)
 
 ## mukta-m0-p34-v833
-[gloss](vāme) [gloss](abhayapradaṃ) [gloss](śeṣe) [gloss](śaṅkhahastaṃ) [gloss](dvibhāhukam)
+[vāme](vāme) [abhayaprada](abhayapradaṃ) [śeṣe](śeṣe) [śaṅkha](śaṅkhahastaṃ) [hasta](hastaṃ) [dvibāhu](dvibhāhukam)
 
 ## mukta-m0-p34-v834
-[gloss](kruddha) [gloss](udyatahastaśca) [gloss](prāsādasthaḥ) [gloss](sadā) [gloss](mataḥ)
+[kruddha](kruddha) [udyata](udyatahastaśca) [hasta](hastaśca) [prāsāda](prāsādasthaḥ) [stha](sthaḥ) [sadā](sadā) [mata](mataḥ)
 
 ## mukta-m0-p34-v835
-[gloss](sandaṣṭauṣṭhapuṭaḥ) [gloss](kruddho) [gloss](viṣṇuraṣṭabhujo) [gloss](mataḥ)
+[sandaṣṭa](sandaṣṭauṣṭhapuṭaḥ) [oṣṭha](oṣṭha) [puṭa](puṭaḥ) [kruddha](kruddho) [viṣṇu](viṣṇuraṣṭabhujo) [aṣṭabhuja](aṣṭabhujo) [mata](mataḥ)
 
 ## mukta-m0-p34-v836
-[gloss](cakraṃ) [gloss](cāpaṃ) [gloss](ca) [gloss](khetaṃ) [gloss](ca) [gloss](śaṅkhaṃ) [gloss](vāmakare) [gloss](tathā)
+[cakra](cakraṃ) [cāpa](cāpaṃ) [ca](ca) [kheta](khetaṃ) [ca](ca) [śaṅkha](śaṅkhaṃ) [vāma](vāmakare) [kare](kare) [tathā](tathā)
 
 ## mukta-m0-p34-v837
-[gloss](ekāsyaścaturāsyaśca) [gloss](trimukho) [gloss](vā) [gloss](maye) [gloss](mate)
+[ekāsya](ekāsyaścaturāsyaśca) [caturāsya](caturāsyaśca) [trimukha](trimukho) [vā](vā) [maye](maye) [mate](mate)
 
 ## mukta-m0-p34-v838
-[gloss](tattryaṃśavistaraṃ) [gloss](caiva) [gloss](puccho'dhaṃ) [gloss](saptabhāgaśaḥ)
+[tattryaṃśa](tattryaṃśavistaraṃ) [vistara](vistaraṃ) [ca](ca) [eva](eva) [puccha](puccho) [adha](adhaṃ) [saptabhāga](saptabhāgaśaḥ)
 
 ## mukta-m0-p34-v839
-[gloss](hastau) [gloss](kroḍasamīpasthau) [gloss](pādau) [gloss](jaṭharapārśvataḥ)
+[hastau](hastau) [kroḍa](kroḍasamīpasthau) [samīpa](samīpa) [sthau](sthau) [pādau](pādau) [jaṭhara](jaṭharapārśvataḥ) [pārśvataḥ](pārśvataḥ)
 
 ## mukta-m0-p34-v840
-[gloss](ardhāṅgulaṃ) [gloss](tu) [gloss](tannetraṃ) [gloss](dvisārdhaikārdhabhāgataḥ)
+[ardhāṅgula](ardhāṅgulaṃ) [tu](tu) [tat](tat) [netra](netraṃ) [dvisārdha](dvisārdhaikārdhabhāgataḥ) [ekārdha](ekārdha) [bhāgataḥ](bhāgataḥ)
 
 ## mukta-m0-p34-v841
-[gloss](śeṣaṃ) [gloss](rohitavatkuryān) [gloss](matsyarūpadhare) [gloss](vibhau)
+[śeṣa](śeṣaṃ) [rohitavat](rohitavatkuryānmatsyarūpadhare) [kuryāt](kuryāt) [matsya](matsya) [rūpa](rūpa) [dhare](dhare) [vibhau](vibhau)
 
 ## mukta-m0-p34-v842
-[gloss](taddvyaṃśamadhyato) [gloss](vṛttaṃ) [gloss](kalāhīnaṃ) [gloss](tu) [gloss](pārśvayoḥ)
+[taddvyaṃśa](taddvyaṃśamadhyato) [madhyataḥ](madhyato) [vṛtta](vṛttaṃ) [kalā](kalāhīnaṃ) [hīna](hīnaṃ) [tu](tu) [pārśvayoḥ](pārśvayoḥ)
 
 ## mukta-m0-p34-v843
-[gloss](dviguṇaṃ) [gloss](pādato) [gloss](dairghyād) [gloss](grīvāṃ) [gloss](mastakasaṃyutām)
+[dviguṇa](dviguṇaṃ) [pādataḥ](pādato) [dairghyāt](dairghyād) [grīvā](grīvāṃ) [mastaka](mastakasaṃyutām) [saṃyutām](saṃyutām)
 
 ## mukta-m0-p34-v844
-[gloss](nāsākṣinakhakarṇādi) [gloss](jñātvā) [gloss](kūrmaṃ) [gloss](vivartayet)
+[nāsā](nāsākṣinakhakarṇādi) [akṣi](akṣi) [nakha](nakha) [karṇa](karṇa) [ādi](ādi) [jñātvā](jñātvā) [kūrma](kūrmaṃ) [vivartayet](vivartayet)
 
 ## mukta-m0-p34-v845
-[gloss](hanū) [gloss](tadvaktrabhāge) [gloss](ca) [gloss](dairghyāt) [gloss](saptāṅgulau) [gloss](matau)
+[hanū](hanū) [tad](tadvaktrabhāge) [vaktra](vaktra) [bhāge](bhāge) [ca](ca) [dairghyāt](dairghyātsaptāṅgulau) [saptāṅgula](saptāṅgulau) [matau](matau)
 
 ## mukta-m0-p34-v846
-[gloss](daṃṣṭre) [gloss](ca) [gloss](tryaṅgule) [gloss](vaktre) [gloss](sitarṣikalikopame)
+[daṃṣṭre](daṃṣṭre) [ca](ca) [tryaṅgule](tryaṅgule) [vaktre](vaktre) [sitarṣi](sitarṣikalikopame) [kalika](kalika) [upame](upame)
 
 ## mukta-m0-p34-v847
-[gloss](prāṅmānādyavahīnaṃ) [gloss](tu) [gloss](cakragāruṇalocanam)
+[prāṅmāna](prāṅmānādyavahīnaṃ) [ādi](ādi) [avahīna](avahīnaṃ) [tu](tu) [cakragāruṇa](cakragāruṇalocanam) [locana](locanam)
 
 ## mukta-m0-p34-v848
-[gloss](gadācakrābjaśaṅkhāḍhyam) [gloss](ālīḍhakaraṇe) [gloss](sthitam)
+[gadā](gadācakrābjaśaṅkhāḍhyamālīḍhakaraṇe) [cakra](cakra) [abja](abja) [śaṅkha](śaṅkha) [āḍhya](āḍhya) [mālīḍha](mālīḍha) [karaṇe](karaṇe) [sthita](sthitam)
 
 ## mukta-m0-p34-v849
-[gloss](evaṃ) [gloss](varāharūpaṃ) [gloss](syād) [gloss](vanamālāvibhūṣitam)
+[evaṃ](evaṃ) [varāha](varāharūpaṃ) [rūpa](rūpaṃ) [syāt](syād) [vanamālā](vanamālāvibhūṣitam) [vibhūṣita](vibhūṣitam)
 
 ## mukta-m0-p34-v850
-[gloss](narāṅgaṃ) [gloss](siṃhavaktraṃ) [gloss](ca) [gloss](vṛttākṣaṃ) [gloss](bhrukuṭīyutam)
+[narāṅga](narāṅgaṃ) [siṃha](siṃhavaktraṃ) [vaktra](vaktraṃ) [ca](ca) [vṛttākṣa](vṛttākṣaṃ) [bhrukuṭī](bhrukuṭīyutam) [yutam](yutam)

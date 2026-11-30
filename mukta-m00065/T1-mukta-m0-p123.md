@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-fragrance(fragrance) flower(flower) and(and) incense-etc(incense-etc) with-rice(with-rice) and(and) purifier(purifier)
+[fragrance](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense-etc](dhūpādyaṃ) [with-unbroken-rice](sākṣataṃ) [and](ca) [sacred-thread](pavitrakam)
 
 ## mukta-m0-p123-v3052
-Shiva(Shiva) offer-on-head(offer-on-head) by-exhalation-made-nectar(by-exhalation-made-nectar)
+[śiva](śivaṃ) [should-offer](nivedayen) [on-head](mūrdhni) [by-exhalation](recakena) [made-nectar](amṛtīkṛtam)
 
 ## mukta-m0-p123-v3053
-morning(morning) bathed(bathed) pure(pure) cleansed(cleansed) worship(worship) according-to-wealth(according-to-wealth)
+[in-morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [clean](śuddhaḥ) [worship](pūjāṃ) [should-do](kuryāt) [according-to-wealth](svavittataḥ)
 
 ## mukta-m0-p123-v3054
-with-five-sweets(with-five-sweets) bathing(bathing) with-water-intervals-drying(with-water-intervals-drying)
+[with-five](pañcabhiḥ) [sweet-things](madhuraiḥ) [bathing](snānaṃ) [with-water-pours](jalāntaraiḥ) [sprinkling](virukṣaṇam)
 
 ## mukta-m0-p123-v3055
-eight-limbed-offering(eight-limbed-offering) giving-then(giving-then) anointing(anointing) worship(worship)
+[eight-limbed](aṣṭāṅgaḥ) [arghya](arghaṃ) [having-given](pradāya) [then](atha) [having-anointed](samālabhya) [should-worship](prapūjayet)
 
 ## mukta-m0-p123-v3056
-with-cloths(with-cloths) covered(covered) house(house) with-pots-fans-ornaments(with-pots-fans-ornaments)
+[with-cloths](vastraiḥ) [covered](saṃchāditaṃ) [dwelling](veśma) [with-pots-fans-ornaments](ghaṭācāmarabhūṣaṇaiḥ)
 
 ## mukta-m0-p123-v3057
-with-banana-mango-garlands(with-banana-mango-garlands) with-sprouted-seeds-delightful(with-sprouted-seeds-delightful)
+[with-banana-mango-garlands](kadalīcūtamālābhiḥ) [born-seed-fragrant](jātabījasarocakaiḥ)
 
 ## mukta-m0-p123-v3058
-with-dance-song(with-dance-song) with-soft-instruments-spend-night(with-soft-instruments-spend-night) with-great-festivals(with-great-festivals)
+[with-dance-song](nṛtyagītaiḥ) [gentle](kalaiḥ) [with-instruments](vādyaiḥ) [should-spend-night](nayed) [great-festivals](mahotsavaiḥ)
 
 ## mukta-m0-p123-v3059
-with-devotion(with-devotion) satisfy(satisfy) all(all) with-cloth-gifts-etc-food(with-cloth-gifts-etc-food)
+[with-devotion](bhaktyā) [should-please](santoṣayet) [all](sarvān) [with-cloth-gifts-etc-food](vastradānādibhojanaiḥ)
 
 ## mukta-m0-p123-v3060
-freed-from-all-sins(freed-from-all-sins) in-Rudra-world(in-Rudra-world) is-honored(is-honored)
+[freed-from-all-sins](sarvapāpavinirmuktaḥ) [in-rudra-world](rudraloke) [is-honored](mahīyate)
 
 ## mukta-m0-p123-v3061
-false-speech-on-bed(false-speech-on-bed) avoiding-women-travel-meat(avoiding-women-travel-meat)
+[false-speech-on-bed](khaṭvāśayanamithyokti) [woman-travel](strīyātrā) [meat-avoider](miṣavarjakaḥ)
 
 ## mukta-m0-p123-v3062
-worship(worship) having-done(having-done) Shiva(Shiva) bowing(bowing) purifier(purifier) and(and) dismiss(dismiss)
+[having-worshipped](pūjāṃ) [śiva](śivaṃ) [having-bowed](natvā) [sacred-thread](pavitraṃ) [should-release](visarjayet)
 
 ## mukta-m0-p123-v3063
-having-done(having-done) throw-purifiers(throw-purifiers) in-Shiva-fire(in-Shiva-fire) or(or) in-eternal-water(in-eternal-water)
+[having-done](kṛtvā) [should-throw](kṣipet) [sacred-threads](pavitrāṇi) [in-śiva-fire](śivāgnau) [or](vā) [in-perpetual-water](sadāmbhasi)
 
 ## mukta-m0-p123-v3064
-becomes-expiation-descending(becomes-expiation-descending) Rudra-made-year(Rudra-made-year) millions(millions)
+[becomes-expiation-descending](syātprāyaścityadhogāmī) [done](kṛtaḥ) [rudra](rudraḥ) [ten-million](koṭiśaḥ)
 
 ## mukta-m0-p123-v3065
-copper-linga-worship-sun(copper-linga-worship-sun) demon(demon) from-bamboo-birth(from-bamboo-birth)
+[copper-liṅga-worship-sun](tāmraliṅgārcanādarkaḥ) [demon](piśācaḥ) [from-bamboo-birth](vaṃśasambhavāt)
 
 ## mukta-m0-p123-v3066
-lead-born(lead-born) Yakshas(Yakshas) all(all) iron-demon-Asura-destroyers(iron-demon-Asura-destroyers)
+[lead-born](sīsajā) [yakṣas](dguhyakāḥ) [all](sarve) [iron](lohāt) [rākṣasa-asura-ender](rakṣo'surāntakāḥ)
 
 ## mukta-m0-p123-v3067
-from-ruby-fire(from-ruby-fire) from-sapphire-worship-Vishnu(from-sapphire-worship-Vishnu)
+[from-ruby](padmarāgāt) [fire-god](hutāśaḥ) [from-sapphire](indranīlāt) [hari](hariḥ)
 
 ## mukta-m0-p123-v3068
-from-coral-mouth-worship-serpents(from-coral-mouth-worship-serpents) Venus(Venus) from-carnelian-always(from-carnelian-always)
+[from-coral](vaidrumāt) [serpents](nāgāḥ) [śukra](śukraḥ) [from-cat's-eye](kārketanāt) [always](sadā)
 
 ## mukta-m0-p123-v3069
-Paulastya(Paulastya) from-living-beings-eight(from-living-beings-eight) from-?-Siddhas-Kinnaras(from-?-Siddhas-Kinnaras)
+[paulastya](paulastyo) [from-jupiter-class](jīvajātibhyaḥ) [from-ṭṭibha](ṭṭibhāt) [siddhas-kinnaras](siddhakinnarāḥ)
 
 ## mukta-m0-p123-v3070
-Ashvins(Ashvins) from-baked-clay-born-Gandharvas(from-baked-clay-born-Gandharvas) from-wife-birth(from-wife-birth)
+[aśvins](aśvinau) [from-baked-clay](pakvamṛdbhūtāt) [gandharvas](gandharvāḥ) [from-wife-birth](dārasambhavāt)
 
 ## mukta-m0-p123-v3071
-from-tortoise-Kausika-born-Vasuki-leader(from-tortoise-Kausika-born-Vasuki-leader)
+[from-tortoise-kuśa](kūrmakauśi) [from-kasi](kasi) [from-birth](bhūtāt) [vāsuki-nayināyaka](vāsukinayināyakaḥ)
 
 ## mukta-m0-p123-v3072
-from-linga-installation-worship(from-linga-installation-worship)
+[from-liṅga-installation-worship](liṅgasaṃsthāpanārcanāt)
 
 ## mukta-m0-p123-v3073
-Soma-drinkers(Soma-drinkers)
+[somapas](somapāḥ)
 
 ## mukta-m0-p123-v3074
-various-fruit-born-lingas(various-fruit-born-lingas) by-rite(by-rite) served(served) and(and)
+[various-fruit-born-liṅgas](nānāphalotthaliṅgāni) [by-rite](vidhinā) [served](sevitāni) [and](ca)
 
 ## mukta-m0-p123-v3075
-from-sand-Vishvakarma(from-sand-Vishvakarma) and(and) Indra(Indra) salt(salt) from-birth(from-birth)
+[from-sand](saikatāt) [viśvakarmā](viśvakarmā) [and](ca) [śacīśa](śacīśaḥ) [from-salt](lavaṇo) [born](dbhavāt)

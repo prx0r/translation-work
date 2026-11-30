@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-rakṣaḥ-dvitaya-kumbhīra (rakshasa-pair-crocodile) sarpa-cakra-āsyaka (snake-wheel-mouthed) ca (and) bham (bha)
+rakṣaḥ-dvitaya-kumbhīra [rakṣaḥ-dvitaya-kumbhīra](rakṣodvitayakumbhīra) sarpacakrāsyaka [sarpacakrāsyaka](sarpacakrāsyakaṃ) ca [ca](ca) bham [bham](bham)
 
 ## mukta-m0-p44-v1077
-aśvinau (ashvins) ca (and) yamaḥ (yama) vahniḥ (fire) prajā-indra-indu-hara-aditiḥ (praja-indra-moon-hara-aditi)
+aśvinau [aśvinau](aśvinau) ca [ca](ca) yamaḥ [yamaḥ](yamaḥ) vahniḥ [vahniḥ](vahniḥ) prajā-indra-indu-haraḥ [prajā-indra-indu-haraḥ](prajendrenduharo) aditiḥ [aditiḥ](aditiḥ)
 
 ## mukta-m0-p44-v1078
-tvaṣṭā (tvashta) vāyuḥ (vayu) sura-indraḥ (sura-indra) agniḥ (agni) mitra-indrau (mitra-indra) yāvat-pām-patiḥ (up-to-pam-lord)
+tvaṣṭā [tvaṣṭā](tvaṣṭā) vāyuḥ [vāyuḥ](vāyuḥ) surendraḥ [surendraḥ](surendro) agniḥ [agniḥ](agnir) mitra-indrau [mitra-indrau](mitrendrau) yāvat [yāvat](yāvat) pām-patiḥ [pām-patiḥ](pāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-viṣṇuḥ (vishnu) vasuḥ (vasu) raja-eka-ādi-pāda-hiḥ-budhna (raja-one-etc-foot-hi-budhna) pūṣakāḥ (pushakas)
+viṣṇuḥ [viṣṇuḥ](viṣṇur) vasuḥ [vasuḥ](vasur) aja-eka-ādi-pādaḥ [aja-eka-ādi-pādaḥ](ajaikādipādaḥ) ahiḥ [ahiḥ](ahir) budhna [budhna](budhna) pūṣa [pūṣa](pūṣa) kāḥ [kāḥ](kāḥ)
 
 ## mukta-m0-p44-v1080
-pumān (man) gadī (gadin) sa-vīṇā (with-veena) ca (and) yoṣit (woman) n-mithunaṃ (n-mithuna) dhanuḥ (bow)
+pumān [pumān](pumān) gadī [gadī](gadī) sa-vīṇā [sa-vīṇā](savīṇā) ca [ca](ca) yoṣit [yoṣit](yoṣitta) n-mithunaṃ [n-mithunaṃ](nmithunaṃ) dhanuḥ [dhanuḥ](dhanuḥ)
 
 ## mukta-m0-p44-v1081
-strī (woman) nau (boat) stholkā (meteor) asi-bhṛt (sword-bearer) kanyā (maiden) tulā-dhāraḥ (scale-holder) naraḥ (man) tulā (balance)
+strī [strī](strī) nauḥ [nauḥ](naustholkāsibhṛtkanyā) tathā [tathā](tathā) ulkā [ulkā](ulkā) asi-bhṛt [asi-bhṛt](asibhṛt) kanyā [kanyā](kanyā) tulā-dhāraḥ [tulā-dhāraḥ](tulādhāro) naraḥ [naraḥ](narastulā) tulā [tulā](tulā)
 
 ## mukta-m0-p44-v1082
-meṣa-ādyāḥ (aries-etc) pañca (five) ca-eva-anye (and-also-others) sva-nāma-tulya-rūpakāḥ (own-name-equal-forms)
+meṣa-ādyāḥ [meṣa-ādyāḥ](meṣādyāḥ) pañca [pañca](pañca) ca [ca](ca) eva [eva](evādye) anye [anye](anye) sva-nāma-tulya-rūpakāḥ [sva-nāma-tulya-rūpakāḥ](svanāmatulyarūpakāḥ)
 
 ## mukta-m0-p44-v1083
-hema-ābhaḥ (gold-shining) sa-kirīṭaḥ (with-crown) ca (and) deva-rājaḥ (deva-king) sura-āvṛtaḥ (sura-surrounded)
+hema-ābhaḥ [hema-ābhaḥ](hemābhaḥ) sa-kirīṭaḥ [sa-kirīṭaḥ](sakirīṭaśca) ca [ca](ca) devarājaḥ [devarājaḥ](devarājaḥ) sura-āvṛtaḥ [sura-āvṛtaḥ](surāvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-chāga-sthaḥ (goat-seated) sa-akṣa-sūtra-ugraḥ (with-aksha-bead-fierce) sapta-arcis (seven-flame) śakti-dhārakaḥ (shakti-holder)
+chāga-sthaḥ [chāga-sthaḥ](chāgasthaḥ) sākṣa-sūtra-ugraḥ [sākṣa-sūtra-ugraḥ](sākṣasūtrograḥ) saptārciḥ [saptārciḥ](saptārciḥ) śakti-dhārakaḥ [śakti-dhārakaḥ](śaktidhārakaḥ)
 
 ## mukta-m0-p44-v1085
-rakta-hṛk-pāśa-bhṛt-kṛṣṇaḥ (red-heart-noose-bearing-krishna) mahiṣa-stha (buffalo-seated) ugra-dūta-vān (fierce-messenger-possessing)
+rakta-hṛd [rakta-hṛd](raktahṛkpāśabhṛtkṛṣṇo) pāśa-bhṛt [pāśa-bhṛt](pāśabhṛt) kṛṣṇaḥ [kṛṣṇaḥ](kṛṣṇo) mahiṣa-sthaḥ [mahiṣa-sthaḥ](mahiṣastho) ugra-dūta-vān [ugra-dūta-vān](ugradūtavān)
 
 ## mukta-m0-p44-v1086
-puṃ-sthita (man-seated) khaḍga-hastaḥ (sword-handed) ca (and) nīla-ābhaḥ (blue-shining) rākṣasa-āvṛtaḥ (rakshasa-surrounded)
+puṃ-sthita [puṃ-sthita](puṃsthita) khaḍga-hastaḥ [khaḍga-hastaḥ](khaḍgahastaśca) ca [ca](ca) nīla-ābhaḥ [nīla-ābhaḥ](nīlābho) rākṣasa-āvṛtaḥ [rākṣasa-āvṛtaḥ](rākṣasāvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-sarva-ābharaṇa-saṃyuktaḥ (all-ornament-endowed) varūṇaḥ (varuna) pīta-vastra-bhṛt (yellow-garment-wearing)
+sarva-ābharaṇa-saṃyuktaḥ [sarva-ābharaṇa-saṃyuktaḥ](sarvābharaṇasaṃyukto) varūṇaḥ [varūṇaḥ](varūṇaḥ) pīta-vastra-bhṛt [pīta-vastra-bhṛt](pītavastrabhṛt)
 
 ## mukta-m0-p44-v1088
-rakta-akṣaḥ (red-eyed) rakta-vāsaḥ (red-garment) ca (and) mṛga-sthaḥ (deer-seated) caṅkuśī (ankush-holder) dhvajī (bannered)
+rakta-akṣaḥ [rakta-akṣaḥ](raktakṣo) rakta-vāsaḥ [rakta-vāsaḥ](raktavāsaśca) ca [ca](ca) mṛga-sthaḥ [mṛga-sthaḥ](mṛgasthaścaṅkuśī) ca [ca](ca) aṅkuśī [aṅkuśī](aṅkuśī) dhvajī [dhvajī](dhvajī)
 
 ## mukta-m0-p44-v1089
-dhana-īśaḥ (wealth-lord) vara-daḥ (boon-giver) kāryaḥ (to-be-made) nānā-ābharaṇa-maṇḍitaḥ (various-ornament-adorned)
+dhaneśaḥ [dhaneśaḥ](dhaneśo) varadaḥ [varadaḥ](varadaḥ) kāryaḥ [kāryaḥ](kāryo) nānā-ābharaṇa-maṇḍitaḥ [nānā-ābharaṇa-maṇḍitaḥ](nānābharaṇamaṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-īśānaḥ (ishana) ahi-indu-bhṛt (snake-moon-bearer) ca-ete (and-these) loka-pālāḥ (world-guardians) dvi-bāhavaḥ (two-armed)
+īśānaḥ [īśānaḥ](īśāno) ahi-indu-bhṛt [ahi-indu-bhṛt](ahīndubhṛccaite) ca [ca](ca) ete [ete](ete) lokapālāḥ [lokapālāḥ](lokapālā) dvi-bāhavaḥ [dvi-bāhavaḥ](dvibāhavaḥ)
 
 ## mukta-m0-p44-v1091
-viśvakarmā (vishvakarma) sadā (always) gauraḥ (white) jñāna-mudrā-akṣa-sūtra-bhṛt (knowledge-mudra-aksha-bead-wearing)
+viśvakarmā [viśvakarmā](viśvakarmā) sadā [sadā](sadā) gauraḥ [gauraḥ](gauro) jñāna-mudrā-akṣa-sūtra-bhṛt [jñāna-mudrā-akṣa-sūtra-bhṛt](jñānamudrākṣasūtrabhṛt)
 
 ## mukta-m0-p44-v1092
-ālīḍha-karaṇa-āsaktaṃ (alidha-posture-attached) mahā-kāyaṃ (great-bodied) su-bhīṣaṇam (very-terrifying)
+ālīḍha-karaṇa-āsaktaṃ [ālīḍha-karaṇa-āsaktaṃ](ālīḍhakaraṇāsaktaṃ) mahā-kāyaṃ [mahā-kāyaṃ](mahākāyaṃ) su-bhīṣaṇam [su-bhīṣaṇam](subhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-pīta-dhvaja-dharaṃ (yellow-banner-bearing) vāme (left) tarjanīṃ (index-finger) vā (or) hṛd-agrataḥ (heart-front)
+pīta-dhvaja-dharaṃ [pīta-dhvaja-dharaṃ](pītadhvajadharaṃ) vāme [vāme](vāme) tarjanīṃ [tarjanīṃ](tarjanīṃ) vā [vā](vā) hṛd-agrataḥ [hṛd-agrataḥ](hṛdagrataḥ)
 
 ## mukta-m0-p44-v1094
-saṃpīḍya (pressing) rākasān (rakshasas) padbhyāṃ (with-feet) muñcan (releasing) nādaṃ (sound) marut-sutam (wind-son)
+saṃpīḍya [saṃpīḍya](saṃpīḍya) rākasān [rākasān](rākasān) padbhyāṃ [padbhyāṃ](padbhyāṃ) muñcan [muñcan](muñcannādaṃ) nādaṃ [nādaṃ](nādaṃ) marut-sutam [marut-sutam](marutsutam)
 
 ## mukta-m0-p44-v1095
-skandha-yakṣa-anvitā (shoulder-yaksha-endowed) nityaṃ (always) kartavyā (to-be-made) yoṣit-anvitāḥ (woman-endowed)
+skandha-yakṣa-anvitā [skandha-yakṣa-anvitā](skandhayakṣānvitā) nityaṃ [nityaṃ](nityaṃ) kartavyā [kartavyā](kartavyā) yoṣit-anvitāḥ [yoṣit-anvitāḥ](yoṣidanvitāḥ)
 
 ## mukta-m0-p44-v1096
-mālā-bhṛtaḥ (garland-wearing) athavā (or) hṛṣṭāḥ (joyful) kha-sthā (sky-dwelling) vidyādharāḥ (vidyadhara) sadā (always)
+mālā-bhṛtaḥ [mālā-bhṛtaḥ](mālābhṛto) athavā [athavā](athavā) hṛṣṭāḥ [hṛṣṭāḥ](hṛṣṭāḥ) kha-sthāḥ [kha-sthāḥ](khasthā) vidyādharāḥ [vidyādharāḥ](vidyādharāḥ) sadā [sadā](sadā)
 
 ## mukta-m0-p44-v1097
-piṅga-varvara (tawny-barbara) keśa-aśva (hair-horse) vetālā (vetala) vikṛta-ānanāḥ (distorted-faced)
+piṅga-varvara-keśa-aśva [piṅga-varvara-keśa-aśva](piṅgavarvara[mū: carcara]keśāśva) vetālāḥ [vetālāḥ](vetālā) vikṛta-ānanāḥ [vikṛta-ānanāḥ](vikṛtānanāḥ)
 
 ## mukta-m0-p44-v1098
-kapāla-mālinaḥ (skull-garlanded) śūla-dhārīṇaḥ (trident-bearing) kṣetra-pālakāḥ (field-guardians)
+kapāla-mālinaḥ [kapāla-mālinaḥ](kapālamālinaḥ) śūla-dhāriṇaḥ [śūla-dhāriṇaḥ](śūladhārīṇaḥ) kṣetra-pālakāḥ [kṣetra-pālakāḥ](kṣetrapālakāḥ)
 
 ## mukta-m0-p44-v1099
-kṛśā (thin) mahā-udarāḥ (big-bellied) pretā (preta) khalu (indeed) gallāḥ (cheeks) ca (and) lomaśāḥ (hairy)
+kṛśāḥ [kṛśāḥ](kṛśā) mahā-udarāḥ [mahā-udarāḥ](mahodarāḥ) pretāḥ [pretāḥ](pretā) khalu-gallāḥ [khalu-gallāḥ](khalvagallāśca) ca [ca](ca) lomaśāḥ [lomaśāḥ](lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-sva-aṅga-varṇa-dharāḥ (own-limb-color-bearing) sarvā (all) yathā-uktaṃ (as-said) brahma-yāmale (brahma-yamala)
+sva-aṅga-varṇa-dharāḥ [sva-aṅga-varṇa-dharāḥ](svāṅgavarṇadharāḥ) sarvāḥ [sarvāḥ](sarvā) yathā-uktaṃ [yathā-uktaṃ](yathoktaṃ) brahma-yāmale [brahma-yāmale](brahmayāmale)
