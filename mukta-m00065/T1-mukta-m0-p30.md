@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[index-ring-finger-joint](tarjanyanāmikāparva) [excluding-quarter-yava](sapādayavavarjitam)
+[index-finger](tarjani) [ring-finger](anāmikā) [joint](parva) [with-foot](sapāda) [barley-grain](yava) [excluded](varjitam)
 
 ## mukta-m0-p30-v727
-[two-angula-thumb-knot](dvyaṅgulo'ṅguṣṭhakagranthiḥ) [half-joint-nails](parvārdhagā nakhāḥ)
+[two-angulas](dvyaṅgula) [thumb](aṅguṣṭha) [knot](granthi) [of-these](āsām) [half-joint](parvārdha) [nails](nakhāḥ)
 
 ## mukta-m0-p30-v728
-[nose-height](nāsotsedhaḥ) [with-width](savistāraḥ) [two-angula](dvyaṅgulaḥ) [double-fold](dvipuṭaḥ) [auspicious](śubhaḥ)
+[nose-height](nāsotsedha) [with-width](savistāra) [two-angulas](dvyaṅgula) [double-fold](dvipuṭa) [auspicious](śubha)
 
 ## mukta-m0-p30-v729
-[one-and-half-yava](dvyardhaṃ) [yava](yavaṃ) [in-fold](puṭe) [thick](sthūle) [middle](madhye) [twenty](vaśaḥ) [three-yava](stribhiryavaḥ)
+[one-and-half](dvyardha) [barley-grain](yava) [in-fold](puṭe) [thick](sthūle) [middle](madhye) [twenty](viṃśa) [by-three-barley](stribhiryava)
 
 ## mukta-m0-p30-v730
-[below](adhe) [other](aparo) [angula-ear](aṅgulakaṃ) [tu](tu) [two-angula](dvyaṅgule) [chin-position](cibukasthitiḥ)
+[below](adhe) [other](apara) [little-finger](aṅgulaka) [two-angulas](dvyaṅgule) [chin-position](cibukasthiti)
 
 ## mukta-m0-p30-v731
-[nose-root-side](nāsikāmūlapārśve) [tu](tu) [eyes](locane) [two-angula-long](dvyaṅgulāyate)
+[nose-root-side](nāsikāmūlapārśve) [eyes](locane) [two-angulas-long](dvyaṅgulāyate)
 
 ## mukta-m0-p30-v732
-[blue-lotus-leaf-like](indīvarābjapatrābhā) [snake-gourd-fruit-like](paṭolaphalavat) [woman](striyāḥ)
+[blue-lotus-leaf](indīvarābjapatra) [like](ābhā) [snake-gourd-fruit](paṭolaphala) [woman](striyāḥ)
 
 ## mukta-m0-p30-v733
-[fifth-part](pañcamāṃśaṃ) [becomes](bhave) [light](jyotiḥ) [lip-corner-thread-equal](sṛkkaṇīsūtratulyataḥ)
+[fifth-part](pañcamāṃśa) [becomes](bhavet) [light](jyoti) [corner-thread](sṛkkaṇīsūtra) [equal](tulyata)
 
 ## mukta-m0-p30-v734
-[half-angula-equal](ardhāṅgulasamā) [trough](droṇī) [one-and-half-angula-long](sārdhadvyaṅguladīrghatā)
+[half-angula](ardhāṅgula) [equal](samā) [trough](droṇī) [one-and-half-angula](sārdhadvyaṅgula) [long](dīrghatā)
 
 ## mukta-m0-p30-v735
-[their](tayora) [measure-half](taramātrārdhaṃ) [woman](striyāṃ) [half-yava-wide](yavārdhavistṛte)
+[their](tayoḥ) [measure-half](aramātrārdha) [woman](striyām) [half-barley-wide](yavārdhavistṛte)
 
 ## mukta-m0-p30-v736
-[ears](karṇau) [eye-length](netradayāyāmau) [their-half-width](tadardhādvistarastayoḥ)
+[ears](karṇau) [eye-length](netradayāyāmau) [their-half](tadardha) [width](vistara) [of-them](tayoḥ)
 
 ## mukta-m0-p30-v737
-[half-kalā](kalārdhaṃ) [ear-pendants](tuḍhukau) [khalva](khalvau) [make](kuryāt) [as-desired](yathepsitau)
+[half-art](kalārdha) [earrings](tuḍhukau) [khalva](khalvau) [make](kuryāt) [as-desired](yathepsita)
 
 ## mukta-m0-p30-v738
-[indra-number-angula](indrasaṅkhyāṅgulaṃ) [after](paścāt) [between-ears](karṇayorantaraṃ) [know](viduḥ)
+[indra-number](indrasaṅkhyā) [angula](aṅgula) [behind](paścāt) [between-ears](karṇayorantara) [know](viduḥ)
 
 ## mukta-m0-p30-v739
-[forehead](lalāṭaḥ) [eight-angula-long](aṣṭāṅgulāyāmaḥ) [three-angula](tryaṅgulaḥ) [temple](śaṅkhaḥ) [called](ucyate)
+[forehead](lalāṭa) [eight-angulas-long](aṣṭāṅgulāyāma) [three-angulas](tryaṅgula) [temple](śaṅkha) [called](ucyate)
 
 ## mukta-m0-p30-v740
-[seven-angula](saptāṅgulau) [cheeks](kapolau) [tu](tu) [with-angula](sāṅgulau) [with-yava-height](sayavocchrayau)
+[seven-angulas](saptāṅgula) [cheeks](kapolau) [with-angula](sāṅgula) [with-barley-height](sayavocchraya)
 
 ## mukta-m0-p30-v741
-[jaw](hanū) [kalā](kalā) [three-long](tradīrghau) [four-kalā](vdikalaḥ) [chin-projection](cibukodgamaḥ)
+[jaws](hanū) [kalā-three-long](kalātradīrgha) [four-kalā](vdikala) [chin-rise](cibukodgama)
 
 ## mukta-m0-p30-v742
-[shoulder](skandhaḥ) [eight-angula-wide](aṣṭāṅgulavistāraḥ) [its-length](tadāyāmaḥ) [four-kalā](catuṣkalā)
+[shoulder](skandha) [eight-angulas-wide](aṣṭāṅgulavistāra) [its-length](tadāyāma) [four-kalā](catuṣkala)
 
 ## mukta-m0-p30-v743
-[width](vistāraḥ) [elbow](kūrparaḥ) [from-that](tasmāt) [five-angula](bhūtāṅgulaiḥ) [yavas-thus](yavaistathā)
+[width](vistāra) [elbow](kūrpara) [from-that](tasmāt) [five-angulas](bhūtāṅgula) [barley-grains](yava) [thus](tathā)
 
 ## mukta-m0-p30-v744
-[four-angula-wide](caturaṅgulavistāraḥ) [wrist](maṇibandhaḥ) [declared](prakīrtitaḥ)
+[four-angulas-wide](caturaṅgulavistāra) [wrist](maṇibandha) [declared](prakīrtita)
 
 ## mukta-m0-p30-v745
-[between-breasts](stanayorantaraṃ) [palm](tālaṃ) [their-ends](tayoḥ prāntau) [two-eyes](dvinetrakau)
+[between-breasts](stanayorantara) [palm](tāla) [their-ends](tayoḥ prāntau) [two-eyes](dvinetraka)
 
 ## mukta-m0-p30-v746
-[navel](nābhiḥ) [clockwise](pradakṣiṇāvartā) [depressed](nimnataḥ) [half-angula-raised](ardhāṅguloditā)
+[navel](nābhi) [clockwise](pradakṣiṇāvartā) [depressed](nimnata) [half-angula-raised](ardhāṅguloditā)
 
 ## mukta-m0-p30-v747
-[heart](hṛt) [twenty-angula](viṃśatyaṅgulaṃ) [said](proktaṃ) [navel-region](nābhideśaḥ) [fourteen](caturdaśa)
+[heart](hṛd) [twenty-angulas](viṃśatyaṅgula) [stated](prokta) [navel-region](nābhideśa) [fourteen](caturdaśa)
 
 ## mukta-m0-p30-v748
-[fifteen-angula](pañcādaśāṅgulaṃ) [chest](vakṣaḥ) [heart-region](hṛddeśaḥ) [five-without](pañcabhirvinā)
+[fifteen-angulas](pañcādaśāṅgula) [chest](vakṣa) [heart-region](hṛddeśa) [five-less](pañcabhirvinā)
 
 ## mukta-m0-p30-v749
-[waist](kaṭiḥ) [girdle](saṃveṣṭanena) [said](uktā) [hundred](śatāt) [two-more-angula](dvyadhikāṅgulā)
+[waist](kaṭi) [girdle](saṃveṣṭana) [stated](uktā) [hundred](śatāt) [two-more-angulas](dvyadhikāṅgula)
 
 ## mukta-m0-p30-v750
-[four-eye-wide](caturnetrapravistārau) [elephant-temples-like](gajakumbhopamau) [auspicious](śubhau)
+[four-eyes-wide](caturnetrapravistāra) [elephant-temples](gajakumbha) [like](upama) [auspicious](śubhau)
