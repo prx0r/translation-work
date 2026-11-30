@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-iti+eteṣām+abhāve tu rasendraṃ vajra+saṃyutam
+thus these absence but mercury diamond+joined
+
 ## mukta-m0-p05-v102
-gavya+sarja+yutaiḥ+ca+eva lepyaṃ varṇaka+puṣṭaye
+gavya sarja yutaiḥ ca eva lepyam varṇaka puṣṭaye
+
 ## mukta-m0-p05-v103
-sat+vāra+ṛkṣa+ṛtu+yuktena+hi cāru+lagna+samanvite
+good door constellation season joined indeed beautiful ascendant endowed
+
 ## mukta-m0-p05-v104
-divya+antarikṣa+bhaumāni śubha+aśubha+phala+āptaye
+divine celestial terrestrial auspicious inauspicious fruit attainment
+
 ## mukta-m0-p05-v105
-ityādi śubha+kṛt+divyam atas+aśubha+karaṃ tu+idam
+thus etc auspicious doing divine therefore inauspicious doing this
+
 ## mukta-m0-p05-v106
-dig+dāha+tīvra+vātaḥ+ca candra+sūrya+upamardanam
+direction burning fierce wind and moon sun eclipse
+
 ## mukta-m0-p05-v107
-vāsa+vṛkṣa+agra+saṃsthāyi bali+bhuk+madhura+ārutiḥ
+Indra tree tip standing offering eating sweet sound
+
 ## mukta-m0-p05-v108
-pāṃśu+asṛk+varṣaṇaṃ ghoram antarikṣam aśobhanam
+dust blood raining terrible celestial inauspicious
+
 ## mukta-m0-p05-v109
-dadhi+akṣata+yavā dūrvā dīpaḥ gorocanā dhvajaḥ
+curd unbroken rice grass lamp cow bile banner
+
 ## mukta-m0-p05-v110
-go+vṛṣaḥ+ca kharaḥ vājī bhasma+akṣaḥ bhūpatiḥ dvipaḥ
+cow bull and donkey horse ash eyed king elephant
+
 ## mukta-m0-p05-v111
-śivaḥ śiva+uda+kuṃbha+sthaḥ kauśikaḥ vāmataḥ śubhaḥ
+Shiva Shiva water pot standing Kausika left auspicious
+
 ## mukta-m0-p05-v112
-mukta+keśaḥ parākṣepaḥ kṣāraḥ aṅgāraḥ+ca dāru ca
+loose hair throwing alkali charcoal and wood and
+
 ## mukta-m0-p05-v113
-chinna+aṅgaḥ alocanaḥ rogī kapālī bhū+prakampanaḥ
+cut limbed eyeless sick skull bearer earth trembling
+
 ## mukta-m0-p05-v114
-kṣut+kṣāma+unmattakau tantuḥ+ca oṣadhī+īṣaṇa+sañcayaḥ
+hunger thirst mad two thread and herbs search collection
+
 ## mukta-m0-p05-v115
-pakṣa+ardha+ardham tu saṃtyajya prasthānam kriyate śubhe
+half half indeed abandoning departure done auspicious
+
 ## mukta-m0-p05-v116
-vedase syāt+vite yātā tu agni+daṇḍa+anatikramāt
+Veda be two travelers but fire staff not crossing
+
 ## mukta-m0-p05-v117
-iṣṭa+ādau śaṅkaram śastam prāg+īśa+indu+vanam vrajet
+desired beginning Shankara auspicious east lord moon forest go
+
 ## mukta-m0-p05-v118
-budha+arka+indu+site jīve vārkṣe prāg+uttara+sthite
+Mercury sun moon Venus Jupiter tree east north standing
+
 ## mukta-m0-p05-v119
-eka+antarāsu tārāsu śeṣe ca aniṣṭa+karmaṇi
+one interval stars remainder and inauspicious action
+
 ## mukta-m0-p05-v120
-niṣadhaḥ nīla+gandha+ākhyaḥ śaṅgī+ketuḥ naga+adhipāḥ
+Nishadha blue scent named Shankha banner mountain lord
+
 ## mukta-m0-p05-v121
-nanda+ākhyaḥ malayaḥ vindhyaḥ ujjayantaḥ atha ṛkṣakaḥ
+Nanda named Malaya Vindhya Ujjayanta then Rikshaka
+
 ## mukta-m0-p05-v122
-yojanāni daśa eteṣām girīṇām nikaṭe vanam
+yojanas ten these mountains near forest
+
 ## mukta-m0-p05-v123
-etat+kṣetra+utthitāḥ ye tu pāṣāṇāḥ taravaḥ śubhāḥ
+this field risen those indeed stones trees auspicious
+
 ## mukta-m0-p05-v124
-sa+ācāryaḥ sādhakaḥ śilpi+janaiḥ parivataḥ śubhaiḥ
+with teacher practitioner artisan people surrounded auspicious
+
 ## mukta-m0-p05-v125
-dhyātvā adhaḥ prākṛtam tattvam śiva+tattva+mayīm mahīm
+meditating below natural principle Shiva principle filled earth
