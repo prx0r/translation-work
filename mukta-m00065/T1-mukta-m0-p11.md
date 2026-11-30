@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p11-v251
-[skull-bowl](karoṭaṃ) [garland-of-skulls](muṇḍamālaṃ) [and](ca) [snake-hood](kaṅkoṭaṃ) [sword-roar](khaḍgarāvaṇam)
-
+skull-bowl [skull-garland] and [hook] sword-roar
 ## mukta-m0-p11-v252
-[terrible-laugh-remnant](ghorāṭṭahāsamucchiṣṭaṃ) [growling](ghurghuraṃ) [evil-terror](duṣṭatrāsakam)
-
+terrible-laugh-remnant [growling] evil-frightening
 ## mukta-m0-p11-v253
-[death-bell](yamaghaṇṭaṃ) [and](ca) [spirit-invocation](bhūtāhvaṃ) [poison-division-born](viṣabhedamajātajam)
-
+yama-bell and [bhuta-call] poison-distinction unborn-born
 ## mukta-m0-p11-v254
-[again-hundred-division](punarlakṣavibhedana) [split](grabhinnaḥ) [scripture-collection](śāstrasaṅgrahaḥ)
-
+again-lakh-division [broken] scripture-collection
 ## mukta-m0-p11-v255
-[from-sages](ṛṣibhyo) [humans](mānuṣāḥ) [disciples](śiṣyāḥ) [all-scripture-descenders](sarvaśāstrāvatārakāḥ)
-
+from-sages men disciples all-scripture-descenders
 ## mukta-m0-p11-v256
-[thus](iti) [conventional](sāmayikaṃ) [declared](proktaṃ) [by-shiva](śambhunāgamapañcakam)
-
+thus conventional spoken shambhu-naga-five
 ## mukta-m0-p11-v257
-[single-bowl-eating](ekatrabhojanaṃ) [terrible](ghore) [left](vāme) [left-nectar](vāmāmṛtaṃ) [thus](tathā)
-
+single-bowl-food in-terrible left left-nectar likewise
 ## mukta-m0-p11-v258
-[should-practice](ācaret) [vows](samayān) [five](pañca) [who](yaḥ) [that](saḥ) [teacher](ācārya) [called](ucyate)
-
+should-practice vows five who that teacher called
 ## mukta-m0-p11-v259
-[that-certainly](tadavaśyaṃ) [indeed](hi) [to-be-done](kartavyamanyathā) [fall](patanaṃ) [would-be](bhavet)
-
+that-necessary indeed to-be-done otherwise fall becomes
 ## mukta-m0-p11-v260
-[six-rites](ṣaṭkarmāṇi) [indeed](tu) [to-be-done](kāryāṇi) [by-shiva-teacher](śivācāryeṇa) [not](no) [by-others](paraiḥ)
-
+six-acts indeed to-be-done by-shiva-teacher not by-others
 ## mukta-m0-p11-v261
-[initiation](dīkṣāṃ) [and](ca) [installation](sthāpanaṃ) [thus](ceti) [six-rites](ṣaṭkarmāṇi) [always](sadā) [of-teacher](guroḥ)
-
+initiation and installation etc six-acts always of-teacher
 ## mukta-m0-p11-v262
-[miles](krośān) [five](pañca) [abandoning](parityajya) [by-teacher-command](gurvādeśāttadācaret)
-
+leagues five abandoning by-teacher-command then-practice
 ## mukta-m0-p11-v263
-[practitioner](sādhakaḥ) [accomplishes](sādhayetsiddhirācāryo) [initiates](dīkṣayetpaśūn)
-
+practitioner accomplishes-success teacher initiates-beasts
 ## mukta-m0-p11-v264
-[installation-etc-rite](pratiṣṭhādikriyā) [of-him](tasya) [not](na) [from-recitation-only](pāṭhādagra) [birth](janmanaḥ)
-
+installation-etc-rite of-him not from-recitation-first birth
 ## mukta-m0-p11-v265
-[method](yuktiḥ) [indicated](saṃsūcyate) [some](kācidyā) [spoken](coktā) [supreme-lord](pārameśvare)
-
+method indicated some which said in-parameshvara
 ## mukta-m0-p11-v266
-[not-from-stone-etc](nāśmādau) [shiva-hood](śivatā) [there](tatra) [indeed](hyāṃśave) [far](dūrataḥ) [shiva](śivaḥ)
-
+not-stone-first shiva-ness there in-ray far shiva
 ## mukta-m0-p11-v267
-[untouchable](cāṇḍālo'sāvabhojyānnaḥ) [sinner](pātakī) [no](nātra) [doubt](saṃśayaḥ)
-
+chandala that inedible-food sinner no-doubt here
 ## mukta-m0-p11-v268
-[other-gotra](anyagotre) [kusha](kuśā) [fall](pātānnārakī) [would-be](syād) [twice-born-lowest](dvijādhamaḥ)
-
+other-gotra kusha fall hell-dweller becomes twice-born-lowest
 ## mukta-m0-p11-v269
-[linga-etc-installer](liṅgādisthāpakā) [those](ye) [and](ca) [those](te) [untouchable-equal](cāṇḍālasamā) [twice-born](dvijāḥ)
-
+page-34 linga-etc-establishers who and those chandala-equal twice-born
 ## mukta-m0-p11-v270
-[should-be-considered](mantavyo) [brahmin-like](vipravacchūdraḥ) [from-shudra-more-sinful](śūdrātpāpatarastu) [that](saḥ)
-
+to-be-regarded brahmin-like shudra shudra-than-more-sinful indeed he
 ## mukta-m0-p11-v271
-[by-conduct-accomplished](vṛttātsiddhā) [vasishtha-etc](vasiṣṭhādyā) [by-vyasa-spoken](vyāsenoktaṃ) [and](ca) [in-bharata](bhārate)
-
+from-conduct accomplished vasishtha-etc by-vyasa-said in-bharata
 ## mukta-m0-p11-v272
-[into-hell](narake) [falls](patati) [quickly](kṣipraṃ) [doer](kartā) [with-ancestors](svapitṛbhiḥ) [with](saha)
-
+in-hell falls quickly doer with-own-ancestors
 ## mukta-m0-p11-v273
-[own-brahminhood](svabrāhmaṇyaṃ) [gone](gataṃ) [their](teṣāṃ) [brahmin-killing](brahmahatyāṃ) [and](ca) [established](saṃsthitam)
-
+own-brahminhood gone their brahmin-killing and established
 ## mukta-m0-p11-v274
-[those](te) [cruel](krūrā) [destroyers](dhvaṃsakā) [known](jñeyā) [sacrificer-destruction-causing](yajamānakṣayāvahāḥ)
-
+they cruel destroyers known sacrifice-patron-destruction-bringing
 ## mukta-m0-p11-v275
-[gift-worship-etc-unworthy](dānārcanādyanarhaḥ) [would-be](syādvinaṣṭā) [brahmin-woman](brāhmaṇī) [as](yathā) [lost](naṣṭo) [brahmin](brāhmaṇo)
+gift-worship-etc-unworthy becomes destroyed brahmin-woman like-returning

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p10-v226
-prāvrājyāt (from renunciation) naśyate (is destroyed) pūrvaṃ (first) strī-yogāt (from union-with-woman) aparaṃ (afterwards) tathā (thus)
+[from-renunciation](prāvrājyāt) [perishes](naśyate) [first](pūrvaṃ) [from-woman-yoga](strīyogāt) [afterwards](aparaṃ) [thus](tathā)
 
 ## mukta-m0-p10-v227
-tri-karṇa-utthāḥ (three-eared-born) tri-karṇāḥ (three-eared) ca (and) tri-kapāna-ātma (three-skulled-self) karṇakāḥ (ear-ones)
+[three-ear-born](trikarṇotthāḥ) [three-ears](trikarṇāḥ) [ca](ca) [three-skulls-self](trikapānātma) [ear-makers](karṇakā)
 
 ## mukta-m0-p10-v228
-bhasma-aṅkuraḥ (ash-sprout) tu (but) kattha-osthaḥ (boast-lipped) tat-sutāḥ (his-sons) kauśika-ādayaḥ (Kausika-and-others)
+[ash-sprout](bhasmāṅkuraḥ) [tu](tu) [boaster](katthaḥ) [lip](osthaḥ) [his-sons](tatsutāḥ) [kauśika-etc](kauśikādayaḥ)
 
 ## mukta-m0-p10-v229
-rāṣṭra-kṣaya-karāḥ (kingdom-destruction-makers) hi (indeed) ete (these) ye (who) ca (and) paṣāṇḍinaḥ (heretics) narāḥ (men)
+[kingdom-decay-makers](rāṣṭrakṣayakarāḥ) [indeed](hi) [these](ete) [ye](ye) [ca](ca) [heretics](paṣāṇḍinaḥ) [men](narāḥ)
 
 ## mukta-m0-p10-v230
-śāstra-avalokanāt (from scripture-inspection) eva (indeed) caṇḍeśaḥ (Candesha) tasya (his) śāsakaḥ (ruler)
+[by-scripture-viewing](śāstrāvalokanāt) [eva](eva) [caṇḍeśa](caṇḍeśaḥ) [his](tasya) [ruler](śāsakaḥ)
 
 ## mukta-m0-p10-v231
-sa (he) yāti (goes) narakaṃ (to hell) sadyaḥ (immediately) yājñikaiḥ (with sacrificers) saha (with) daiśikaḥ (teacher)
+[he](sa) [goes](yāti) [hell](narakaṃ) [immediately](sadyaḥ) [with-sacrificers](yājñikaiḥ) [saha](saha) [teacher](daiśikaḥ)
 
 ## mukta-m0-p10-v232
-teṣām (their) ācaraṇāt (from conduct) nityam (always) ācāryaḥ (teacher) iti (thus) kīrtyate (is called)
+[by-their-conduct](teṣāmācaraṇāt) [always](nityam) [ācārya](ācāryaḥ) [iti](iti) [is-called](kīrtyate)
 
 ## mukta-m0-p10-v233
-tasmāt (therefore) na (not) mānavīṃ (human) buddhiṃ (mind) kārayet (should make) daiśikaṃ (teacher) prati (towards)
+[therefore](tasmāt) [na](na) [human](mānavīṃ) [intellect](buddhiṃ) [should-make](kārayet) [towards-teacher](daiśikaṃ) [prati](prati)
 
 ## mukta-m0-p10-v234
-pañca-vaktrāṇi (five-faces) devasya (of god) pañca-āgama-vivṛddhaye (for five-agama-growth)
+[five-faces](pañcavaktrāṇi) [of-god](devasya) [for-five-āgama-growth](pañcāgamavivṛddhaye)
 
 ## mukta-m0-p10-v235
-dīptaṃ (blazing) sūkṣmaṃ (subtle) ca (and) sāhasraṃ (thousandfold) aṃśuma (ray) su-prabhaṃ (well-radiant) daśa (ten)
+[blazing](dīptaṃ) [subtle](sūkṣmaṃ) [ca](ca) [terrible](sāhasram) [ray](aṃśum) [suprabha](suprabhaṃ) [ten](daśa)
 
 ## mukta-m0-p10-v236
-vijayaṃ (victory) pārama-aiśvaryaṃ (supreme-lordship) niśvāsa-udgīta-saṃjñakam (breath-song-named)
+[victory](vijayaṃ) [supreme-lordship](pāramaiśvaryaṃ) [exhalation-song-named](niśvāsodgītasaṃjñakam)
 
 ## mukta-m0-p10-v237
-narasiṃhaṃ (Narasimha) candra-hāsaṃ (moon-smile) vīraṃ (hero) svāyambhu-rauravaṃ (Svayambhu-Raurava)
+[narasiṃha](narasiṃhaṃ) [candrahāsa](candrahāsaṃ) [vīra](vīraṃ) [svāyambhu](svāyambhu) [aurava](auravam)
 
 ## mukta-m0-p10-v238
-rudra-bhedāḥ (Rudra-types) samākhyātāḥ (are declared) daśa-aṣṭādaśa (ten-eighteen) ca (and) ūrdhvagāḥ (upward-going)
+[rudra-types](rudrabhedāḥ) [declared](samākhyātāḥ) [ten-eighteen](daśāṣṭādaśa) [or-upward](cordhvagāḥ)
 
 ## mukta-m0-p10-v239
-pañca-bhūta (five-elements) vibhāgaṃ (division) ca (and) śūnya-bheda (void-difference) vinirṇayam (determination)
+[five-elements](pañcabhūta) [division](vibhāgaṃ) [ca](ca) [void-difference](śūnyabheda) [determination](vinirṇayam)
 
 ## mukta-m0-p10-v240
-kambojaṃ (Kamboja) kambalaṃ (Kambala) kaṅkaṃ (Kanka) kāla-kuṇḍaṃ (Kala-kunda) kaṭāhakam (Katahaka)
+[kamboja](kambojaṃ) [kambala](kambalaṃ) [kaṅka](kaṅkaṃ) [kālakuṇḍa](kālakuṇḍaṃ) [kaṭāhaka](kaṭāhakam)
 
 ## mukta-m0-p10-v241
-gāruḍasya (of Garuda) tu (but) ime (these) bhedāḥ (types) aṣṭāviṃśatiḥ (twenty-eight) īritāḥ (declared)
+[of-gāruḍa](gāruḍasya) [tu](tu) [these](ime) [divisions](bhedāḥ) [twenty-eight](aṣṭāviṃśatiḥ) [declared](īritāḥ)
 
 ## mukta-m0-p10-v242
-asitāṅgaṃ (Asitanga) ruruṃ (Ruru) ca (and) eva (indeed) kapālīśaṃ (Kapalisha) samuccayam (collection)
+[asitāṅga](asitāṅgaṃ) [ruru](ruruṃ) [ca](ca) [eva](eva) [kapālīśa](kapālīśaṃ) [collection](samuccayam)
 
 ## mukta-m0-p10-v243
-bhīmāṅgaṃ (Bhimanga) ḍāmarārāvaṃ (Damararava) bhīmaṃ (Bhima) vetāla-mardakam (Vetala-crusher)
+[bhīmāṅga](bhīmāṅgaṃ) [ḍāmarārāva](ḍāmarārāvaṃ) [bhīma](bhīmaṃ) [vetālamardaka](vetālamardakam)
 
 ## mukta-m0-p10-v244
-triśiraṃ (Trishira) ca (and) eka-pādaṃ (one-footed) tu (but) siddha-yogeśvarī-matam (Siddha-Yogeshvari-opinion)
+[triśira](triśiraṃ) [ca](ca) [ekapāda](ekapādaṃ) [tu](tu) [siddhayogeśvarī-mata](siddhayogeśvarīmatam)
 
 ## mukta-m0-p10-v245
-viśvarikaṇṭha (Vishvarikantha) saṅkocaṃ (contraction) tilaka-udyāna-bhairavam (Tilaka-garden-Bhairava)
+[viśvarikaṇṭha](viśvarikaṇṭha) [saṅkoca](saṅkocaṃ) [tilaka-garden-bhairava](tilakodyānabhairavam)
 
 ## mukta-m0-p10-v246
-catuḥ-ṣaṣṭi-pramāṇāni (sixty-four-measures) dakṣiṇa-āsya (south-face) adbhavāni (born) ca (and)
+[sixty-four](catuḥṣaṣṭi) [measure](pramāṇāni) [from-south-face](dakṣiṇāsyāt) [bhavāni](bhavāni) [ca](ca)
 
 ## mukta-m0-p10-v247
-kara-pūjā-vidhānaṃ (hand-worship-rite) tu (but) vīṇā-tantraṃ (Vina-tantra) tat-uttaram (that-after)
+[hand-worship-rite](karapūjāvidhānaṃ) [tu](tu) [vīṇā-tantra](vīṇātantraṃ) [that-after](taduttaram)
 
 ## mukta-m0-p10-v248
-siddha-nitya-udayaṃ (Siddha-eternal-rise) jyeṣṭhaṃ (eldest) cintāmaṇi-mahodayam (Cintamani-great-rise)
+[siddha-nitya-udaya](siddhanityodayaṃ) [jyeṣṭha](jyeṣṭhaṃ) [cintāmaṇi-mahodaya](cintāmaṇimahodayam)
 
 ## mukta-m0-p10-v249
-ānanda-rudra-bhadra-ākhyaṃ (Ananda-Rudra-Bhadra-named) kiṅkaraṃ (servant) kiṅkara-anugam (servant-follower)
+[ānanda-rudra-bhadra-named](ānandarudrabhadrākhyaṃ) [kiṅkara](kiṅkaraṃ) [kiṅkara-anuga](kiṅkarānugam)
 
 ## mukta-m0-p10-v250
-vāmadaṃ (Vamada) vāmadeva-uktaṃ (Vamadeva-spoken) catur-viṃśati-bhedagam (twenty-four-type-going)
+[vāmada](vāmadaṃ) [vāmadeva-spoken](vāmadevoktaṃ) [twenty-four-divisions](caturviṃśatibhedagam)
