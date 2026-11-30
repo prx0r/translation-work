@@ -19,8 +19,12 @@
 "quick_gloss": "without"
 },
 {
-"surface": "sidhyenna",
-"quick_gloss": "succeeds-not"
+"surface": "sidhyet",
+"quick_gloss": "is-accomplished"
+},
+{
+"surface": "na",
+"quick_gloss": "not"
 },
 {
 "surface": "kathañcana",
@@ -41,19 +45,23 @@
 "tokens": [
 {
 "surface": "parasya",
-"quick_gloss": "of-supreme"
+"quick_gloss": "of-another"
 },
 {
-"surface": "apara+niṣṭhatvāt",
-"quick_gloss": "non-establishment"
+"surface": "aparaniṣṭhatvāt",
+"quick_gloss": "limitation"
 },
 {
-"surface": "na+tvaikyaṃ",
-"quick_gloss": "not-unity"
+"surface": "na",
+"quick_gloss": "not"
 },
 {
-"surface": "cit+jaḍa+ātmanoḥ",
-"quick_gloss": "conscious-inert-selves"
+"surface": "tvaikyaṃ",
+"quick_gloss": "unity"
+},
+{
+"surface": "cijjaḍātmanoḥ",
+"quick_gloss": "consciousness-matter"
 }
 ]
 },
@@ -65,7 +73,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sva+ullekha+rekhā+saṃsthānaṃ",
+"surface": "svollekharekhāsaṃsthānaṃ",
 "quick_gloss": "self-drawn-line-form"
 },
 {
@@ -77,7 +85,7 @@
 "quick_gloss": "independent"
 },
 {
-"surface": "cit+ātmakam",
+"surface": "cidātmakam",
 "quick_gloss": "conscious-natured"
 }
 ]
@@ -90,16 +98,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "indriya+dvārataḥ",
+"surface": "indriyadvārataḥ",
 "quick_gloss": "sense-door"
 },
 {
 "surface": "paścād",
-"quick_gloss": "afterwards"
+"quick_gloss": "after"
 },
 {
-"surface": "bhāva+ābhāsaḥ",
-"quick_gloss": "appearance-of-beings"
+"surface": "bhāvābhāsaḥ",
+"quick_gloss": "appearance"
 },
 {
 "surface": "pravartate",
@@ -115,8 +123,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tad+atra",
-"quick_gloss": "that-here"
+"surface": "tad",
+"quick_gloss": "that"
+},
+{
+"surface": "atra",
+"quick_gloss": "here"
 },
 {
 "surface": "yāvat",
@@ -124,15 +136,15 @@
 },
 {
 "surface": "guruṇā",
-"quick_gloss": "by-guru"
+"quick_gloss": "by-teacher"
 },
 {
 "surface": "viśvasya",
 "quick_gloss": "of-universe"
 },
 {
-"surface": "udaya+saṃsthitiḥ",
-"quick_gloss": "rising-establishment"
+"surface": "udayasaṃsthitiḥ",
+"quick_gloss": "arising-establishment"
 }
 ]
 },
@@ -156,8 +168,12 @@
 "quick_gloss": "of-cakras"
 },
 {
-"surface": "svarūpa+pratipādanam",
-"quick_gloss": "own-form-indication"
+"surface": "svarūpa",
+"quick_gloss": "own-form"
+},
+{
+"surface": "pratipādanam",
+"quick_gloss": "indication"
 }
 ]
 },
@@ -169,8 +185,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "āraghaṭṭa+ghaṭī+yantra+nyāyena",
-"quick_gloss": "water-wheel-contrivance"
+"surface": "āraghaṭṭaghaṭīyantranyāyena",
+"quick_gloss": "waterwheel-pot-wheel-contrivance"
 },
 {
 "surface": "etāvataḥ",
@@ -190,8 +206,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "aneka+krama+yogena",
-"quick_gloss": "by-many-steps-union"
+"surface": "anekakramayogena",
+"quick_gloss": "by-one-sequence"
 },
 {
 "surface": "api",
@@ -215,15 +231,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śūnyāt+ārabhya",
+"surface": "śūnyād",
 "quick_gloss": "from-void"
 },
 {
-"surface": "deha+antaṃ",
+"surface": "dehāntaṃ",
 "quick_gloss": "to-body-end"
 },
 {
-"surface": "saṅkoca+ātmā",
+"surface": "saṅkocātmā",
 "quick_gloss": "contraction-natured"
 },
 {
@@ -231,7 +247,7 @@
 "quick_gloss": "indeed"
 },
 {
-"surface": "yo+agrataḥ",
+"surface": "yo'grataḥ",
 "quick_gloss": "who-before"
 }
 ]
@@ -244,8 +260,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tad+atra",
-"quick_gloss": "that-here"
+"surface": "tad",
+"quick_gloss": "that"
+},
+{
+"surface": "atra",
+"quick_gloss": "here"
 },
 {
 "surface": "yāvat",
@@ -256,8 +276,8 @@
 "quick_gloss": "saṃsāra"
 },
 {
-"surface": "tad+tad+rūpatayā",
-"quick_gloss": "in-that-form"
+"surface": "tattadrūpatayā",
+"quick_gloss": "in-various-forms"
 },
 {
 "surface": "sthitaḥ",
@@ -277,20 +297,20 @@
 "quick_gloss": "not"
 },
 {
-"surface": "bhāva+tyāgataḥ",
-"quick_gloss": "by-abandonment-of-being"
+"surface": "bhāvatyāgataḥ",
+"quick_gloss": "by-abandonment-of-bhāva"
 },
 {
-"surface": "muktiḥ",
+"surface": "muktir",
 "quick_gloss": "liberation"
 },
 {
-"surface": "na+api",
+"surface": "na",
 "quick_gloss": "nor"
 },
 {
-"surface": "bhāva+upabhogataḥ",
-"quick_gloss": "by-enjoyment-of-being"
+"surface": "bhāvopabhogataḥ",
+"quick_gloss": "by-enjoyment-of-bhāva"
 }
 ]
 },
@@ -306,15 +326,19 @@
 "quick_gloss": "by-non-grasping"
 },
 {
-"surface": "āgrahāt+vā",
-"quick_gloss": "or-by-grasping"
+"surface": "āgrahād",
+"quick_gloss": "by-grasping"
+},
+{
+"surface": "vā",
+"quick_gloss": "or"
 },
 {
 "surface": "kasyacit",
 "quick_gloss": "of-anyone"
 },
 {
-"surface": "na+api",
+"surface": "na",
 "quick_gloss": "not"
 },
 {
@@ -331,15 +355,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "yad+apekṣā+vaśāt",
-"quick_gloss": "by-whose-dependence"
+"surface": "yadapekṣāvaśāt",
+"quick_gloss": "on-whose-dependence"
 },
 {
 "surface": "sarvāḥ",
 "quick_gloss": "all"
 },
 {
-"surface": "saṃsāra+anya",
+"surface": "saṃsāronyā",
 "quick_gloss": "saṃsāra-other"
 },
 {
@@ -356,11 +380,11 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "saṅkoca+dalanā+abhyāsāt",
-"quick_gloss": "by-practice-of-crushing-contraction"
+"surface": "saṅkocadalanābhyāsād",
+"quick_gloss": "by-practice-of-contraction-breaking"
 },
 {
-"surface": "vāsanā+ālaya+bhūmi+gam",
+"surface": "vāsanālayabhūmigam",
 "quick_gloss": "to-vasanā-ground"
 }
 ]
@@ -373,8 +397,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "vṛnda+kramasya",
-"quick_gloss": "of-swarm-sequence"
+"surface": "vṛndakramasya",
+"quick_gloss": "of-vṛnda-sequence"
 },
 {
 "surface": "saṃsthānaṃ",
@@ -382,10 +406,10 @@
 },
 {
 "surface": "kathyate",
-"quick_gloss": "is-told"
+"quick_gloss": "is-said"
 },
 {
-"surface": "guru+anugrahāt",
+"surface": "gurvanugrahāt",
 "quick_gloss": "by-guru-grace"
 }
 ]
@@ -403,19 +427,19 @@
 },
 {
 "surface": "bhāvaḥ",
-"quick_gloss": "being"
+"quick_gloss": "bhāva"
 },
 {
 "surface": "sahasā",
 "quick_gloss": "suddenly"
 },
 {
-"surface": "sva+svarūpe",
+"surface": "svasvarūpe",
 "quick_gloss": "in-own-form"
 },
 {
 "surface": "vicīyate",
-"quick_gloss": "is-discerned"
+"quick_gloss": "is-investigated"
 }
 ]
 },
@@ -435,8 +459,8 @@
 "quick_gloss": "are-indicated"
 },
 {
-"surface": "cārvāka+advaya+vādibhiḥ",
-"quick_gloss": "by-cārvāka-non-dualists"
+"surface": "cārvākādvayavādibhiḥ",
+"quick_gloss": "by-cārvāka-advaita"
 }
 ]
 },
@@ -452,8 +476,8 @@
 "quick_gloss": "by-them"
 },
 {
-"surface": "jaḍāḥ",
-"quick_gloss": "inert"
+"surface": "jaḍā",
+"quick_gloss": "matter"
 },
 {
 "surface": "vipralamyante",
@@ -477,16 +501,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "mahānaya+upadeśena",
-"quick_gloss": "by-great-path-teaching"
+"surface": "mahānayopadeśena",
+"quick_gloss": "by-great-naya-teaching"
 },
 {
 "surface": "pātyete",
-"quick_gloss": "are-thrown"
+"quick_gloss": "are-thrown-down"
 },
 {
-"surface": "sva+para+avadhaḥ",
-"quick_gloss": "self-other-destruction"
+"surface": "svaparāvadhaḥ",
+"quick_gloss": "self-other-boundary"
 }
 ]
 },
@@ -502,7 +526,7 @@
 "quick_gloss": "stands"
 },
 {
-"surface": "saṅkoca+saṃskāraḥ",
+"surface": "saṅkocasaṃskāraḥ",
 "quick_gloss": "contraction-impression"
 },
 {
@@ -531,12 +555,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sarva+āgraha+grāha+vaśāt",
+"surface": "sarvāgrahagrāhavaśāt",
 "quick_gloss": "by-all-grasping-grasper-power"
 },
 {
-"surface": "jīvan+muktiḥ",
-"quick_gloss": "living-liberation"
+"surface": "jīvanmuktiḥ",
+"quick_gloss": "jīvanmukti"
 },
 {
 "surface": "prakāśate",
@@ -552,8 +576,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "avikalpa+vikalpa+ātma+sthairya+rūpatayā",
-"quick_gloss": "non-conceptual-conceptual-self-steadiness-form"
+"surface": "avikalpavikalpātmasthairyarūpatayā",
+"quick_gloss": "non-conceptual-conceptual-nature"
 },
 {
 "surface": "punaḥ",
@@ -569,8 +593,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nānā+vidha+āgraha+granthi+vāsanā+vedha+bṛṃhitaḥ",
-"quick_gloss": "various-grasping-knot-vasanā-piercing-strengthened"
+"surface": "nānāvidhāgrahagranthivāsanāvedhabṛṃhitaḥ",
+"quick_gloss": "by-various-grasping-knot-vasanā-piercing-strengthened"
 }
 ]
 },
@@ -586,7 +610,7 @@
 "quick_gloss": "therefore"
 },
 {
-"surface": "saṃhāra+rūpaḥ",
+"surface": "saṃhārarūpaḥ",
 "quick_gloss": "dissolution-form"
 },
 {
@@ -615,12 +639,12 @@
 "quick_gloss": "therefore"
 },
 {
-"surface": "svarūpa+dārḍhyena",
+"surface": "svarūpadārḍhyena",
 "quick_gloss": "own-form-firmness"
 },
 {
-"surface": "sarva+āvaraṇa+bhedinā",
-"quick_gloss": "all-covering-breaking"
+"surface": "sarvāvaraṇabhedinā",
+"quick_gloss": "all-covering-breaker"
 }
 ]
 }
