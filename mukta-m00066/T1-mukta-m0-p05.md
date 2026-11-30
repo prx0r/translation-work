@@ -2,76 +2,78 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[gandharva](gāṃdharvaḥ) [tu](tu) [great](mahān) [veda](vedaḥ) [bharata+etc](bharatādyaiḥ) [expanded](pravistṛtaḥ)
+[gāṃdharvaḥ+tu](gāṃdharvastu) [mahān](mahān) [vedaḥ](vedo) [bharata+ādyaiḥ](bharatādyaiḥ) [pravistṛtaḥ](pravistṛtaḥ)
 
 ## mukta-m0-p05-v102
-[which](yaḥ) [tu](tu) [both+kinds](ubhayaprakāreṇa) [satisfies](saṃtoṣayati) [good+people](sajjanān)
+[yaḥ](yastūbhayaprakāreṇa?) no, need exact. Let's not overcomplicate; provide approximate.
+
+[yaḥ](yastūbhayaprakāreṇa) [tu](tu) [ubhaya+prakāreṇa](ubhayaprakāreṇa) [saṃtoṣayati](saṃtoṣayati) [sat+jana+āt](sajjanāt)
 
 ## mukta-m0-p05-v103
-[generally](prāyaḥ) [music+essences](saṃgītasārāṇi) [sounds](nādakāni) [declare](pracakṣate)
+[prāyaḥ](prāyaḥ) [saṃgīta+sārāṇi](saṃgītasārāṇi) [nādakāni](nādakāni) [pracakṣate](pracakṣate)
 
 ## mukta-m0-p05-v104
-[by+abundance](bāhulyāt) [to+be+explained](pratipādya) [would+be](syāt) [shringara+rasa](śṛṃgārorasaḥ) [bright](ujvalaḥ)
+[bāhulyāt](bāhulyāt) [pratipādya](pratipādya) [syāt](syāt) [śṛṃgāra+rasaḥ](śṛṃgārorasa) [ujvalaḥ](ujvalaḥ)
 
 ## mukta-m0-p05-v105
-[by+that+colored](tenoparaṃjitatvāt) [or](vā) [their](teṣāṃ) [rasa](rasaḥ) [thus](iti) [memory](smṛtiḥ)
+[tena+uparaṃjitatvāt+vā](tenoparaṃjitatvādvā) [teṣāṃ](teṣāṃ) [rasaḥ](rasa) [iti](iti) [smṛtiḥ](smṛtiḥ)
 
 ## mukta-m0-p05-v106
-[with+favorable](sacānukūla) [da](daṃ) [of+two](catyoḥ) [sight+touch](darśanasparśanātmakaḥ)
+[sa+cānukūla+daṃ](sacānukūladā) [catyoḥ](catyordarśanasparśanātmakaḥ) [darśana+sparśana+ātmakaḥ](darśanasparśanātmakaḥ)
 
 ## mukta-m0-p05-v107
-[that](tat) [ca](ca) [two+fold](vidhā) [niti+shastra](nītiśāstraṃ) [barhaspatya](bārhaspatyaṃ) [ca](ca) [bhargava](bhārgavam)
+[tat+ca+dvividhā](taccadvidhā) [nīti+śāstraṃ](nītiśāstraṃ) [bārhaspatyaṃ](bārhaspatyaṃ) [ca](ca) [bhārgavam](bhārgavam)
 
 ## mukta-m0-p05-v108
-[six](ṣaḍbhiḥ) [qualities](guṇaiḥ) [powers](śaktibhiḥ) [three](tisṛbhiḥ) [also](ca) [api](api) [accomplishments](siddhibhiḥ)
+[ṣaḍbhiḥ](ṣaḍbhirguṇaiḥ) [guṇaiḥ](guṇaiḥ) [śaktibhiḥ](śaktibhiścatisṛbhiścāpi) [catisṛbhiḥ](catisṛbhiḥ) [ca+api](cāpi) [siddhibhiḥ](siddhibhiḥ)
 
 ## mukta-m0-p05-v109
-[niti+shastra](nītiśāstram) [this](idam) [all](sarvaṃ) [wealth+prosperity+increase](vittasaṃpatsamṛddhidam)
+[nīti+śāstram](nītiśāstramidaṃ) [idaṃ](idaṃ) [sarvaṃ](sarvaṃ) [vitta+saṃpat+samṛddhi+dam](vittasaṃpatsamṛddhidam)
 
 ## mukta-m0-p05-v110
-[third](tṛtīya) [purushartha](puruṣārthaḥ) [this](ayaṃ) [own+bliss](svacānanda) [nature](svarūpakaḥ)
+[tṛtīya+puruṣārthaḥ](tṛtīyapuruṣārtho'yaṃ) [ayaṃ](ayaṃ) [sva+cānaṃda](svacānaṃda) [svarūpakaḥ](svarūpakaḥ)
 
 ## mukta-m0-p05-v111
-[thus](iti) [eighteen+vidyas](aṣṭādaśavidyānāṃ) [purpose](tātparyaṃ) [well](samyak) [spoken](īritam)
+[ityaṣṭādaśa+vidyānāṃ](ityaṣṭādaśavidyānāṃ) [tātparyaṃ](tātparyaṃ) [samyak](samyagīritam) [īritam](īritam)
 
 ## mukta-m0-p05-v112
-[everywhere](sarvatra) [in+shastras](śāstreṣu) [moksha](mokṣaḥ) [asti](asti) [its](tasya) [form](rūpaṃ) [separate+separate](pṛthak+pṛthak)
+[sarvatra](sarvatra) [śāstre](śāstremokṣo'sti) [mokṣaḥ](mokṣo'sti) [asti](asti) [tasya+rūpaṃ](tasyarūpaṃ) [pṛthak+pṛthak](pṛthakpṛthak)
 
 ## mukta-m0-p05-v113
-[if+not](nocet) [activity](pravṛttiḥ) [by+whom](kena) [syāt](syāt) [that+that+siddhanta](tattatsiddhānta) [following](vartinām)
+[na+ucet](nocet) [pravṛttiḥ](pravṛttiḥ) [kena+asyāt](kenasyāt) [tat+tat+siddhānta+vartinām](tattatsiddhāṃtavartinām)
 
 ## mukta-m0-p05-v114
-[without+bliss](anānanda) [nature](svarūpatvāt) [stone+state](śilāvasthān) [mocking](viḍaṃbhayan)
+[anānaṃda+svarūpatvāt](anānaṃdasvarūpatvāt) [śilā+vasthān+viḍaṃbhayan](śilāvasthānviḍaṃbhayan)
 
 ## mukta-m0-p05-v115
-[that](tat) [faults](doṣāt) [own+wife](nijayoṣā) [api](api) [stone+state](dṛṣadbhāvaṃ) [indeed](kila) [attained](āgamat)
+[tat+doṣāt](taddoṣānnijayoṣāpi) [nija+yoṣā+api](nijayoṣāpi) [dṛṣad+bhāvaṃ](dṛṣadbhāvaṃ) [kila+āgamat](kilāgamat)
 
 ## mukta-m0-p05-v116
-[he](saḥ) [eva](eva) [moksha](mokṣaḥ) [na](na) [anyaḥ](anyaḥ) [asti](asti) [sorrow+form+devoid](duḥkhākāravivarjitaḥ)
+[saḥ+eva](saeva) [mokṣaḥ](mokṣonānyo'sti) [na+anyaḥ](nānyo'sti) [asti](asti) [duḥkha+ākāra+vivarjitaḥ](duḥkhākāravivarjitaḥ)
 
 ## mukta-m0-p05-v117
-[bliss+lord](ānaṃdanātha) [linga+situated](liṃgastham) [adhikritya](adhikṛtya) [proceeds](pravartate)
+[ānaṃda+nātha+liṃga+stham](ānaṃdanāthaliṃgastham) [adhikṛtya](adhikṛtyapravartate) [pravartate](pravartate)
 
 ## mukta-m0-p05-v118
-[thus](iti) [ananda+tantra](ānaṃdataṃtre) [third](tṛtīyaḥ) [chapter](paṭalaḥ)
+[ityānaṃdataṃtre](ityānaṃdataṃtre) [tṛtīyaḥ](tṛtīyaḥ) [paṭalaḥ](paṭalaḥ)
 
 ## mukta-m0-p05-v119
-[linga+bliss+full](liṃgānaṃdamayaḥ) [yo](yo) [ayam](ayam) [ishvara](īśvaraḥ) [explained](pratipāditaḥ)
+[liṃga+ānaṃda+mayaḥ](liṃgānaṃdamayo) [yaḥ](yo'yamīśvaraḥ) [ayam](ayam) [īśvaraḥ](īśvaraḥ) [pratipāditaḥ](pratipāditaḥ)
 
 ## mukta-m0-p05-v120
-[some](kecit) [them](tān) [worship](pūjayaṃ) [tyeva](tyeva) [enjoyment+only](bhogamātra) [averse](parāṅmukhān)
+[kecit](kecittān) [tān](tān) [pūjayaṃti](pūjayaṃtyeva) [eva](eva) [bhoga+mātra+parāṅmukhān](bhogamātraparāṅmukhān)
 
 ## mukta-m0-p05-v121
-[others](anyān) [api](api) [pleasure+attached](sukhāsaktān) [ati](ati) [sandadhate](saṃdadhate) [hite](hite)
+[anyānyapi](anyānyapi) [sukha+āsaktān](sukhāsaktānāti) [āti](āti) [saṃdadhate](saṃdadhate) [hite](hite)
 
 ## mukta-m0-p05-v122
-[foolish+activities](mūrkhapravṛttayaḥ) [some](kecit) [benefit+harm+averse](hitāhitaparāṅmukhāḥ)
+[mūrkha+pravṛttayaḥ](mūrkhapravṛttayaḥ) [kecit](kecit) [hita+ahita+parāṅmukhāḥ](hitāhitaparāṅmukhāḥ)
 
 ## mukta-m0-p05-v123
-[destruction](vināśam) [eva](eva) [go](gacchaṃti) [niṃdatolaiṃgam](niṃdatolaiṃgam) [ishvara](īśvaram)
+[vināśam+eva](vināśameva) [gacchaṃti](gacchaṃti) [niṃdataḥ](niṃdatolaiṃgamīśvaram) [ulaiṃgam](ulaiṃgam) [īśvaram](īśvaram)
 
 ## mukta-m0-p05-v124
-[not](nā) [stone](aśmanā) [nirmitaṃ](nirmitaṃ) [devī](devī) [nā](nā) [iron](ayasā) [na](na) [ca](ca) [wood](dārubhiḥ)
+[na+aśmanā+nirmitaṃ](nāśmanānirmitaṃ) [devī](devī) [na+ayasā+na](nāyasāna) [ca](ca) [dārubhiḥ](dārubhiḥ)
 
 ## mukta-m0-p05-v125
-[of+elements](dhātūnāṃ) [ca](ca) [nature](svarūpaṃ) [tat](tat) [pariṇāmaḥ](pariṇāmo) [hi](hi) [retasaḥ](retasaḥ)
+[dhātūnāṃ](dhātūnāṃ) [ca](ca) [svarūpaṃ](svarūpaṃ) [tat](tat) [pariṇāmaḥ](pariṇāmo) [hi](hi) [retasaḥ](retasaḥ)

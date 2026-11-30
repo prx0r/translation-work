@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p78-v1926
-[rāṣṭre](rāṣṭre) [subhikṣa](subhikṣam) [ārogya](ārogyaṃ) [kuryāt](kuryāt) [caurādi](caurādi) [nāśana](nāśanan)
+[in-kingdom](rāṣṭre) [abundant-food-and-health](subhikṣamārogyaṃ) [make](kuryāt) [thief-etc-destruction](caurādināśanam)
 
 ## mukta-m0-p78-v1927
-[sthāpaka](sthāpakasya) [sadā](sadā) [vṛddhi](vṛddhir) [ye](ye) [ca](ca) [tatropajīvin](tatropajīvinaḥ)
+[establisher](sthāpakasya) [always](sadā) [increase](vṛddhiḥ) [those-who-live-there](tatropajīvinaḥ)
 
 ## mukta-m0-p78-v1928
-[śilpin](śilpinaḥ) [karmakartṛ](karmakartāraḥ) [sarva](sarve) [yānti](yānti) [śivālaya](śivālayam)
+[artisans](śilpinaḥ) [work-doers](karmakartāraḥ) [all](sarve) [go](yānti) [to-shiva-temple](śivālayam)
 
 ## mukta-m0-p78-v1929
-[bhuktimuktiprada](bhuktimuktipradaṃ) [jñeya](jñeyam) [anyathā](anyathā) [tu](tu) [viparyaya](viparyayaḥ)
+[enjoyment-and-liberation-giving](bhuktimuktipradaṃ) [to-be-known](jñeyam) [otherwise](anyathā) [reversal](viparyayaḥ)
 
 ## mukta-m0-p78-v1930
-[tataḥ](tataś) [caṇḍeśvara](caṇḍeśvaraṃ) [deva](devaṃ) [sthāpayet](sthāpayed) [vidhinā](vidhinā) [guru](guruḥ)
+[then](tataḥ) [caṇḍeśvara](caṇḍeśvaram) [god](devaṃ) [establish](sthāpayet) [by-rite](vidhinā) [guru](guruḥ)
 
 ## mukta-m0-p78-v1931
-[rocanā](rocanayā) [akṣirogaghna](akṣirogaghnaḥ) [phalijyā](phalijyāṃ) [ca](ca) [priyaṅkara](priyaṅkaraḥ)
+[with-rocanā](rocanayā) [eye-disease-destroying](akṣirogaghnaḥ) [with-phalijyā](phalijyāṃ) [dear](priyaṅkaraḥ)
 
 ## mukta-m0-p78-v1932
-[nāgapuṣpa](nāgapuṣpaṃ) [subhikṣa](subhikṣāya) [saptāha](saptāhaṃ) [ca](ca) [phala](phalaṃ) [kramāt](kramāt)
+[nāgapuṣpa](nāgapuṣpaṃ) [for-abundance](subhikṣāya) [seven-days](saptāhaṃ) [fruit](phalaṃ) [in-order](kramāt)
 
 ## mukta-m0-p78-v1933
-[candanāgurukapūrakuṅkuma](candanāgurukapūrakuṅkumādyaiś) [ca](ca) [lepana](lepanam)
+[with-sandal-aloes-camphor-saffron-etc](candanāgurukapūrakuṅkumādyaiḥ) [anointing](lepanam)
 
 ## mukta-m0-p78-v1934
-[aja](ajena) [rocanā](rocanāṃ) [ca](ca) [eva](eva) [darpaṇa](darpaṇaṃ) [puruṣa](puruṣeṇa) [tu](tu)
+[with-goat](ajena) [rocanā](rocanāṃ) [and](ca) [eva](eva) [mirror](darpaṇaṃ) [by-man](puruṣeṇa) [tu](tu)
 
 ## mukta-m0-p78-v1935
-[kaṭaka](kaṭakaṃ) [kaṭisūtra](kaṭisūtraṃ) [ca](ca) [paṭṭabandha](paṭṭabandhaṃ) [ca](ca) [yadbhavet](yadbhavet)
+[bracelet](kaṭakaṃ) [waist-cord](kaṭisūtraṃ) [ca](ca) [silk-band](paṭṭabandhaṃ) [ca](ca) [whatever](yadbhavet)
 
 ## mukta-m0-p78-v1936
-[kvacit](kvacit) [tena](tena) [eva](eva) [guhya](guhyair) [vā](vā) [sarvāṇi](sarvāṇyetāni) [dāyayet](dāyayet)
+[sometimes](kvacit) [by-that](tena) [eva](eva) [or-by-secret-things](guhyairvā) [all-these](sarvāṇyetāni) [give](dāyayet)
 
 ## mukta-m0-p78-v1937
-[praṇamya](praṇamya) [daṇḍavad](daṇḍavad) [bhamau](bhamau) [śanais](śanair) [gacchet](gacchet) [pradakṣiṇa](pradakṣiṇam)
+[bowing](praṇamya) [staff-like](daṇḍavad) [bhamau](bhamau) [slowly](śanair) [go](gacchet) [circumambulate](pradakṣiṇam)
 
 ## mukta-m0-p78-v1938
-[sukṛta](sukṛtaṃ) [duṣkṛta](duṣkṛtaṃ) [vā](vā) [api](api) [ajñānāt](ajñānāt) [jñānataḥ](jñānataḥ) [kṛta](kṛtam)
+[good-deed](sukṛtaṃ) [bad-deed](duṣkṛtaṃ) [vā](vā) [api](api) [from-ignorance](ajñānāt) [from-knowledge](jñānataḥ) [done](kṛtam)
 
 ## mukta-m0-p78-v1939
-[tasmin](tasminkāle) [kāle](kāle) [pradātavyā](pradātavyā) [dakṣiṇā](dakṣiṇā) [śivayogin](śivayogine)
+[at-that-time](tasminkāle) [to-be-given](pradātavyā) [fee](dakṣiṇā) [to-shiva-yogin](śivayogine)
 
 ## mukta-m0-p78-v1940
-[putrakāya](putrakāyārdhato) [ardhataḥ](ardhataḥ) [deyā](deyā) [samayin](samayibhyaś) [ca](ca) [pādikā](pādikā)
+[to-sons](putrakāyā) [half](ardhato) [deyā](deyā) [to-initiates](samayibhyaḥ) [ca](ca) [pādikā](pādikā)
 
 ## mukta-m0-p78-v1941
-[yathāśakti](yathāśakti) [dvijāti](dvijātibhyo) [dadyāt](dadyāt) [dāna](dānaṃ) [yathāvidhi](yathāvidhi)
+[according-to-ability](yathāśakti) [to-twice-born](dvijātibhyaḥ) [give](dadyāt) [gift](dānaṃ) [as-prescribed](yathāvidhi)
 
 ## mukta-m0-p78-v1942
-[tauryika](tauryikān) [gāyaka](gāyakān) [nartṛ](nartṛn) [nādya](nādyena) [tu](tu) [toṣayet](toṣayet)
+[musicians](tauryikān) [singers](gāyakān) [dancers](nartṛn) [with-sound](nādyena) [tu](tu) [satisfy](toṣayet)
 
 ## mukta-m0-p78-v1943
-[ekarātra](ekarātraṃ) [trirātra](trirātraṃ) [vā](vā) [saptarātra](saptarātram) [atha](athāpi) [vā](vā)
+[one-night](ekarātraṃ) [three-nights](trirātraṃ) [vā](vā) [seven-nights](saptarātram) [atha](atha) [api](api) [vā](vā)
 
 ## mukta-m0-p78-v1944
-[pumādi](pumādibhyo) [divāśuddhi](divāśuddhiṃ) [vidyādi](vidyādi) [tacchatāvṛta](tacchatāvṛtam)
+[purification-by-day](divāśuddhiṃ) [vidyādi](vidyādi) [tacchatāvṛtam](tacchatāvṛtam)
 
 ## mukta-m0-p78-v1945
 [sthirā](sthirā)
 
 ## mukta-m0-p78-v1946
-[yugabhāga](yugabhāgāś) [caturdikṣu](caturdikṣu) [luptvā](luptvā) [ekaika](ekaikaṃ) [tu](tu) [koṇataḥ](koṇataḥ)
+[yuga-parts](yugabhāgāḥ) [four-directions](caturdikṣu) [having-placed](luptvā) [one-by-one](ekaikaṃ) [tu](tu) [from-corner](koṇataḥ)
 
 ## mukta-m0-p78-v1947
-[sthāpyāni](sthāpyāni) [teṣu](teṣu) [liṅga](liṅgāni) [tatsaṅgaya](tatsaṅgayābhir) [vidhānataḥ](vidhānataḥ)
+[to-be-placed](sthāpyāni) [in-them](teṣu) [liṅgas](liṅgāni) [with-their-union](tatsaṅgayā) [by-rite](vidhānataḥ)
 
 ## mukta-m0-p78-v1948
-[hīna](hīnānāṃ) [tu](tu) [vidhi](vidhiś) [eva](eva) [ayaṃ](ayaṃ) [jyeṣṭha](jyeṣṭhānāṃ) [sthitipūrvaka](sthitipūrvakam)
+[of-inferior-ones](hīnānāṃ) [tu](tu) [rite](vidhiḥ) [svāyaṃ](svāyaṃ) [of-superior-ones](jyeṣṭhānāṃ) [establishment-first](sthitipūrvakam)
 
 ## mukta-m0-p78-v1949
-[tatra](tatrānayen) [ānayet](ānayen) [mahāliṅga](mahāliṅgaṃ) [yantrayoga](yantrayogena) [buddhimān](buddhimān)
+[there](tatrā) [bring](ānayet) [great-liṅga](mahāliṅgaṃ) [by-yantra-yoga](yantrayogena) [wise](buddhimān)
 
 ## mukta-m0-p78-v1950
-[madhye](madhye) [ca](ca) [aṣṭārasaṃyukta](aṣṭārasaṃyuktaṃ) [dṛḍhakāṣṭha](dṛḍhakāṣṭhena) [maṇḍita](maṇḍitam)
+[in-middle](madhye) [ca](ca) [eight-spoked](aṣṭārasaṃyuktaṃ) [firm-wood](dṛḍhakāṣṭhena) [adorned](maṇḍitam)
