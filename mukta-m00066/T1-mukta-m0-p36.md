@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-[pada-gloss](na) [pada-gloss](kiṃcidapi) [pada-gloss](jānāmi) [pada-gloss](nāthabodhayabodhaya)
+[not](na) [anything](kiṃcid) [also](api) [i-know](jānāmi) [lord](nātha) [awaken](bodhaya) [awaken](bodhaya)
 
 ## mukta-m0-p36-v877
-[pada-gloss](etat) [pada-gloss](saukhyanidānāya) [pada-gloss](svastiliṃgāya) [pada-gloss](śaṃbhave)
+[for-this](etat) [bliss-cause](saukhyanidānāya) [well-being-sign](svastiliṃgāya) [to-śambhu](śaṃbhave)
 
 ## mukta-m0-p36-v878
-[pada-gloss](śivārpaṇamidaṃ) [pada-gloss](bhūyāt) [pada-gloss](punarastu) [pada-gloss](śivārpaṇam)
+[śiva-offering](śivārpaṇam) [this](idaṃ) [may-be](bhūyāt) [again](punar) [be](astu) [śiva-offering](śivārpaṇam)
 
 ## mukta-m0-p36-v879
-[pada-gloss](mlānā) [pada-gloss](padmamṛṇālī) [pada-gloss](va) [pada-gloss](mālikevāsya) [pada-gloss](vakṣasi)
+[withered](mlānā) [lotus-stalk](padmamṛṇālī) [like](iva) [garland](mālikā) [of-him](asya) [on-chest](vakṣasi)
 
 ## mukta-m0-p36-v880
-[pada-gloss](līnalīnākṣaraṃ) [pada-gloss](paścānmaṃdamaṃdākṣaraṃ) [pada-gloss](punaḥ)
+[absorbed](līna) [absorbed](līna) [syllable](akṣaraṃ) [afterwards](paścāt) [slow](maṃda) [slow](maṃda) [syllable](akṣaraṃ) [again](punaḥ)
 
 ## mukta-m0-p36-v881
-[pada-gloss](evamādiguṇādūtyāḥ) [pada-gloss](ṣaḍāhuti) [pada-gloss](mahotsave)
+[thus](evam) [etc](ādi) [qualities](guṇā) [messenger](dūtyāḥ) [sixth-offering](ṣaḍāhuti) [great-festival](mahotsave)
 
 ## mukta-m0-p36-v882
-[pada-gloss](ṣaṣṭhiṣaḍrasasaṃpanna) [pada-gloss](bahubhojanadāyinī)
+[six](ṣaṣṭhi) [six-tastes](ṣaḍrasa) [endowed](saṃpanna) [much-food-giving](bahubhojanadāyinī)
 
 ## mukta-m0-p36-v883
-[pada-gloss](ṣaḍaṃgadevatā) [pada-gloss](rūpā) [pada-gloss](sarvadākriyatāṃbudhaiḥ)
+[six-limbed-deity](ṣaḍaṃgadevatā) [form](rūpā) [by-all](sarvaiḥ) [water-lords](ākriyatāṃbudhaiḥ)
 
 ## mukta-m0-p36-v884
-[pada-gloss](nāyikāyāśca) [pada-gloss](vidṛtyā) [pada-gloss](sukhaśrāṃtiḥ) [pada-gloss](pravartate)
+[of-heroine](nāyikāyāḥ) [ca](ca) [opening](vidṛtyā) [comfort-rest](sukhaśrāṃtiḥ) [proceeds](pravartate)
 
 ## mukta-m0-p36-v885
-[pada-gloss](śarkarāmṛtasaṃmiśraṃ) [pada-gloss](śuddhiyūṣasanādhitam)
+[sugar-nectar-mixed](śarkarāmṛtasaṃmiśraṃ) [pure-soup-seasoned](śuddhiyūṣasanādhitam)
 
 ## mukta-m0-p36-v886
-[pada-gloss](svayaṃtadavaśiṣṭaṃ) [pada-gloss](ca) [pada-gloss](pibed) [pada-gloss](bhakti) [pada-gloss](bharānataḥ)
+[self](svayaṃ) [that](tad) [remainder](avaśiṣṭaṃ) [ca](ca) [drinks](pibet) [devotion](bhakti) [bowed](bharānataḥ)
 
 ## mukta-m0-p36-v887
-[pada-gloss](maṃtraṃ) [pada-gloss](cānaṃdadevasya) [pada-gloss](śataśovāsahasraśaḥ)
+[mantra](maṃtraṃ) [ca](ca) [of-ānandadeva](ānaṃdadevasya) [hundreds](śataśaḥ) [or](vā) [thousands](sahasraśaḥ)
 
 ## mukta-m0-p36-v888
-[pada-gloss](ayuktayaṃtraḥ) [pada-gloss](prajaped) [pada-gloss](devatāśāpamāpnuyāt)
+[improper-youth](ayuktayaṃtraḥ) [should-chant](prajaped) [deity-curse](devatāśāpam) [obtains](āpnuyāt)
 
 ## mukta-m0-p36-v889
-[pada-gloss](evaṃ) [pada-gloss](japte) [pada-gloss](parānaṃdarūpi) [pada-gloss](liṃgamaheśvaraḥ)
+[thus](evaṃ) [chanted](japte) [supreme-bliss-form](parānaṃdarūpi) [liṅga-great-lord](liṃgamaheśvaraḥ)
 
 ## mukta-m0-p36-v890
-[pada-gloss](yāvajjapati) [pada-gloss](vīroyaṃ) [pada-gloss](dūtiviśrāṃti) [pada-gloss](hetave)
+[as-long-as](yāvat) [chants](japati) [hero](vīraḥ) [ayaṃ](ayaṃ) [messenger-rest](dūtiviśrāṃti) [for-cause](hetave)
 
 ## mukta-m0-p36-v891
-[pada-gloss](iththaṃ) [pada-gloss](krameṇa) [pada-gloss](viśrāṃtiṃ) [pada-gloss](gatāyāṃ) [pada-gloss](dūtikātanau)
+[thus](iththaṃ) [by-steps](krameṇa) [rest](viśrāṃtiṃ) [having-gone](gatāyāṃ) [messenger-body](dūtikātanau)
 
 ## mukta-m0-p36-v892
-[pada-gloss](caṃdrarekhārthāṃ) [pada-gloss](gulinā) [pada-gloss](pronnatā) [pada-gloss](caṃdracaṃdrikā)
+[moon-crescent](caṃdrarekhā) [for](arthāṃ) [guli](gulinā) [raised](pronnatā) [moon-moonlight](caṃdracaṃdrikā)
 
 ## mukta-m0-p36-v893
-[pada-gloss](atasī) [pada-gloss](puṣpasaṃkāśā) [pada-gloss](trikoṇākāratāṃ) [pada-gloss](gatā)
+[flax](atasī) [flower-like](puṣpasaṃkāśā) [triangle-form](trikoṇākāratāṃ) [gone](gatā)
 
 ## mukta-m0-p36-v894
-[pada-gloss](ciradravāpi) [pada-gloss](nāthaika) [pada-gloss](kluptairaṃguṣṭha) [pada-gloss](cuṃbanaiḥ)
+[long-flowing](ciradravā) [api](api) [lord](nātha) [eka](eka) [arranged](kluptaiḥ) [thumb](aṃguṣṭha) [kisses](cuṃbanaiḥ)
 
 ## mukta-m0-p36-v895
-[pada-gloss](nābhaucapeṭa) [pada-gloss](patanairnitaṃbe) [pada-gloss](hastamardanaiḥ)
+[navel](nābhau) [palm](capeṭa) [falls](patanaiḥ) [buttocks](nitaṃbe) [hand-rubbing](hastamardanaiḥ)
 
 ## mukta-m0-p36-v896
-[pada-gloss](nijaṃrasaṃ) [pada-gloss](sravaṃtyeva) [pada-gloss](nāyikācaṃdracaṃdrikā)
+[own](nijaṃ) [essence](rasaṃ) [flowing](sravaṃtyeva) [heroine](nāyikā) [moon-moonlight](caṃdracaṃdrikā)
 
 ## mukta-m0-p36-v897
-[pada-gloss](paiṣṭimadyasamāmodaṃ) [pada-gloss](bāṇapuṣpolbaṇadyuti)
+[flour-wine-fragrance](paiṣṭimadyasamāmodaṃ) [arrow-flower-intense-radiance](bāṇapuṣpolbaṇadyuti)
 
 ## mukta-m0-p36-v898
-[pada-gloss](prāptisiddhiprajananaṃ) [pada-gloss](sarvaiśvaryākhyavāṅmayam)
+[attainment](prāpti) [perfection](siddhi) [procreation](prajananaṃ) [all-powers-speech](sarvaiśvaryākhyavāṅmayam)
 
 ## mukta-m0-p36-v899
-[pada-gloss](samastavyādhiśamanaṃ) [pada-gloss](laghuśītalanirmalam)
+[all-diseases-calming](samastavyādhiśamanaṃ) [light-cool-pure](laghuśītalanirmalam)
 
 ## mukta-m0-p36-v900
-[pada-gloss](tadājapeditaṃ) [pada-gloss](maṃtraṃ) [pada-gloss](ca) [pada-gloss](palāṃbādhidaivatam)
+[then](tadā) [chanted](japeditaṃ) [mantra](maṃtraṃ) [ca](ca) [pālāmbā-deity](palāṃbādhidaivatam)
