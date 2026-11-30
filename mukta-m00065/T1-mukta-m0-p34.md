@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p34-v826
-[hara](hara) [ca](ca) [bahurūpa](bahurūpa) [ca](ca) [tryambaka](tryambaka) [ca](ca) [sureśvara](sureśvara)
+[hara-and](haraśca) [many-formed-and](bahurūpaśca) [three-eyed-and](tryambakaśca) [lord-of-gods](sureśvaraḥ)
 
 ## mukta-m0-p34-v827
-[sadyaḥ](sadyaḥ) [prabhṛtija](prabhṛtijau) [dvau](dvau) [dvau](dvau) [tadvat](tadvat) [kuḍyabja](kuḍyabja) [saṃyuta](saṃyutāḥ)
+[suddenly-and](sadyaḥ) [origin-etc-two-two](prabhṛtijau) [dvau-dvau](dvau dvau) [thus-wall-lotus-joined](tadvatkuḍyabjasaṃyutāḥ)
 
 ## mukta-m0-p34-v828
-[vṛṣastha](vṛṣasthā) [varada](varadāḥ) [kuṇḍī](kuṇḍī) [śūla](śūla) [paṅkaja](paṅkaja) [pāṇi](pāṇayaḥ)
+[bull-standing](vṛṣasthā) [boon-givers](varadāḥ) [kundī-trident-lotus-handed](kuṇḍīśūlapaṅkajapāṇayaḥ)
 
 ## mukta-m0-p34-v829
-[śaṅkhacakra-bhṛta](śaṅkhacakrabhṛtaṃ) [vāme](vāme) [śeṣa](śeṣe) [śānti-gadā-bhṛta](śāntigadābhṛtam)
+[conch-disk-bearer-left](śaṅkhacakrabhṛtaṃ) [vāme](vāme) [remainder-peace-mace-bearer](śeṣe śāntigadābhṛtam)
 
 ## mukta-m0-p34-v830
-[śrīvatsa-kaustubha-uras](śrīvatsakaustubhoraskaṃ) [pīna-aṅga](pīnāṅgaṃ) [pṛthu-vakṣas](pṛthuvakṣasam)
+[srivatsa-kaustubha-chested](śrīvatsakaustubhoraskaṃ) [broad-limbed](pīnāṅgaṃ) [broad-chested](pṛthuvakṣasam)
 
 ## mukta-m0-p34-v831
-[prasanna-vadana](prasannavadanaṃ) [saumya](saumyaṃ) [sarva-ābharaṇa-bhūṣita](sarvābharaṇabhūṣitam)
+[serene-faced](prasannavadanaṃ) [gentle](saumyaṃ) [all-ornament-adorned](sarvābharaṇabhūṣitam)
 
 ## mukta-m0-p34-v832
-[śaṅkhacakra-dhara](śaṅkhacakradhare) [kārya](kārye) [tat-saumya-āgneya-pārśva](tatsaumyāgneyapārśvataḥ)
+[conch-disk-bearer-in-work](śaṅkhacakradhare kārye) [therefore-gentle-fiery-side](tatsaumyāgneyapārśvataḥ)
 
 ## mukta-m0-p34-v833
-[vāme-abhaya-prada](vāme'bhayapradaṃ) [śeṣa](śeṣe) [śaṅkha-hasta](śaṅkhahastaṃ) [dvibāhu](dvibhāhukam)
+[left-abhaya-giver-remainder-conch-handed-two-armed](vāme'bhayapradaṃ śeṣe śaṅkhahastaṃ dvibhāhukam)
 
 ## mukta-m0-p34-v834
-[kruddha](kruddha) [udyata-hasta](udyatahastaśca) [prāsāda-stha](prāsādasthaḥ) [sadā](sadā) [mata](mataḥ)
+[angry-raised-hand](kruddha udyatahastaśca) [temple-seated-always-considered](prāsādasthaḥ sadā mataḥ)
 
 ## mukta-m0-p34-v835
-[sandaṣṭa-oṣṭha-puṭa](sandaṣṭauṣṭhapuṭaḥ) [kruddha](kruddho) [viṣṇu](viṣṇuraṣṭabhujo) [aṣṭa-bhuja](aṣṭabhujo) [mata](mataḥ)
+[bitten-lip-angry](sandaṣṭauṣṭhapuṭaḥ kruddho) [viṣṇu-eight-armed-considered](viṣṇuraṣṭabhujo mataḥ)
 
 ## mukta-m0-p34-v836
-[cakra](cakraṃ) [cāpa](cāpaṃ) [ca](ca) [kheta](khetaṃ) [ca](ca) [śaṅkha](śaṅkhaṃ) [vāma-kare](vāmakare) [tathā](tathā)
+[disk-bow-sword-conch-left-hand-thus](cakraṃ cāpaṃ ca khetaṃ ca śaṅkhaṃ vāmakare tathā)
 
 ## mukta-m0-p34-v837
-[eka-āsya](ekāsyaśca) [catur-āsya](caturāsyaśca) [tri-mukha](trimukho) [vā](vā) [maye](maye) [mata](mate)
+[one-faced-or-four-faced-or-three-faced-maye-opinion](ekāsyaścaturāsyaśca trimukho vā maye mate)
 
 ## mukta-m0-p34-v838
-[tat-tri-aṃśa-vistara](tattryaṃśavistaraṃ) [ca](ca) [eva](eva) [puccha-adha](puccho'dhaṃ) [sapta-bhāga](saptabhāgaśaḥ)
+[that-three-part-extension-and](tattryaṃśavistaraṃ caiva) [tail-below-seven-parts](puccho'dhaṃ saptabhāgaśaḥ)
 
 ## mukta-m0-p34-v839
-[hastau](hastau) [kroḍa-samīpa-stha](kroḍasamīpasthau) [pādau](pādau) [jaṭhara-pārśvataḥ](jaṭharapārśvataḥ)
+[hands-near-boar-feet-belly-side](hastau kroḍasamīpasthau pādau jaṭharapārśvataḥ)
 
 ## mukta-m0-p34-v840
-[ardha-aṅgula](ardhāṅgulaṃ) [tu](tu) [tat-netra](tannetraṃ) [dvi-sārdha-eka-ardha-bhāga](dvisārdhaikārdhabhāgataḥ)
+[half-angula-its-eye-two-and-half-one-half-parts](ardhāṅgulaṃ tu tannetraṃ dvisārdhaikārdhabhāgataḥ)
 
 ## mukta-m0-p34-v841
-[śeṣa](śeṣaṃ) [rohita-vat](rohitavat) [kuryāt](kuryān) [matsya-rūpa-dhara](matsyarūpadhare) [vibhu](vibhau)
+[remainder-rohit-like-make-fish-form-lord](śeṣaṃ rohitavatkuryānmatsyarūpadhare vibhau)
 
 ## mukta-m0-p34-v842
-[tat-dvi-aṃśa-madhya](taddvyaṃśamadhyato) [vṛtta](vṛttaṃ) [kalā-hīna](kalāhīnaṃ) [tu](tu) [pārśvayoḥ](pārśvayoḥ)
+[that-two-part-middle-round-less-sides](taddvyaṃśamadhyato vṛttaṃ kalāhīnaṃ tu pārśvayoḥ)
 
 ## mukta-m0-p34-v843
-[dvi-guṇa](dviguṇaṃ) [pādataḥ](pādato) [dairghya](dairghyād) [grīvā](grīvāṃ) [mastaka-saṃyuta](mastakasaṃyutām)
+[twice-feet-length-neck-head-joined](dviguṇaṃ pādato dairghyādgrīvāṃ mastakasaṃyutām)
 
 ## mukta-m0-p34-v844
-[nāsā-akṣi-nakha-karṇa-ādi](nāsākṣinakhakarṇādi) [jñātvā](jñātvā) [kūrma](kūrmaṃ) [vivartayet](vivartayet)
+[nose-eye-nail-ear-etc-knowing-tortoise-revolve](nāsākṣinakhakarṇādi jñātvā kūrmaṃ vivartayet)
 
 ## mukta-m0-p34-v845
-[hanu](hanū) [tat-vaktra-bhāga](tadvaktrabhāge) [ca](ca) [dairghya](dairghyāt) [sapta-aṅgula](saptāṅgulau) [matau](matau)
+[jaw-that-mouth-part-length-seven-angulas-considered](hanū tadvaktrabhāge ca dairghyātsaptāṅgulau matau)
 
 ## mukta-m0-p34-v846
-[daṃṣṭra](daṃṣṭre) [ca](ca) [tri-aṅgula](tryaṅgule) [vaktre](vaktre) [sita-ṛṣi-kalikā-upama](sitarṣikalikopame)
+[tusks-three-angulas-mouth-white-nectar-sprout-like](daṃṣṭre ca tryaṅgule vaktre sitarṣikalikopame)
 
 ## mukta-m0-p34-v847
-[prāṅ-māna-ādi-avahīna](prāṅmānādyavahīnaṃ) [tu](tu) [cakra-gāruṇa-locana](cakragāruṇalocanam)
+[front-measure-etc-less-disk-garuḍa-eyed](prāṅmānādyavahīnaṃ tu cakragāruṇalocanam)
 
 ## mukta-m0-p34-v848
-[gadā-cakra-abja-śaṅkha-āḍhya](gadācakrābjaśaṅkhāḍhyam) [ālīḍha-karaṇa](ālīḍhakaraṇe) [sthita](sthitam)
+[mace-disk-lotus-conch-rich-half-lion-posture-stood](gadācakrābjaśaṅkhāḍhyamālīḍhakaraṇe sthitam)
 
 ## mukta-m0-p34-v849
-[evaṃ](evaṃ) [varāha-rūpa](varāharūpaṃ) [syāt](syād) [vana-mālā-vibhūṣita](vanamālāvibhūṣitam)
+[thus-varaha-form-be-garland-adorned](evaṃ varāharūpaṃ syādvanamālāvibhūṣitam)
 
 ## mukta-m0-p34-v850
-[nara-aṅga](narāṅgaṃ) [siṃha-vaktra](siṃhavaktraṃ) [ca](ca) [vṛtta-akṣa](vṛttākṣaṃ) [bhrukuṭī-yuta](bhrukuṭīyutam)
+[man-limb-lion-faced-round-eyed-brow-furrowed](narāṅgaṃ siṃhavaktraṃ ca vṛttākṣaṃ bhrukuṭīyutam)

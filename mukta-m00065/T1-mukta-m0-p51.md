@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p51-v1251
-therefore-liṅga-following pedestal should-be-made in-maker's-life
+therefore-liṅga-following pedestal to-be-made maker-life
 
 ## mukta-m0-p51-v1252
-if be afflicted diseases maker kingdom guru likewise
+if be afflicted by-diseases maker kingdom guru likewise
 
 ## mukta-m0-p51-v1253
-by-height of-three-liṅgas not less not greater of-Hari
+by-height of-three-liṅgas not less not greater of-hari
 
 ## mukta-m0-p51-v1254
-by-sages-half-more Śambhu should-make wealthy of-Vasu Hari
+by-sages-half-more śambhu make wealthy vasu-hari
 
 ## mukta-m0-p51-v1255
-quarter-eighth-part Brahmā should-be-made sometimes not-wealthy
+quarter-eighth-from brahmā to-be-made and not-wealthy sometimes
 
 ## mukta-m0-p51-v1256
-one in-worshipped-liṅga Brahmā seven-parts certainly
+one in-god-worshipped liṅga brahmā seventh-part certainly
 
 ## mukta-m0-p51-v1257
-white-etc-colors pedestals-etc not of-discolored-birth
+white-etc-color-non-colors pedestal-etc not colorless-born
 
 ## mukta-m0-p51-v1258
-jewel-born or metal-born especially for-glory now
+gem-born or then by-metals or specially for-fame now
 
 ## mukta-m0-p51-v1259
-vaiḍūrya-etc highest always gold-born base best
+beryl-etc-supreme always gold-born base excellent
 
 ## mukta-m0-p51-v1260
-three-parts-more or place in-base-pit
+part-three-more or place base-pit
 
 ## mukta-m0-p51-v1261
-girdle-etc division its as-before stated
+girdle-etc-division its like-before described
 
 ## mukta-m0-p51-v1262
-not less not greater measure beautiful pit should-be
+not less not greater than-measure beautiful pit-will-be
 
 ## mukta-m0-p51-v1263
-pedestal-fault decay of-woman maker and always
+pedestal-defect decay of-woman maker to-make and always
 
 ## mukta-m0-p51-v1264
-enjoyment-liberation-both-attainment other for-desired cause
+enjoyment-liberation-both-attainment other of-desired cause
 
 ## mukta-m0-p51-v1265
-lotus-half-moon-number named desire-giving auspicious on-head
+lotus-half-moon-number-named and desire-giving auspicious-head
 
 ## mukta-m0-p51-v1266
-two-girdles and four-corners auspicious yoga-prosperity-giving
+two-girdle and veda-cornered auspicious yoga-prosperity-giving
 
 ## mukta-m0-p51-v1267
-six-corners life-giving vajra three-girdles-endowed
+six-cornered life-giving vajra girdle-three-endowed
 
 ## mukta-m0-p51-v1268
-circle full-moon-like wealth-giving five-girdles
+circular full-moon-like quick-wealth-giving five-girdle
 
 ## mukta-m0-p51-v1269
-moon-water-form-supreme fire-particle-tithi divided
+moon-water-form-supreme fire-portion-tithi divided
 
 ## mukta-m0-p51-v1270
-round lotus-cup-shaped karṇikā fear-kissed
+round lotus-cup-shaped center fear-kissed
 
 ## mukta-m0-p51-v1271
-eight-cornered gaṇa-named liberation-giving two-girdles
+eight-cornered gaṇa-named liberation-giving be two-girdle
 
 ## mukta-m0-p51-v1272
-previously-said girdle-pit-stalk-etc endowed
+previously-said-girdle-pit-stalk-etc-endowed
 
 ## mukta-m0-p51-v1273
-extent-height-stalk-etc all previously-stated in-order
+width-height-stalk-etc all previously-said in-order
 
 ## mukta-m0-p51-v1274
-wrapping fashion base maker desire-accomplishing
+wrapping make-base base maker desire-accomplishing
 
 ## mukta-m0-p51-v1275
-Mārūtī Dhānadī Raudrī Vaiṣṇavī Brahmajā always
+mārūtī dhānadī raudrī vaiṣṇavī brahma-born always

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p56-v1376
-[in-winter](hemante) [knowledge-giving](jñānadaṃ) [linga](liṅgaṃ) [in-cool-season](śiśire) [all-being-giving](sarvabhūtidam)
+hemante=in-winter jñānadaṃ=knowledge-giving liṅgaṃ=liṅga śiśire=in-cool-season sarvabhūtidam=all-beings-giving
 
 ## mukta-m0-p56-v1377
-[of-ascetics](yatīnāṃ) [at-all-times](sarvakāleṣu) [installation+of+linga](liṅgasyāropaṇaṃ) [opined](matam)
+yatīnāṃ=of-ascetics sarvakāleṣu=at-all-times liṅgasyāropaṇaṃ=installation-of-liṅga matam=opinion
 
 ## mukta-m0-p56-v1378
-[in-southern-course](dakṣiṇetvayane) [not-to-be-worshipped](apūjyaṃ) [beyond-three-years](trivarṣordhvaṃ) [fear-bringing](bhayāvaham)
+dakṣiṇe=in-southern ayane=path apūjyaṃ=not-worshipable trivarṣa=three-years ūrdhvaṃ=beyond bhayāvaham=fear-bringing
 
 ## mukta-m0-p56-v1379
-[for-decay](kṣayāya) [for-growth](bṛddhaye) [may-be](syācca) [in-southern](yāmye) [in-auspicious](saumye) [other](apare) [sun](ravau)
+kṣayāya=for-decay bṛddhaye=for-growth syāt=may-be ca=and yāmye=southern saumye=auspicious apare=other ravau=sun
 
 ## mukta-m0-p56-v1380
-[six-six-months-beyond](ṣaṭṣaṇmāsottarāṃs) [three-years](tryabdān) [from-mine-opinion](mayamatāt) [fruit](phalaṃ) [in-order](kramāt)
+ṣaṭṣaṇmāsa=six-six-months uttarān=beyond tryabdān=three-years mayamata=mayamata phalaṃ=result kramāt=gradually
 
 ## mukta-m0-p56-v1381
-[black-magic](abhicāro) [becomes](bhavettatra) [placed](sthāpite) [in-southern](dakṣiṇe) [course](ayane)
+abhicāraḥ=hostile-rite bhavet=may-be tatra=there sthāpite=installed dakṣiṇe=in-southern ayane=path
 
 ## mukta-m0-p56-v1382
-[boys](kumārāḥ) [are-oppressed](saṃprapīḍyante) [loss+of+girls](kanyānāśaśca) [arises](jāyate)
+kumārāḥ=boys saṃprapīḍyante=are-oppressed kanyānāśaḥ=loss-of-girls ca=and jāyate=arises
 
 ## mukta-m0-p56-v1383
-[of-maker](kartuḥ) [decay](kṣayaḥ) [always](sadā) [sorrow](śoko) [in-house](gṛhe) [becomes](bhavati) [terrible](dāruṇaḥ)
+kartuḥ=of-maker kṣayaḥ=decay sadāśokaḥ=constant-sorrow gṛhe=in-house bhavati=occurs dāruṇaḥ=terrible
 
 ## mukta-m0-p56-v1384
-[desiring-auspicious](śubhārthī) [not](na) [should-act](pravarteta) [of-goddess](devyā) [mantra+etc+scripture](mantrādiśāstrataḥ)
+śubhārthī=seeking-auspicious na=not pravarteta=should-act devyā=of-goddess mantrādi=mantra-etc śāstrataḥ=according-to-scripture
 
 ## mukta-m0-p56-v1385
-[therefore](tasmāt) [place](sthānaṃ) [guru](guruṃ) [having-obtained](prāpya) [for-protection](rakṣaye) [from-black-magic](dābhicārikam)
+tasmāt=therefore sthānaṃ=place guruṃ=teacher prāpya=having-obtained rakṣaye=for-protection abhicārikam=hostile-rite
 
 ## mukta-m0-p56-v1386
-[installation](sthāpanaṃ) [indeed](tu) [should-be-done](prakartavyaṃ) [from-cool-season](śiśirādāvṛtutraye)
+sthāpanaṃ=installation tu=but prakartavyaṃ=should-be-done śiśirādau=in-cool-season-etc ṛtutraye=three-seasons
 
 ## mukta-m0-p56-v1387
-[with-moon-star-yoga](sacandratārakāyoge) [with-good-lagna-karana](sulagnakaraṇānvitate)
+sacandratārakāyoge=with-moon-star-yoga sulagna=good-lagna karaṇa=karana anvite=endowed
 
 ## mukta-m0-p56-v1388
-[in-non-dual](advaite) [also](caiva) [in-dark](kṛsṇe) [api](api) [mantra-form](mantramūrti) [by-distinction](prabhedataḥ)
+advaite=non-dual ca=and eva=indeed kṛsṇe=dark mantramūrti=mantra-form prabhedataḥ=by-distinction
 
 ## mukta-m0-p56-v1389
-[pancaratra-worthy](pāñcarātrārharet) [mixed](miśrā) [fifty-years-establishment](pañcāśadvarṣasaṃsthitiḥ)
+pāñcarātra=pañcarātra arha=worthy ret=ret miśrā=mixed pañcāśadvarṣa=fifty-years saṃsthitiḥ=duration
 
 ## mukta-m0-p56-v1390
-[hundred-years-or](śātābdorvbaṃ) [tu](tu) [that](sā) [stands](tiṣṭhed) [vāṇa-linga](vāṇaliṅgaṃ) [like-self-born](svayambhubat)
+śātābdorvbaṃ= hundred-years? tu=but sā=that tiṣṭhet=may-stand vāṇaliṅgaṃ=arrow-liṅga svayambhubat=like-self-born
 
 ## mukta-m0-p56-v1391
-[many-meanings](bahvarthatvānipātānāṃ) [purification+etc](saṃskārādau) [installation](pratiṣṭhitiḥ)
+bahvarthatvāni=many-meanings nipātānāṃ=of-particles saṃskārādau=in-purification-etc pratiṣṭhitiḥ=installation
 
 ## mukta-m0-p56-v1392
-[purified](saṃskṛtā) [substance+mantra+purification](dravyasanmantrasaṃskṛtiryā) [divine](suragya) [ca](ca)
+saṃskṛtā=purified dravya=materials sanmantra=pure-mantra saṃskṛtiḥ=purification suragya=divine ca=and
 
 ## mukta-m0-p56-v1393
-[image](pratimāṃ) [with-five-divisions](pañcabhedaistu) [installation](pratiṣṭhā) [fivefold](pañcadhoditā)
+pratimāṃ=image pañcabhedaiḥ=five-kinds tu=but pratiṣṭhā=installation pañcadhā=fivefold uditā=declared
 
 ## mukta-m0-p56-v1394
-[second](dvitīyā) [long-life](āyumati) [gives](dadyāttṛtīyā) [son-prosperity](putrasaṃpadaḥ)
+dvitīyā=second āyu=life mati=thought dadyāt=should-give tṛtīyā=third putrasaṃpadaḥ=son-prosperity
 
 ## mukta-m0-p56-v1395
-[tenth](daśamī) [land-gain](bhūmilābhaṃ) [and](ca) [good-fortune](saubhāgyaṃ) [and](ca) [thirteenth](trayodaśī)
+daśamī=tenth bhūmilābhaṃ=land-gain ca=and saubhāgyaṃ=good-fortune ca=and trayodaśī=thirteenth
 
 ## mukta-m0-p56-v1396
-[one-maker+shankara](ekartuśaṅkarairnandā) [bhadra](bhadrā) [paksha-rishi-sun](pakṣarṣibhānubhiḥ)
+ekartu=one-maker śaṅkaraiḥ=with-śaṅkaras nandā=nandā bhadrā=bhadrā pakṣarṣi=fortnight-rṣi bhānubhiḥ=suns
 
 ## mukta-m0-p56-v1397
-[vana-tithi](bāṇadiktithibhiḥ) [full](pūrṇā) [deficient+equal+harmful](hīnatulyāhitāḥ) [in-order](kramāt)
+bāṇa=arrow dik=tithi bhiḥ=by pūrṇā=full hīna=deficient tulya=equal hitāḥ=auspicious kramāt=gradually
 
 ## mukta-m0-p56-v1398
-[jupiter](vṛhaspati) [two-five-years](dvipañcāyur) [budha](budyo) [victory+wealth](jayadhanāni) [ca](ca)
+vṛhaspatiḥ=Jupiter dvipañcāyuḥ=ten-years? budyaḥ=intellect jayadhanāni=victory-wealth ca=and
 
 ## mukta-m0-p56-v1399
-[cancer](karka) [taurus](vṛṣa) [libra](tulā) [sagittarius](cāpa) [woman](strī) [lion](siṃha) [graha-pair](grāhayugmake)
+karka=Cancer vṛṣa=Taurus tulā=Libra cāpa=Sagittarius strī=woman siṃha=Lion grāha=planet yugmake=pair
 
 ## mukta-m0-p56-v1400
-[six-eight-four-yama](ṣaḍaṣṭacaturoyāmāccatū) [four-signs-in-order](rāśikrameṇa) [tu](tu)
+ṣaḍaṣṭacaturo=yāma? yāmān=watch catūrāśi=four-signs krameṇa=order tu=but
