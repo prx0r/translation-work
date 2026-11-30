@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[tarjani](tarjanyanāmikāparva) [sapādayava-varjita](sapādayavavarjitam)
+[tarjani-anamika-joint](tarjanyanāmikāparva) [with-thumb-and-little-finger-excluded](sapādayavavarjitam)
 
 ## mukta-m0-p30-v727
-[dvyaṅgula](dvyaṅgulo) [aṅguṣṭhaka-granthi](aṅguṣṭhakagranthirāsāṃ) [parvārdha-gā](parvārdhagā) [nakhāḥ](nakhāḥ)
+[two-angula-thumb-knot](dvyaṅgulo'ṅguṣṭhakagranthi) [of-these-half-joints-nails](rāsāṃ parvārdhagā nakhāḥ)
 
 ## mukta-m0-p30-v728
-[nāsotsedha](nāsotsedhaḥ) [savistāra](savistārodvyaṅgulo) [dvipuṭa](dvipuṭaḥ) [śubha](śubhaḥ)
+[nose-height-with-breadth-two-angula-double-fold-auspicious](nāsotsedhaḥ savistārodvyaṅgulo dvipuṭaḥ [mū, a: dvikuṭaḥ] śubhaḥ)
 
 ## mukta-m0-p30-v729
-[dvyardha-yava](dvyardhaṃ) [puṭe](puṭe) [sthūle](sthūle) [madhye](madhye) [vaśa](vaśa) [stribhiḥ-yava](stribhiryavaḥ)
+[one-and-half-yava-in-thick-fold-middle-twenty-by-three-yavas](dvyardhaṃ yavaṃ puṭe sthūle madhye vaśa [k, kh: viṃśaḥ] stribhiryavaḥ)
 
 ## mukta-m0-p30-v730
-[adhe-apara-aṅgulaka](adhe'paro'ṅgulakaṃ) [tu](tu) [dvyaṅgule](dvyaṅgule) [cibuka-sthiti](cibukasthitiḥ)
+[below-other-angula-ear](adhe'paro'ṅgulakaṃ tu [k, g: ṅ gulakarṇa]) [two-angula-chin-position](dvyaṅgule cibukasthitiḥ)
 
 ## mukta-m0-p30-v731
-[nāsikā-mūla-pārśve](nāsikāmūlapārśve) [tu](tu) [locane](locane) [dvyaṅgulāyate](dvyaṅgulāyate)
+[at-nose-root-side-eyes-two-angula-long](nāsikāmūlapārśve tu locane dvyaṅgulāyate [g: locanamaṅgulāyate])
 
 ## mukta-m0-p30-v732
-[indīvara-abja-patra-ābhā](indīvarābjapatrābhā) [paṭola-phala-vat](paṭolaphalavatstriyāḥ) [striyāḥ](striyāḥ)
+[blue-lotus-leaf-like-woman-gourd-fruit](indīvarābjapatrābhā paṭolaphalavatstriyāḥ)
 
 ## mukta-m0-p30-v733
-[pañcamāṃśa](pañcamāṃśaṃ) [bhavej-jyotiḥ](bhavejjyotiḥ) [sṛkkaṇī-sūtra-tulyataḥ](sṛkkaṇīsūtratulyataḥ)
+[fifth-part-light-thread-equal](pañcamāṃśaṃ bhavejjyotiḥ sṛkkaṇīsūtratulyataḥ)
 
 ## mukta-m0-p30-v734
-[ardhāṅgula-samā](ardhāṅgulasamā) [droṇī](droṇī) [sārdha-dvyaṅgula-dīrghatā](sārdhadvyaṅguladīrghatā)
+[half-angula-equal-trough-one-and-half-angula-long](ardhāṅgulasamā droṇī sārdhadvyaṅguladīrghatā)
 
 ## mukta-m0-p30-v735
-[tayora-taramātrārdha](tayora) [striyāṃ](striyāṃ) [yavārdha-vistṛte](yavārdhavistṛte)
+[p.86-between-them-half-measure-woman-half-yava-breadth](tayora taramātrārdhaṃ striyāṃ yavārdhavistṛte [gh: yathāmbuvistṛte])
 
 ## mukta-m0-p30-v736
-[karṇau](karṇau) [netra-dayā-yāmau](netradayāyāmau) [tad-ardhād-vistaraḥ](tadardhādvistarastayoḥ) [tayoḥ](tayoḥ)
+[ears-eye-length-half-breadth-those](karṇau netradayāyāmau tadardhādvistarastayoḥ)
 
 ## mukta-m0-p30-v737
-[kalārdha](kalārdhaṃ) [pāśau](pāśau) [kuryād](kuryād) [yathepsitau](yathepsitau)
+[half-kala-ear-pendant-loops-as-desired](kalārdhaṃ (tadukau [mū,a: tuḍhukau; k, g: tuṭukau; kh: tupukau] khalvau ?) pāśau kuryādyathepsitau)
 
 ## mukta-m0-p30-v738
-[indra-saṅkhyā-aṅgulaṃ](indrasaṅkhyāṅgulaṃ) [paścāt](paścāt) [karṇayoḥ](karṇayorantaraṃ) [antaraṃ](antaraṃ) [viduḥ](viduḥ)
+[indra-number-angula-behind-ears-interval](indrasaṅkhyāṅgulaṃ paścātkarṇayorantaraṃ viduḥ)
 
 ## mukta-m0-p30-v739
-[lalāṭa-aṣṭāṅgulāyāma](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [śaṅkha](śaṅkha) [ucyate](ucyate)
+[forehead-eight-angula-length-three-angula-temple](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ śaṅkha ucyate)
 
 ## mukta-m0-p30-v740
-[saptāṅgulau](saptāṅgulau) [kapolau](kapolau) [tu](tu) [sāṅgulau](sāṅgulau) [sayava-ucchrayau](sayavocchrayau)
+[seven-angula-cheeks-one-angula-with-yava-height](saptāṅgulau kapolau tu sāṅgulau sayavocchrayau)
 
 ## mukta-m0-p30-v741
-[hanū](hanū) [kalā](kalā) [tradīrghau](tradīrghau) [vdikala](vdikalaścibukodgamaḥ) [cibuka-udgama](cibukodgamaḥ)
+[jaw-half-kala-three-long-two-kala-pitcher-chin-rise](hanū kalā tradīrghau vdikalaścibukodgamaḥ)
 
 ## mukta-m0-p30-v742
-[skandha-aṣṭāṅgula-vistāra](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā) [tad-āyāma](tadāyāmaścatuṣkalā) [catuṣkalā](catuṣkalā)
+[shoulder-eight-angula-breadth-length-four-kala](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā)
 
 ## mukta-m0-p30-v743
-[vistāra](vistāraḥ) [kūrpara](kūrparastasmādbhūtāṅgulairyavaistathā) [tasmāt](tasmāt) [bhūta-aṅgulaiḥ](bhūtāṅgulairyavaistathā) [yavaiḥ](yavaiḥ) [tathā](tathā)
+[breadth-elbow-from-there-four-angula-yavas](vistāraḥ kūrparastasmādbhūtāṅgulairyavaistathā)
 
 ## mukta-m0-p30-v744
-[caturaṅgula-vistāra](caturaṅgulavistāro) [maṇibandha](maṇibandhaḥ) [prakīrtita](prakīrtitaḥ)
+[p.87-four-angula-breadth-wrist-declared](caturaṅgulavistāro maṇibandhaḥ prakīrtitaḥ)
 
 ## mukta-m0-p30-v745
-[stanayoḥ-antaraṃ](stanayorantaraṃ) [tālaṃ](tālaṃ) [tayoḥ](tayoḥ) [prāntau](prāntau) [dvi-netrakau](dvinetrakau)
+[between-breasts-palm-their-ends-two-eyes](stanayorantaraṃ tālaṃ tayoḥ prāntau dvinetrakau)
 
 ## mukta-m0-p30-v746
-[nābhiḥ](nābhiḥ) [pradakṣiṇāvartā](pradakṣiṇāvartā) [nimnataḥ](nimnato'rdhāṅguloditā) [ardhāṅgula-uditā](ardhāṅguloditā)
+[navel-clockwise-depressed-half-angula-raised](nābhiḥ pradakṣiṇāvartā nimnato'rdhāṅguloditā)
 
 ## mukta-m0-p30-v747
-[hṛd-viṃśatyaṅgulaṃ](hṛdviṃśatyaṅgulaṃ) [proktaṃ](proktaṃ) [nābhi-deśaḥ](nābhideśaścaturdaśa) [caturdaśa](caturdaśa)
+[heart-twenty-angula-stated-navel-region-fourteen](hṛdviṃśatyaṅgulaṃ proktaṃ nābhideśaścaturdaśa)
 
 ## mukta-m0-p30-v748
-[pañcādaśāṅgulaṃ](pañcādaśāṅgulaṃ) [vakṣaḥ](vakṣo) [hṛd-deśaḥ](hṛddeśaḥ) [pañcabhiḥ-vinā](pañcabhirvinā)
+[fifteen-angula [mū,a,k,g: fifty-angula] chest-heart-region-without-five](pañcādaśāṅgulaṃ [mū, a, k, g: pañcāśadaṅgulaṃ] vakṣo hṛddeśaḥ pañcabhirvinā)
 
 ## mukta-m0-p30-v749
-[kaṭiḥ](kaṭiḥ) [saṃveṣṭanena](saṃveṣṭanenoktā) [uktā](uktā) [śatāt](śatācca) [dvyadhika-aṅgulā](dvyadhikāṅgulā)
+[waist-girdle-stated-hundred-and-two-angula](kaṭiḥ saṃveṣṭanenoktā śatācca [k, kh: sa tāvat] dvyadhikāṅgulā)
 
 ## mukta-m0-p30-v750
-[catuḥ-netra-pravistārau](caturnetrapravistārau) [gaja-kumbha-upamau](gajakumbhopamau) [śubhau](śubhau)
+[four-eye-breadth-elephant-temples-auspicious](caturnetrapravistārau gajakumbhopamau śubhau)

@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[granthi](granthi) [rūpa](rūpa) [unnata](unnata) [granthi](granthi) [jaṭhara](jaṭhara) [āmaya](āmaya) [dāyaka](dāyaka)
+knot-form-raised-knot-belly-disease-giving(granthirūponnatagranthirjaṭharāmayadāyaka)
 
 ## mukta-m0-p21-v502
-[tuṣāra](tuṣāra) [tat](tat) [vijānīyā](vijānīyā) [putra](putra) [śoka](śoka) [ārti](ārti) [dāyaka](dāyaka)
+frost(tuṣāraṃ) that-know(tadvijānīyā) son-grief-pain-giving(putraśokārtidāyakam)
 
 ## mukta-m0-p21-v503
-[hema](hema) [ghoṣa](ghoṣa) [āmaya](āmaya) [tāmra](tāmra) [tat](tat) [duṣṭa](duṣṭa) [piṅgalā](piṅgalā) [mate](mate)
+gold-sound-disease(hemaghoṣāmayaṃ) copper(tāmra) that-corrupt(tadduṣṭaṃ) in-piṅgalā-opinion(piṅgalāmate)
 
 ## mukta-m0-p21-v504
-[jana](jana) [hanti](hanti) [āyasa](āyasa) [ākrāntā](ākrāntā) [śilā](śilā) [tāmī](tāmī) [ca](ca) [śilpinam](śilpinam)
+people(janaṃ) kills-iron-afflicted(hantyāyasākrāntā) stone(śilā) copper(tāmī) and(ca) sculptor(śilpinam)
 
 ## mukta-m0-p21-v505
-[kṛṣṇa](kṛṣṇa) [pīta](pīta) [aruṇa](aruṇa) [bindu](bindu) [sa](sa) [śoka](śoka) [bhaya](bhaya) [roga](roga) [da](da)
+black(kṛṣṇaḥ) yellow(pīto) red(ruṇo) spot(binduḥ) that(sa) grief-fear-disease-giving(śokabhayarogadaḥ)
 
 ## mukta-m0-p21-v506
-[pīte](pīte) [dhana](dhana) [kṣaya](kṣaya) [kartuḥ](kartuḥ) [kṛṣṇe](kṛṣṇe) [bandha](bandha) [dvayoḥ](dvayoḥ) [dvidhā](dvidhā)
+in-yellow(pīte) wealth-loss(dhanakṣayaḥ) of-maker(kartuḥ) in-black(kṛṣṇe) bondage(bandho) of-two(dvayordvidhā)
 
 ## mukta-m0-p21-v507
-[rekhā](rekhā) [rekhā](rekhā) [anubiddhā](anubiddhā) [vā](vā) [pārthiva](pārthiva) [sā](sā) [vināśayet](vināśayet)
+line(rekhā) line-pierced(rekhānubiddhā) or(vā) king(pārthivaṃ) that(sā) destroy(vināśayet)
 
 ## mukta-m0-p21-v508
-[svāmidhnī](svāmidhnī) [ca](ca) [catuḥ](catuḥ) [chinnā](chinnā) [bahu](bahu) [chinnā](chinnā) [kula](kula) [anta](anta) [kṛt](kṛt)
+of-lord(svāmidhnī) and(ca) four-cut(catuśchinnā) many-cut(bahucchinnā) family-end-making(kulāntakṛt)
 
 ## mukta-m0-p21-v509
-[makṣikā](makṣikā) [makṣikā](makṣikā) [ākārā](ākārā) [tayā](tayā) [kuṣṭha](kuṣṭha) [su](su) [dāruṇa](dāruṇa)
+fly(makṣikā) fly-shaped(makṣikākārā) by-that(tayā) leprosy(kuṣṭhaṃ) very-terrible(sudāruṇam)
 
 ## mukta-m0-p21-v510
-[tadā](tadā) [nānā](nānā) [gadān](gadān) [kuryāt](kuryāt) [kartuḥ](kartuḥ) [ca](ca) [eva](eva) [na](na) [saṃśayaḥ](saṃśayaḥ)
+then(tadā) various(nānā) diseases(gadān) makes(kuryāt) of-maker(kartuścaiva) no(na) doubt(saṃśayaḥ)
 
 ## mukta-m0-p21-v511
-[tyājyaṃ](tyājyaṃ) [tadā](tadā) [tridhā](tridhā) [liṅgaṃ](liṅgaṃ) [nṛpa](nṛpa) [rāṣṭra](rāṣṭra) [prajā](prajā) [arthinā](arthinā)
+to-be-abandoned(tyājyaṃ) then(tadā) three-fold(tridhā) mark(liṅgaṃ) king-kingdom-subjects-desiring(nṛparāṣṭraprajārthinā)
 
 ## mukta-m0-p21-v512
-[vāma](vāma) [pārśva](pārśva) [āśritaḥ](āśritaḥ) [kiṃcit](kiṃcit) [hanyāt](hanyāt) [rāṣṭraṃ](rāṣṭraṃ) [sa](sa) [rājakam](rājakam)
+left-side-residing(vāmapārśvāśritaḥ) somewhat(kiṃciddhanyādrāṣṭraṃ) with-king(sarājakam)
 
 ## mukta-m0-p21-v513
-[sarva](sarva) [varṇā](varṇā) [bhṛśaṃ](bhṛśaṃ) [nūnaṃ](nūnaṃ) [prāṇa](prāṇa) [hṛt](hṛt) [kṛṣṇa](kṛṣṇa) [hīrikā](hīrikā)
+all-colors(sarvavarṇā) intensely(bhṛśaṃ) certainly(nūnaṃ) life-taking(prāṇahṛtkṛṣṇahīrikā)
 
 ## mukta-m0-p21-v514
-[unnataḥ](unnataḥ) [lakṣyate](lakṣyate) [yaḥ](yaḥ) [ca](ca) [viḍāla](viḍāla) [aṅghriḥ](aṅghriḥ) [sa](sa) [doṣa](doṣa) [bhāk](bhāk)
+raised(unnato) observed(lakṣyate) who(yaśca) cat-foot(viḍālāṅghriḥ) that(sa) fault-bearing(doṣabhāk)
 
 ## mukta-m0-p21-v515
-[śilāyāḥ](śilāyāḥ) [rūpam](rūpam) [ālakṣya](ālakṣya) [tyajet](tyajet) [tām](tām) [aśubha](aśubha) [pradām](pradām)
+of-stone(śilāyā) form(rūpamālakṣya) abandon(tyajettāmaśubhapradām)
 
 ## mukta-m0-p21-v516
-[svalpa](svalpa) [doṣān](doṣān) [prakṣyāmi](prakṣyāmi) [yathā](yathā) [śāstreṣu](śāstreṣu) [bhāṣitān](bhāṣitān)
+small-faults(svalpadoṣān) will-tell(prakṣyāmi) as(yathā) in-treatises(śāstreṣu) spoken(bhāṣitān)
 
 ## mukta-m0-p21-v517
-[valmīka](valmīka) [oṣara](oṣara) [cityutthā](cityutthā) [koṣṇā](koṣṇā) [kṣāra](kṣāra) [ambu](ambu) [madhya](madhya) [gā](gā)
+ant-hill-saline-soil-heap-risen(valmīkoṣaracityutthā) warm(koṣṇā) alkaline-water-middle-going(kṣārāmbumadhyagā)
 
 ## mukta-m0-p21-v518
-[kudik](kudik) [sthā](sthā) [sūrya](sūrya) [santaptā](santaptā) [kadu](kadu) [utthā](utthā) [methi](methi) [adūṣitā](adūṣitā)
+bad-place-situated(kudiksthā) sun-heated(sūryasantaptā) bad-risen(kadutthāmethyadūṣitā)
 
 ## mukta-m0-p21-v519
-[duṣṭa](duṣṭa) [jīva](jīva) [svarā](svarā) [yā](yā) [ca](ca) [yojitā](yojitā) [na](na) [anya](anya) [karmaṇi](karmaṇi)
+corrupt-life-sound(duṣṭajīvasvarā) which(yā) and(ca) joined(yojitā) not(nānyakarmaṇi)
 
 ## mukta-m0-p21-v520
-[yā](yā) [yopalā](yopalā) [anulagnā](anulagnā) [sā](sā) [sneha](sneha) [vicchitti](vicchitti) [kārikāḥ](kārikāḥ)
+which(yā) curd-stone-adhered(yopalānulagnā) that(sā) affection-cutting-making(snehavicchittikārikāḥ)
 
 ## mukta-m0-p21-v521
-[ūṣara](ūṣara) [sthā](sthā) [artha](artha) [hṛt](hṛt) [jñeyā](jñeyā) [citi](citi) [sthā](sthā) [duḥkha](duḥkha) [dāyinī](dāyinī)
+saline-situated(ūṣarasthārthahṛjjñeyā) pyre-situated(citisthā) grief-giving(duḥkhadāyinī)
 
 ## mukta-m0-p21-v522
-[pāṣada](pāṣada) [apuṇya](apuṇya) [deśa](deśa) [sthā](sthā) [vadhakṛt](vadhakṛt) [bhillā](bhillā) [sevitā](sevitā)
+pāṣadā(pāṣadāpuṇyadeśasthā) unmeritorious-place-situated(vadhakṛdbhilla) killing-making(sevitā)
 
 ## mukta-m0-p21-v523
-[dāhaṃ](dāhaṃ) [hāniṃ](hāniṃ) [ca](ca) [śokaṃ](śokaṃ) [ca](ca) [naiḥsvaṃ](naiḥsvaṃ) [rogaṃ](rogaṃ) [tathā](tathā) [āvahet](āvahet)
+burning(dāhaṃ) loss(hāniṃ) and(ca) grief(śokaṃ) and(ca) poverty(naiḥsvaṃ) disease(rogam) thus(tathāvahet)
 
 ## mukta-m0-p21-v524
-[surā](surā) [pakṣi](pakṣi) [vasā](vasā) [gandhā](gandhā) [udvega](udvega) [jananī](jananī) [śilā](śilā)
+liquor-bird-fat-smell(surāpakṣivasāgandhā) anxiety-causing(udvegajananī) stone(śilā)
 
 ## mukta-m0-p21-v525
-[vajra](vajra) [dagdhā](dagdhā) [agni](agni) [dagdhā](dagdhā) [ca](ca) [rājñaḥ](rājñaḥ) [anala](anala) [bhaya](bhaya) [pradā](pradā)
+thunderbolt-burnt(vajradagdhāgnidagdhā) and(ca) of-king(rājño) fire-fear-giving(nalabhayapradā)
