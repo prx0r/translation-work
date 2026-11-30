@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-thus-of-these-absence-but mercury diamond-united
+iti-thus eteṣām-of-these abhāve-in-absence tu-but rasendram-mercury vajra-saṃyutam-with-diamond
+
 ## mukta-m0-p05-v102
-with-cow-gum-and indeed plastered color-nourishment-for
+gavya-sarja-yutaiḥ-with-cow-gum ca-eva-and-indeed lepyam-to-be-smeared varṇaka-puṣṭaye-for-color-nourishment
+
 ## mukta-m0-p05-v103
-good-door-constellation-season-united-indeed beautiful-adhered-endowed
+sat-vāra-ṛkṣa-ṛtu-yuktena-hi-with-good-day-star-season-endowed cāru-lagna-samanvite-with-beautiful-ascendant-accompanied
+
 ## mukta-m0-p05-v104
-divine-celestial-terrestrial auspicious-inauspicious-fruit-obtaining-for
+divya-antarikṣa-bhaumāni-celestial-atmospheric-terrestrial śubha-aśubha-phala-āptaye-for-auspicious-inauspicious-result-obtaining
+
 ## mukta-m0-p05-v105
-thus-etc auspicious-doing-divine therefore inauspicious-doing this
+ityādi-thus-etc śubha-kṛt-divyam-auspicious-doing-divine atas-therefore aśubha-karam-in-auspicious-doing tu-indeed idam-this
+
 ## mukta-m0-p05-v106
-direction-burning fierce-wind-and moon-sun-eclipse
+dig-dāha-eastern-burning tīvra-vātaḥ-severe-wind ca-and candra-sūrya-upamardanam-moon-sun-eclipse
+
 ## mukta-m0-p05-v107
-Indra-tree-top-situated offering-eating sweet-cry
+vāsa-vṛkṣa-agra-saṃsthāyi-dwelling-tree-top-situated bali-bhuk-madhura-ārutiḥ-offering-eater-sweet-sound
+
 ## mukta-m0-p05-v108
-dust-blood-raining terrible celestial-inauspicious
+pāṃśu-asṛk-varṣaṇam-dust-blood-rain ghoram-terrible āntarikṣam-celestial aśobhanam-in-auspicious
+
 ## mukta-m0-p05-v109
-curd-rice-barley durva lamp gorochana banner
+dadhi-akṣata-yavā-curd-rice-barley dūrvā-dūrvā-grass dīpaḥ-lamp gorocanā-gorocana dhvajaḥ-banner
+
 ## mukta-m0-p05-v110
-cow-bull-and donkey horse ash-eyed king elephant
+go-vṛṣaḥ-cow-bull ca-and kharaḥ-donkey vājī-horse bhasma-akṣaḥ-ash-eyed bhūpatiḥ-king dvipaḥ-elephant
+
 ## mukta-m0-p05-v111
-Shiva Shiva-water-pot-situated Kushika left auspicious
+śivaḥ-śiva śiva-udaka-kumbha-sthaḥ-in-water-pot-situated kauśikaḥ-owl vāmataḥ-left śubhaḥ-auspicious
+
 ## mukta-m0-p05-v112
-loose-haired throwing alkali charcoal-and wood-and
+mukta-keśaḥ-loose-haired parākṣepaḥ-throwing kṣāraḥ-alkali aṅgāraḥ-charcoal ca-and dāru-wood ca-and
+
 ## mukta-m0-p05-v113
-cut-limbed eyeless diseased skull-bearer earth-tremor
+chinna-aṅgaḥ-cut-limbed alocanaḥ-eyeless rogī-diseased kapālī-skull-bearer bhū-prakampanaḥ-earth-tremor
+
 ## mukta-m0-p05-v114
-hunger-thirst-mad two thread-and herbs-search-collection
+kṣut-kṣāma-hunger-emaciated unmattakau-mad-pair tantuḥ-thread ca-and auṣadhī-ṣaṇa-sañcayaḥ-medicine-search-collection
+
 ## mukta-m0-p05-v115
-half-half indeed abandoning departure done auspicious
+pakṣa-ardha-ardham-half-half-month tu-but saṃtyajya-abandoning prasthānam-departure kriyate-is-done śubhe-in-auspicious
+
 ## mukta-m0-p05-v116
-Veda-for be two travelers fire-stick-not-crossing
+vedase-for-veda syāt-may-be dvite-two yātā-traveler tu-indeed agni-daṇḍa-an-atikramāt-fire-staff-not-crossing
+
 ## mukta-m0-p05-v117
-desired-beginning Shankara auspicious east-lord-moon-forest go
+iṣṭa-ādau-desired-beginning śaṅkaram-Śaṅkara śastam-praised prāg-īśa-indu-vanam-east-lord-moon-forest vrajet-should-go
+
 ## mukta-m0-p05-v118
-Mercury-Sun-Moon-Venus Jupiter or tree east-north-situated
+budha-arka-indu-site-Mercury-Sun-Moon-Venus jīve-Jupiter vārkṣe-in-tree prāg-uttara-sthite-east-north-situated
+
 ## mukta-m0-p05-v119
-one-interval stars remaining and inauspicious-work
+eka-antarāsu-one-interval tārāsu-stars śeṣe-remainder ca-and aniṣṭa-karmaṇi-in-auspicious-act
+
 ## mukta-m0-p05-v120
-Nishadha blue-sandal-named Shankha-banner mountain-lords
+niṣadhaḥ-Niṣadha nīla-gandha-ākhyaḥ-blue-scent-named śaṅgī-ketu-Śaṅgī-ketu nagādhipāḥ-mountain-lords
+
 ## mukta-m0-p05-v121
-Nanda-named Malaya Vindhya Ujjayanta then Rikshaka
+nanda-ākhyaḥ-Nanda-named malayaḥ-Malaya vindhyaḥ-Vindhya ujjayantaḥ-Ujjayanta atha-then ṛkṣakaḥ-Ṛkṣaka
+
 ## mukta-m0-p05-v122
-yojanas ten these mountains near forest
+yojanāni-yojanas daśa-ten eteṣām-of-these girīṇām-of-mountains nikaṭe-near vanam-forest
+
 ## mukta-m0-p05-v123
-this-field-born who indeed stones trees auspicious
+etat-kṣetra-utthitāḥ-from-this-field-risen ye-who tu-indeed pāṣāṇāḥ-stones taravaḥ-trees śubhāḥ-auspicious
+
 ## mukta-m0-p05-v124
-with-teacher practitioner artisan-people surrounded auspicious
+sa-ācāryaḥ-with-teacher sādhakaḥ-practitioner śilpi-janaiḥ-by-artisans parivataḥ-surrounded śubhaiḥ-by-auspicious
+
 ## mukta-m0-p05-v125
-meditating below material principle Shiva-principle-made earth
+dhyātvā-meditating adhaḥ-below prākṛtam-material tattvam-principle śiva-tattva-mayīm-Śiva-principle-filled mahīm-earth
