@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-tarjani-anāmikā-parva sapāda-yava-varjitam
+[tarjanyanāmikāparva](tarjanyanāmikāparva) [sapādayavavarjitam](sapādayavavarjitam)
 
 ## mukta-m0-p30-v727
-two-angula-thumb-knot nose joint-half-going nails
+[dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ](dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ) [parvārdhagā](parvārdhagā) [nakhāḥ](nakhāḥ)
 
 ## mukta-m0-p30-v728
-nose-height with-width two-angula double-fold auspicious
+[nāsotsedhaḥ](nāsotsedhaḥ) [savistārodvyaṅgulo](savistārodvyaṅgulo) [dvipuṭaḥ](dvipuṭaḥ) [śubhaḥ](śubhaḥ)
 
 ## mukta-m0-p30-v729
-two-half grain fold thick middle twenty three-grains
+[dvyardhaṃ](dvyardhaṃ) [yavaṃ](yavaṃ) [puṭe](puṭe) [sthūle](sthūle) [madhye](madhye) [vaśa](vaśa) [stribhiryavaḥ](stribhiryavaḥ)
 
 ## mukta-m0-p30-v730
-below-other-small-angula two-angula chin-position
+[adhe'paro'ṅgulakaṃ](adhe'paro'ṅgulakaṃ) [tu](tu) [dvyaṅgule](dvyaṅgule) [cibukasthitiḥ](cibukasthitiḥ)
 
 ## mukta-m0-p30-v731
-nose-root-side eye two-angula-length
+[nāsikāmūlapārśve](nāsikāmūlapārśve) [tu](tu) [locane](locane) [dvyaṅgulāyate](dvyaṅgulāyate)
 
 ## mukta-m0-p30-v732
-blue-lotus-petal-like snake-gourd-fruit-like woman
+[indīvarābjapatrābhā](indīvarābjapatrābhā) [paṭolaphalavatstriyāḥ](paṭolaphalavatstriyāḥ)
 
 ## mukta-m0-p30-v733
-fifth-part becomes-light corner-thread-equality
+[pañcamāṃśaṃ](pañcamāṃśaṃ) [bhavejjyotiḥ](bhavejjyotiḥ) [sṛkkaṇīsūtratulyataḥ](sṛkkaṇīsūtratulyataḥ)
 
 ## mukta-m0-p30-v734
-half-angula-equal trough one-half-two-angula-length
+[ardhāṅgulasamā](ardhāṅgulasamā) [droṇī](droṇī) [sārdhadvyaṅguladīrghatā](sārdhadvyaṅguladīrghatā)
 
 ## mukta-m0-p30-v735
-their interval-half woman grain-half-spread
+[tayora](tayora) [taramātrārdhaṃ](taramātrārdhaṃ) [striyāṃ](striyāṃ) [yavārdhavistṛte](yavārdhavistṛte)
 
 ## mukta-m0-p30-v736
-ears eye-length that-half-width-theirs
+[karṇau](karṇau) [netradayāyāmau](netradayāyāmau) [tadardhādvistarastayoḥ](tadardhādvistarastayoḥ)
 
 ## mukta-m0-p30-v737
-digit-half noose make-as-desired
+[kalārdhaṃ](kalārdhaṃ) [pāśau](pāśau) [kuryādyathepsitau](kuryādyathepsitau)
 
 ## mukta-m0-p30-v738
-indra-number-angula behind-ears-interval know
+[indrasaṅkhyāṅgulaṃ](indrasaṅkhyāṅgulaṃ) [paścātkarṇayorantaraṃ](paścātkarṇayorantaraṃ) [viduḥ](viduḥ)
 
 ## mukta-m0-p30-v739
-forehead-eight-angula-length three-angula temple called
+[lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [śaṅkha](śaṅkha) [ucyate](ucyate)
 
 ## mukta-m0-p30-v740
-seven-angula cheeks with-angula with-grain-height
+[saptāṅgulau](saptāṅgulau) [kapolau](kapolau) [tu](tu) [sāṅgulau](sāṅgulau) [sayavocchrayau](sayavocchrayau)
 
 ## mukta-m0-p30-v741
-jaw digit three-long four-digit chin-protrusion
+[hanū](hanū) [kalā](kalā) [tradīrghau](tradīrghau) [vdikalaścibukodgamaḥ](vdikalaścibukodgamaḥ)
 
 ## mukta-m0-p30-v742
-shoulder-eight-angula-width that-length-four-digit
+[skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā)
 
 ## mukta-m0-p30-v743
-width elbow from-that element-angula grains-thus
+[vistāraḥ](vistāraḥ) [kūrparastasmādbhūtāṅgulairyavaistathā](kūrparastasmādbhūtāṅgulairyavaistathā)
 
 ## mukta-m0-p30-v744
-four-angula-width wrist proclaimed
+[caturaṅgulavistāro](caturaṅgulavistāro) [maṇibandhaḥ](maṇibandhaḥ) [prakīrtitaḥ](prakīrtitaḥ)
 
 ## mukta-m0-p30-v745
-breasts-interval palm their ends two-eye
+[stanayorantaraṃ](stanayorantaraṃ) [tālaṃ](tālaṃ) [tayoḥ](tayoḥ) [prāntau](prāntau) [dvinetrakau](dvinetrakau)
 
 ## mukta-m0-p30-v746
-navel clockwise deep half-angula-risen
+[nābhiḥ](nābhiḥ) [pradakṣiṇāvartā](pradakṣiṇāvartā) [nimnato'rdhāṅguloditā](nimnato'rdhāṅguloditā)
 
 ## mukta-m0-p30-v747
-heart-twenty-angula stated navel-region-fourteen
+[hṛdviṃśatyaṅgulaṃ](hṛdviṃśatyaṅgulaṃ) [proktaṃ](proktaṃ) [nābhideśaścaturdaśa](nābhideśaścaturdaśa)
 
 ## mukta-m0-p30-v748
-fifteen-angula chest heart-region five-without
+[pañcādaśāṅgulaṃ](pañcādaśāṅgulaṃ) [vakṣo](vakṣo) [hṛddeśaḥ](hṛddeśaḥ) [pañcabhirvinā](pañcabhirvinā)
 
 ## mukta-m0-p30-v749
-waist girth stated hundred-and two-extra-angula
+[kaṭiḥ](kaṭiḥ) [saṃveṣṭanenoktā](saṃveṣṭanenoktā) [śatācca](śatācca) [dvyadhikāṅgulā](dvyadhikāṅgulā)
 
 ## mukta-m0-p30-v750
-four-eye-width elephant-temples-like auspicious
+[caturnetrapravistārau](caturnetrapravistārau) [gajakumbhopamau](gajakumbhopamau) [śubhau](śubhau)
