@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[thus](iti) [of-these](eteṣām) [in-absence](abhāve) [but](tu) [mercury](rasendram) [diamond-joined](vajrasaṃyutam)
-
+iti+eteṣām+abhāve tu rasendraṃ vajra+saṃyutam
 ## mukta-m0-p05-v102
-[cow-gum-joined](gavyasarjayutaiḥ) [and](ca) [indeed](eva) [anointing](lepyam) [for-color-nourishment](varṇakapuṣṭaye)
-
+gavya+sarja+yutaiḥ+ca+eva lepyaṃ varṇaka+puṣṭaye
 ## mukta-m0-p05-v103
-[with-auspicious-door-constellation-season](sadvārarkṣartuyuktena) [hi](hi) [beautifully-adhering](cārulagnasamanvite)
-
+sat+vāra+ṛkṣa+ṛtu+yuktena+hi cāru+lagna+samanvite
 ## mukta-m0-p05-v104
-[divine-atmospheric-terrestrial](divyāntarikṣabhaumāni) [for-auspicious-inauspicious-results](śubhāśubhaphalāptaye)
-
+divya+antarikṣa+bhaumāni śubha+aśubha+phala+āptaye
 ## mukta-m0-p05-v105
-[thus-etc](ityādi) [auspicious-doing-divine](śubhakṛddivyam) [but-this-inauspicious-doing](ato'śubhakaraṃ) [this](tvidam)
-
+ityādi śubha+kṛt+divyam atas+aśubha+karaṃ tu+idam
 ## mukta-m0-p05-v106
-[dig-burning](digdāhaḥ) [severe-wind](tīvravātaḥ) [ca](ca) [moon-sun-eclipse](candrasūryopamardanam)
-
+dig+dāha+tīvra+vātaḥ+ca candra+sūrya+upamardanam
 ## mukta-m0-p05-v107
-[standing-on-tree-top](vāsavṛkṣāgrasaṃsthāyi) [offering-eater-sweet-cry](balibhuṅmadhurārutiḥ)
-
+vāsa+vṛkṣa+agra+saṃsthāyi bali+bhuk+madhura+ārutiḥ
 ## mukta-m0-p05-v108
-[dust-blood-raining](pāṃśvasṛgvarṣaṇam) [terrible](ghoram) [atmospheric](āntarikṣam) [inauspicious](aśobhanam)
-
+pāṃśu+asṛk+varṣaṇaṃ ghoram antarikṣam aśobhanam
 ## mukta-m0-p05-v109
-[curd-akshata-barley](dadhyakṣatayavā) [durva](dūrvā) [lamp](dīpaḥ) [gorochana](gorocanā) [banner](dhvajaḥ)
-
+dadhi+akṣata+yavā dūrvā dīpaḥ gorocanā dhvajaḥ
 ## mukta-m0-p05-v110
-[cow-bull](govṛṣaḥ) [ca](ca) [donkey](kharaḥ) [horse](vājī) [ash-eyed](bhasmākṣaḥ) [king](bhūpatiḥ) [elephant](dvipaḥ)
-
+go+vṛṣaḥ+ca kharaḥ vājī bhasma+akṣaḥ bhūpatiḥ dvipaḥ
 ## mukta-m0-p05-v111
-[shiva](śivaḥ) [shiva-water-pot](śivodakuṃbhasthaḥ) [kaushika](kauśikaḥ) [from-left](vāmataḥ) [auspicious](śubhaḥ)
-
+śivaḥ śiva+uda+kuṃbha+sthaḥ kauśikaḥ vāmataḥ śubhaḥ
 ## mukta-m0-p05-v112
-[loose-haired](muktakeśaḥ) [throwing](parākṣepaḥ) [alkali](kṣāraḥ) [charcoal](aṅgāraḥ) [ca](ca) [wood](dāru) [ca](ca)
-
+mukta+keśaḥ parākṣepaḥ kṣāraḥ aṅgāraḥ+ca dāru ca
 ## mukta-m0-p05-v113
-[cut-limbed](chinnāṅgaḥ) [eyeless](alocanaḥ) [diseased](rogī) [skull-bearer](kapālī) [earth-trembling](bhūprakampanaḥ)
-
+chinna+aṅgaḥ alocanaḥ rogī kapālī bhū+prakampanaḥ
 ## mukta-m0-p05-v114
-[hunger-thirst-madness](kṣutkṣāmonmattakau) [thread](tantuḥ) [ca](ca) [herb-collection](oṣadhīṣaṇasañcayaḥ)
-
+kṣut+kṣāma+unmattakau tantuḥ+ca oṣadhī+īṣaṇa+sañcayaḥ
 ## mukta-m0-p05-v115
-[half-fortnight](pakṣārdhārdham) [tu](tu) [abandoning](saṃtyajya) [departure](prasthānam) [is-done](kriyate) [in-auspicious](śubhe)
-
+pakṣa+ardha+ardham tu saṃtyajya prasthānam kriyate śubhe
 ## mukta-m0-p05-v116
-[veda-se](vedase) [syāt](syāt) [vite](vite) [traveler](yātā) [tv](tv) [fire-staff](agnidaṇḍa) [not-crossing](anatikramāt)
-
+vedase syāt+vite yātā tu agni+daṇḍa+anatikramāt
 ## mukta-m0-p05-v117
-[in-beginning](iṣṭādau) [shankara](śaṅkaram) [auspicious](śastam) [east-indu-forest](prāgīśenduvanam) [may-go](vrajet)
-
+iṣṭa+ādau śaṅkaram śastam prāg+īśa+indu+vanam vrajet
 ## mukta-m0-p05-v118
-[mercury-sun-moon-venus](budhārkendusite) [jupiter](jīve) [vā](vā) [tree](vārkṣe) [east-north-standing](prāguttarasthite)
-
+budha+arka+indu+site jīve vārkṣe prāg+uttara+sthite
 ## mukta-m0-p05-v119
-[in-alternate](ekāntarāsu) [stars](tārāsu) [remainder](śeṣe) [ca](ca) [inauspicious-work](aniṣṭakarmaṇi)
-
+eka+antarāsu tārāsu śeṣe ca aniṣṭa+karmaṇi
 ## mukta-m0-p05-v120
-[nishadha](niṣadhaḥ) [nilagandha](nīlagandhākhyaḥ) [shankhi](śaṅgī) [ketu](ketuḥ) [naga-lord](nagādhipāḥ)
-
+niṣadhaḥ nīla+gandha+ākhyaḥ śaṅgī+ketuḥ naga+adhipāḥ
 ## mukta-m0-p05-v121
-[nanda](nandākhyaḥ) [malaya](malayaḥ) [vindhya](vindhyaḥ) [ujjayanta](ujjayantaḥ) [atha](atha) [ṛkṣaka](ṛkṣakaḥ)
-
+nanda+ākhyaḥ malayaḥ vindhyaḥ ujjayantaḥ atha ṛkṣakaḥ
 ## mukta-m0-p05-v122
-[yojanas](yojanāni) [ten](daśa) [of-these](eteṣām) [mountains](girīṇām) [near](nikaṭe) [forest](vanam)
-
+yojanāni daśa eteṣām girīṇām nikaṭe vanam
 ## mukta-m0-p05-v123
-[these](etat) [field-born](kṣetrotthitāḥ) [who](ye) [tu](tu) [stones-trees](pāṣāṇāstaravaḥ) [auspicious](śubhāḥ)
-
+etat+kṣetra+utthitāḥ ye tu pāṣāṇāḥ taravaḥ śubhāḥ
 ## mukta-m0-p05-v124
-[with-teacher](sācāryaḥ) [sadhaka](sādhakaḥ) [artisan-people](śilpijanaiḥ) [surrounded](parivataḥ) [auspicious](śubhaiḥ)
-
+sa+ācāryaḥ sādhakaḥ śilpi+janaiḥ parivataḥ śubhaiḥ
 ## mukta-m0-p05-v125
-[meditating-below](dhyātvādhaḥ) [natural](prākṛtam) [principle](tattvam) [shiva-principle-earth](śivatattvamayīm) [mahīm](mahīm)
+dhyātvā adhaḥ prākṛtam tattvam śiva+tattva+mayīm mahīm
