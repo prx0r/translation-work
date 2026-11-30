@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[vedāṃśapātanāt](vedāṃśapātanāt) [koṇa](koṇa) [marṭāśairatha](marṭāśairatha) [kambalam](kambalam) [kh: kandharam](kh: kandharam)
+vedāṃśa-pātanāt(from-veda-portion-falling) koṇa(corner) marṭāśaiḥ(with-mortals) atha(then) kambalam(blanket) [kh: kandharam](neck)
 
 ## mukta-m0-p43-v1052
-[tryaṃśapraveśanāt](tryaṃśapraveśanāt) [kaṇṭhāt](kaṇṭhāt) [ekaika-nirgamaṃ](ekaikanirgamaṃ) [khuram](khuram)
+tryaṃśa-praveśanāt(three-portion-entry) kaṇṭhāt(from-throat) ekaika-nirgamaṃ(one-by-one-exit) khuram(hoof)
 
 ## mukta-m0-p43-v1053
-[ghaṇṭāṃ](ghaṇṭāṃ) [ca](ca) [mekhalāṃ](mekhalāṃ) [ca](ca) [eva](eva) [kuryāt](kuryāt) [śṛṅgāṇi](śṛṅgāṇi) [koṇataḥ](koṇataḥ)
+ghaṇṭāṃ(bell) ca(and) mekhalāṃ(girdle) caiva(and-indeed) kuryāt(should-make) śṛṅgāṇi(horns) koṇataḥ(from-corner)
 
 ## mukta-m0-p43-v1054
-[prālambyāsakta](prālambyāsakta) [mū: pālambyāyya](mū: pālambyāyya) [revanta](revanta) [gh: revantu](gh: revantu) [chatradhārādibhiḥ](chatradhārādibhir) [yutaḥ](yutaḥ)
+prālambya-āsakta(pendant-attached) [mū: pālambya-āyya](pendant-attached) revanta(revanta) [gh: revantu](revantu) chatra-dhāra-ādibhiḥ(umbrella-bearing-etc) yutaḥ(endowed)
 
 ## mukta-m0-p43-v1055
-[nānāratnasuveśāḍhyā](nānāratnasuveśāḍhyā) [gh: sukhesyāḍhyā](gh: sukhesyāḍhyā) [caṇḍatejāḥ](caṇḍatejāḥ) [svabhāvajāḥ](svabhāvajāḥ)
+nānā-ratna-su-veśa-āḍhyāḥ(various-jewel-fine-dress-rich) [gh: sukheṣya-āḍhyāḥ](comfort-rich) caṇḍa-tejāḥ(fierce-radiance) sva-bhāva-jāḥ(nature-born)
 
 ## mukta-m0-p43-v1056
-[somaṃ](somaṃ) [saumyaṃ](saumyaṃ) [tathā](tathā) [śvetaṃ](śvetaṃ) [kuṇḍikājāpyamālinam](kuṇḍikājāpyamālinam)
+somaṃ(soma) saumyaṃ(gentle) tathā(thus) śvetaṃ(white) kuṇḍikā-jāpya-mālinam(pot-chanting-garlanded)
 
 ## mukta-m0-p43-v1057
-[budhaṃ](budhaṃ) [śyāmaṃ](śyāmaṃ) [yuvānaṃ](yuvānaṃ) [ca](ca) [rūpiṇaṃ](rūpiṇaṃ) [cāpapāṇinam](cāpapāṇinam)
+budhaṃ(mercury) śyāmaṃ(dark) yuvānaṃ(youthful) ca(and) rūpiṇaṃ(form-bearing) cāpa-pāṇinam(bow-handed)
 
 ## mukta-m0-p43-v1058
-[yāmyekākṣaṃ](yāmyekākṣaṃ) [sitaṃ](sitaṃ) [śukraṃ](śukraṃ) [kuṇḍikāmantramālikam](kuṇḍikāmantramālikam)
+yāmya-eka-akṣaṃ(south-one-eyed) sitaṃ(white) śukraṃ(venus) kuṇḍikā-mantra-mālikam(pot-mantra-garlanded)
 
 ## mukta-m0-p43-v1059
-[vyāvṛttāsyaṃ](vyāvṛttāsyaṃ) [sahāsyaṃ](sahāsyaṃ) [ca](ca) [piṅgabhrūśmaśrulocanam](piṅgabhrūśmaśrulocanam)
+vyāvṛtta-āsyaṃ(turning-face) sa-hāsyaṃ(with-smile) ca(and) piṅga-bhrū-śmaśru-locanam(tawny-brow-beard-eyed)
 
 ## mukta-m0-p43-v1060
-[triphalaṃ](triphalaṃ) [mū, a, k, kh: triphalaṃ](mū, a, k, kh: triphalaṃ) [dhūmravarṇābhaṃ](dhūmravarṇābhaṃ) [naranāgārdharūpiṇam](naranāgārdharūpiṇam) [gh: naraṃ](gh: naraṃ)
+tri-phaṇaṃ(three-hooded) [mū, a, k, kh: tri-phalaṃ](three-fruit) dhūmra-varṇa-ābhaṃ(smoke-color-hued) nara-nāga-ardha-rūpiṇam(man-serpent-half-formed) [gh: naraṃ](man)
 
 ## mukta-m0-p43-v1061
-[etāṃstu](etāṃstu) [dvibhujān](dvibhujān) [sarvān](sarvān) [bhūṣaṇāmbarasaṃyutān](bhūṣaṇāmbarasaṃyutān)
+etān-tu(these-indeed) dvi-bhujān-two-armed sarvān(all) bhūṣaṇa-ambara-saṃyutān(ornament-garment-endowed)
 
 ## mukta-m0-p43-v1062
-[śakaṭaṃ](śakaṭaṃ) [medham](medham) [eteṣām](eteṣām) [adho](adho) [yānaṃ](yānaṃ) [kramāt](kramāt) [sadā](sadā)
+śakaṭaṃ(cart) medham(medha) eteṣām(of-these) adhaḥ(below) yānaṃ(vehicle) kramāt(order) sadā(always)
 
 ## mukta-m0-p43-v1063
-[sitaḥ](sitaḥ) [sahasrabhogo](sahasrabhogo) [hīśvaraḥ](hīśvaraḥ) [mū, a: hī śiraḥ](mū, a: hī śiraḥ) [kuvalayānvitaḥ](kuvalayānvitaḥ)
+sitaḥ(white) sahasra-bhogaḥ(thousand-hooded) hi-īśvaraḥ(indeed-lord) [mū, a: hi śiraḥ](indeed-head) kuvalaya-anvitaḥ(blue-lotus-endowed)
 
 ## mukta-m0-p43-v1064
-[kṛṣṇaḥ](kṛṣṇaḥ) [karkoṭakaḥ](karkoṭakaḥ) [kaṇṭhe](kaṇṭhe) [śulkarekhātrayānvitaḥ](śulkarekhātrayānvitaḥ)
+kṛṣṇaḥ(black) karkoṭakaḥ(karkotaka) kaṇṭhe(on-neck) śulka-rekhā-traya-anvitaḥ(three-stripe-endowed)
 
 ## mukta-m0-p43-v1065
-[śaṅkhavarṇo](śaṅkhavarṇo) [mahāpadmo](mahāpadmo) [mastake](mastake) [kṛṣṇaśūladhṛk](kṛṣṇaśūladhṛk) [k: śūlakam](k: śūlakam)
+śaṅkha-varṇaḥ(conch-colored) mahā-padmaḥ(great-lotus) mastake(on-head) kṛṣṇa-śūla-dhṛk(black-trident-bearing) [k: śūla-kam](trident-made)
 
 ## mukta-m0-p43-v1066
-[kuliko](kuliko) [raktadehastu](raktadehastu) [candrārdha](candrārdha) [g: candrārka](g: candrārka) [kṛtamastakaḥ](kṛtamastakaḥ)
+kulikaḥ(kulika) rakta-dehaḥ(red-bodied) tu(indeed) candrārdha [g: candrārka](half-moon/sun) kṛta-mastakaḥ(made-head)
 
 ## mukta-m0-p43-v1067
-[akṣasūtradharāḥ](akṣasūtradharāḥ) [sarve](sarve) [kuṇḍikāpucchasaṃyutāḥ](kuṇḍikāpucchasaṃyutāḥ)
+akṣa-sūtra-dharāḥ(rosary-bearing) sarve(all) kuṇḍikā-puccha-saṃyutāḥ(pot-tail-endowed)
 
 ## mukta-m0-p43-v1068
-[bhṛtyāścaikaphaṇāḥ](bhṛtyāścaikaphaṇāḥ) [kāryāstadrūpā](kāryāstadrūpā) [maṇivarjitāḥ](maṇivarjitāḥ)
+bhṛtyāḥ(servants) ca(and) eka-phaṇāḥ(one-hooded) kāryāḥ(should-be-made) tad-rūpāḥ(that-formed) maṇi-varjitāḥ(jewel-devoid)
 
 ## mukta-m0-p43-v1069
-[hārakuṇḍalakeyūraiḥ](hārakuṇḍalakeyūraiḥ) [sadābharaṇabhūṣitā](sadābharaṇabhūṣitā) [k: sarvābharaṇa](k: sarvābharaṇa)
+hāra-kuṇḍala-keyūraiḥ(necklace-earring-armlet) sadābharaṇa [k: sarvābharaṇa](always-ornament/all-ornament) bhūṣitā(adorned)
 
 ## mukta-m0-p43-v1070
-[īdṛśī](īdṛśī) [manasā](manasā) [kāryā](kāryā) [śrīkaṇṭhamanasambhavā](śrīkaṇṭhamanasambhavā)
+īdṛśī(such) manasā(by-mind) kāryā(should-be-made) śrī-kaṇṭha-manasaṃbhavā(śrīkaṇṭha-mind-born)
 
 ## mukta-m0-p43-v1071
-[yogapaṭṭāvṛto'bjasthaḥ](yogapaṭṭāvṛto'bjasthaḥ) [kuṇḍikā](kuṇḍikā) [cākṣasūtrabhṛt](cākṣasūtrabhṛt) [mū, a, k: dhṛk](mū, a, k: dhṛk)
+yoga-paṭṭa-āvṛtaḥ(yoga-band-covered) abja-sthaḥ(lotus-seated) kuṇḍikā(pot) ca(and) akṣa-sūtra-bhṛt [mū, a, k: dhṛk](rosary-bearing/holding)
 
 ## mukta-m0-p43-v1072
-[nānālaṅkārasaṃyuktāv](nānālaṅkārasaṃyuktāv) [utpalamaṇi](utpalamaṇi) [bhṛtkarau](bhṛtkarau)
+nānā-alaṅkāra-saṃyuktāḥ(various-ornament-endowed) utpala-maṇi-bhṛt-karau(utpala-jewel-bearing-hands)
 
 ## mukta-m0-p43-v1073
-[sudṛṣṭā](sudṛṣṭā) [g: sukṛṣṇā](g: sukṛṣṇā) [jalpamānā](jalpamānā) [ca](ca) [svotsaṅge](svotsaṅge) [putradhāriṇī](putradhāriṇī)
+su-dṛṣṭā [g: su-kṛṣṇā](well-seen/dark) jalpa-mānā(speaking) ca(and) sva-utsaṅge(on-own-lap) putra-dhāriṇī(son-bearing)
 
 ## mukta-m0-p43-v1074
-[padmā](padmā) [gh: parṇā](gh: parṇā) [nandanapadmastha](nandanapadmastha) [svāṅgādevī](svāṅgādevī) [gh: suṅgādevī](gh: suṅgādevī) [prakīrtitā](prakīrtitā)
+padmā [gh: parṇā](lotus/leaf) nandana-padmastha(nandana-lotus-seated) svāṅga-devī [gh: suṅga-devī](own-limb-goddess) prakīrtitā(proclaimed)
 
 ## mukta-m0-p43-v1075
-[basukokakapidvikṣa](basukokakapidvikṣa) [gh: dvikka](gh: dvikka) [vyāghravyāghrāsyakaṃ](vyāghravyāghrāsyakaṃ) [kramāt](kramāt)
+basuka-oka-kapi-dvi-kṣa [gh: dvi-kka](basuka-oka-monkey-two-?) vyāghra-vyāghra-āsyakaṃ(tiger-tiger-faced) kramāt(order)
