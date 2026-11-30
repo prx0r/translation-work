@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-[gloss](gandhaṃ) [gloss](puṣpaṃ) [gloss](ca) [gloss](dhūpādyaṃ) [gloss](sākṣataṃ) [gloss](ca) [gloss](pavitrakam)
+fragrance(fragrance) flower(flower) and(and) incense(incense) etc(etc) with-rice(with-rice) and(and) purifier(purifier)
 
 ## mukta-m0-p123-v3052
-[gloss](śivaṃ) [gloss](nivedayenmūrdhni) [gloss](recakenāmṛtīkṛtam)
+Shiva(Shiva) should-offer(should-offer) on-head(on-head) by-exhalation(by-exhalation) made-nectar(made-nectar)
 
 ## mukta-m0-p123-v3053
-[gloss](prātaḥ) [gloss](snātaḥ) [gloss](śuciḥ) [gloss](śuddhaḥ) [gloss](pūjāṃ) [gloss](kuryātsvavittataḥ)
+morning(morning) bathed(bathed) pure(pure) clean(clean) worship(worship) should-do(should-do) according-to-wealth(according-to-wealth)
 
 ## mukta-m0-p123-v3054
-[gloss](pañcabhirmadhuraiḥ) [gloss](snānaṃ) [gloss](jalāntarairvirukṣaṇam)
+with-five(with-five) sweet(sweet) bath(bath) water-intervals(water-intervals) sprinkling(sprinkling)
 
 ## mukta-m0-p123-v3055
-[gloss](aṣṭāṅgo'rghaṃ) [gloss](pradāyātha) [gloss](samālabhya) [gloss](prapūjayet)
+eight-limbed(eight-limbed) argha(argha) having-given(having-given) then(then) having-anointed(having-anointed) should-worship(should-worship)
 
 ## mukta-m0-p123-v3056
-[gloss](vastraiḥ) [gloss](saṃchāditaṃ) [gloss](veśma) [gloss](ghaṭācāmarabhūṣaṇaiḥ)
+with-cloths(with-cloths) covered(covered) house(house) with-pots-fans-ornaments(with-pots-fans-ornaments)
 
 ## mukta-m0-p123-v3057
-[gloss](kadalīcūtamālābhirjātabījasarocakaiḥ)
+with-banana-mango-garlands(with-banana-mango-garlands) born-seed-born-fragrant(born-seed-born-fragrant)
 
 ## mukta-m0-p123-v3058
-[gloss](nṛtyagītaiḥ) [gloss](kalairvādyairnayedrātriṃ) [gloss](mahotsavaiḥ)
+with-dance-song(with-dance-song) gentle(gentle) with-instruments(with-instruments) should-spend-night(should-spend-night) with-great-festivals(with-great-festivals)
 
 ## mukta-m0-p123-v3059
-[gloss](bhakttyā) [gloss](santoṣayet) [gloss](sarvān) [gloss](vastradānādibhojanaiḥ)
+with-devotion(with-devotion) should-please(should-please) all(all) with-cloth-gifts-etc-food(with-cloth-gifts-etc-food)
 
 ## mukta-m0-p123-v3060
-[gloss](sarvapāpavinirmukto) [gloss](rudraloke) [gloss](mahīyate)
+from-all-sins-freed(from-all-sins-freed) in-Rudra-world(in-Rudra-world) is-exalted(is-exalted)
 
 ## mukta-m0-p123-v3061
-[gloss](khaṭvāśayanamithyokti) [gloss](strīyātrāmiṣavarjakaḥ)
+false-speech-on-bed(false-speech-on-bed) women-travel-meat-avoider(women-travel-meat-avoider)
 
 ## mukta-m0-p123-v3062
-[gloss](pūjāṃ) [gloss](kṛtvā) [gloss](śivaṃ) [gloss](natvā) [gloss](pavitraṃ) [gloss](ca) [gloss](visarjayet)
+worship(worship) having-done(having-done) Shiva(Shiva) having-bowed(having-bowed) purifier(purifier) and(and) should-release(should-release)
 
 ## mukta-m0-p123-v3063
-[gloss](kṛtvā) [gloss](kṣipetpavitrāṇi) [gloss](śivāgnau) [gloss](vā) [gloss](sadāmbhasi)
+having-done(having-done) should-cast(should-cast) purifiers(purifiers) into-Shiva-fire(into-Shiva-fire) or(or) always-in-water(always-in-water)
 
 ## mukta-m0-p123-v3064
-[gloss](syātprāyaścityadhogāmī) [gloss](kṛto) [gloss](rudro'bda) [gloss](koṭiśaḥ)
+becomes-prayashcitta-descender(becomes-prayashcitta-descender) done(done) Rudra(Rudra) ten-million(ten-million)
 
 ## mukta-m0-p123-v3065
-[gloss](tāmraliṅgārcanādarkaḥ) [gloss](piśāco) [gloss](vaṃśasambhavāt)
+copper-linga-worship-sun(copper-linga-worship-sun) demon(demon) from-bamboo-born(from-bamboo-born)
 
 ## mukta-m0-p123-v3066
-[gloss](sīsajā) [gloss](dguhyakāḥ) [gloss](sarve) [gloss](lohādrakṣo'surāntakāḥ)
+lead-born(lead-born) all(all) yakshas(yakshas) iron(iron) demon-asura-ender(demon-asura-ender)
 
 ## mukta-m0-p123-v3067
-[gloss](padmarāgāddhutāśaśca) [gloss](indranīlārcanāddhariḥ)
+from-ruby(from-ruby) fire(fire) and(and) from-sapphire(from-sapphire) Hari(Hari)
 
 ## mukta-m0-p123-v3068
-[gloss](vaidrumāsyārcanānnāgāḥ) [gloss](śukraḥ) [gloss](kārketanātsadā)
+from-coral(from-coral) snakes(snakes) Venus(Venus) from-moonstone(from-moonstone) always(always)
 
 ## mukta-m0-p123-v3069
-[gloss](paulastyo) [gloss](jīvajātibhyaṣṭai) [gloss](ṭṭibhātsiddhakinnarāḥ)
+Paulastya(Paulastya) from-Jupiter-born(from-Jupiter-born) eight(eight) from-iron(from-iron) Siddhas-Kinnaras(Siddhas-Kinnaras)
 
 ## mukta-m0-p123-v3070
-[gloss](aśvinau) [gloss](pakvamṛdbhūtādgandharvā) [gloss](dārasambhavāt)
+Ashvins(Ashvins) from-baked-clay(from-baked-clay) Gandharvas(Gandharvas) from-wife-born(from-wife-born)
 
 ## mukta-m0-p123-v3071
-[gloss](kūrmakauśi) [gloss](kasi) [gloss](kasabhūtādvāsukinayināyakaḥ)
+from-tortoise-Kausika(from-tortoise-Kausika) Vasuki-leader(Vasuki-leader)
 
 ## mukta-m0-p123-v3072
-[gloss](liṅgasaṃsthāpanārcanāt)
+from-linga-installation-worship(from-linga-installation-worship)
 
 ## mukta-m0-p123-v3073
-[gloss](somapāḥ)
+soma-drinkers(soma-drinkers)
 
 ## mukta-m0-p123-v3074
-[gloss](nānāphalotthaliṅgāni) [gloss](vidhinā) [gloss](sevitāni) [gloss](ca)
+various-fruit-born-lingas(various-fruit-born-lingas) by-rite(by-rite) served(served) and(and)
 
 ## mukta-m0-p123-v3075
-[gloss](saikatādviśvakarmā) [gloss](ca) [gloss](śacīśo) [gloss](lavaṇo) [gloss](dbhavāt)
+from-sand(from-sand) Vishvakarma(Vishvakarma) and(and) Shachi-lord(Shachi-lord) from-salt(from-salt) born(born)
