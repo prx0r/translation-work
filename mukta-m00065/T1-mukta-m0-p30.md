@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[tarjani](tarjany) [anāmikā](anāmikā) [parva](parva) [sapāda](sapāda) [yava](yava) [varjitam](varjitam)
+tarjani-anāmikā-parva sapāda-yava-varjitam
 
 ## mukta-m0-p30-v727
-[dvyaṅgula](dvyaṅgulo) [aṅguṣṭhaka](aṅguṣṭhaka) [granthi](granthi) [rāsām](rāsāṃ) [parva](parva) [ardha](ardha) [gā](gā) [nakhāḥ](nakhāḥ)
+two-angula-thumb-knot nose joint-half-going nails
 
 ## mukta-m0-p30-v728
-[nāsa-utsedha](nāsotsedhaḥ) [sa-vistāra](savistāra) [udvyaṅgula](udvyaṅgulo) [dvipuṭa](dvipuṭaḥ) [śubha](śubhaḥ)
+nose-height with-width two-angula double-fold auspicious
 
 ## mukta-m0-p30-v729
-[dvyardha](dvyardhaṃ) [yava](yavaṃ) [puṭe](puṭe) [sthūle](sthūle) [madhye](madhye) [vaśa](vaśa) [stribhiḥ](stribhir) [yavaḥ](yavaḥ)
+two-half grain fold thick middle twenty three-grains
 
 ## mukta-m0-p30-v730
-[adhe](adhe) [apara](aparo) [aṅgulaka](aṅgulakaṃ) [tu](tu) [dvyaṅgule](dvyaṅgule) [cibuka](cibuka) [sthiti](sthitiḥ)
+below-other-small-angula two-angula chin-position
 
 ## mukta-m0-p30-v731
-[nāsikā](nāsikā) [mūla](mūla) [pārśve](pārśve) [tu](tu) [locane](locane) [dvyaṅgulāyate](dvyaṅgulāyate)
+nose-root-side eye two-angula-length
 
 ## mukta-m0-p30-v732
-[indīvara](indīvara) [abja](abja) [patra](patra) [ābhā](ābhā) [paṭola](paṭola) [phala](phala) [vat](vat) [striyāḥ](striyāḥ)
+blue-lotus-petal-like snake-gourd-fruit-like woman
 
 ## mukta-m0-p30-v733
-[pañcama](pañcama) [aṃśa](aṃśaṃ) [bhavet](bhavet) [jyotiḥ](jyotiḥ) [sṛkkaṇī](sṛkkaṇī) [sūtra](sūtra) [tulyataḥ](tulyataḥ)
+fifth-part becomes-light corner-thread-equality
 
 ## mukta-m0-p30-v734
-[ardhāṅgula](ardhāṅgula) [samā](samā) [droṇī](droṇī) [sārdha](sārdha) [dvyaṅgula](dvyaṅgula) [dīrghatā](dīrghatā)
+half-angula-equal trough one-half-two-angula-length
 
 ## mukta-m0-p30-v735
-[tayoḥ](tayor) [atara](atara) [mātra](mātra) [ardha](ardhaṃ) [striyām](striyāṃ) [yava](yava) [ardha](ardha) [vistṛte](vistṛte)
+their interval-half woman grain-half-spread
 
 ## mukta-m0-p30-v736
-[karṇau](karṇau) [netra](netra) [dayā](dayā) [āyāmau](āyāmau) [tad](tad) [ardha](ardha) [advi](advi) [stara](stara) [tayoḥ](tayoḥ)
+ears eye-length that-half-width-theirs
 
 ## mukta-m0-p30-v737
-[kalārdha](kalārdhaṃ) [pāśau](pāśau) [kuryāt](kuryāt) [yathā](yathā) [īpsitau](īpsitau)
+digit-half noose make-as-desired
 
 ## mukta-m0-p30-v738
-[indra](indra) [saṅkhyā](saṅkhyā) [aṅgula](aṅgulaṃ) [paścāt](paścāt) [karṇayoḥ](karṇayoḥ) [antara](antaraṃ) [viduḥ](viduḥ)
+indra-number-angula behind-ears-interval know
 
 ## mukta-m0-p30-v739
-[lalāṭa](lalāṭaḥ) [aṣṭāṅgula](aṣṭāṅgula) [āyāma](āyāmaḥ) [triaṅgula](triaṅgulaḥ) [śaṅkha](śaṅkhaḥ) [ucyate](ucyate)
+forehead-eight-angula-length three-angula temple called
 
 ## mukta-m0-p30-v740
-[saptāṅgulau](saptāṅgulau) [kapolau](kapolau) [tu](tu) [sāṅgulau](sāṅgulau) [sa](sa) [yava](yava) [ucchrayau](ucchrayau)
+seven-angula cheeks with-angula with-grain-height
 
 ## mukta-m0-p30-v741
-[hanū](hanū) [kalā](kalā) [tridīrghau](tridīrghau) [vdi](vdi) [kalaśa](kalaśa) [cibuka](cibuka) [udgama](udgamaḥ)
+jaw digit three-long four-digit chin-protrusion
 
 ## mukta-m0-p30-v742
-[skandha](skandhaḥ) [aṣṭāṅgula](aṣṭāṅgula) [vistāra](vistāraḥ) [tad](tad) [āyāma](āyāmaḥ) [catuṣ](catuṣ) [kalā](kalā)
+shoulder-eight-angula-width that-length-four-digit
 
 ## mukta-m0-p30-v743
-[vistāra](vistāraḥ) [kūrpara](kūrparaḥ) [tasmāt](tasmāt) [bhūta](bhūta) [aṅgulaiḥ](aṅgulaiḥ) [yavaiḥ](yavaiḥ) [tathā](tathā)
+width elbow from-that element-angula grains-thus
 
 ## mukta-m0-p30-v744
-[caturaṅgula](caturaṅgula) [vistāra](vistāraḥ) [maṇibandha](maṇibandhaḥ) [prakīrtita](prakīrtitaḥ)
+four-angula-width wrist proclaimed
 
 ## mukta-m0-p30-v745
-[stanayoḥ](stanayoḥ) [antara](antaraṃ) [tāla](tālaṃ) [tayoḥ](tayoḥ) [prāntau](prāntau) [dvi](dvi) [netrakau](netrakau)
+breasts-interval palm their ends two-eye
 
 ## mukta-m0-p30-v746
-[nābhi](nābhiḥ) [pradakṣiṇa](pradakṣiṇa) [āvartā](āvartā) [nimnataḥ](nimnataḥ) [ardha](ardha) [aṅgula](aṅgula) [udītā](udītā)
+navel clockwise deep half-angula-risen
 
 ## mukta-m0-p30-v747
-[hṛd](hṛd) [viṃśati](viṃśati) [aṅgula](aṅgulaṃ) [prokta](proktaṃ) [nābhi](nābhi) [deśa](deśaḥ) [caturdaśa](caturdaśa)
+heart-twenty-angula stated navel-region-fourteen
 
 ## mukta-m0-p30-v748
-[pañcadaśa](pañcadaśa) [aṅgula](aṅgulaṃ) [vakṣa](vakṣaḥ) [hṛd](hṛd) [deśa](deśaḥ) [pañcabhiḥ](pañcabhiḥ) [vinā](vinā)
+fifteen-angula chest heart-region five-without
 
 ## mukta-m0-p30-v749
-[kaṭi](kaṭiḥ) [saṃveṣṭanena](saṃveṣṭanena) [uktā](uktā) [śatāt](śatāt) [ca](ca) [dvi](dvi) [adhika](adhika) [aṅgulā](aṅgulā)
+waist girth stated hundred-and two-extra-angula
 
 ## mukta-m0-p30-v750
-[catuḥ](catuḥ) [netra](netra) [pravistārau](pravistārau) [gaja](gaja) [kumbha](kumbha) [upamau](upamau) [śubhau](śubhau)
+four-eye-width elephant-temples-like auspicious
