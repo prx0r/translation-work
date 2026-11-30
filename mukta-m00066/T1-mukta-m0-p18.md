@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p18-v426
-[limbless-powers](anaṃgaśaktayoṣṭau) [indeed](tu) [worship-worthy](pūjanīyāmanīṣibhiḥ)
+anaṃga-śakti-aṣṭau tu pūjanīyā-manīṣibhiḥ
 
 ## mukta-m0-p18-v427
-[limbless](anaṃgamadanānaṃga) [with-love-sick-one](madanāturayā) [with](saha)
+anaṃga-madana-anaṃga madana-āturayā saha
 
 ## mukta-m0-p18-v428
-[limbless-garlanded-one](anaṃgamālinī) [and](ca) [eight](aṣṭau) [to-be-worshipped](pūjanīyā) [according-to-rite](vidhānataḥ)
+anaṃga-mālinī ca aṣṭau pūjanīyā vidhānataḥ
 
 ## mukta-m0-p18-v429
-[bliss-wheel](ānaṃdacakram) [bliss](ānaṃda) [uproar-increasing](kolāhalavivarddhanam)
+ānaṃda-cakra-ānaṃda kolāhala-vivarddhanam
 
 ## mukta-m0-p18-v430
-[lightning-radiance](taṭitprabhā) [shining](samullāsa) [yellowish](piṃjaraiḥ) [with-love-rays](kāmaraśmibhiḥ)
+taṭit-prabhā samullāsa-piṃjaraiḥ kāma-raśmibhiḥ
 
 ## mukta-m0-p18-v431
-[limbless-power](anaṃgaśakti) [agitation](saṃkṣobhāṃ) [from-channels](nāḍībhyo) [flowing](galitaṃ) [new](navam)
+anaṃga-śakti saṃkṣobhāṃ nāḍībhyaḥ-galitaṃ navam
 
 ## mukta-m0-p18-v432
-[love-stream](śṛṃgāravāhinī) [full](pūra) [full-of-passion](pūrṇarāgāṃ) [reddish](kurāruṇam)
+śṛṃgāra-vāhinī-pūra pūrṇa-rāgāṃ kurāruṇam
 
 ## mukta-m0-p18-v433
-[love-fluid](manmathadrava) [abundance](saṃdoha) [endowed-with](juṣṭam) [meaning-distinctions](arthaprabhedanaiḥ)
+manmatha-drava saṃdoha juṣṭam-artha-prabhedanaiḥ
 
 ## mukta-m0-p18-v434
-[who](keyaṃ) [moon-digit](caṃdrakalā) [named](nāma) [where](kutra) [stands](tiṣṭhati) [shankara](śaṃkara)
+keyaṃ caṃdrakalā-nāma kutra tiṣṭhati śaṃkara
 
 ## mukta-m0-p18-v435
-[listen](śṛṇu) [love-digit](kāmakalā) [named](nāma) [channel-enjoyment](nāḍībhoga) [water-carrying](aṃbuvāhinī)
+śṛṇu-kāma-kalā-nāma nāḍī-bhoga-aṃbu-vāhinī
 
 ## mukta-m0-p18-v436
-[channel-wheel](nāḍīcakraṃ) [all](samastaṃ) [ca](ca) [by-her](tayā) [pervaded](vyāptaṃ) [fair-faced](varānane)
+nāḍī-cakraṃ samastaṃ ca tayā vyāptaṃ varānane
 
 ## mukta-m0-p18-v437
-[some](kāścid) [bliss-carrying](ānaṃdavāhinya) [one](eka) [thus](evam) [impurity-carrying](malavāhinī)
+kāścit-ānaṃda-vāhinya eka-eva-mala-vāhinī
 
 ## mukta-m0-p18-v438
-[eight](aṣṭau) [enjoyment-water-carrying](bhogāṃbuvāhinyaḥ) [among-them](tāsu) [moon-digit](caṃdrakalā) [supreme](parā)
+aṣṭau-bhoga-aṃbu-vāhinyaḥ tāsu caṃdrakalā parā
 
 ## mukta-m0-p18-v439
-[moon-streak](caṃdrarekhā) [moon-possessing](caṃdravatī) [thus](tathā) [moon-rising](caṃdramahodayā)
+caṃdra-rekhā caṃdravatī tathā caṃdra-mahodayā
 
 ## mukta-m0-p18-v440
-[these](etā) [enjoyment-water-carrying](bhogāṃbuvāhinya) [by-own-parts](svāṃśaiḥ) [moon-digits](caṃdrakalā) [resorted](śritāḥ)
+etā-bhoga-aṃbu-vāhinya svāṃśaiḥ-caṃdrakalā-āśritāḥ
 
 ## mukta-m0-p18-v441
-[principal](pradhānabhūtā) [shining](vilasad) [lightning-garland](vidyuddāma) [equal-radiance](samaprabhā)
+pradhāna-bhūtā vilasad-vidyut-dāma sama-prabhā
 
 ## mukta-m0-p18-v442
-[all-channels-root](sarvanāḍīmūlabhūtaṃ) [navel-wheel](nābhicakraṃ) [resorted](samāśritā)
+sarva-nāḍī-mūla-bhūtaṃ nābhi-cakraṃ samāśritā
 
 ## mukta-m0-p18-v443
-[its](tan) [mouth](mukha) [opening](udghāṭanaṃ) [in-world](loke) [rare](durlabhaṃ) [supreme-goddess](parameśvari)
+tan-mukha-udghāṭanaṃ loke durlabhaṃ parameśvari
 
 ## mukta-m0-p18-v444
-[of-two-or-three](dvitrāṇām) [indeed](eva) [becomes](jāyeta) [among-thousands](sahasreṣu) [then](atha) [kaulikas](kauliṣu)
+dvitrāṇām-eva jāyeta sahasreṣu-atha-kauliṣu
 
 ## mukta-m0-p18-v445
-[whose](yasya) [linga-lord](liṃgesvara) [union](āseka) [once](sakṛt) [or](vā) [birth](janmani)
+yasya liṃga-īśvara-āseka sakṛt-vā-pīha-janmani
 
 ## mukta-m0-p18-v446
-[of-ineffable](anirvācyasya) [liberation](nirvāṇa) [path](padavī) [unobstructed](nadaviyasī)
+anirvācyasya nirvāṇa padavī-nada-viyasī
 
 ## mukta-m0-p18-v447
-[of-convention](samayasya) [knowledge](parijñānāt) [from-ritual](upacārasya) [conception](kalpanāt)
+samayasya parijñānāt-upacārasya kalpanāt
 
 ## mukta-m0-p18-v448
-[sometimes](kadācit) [somewhere](kvacid) [manifestation](unmeṣaṃ) [mouth-opening-mark](mukhodghāṭanalakṣaṇam)
+kadācit kvacid-unmeṣaṃ mukha-udghāṭana-lakṣaṇam
 
 ## mukta-m0-p18-v449
-[for-that](tadartha) [only](eva) [scriptures](śāstrāṇi) [for-that](tadartha) [activities](pravṛttayaḥ)
+tad-arthāni-eva-śāstrāṇi tad-arthāḥ-ca pravṛttayaḥ
 
 ## mukta-m0-p18-v450
-[therefore](tasmāt) [moon-digit-channel](caṃdrakalānāḍyāṃ) [enjoyment-nectar-ocean](bhogāmṛtamahodadhim)
+tasmāt-caṃdrakalā-nāḍyāṃ bhoga-amṛta-mahodadhim
