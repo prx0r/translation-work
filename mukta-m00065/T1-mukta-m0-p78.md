@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p78-v1926
-in-the-kingdom(gloss) abundance-health(gloss) make(gloss) thieves-etc(gloss) destruction(gloss)
+[in-kingdom](rāṣṭre) [prosperity](subhikṣam) [health](ārogyaṃ) [make](kuryāt) [thief-etc](caurādi) [destruction](nāśanam)
 
 ## mukta-m0-p78-v1927
-of-the-founder(gloss) always(gloss) growth(gloss) those(gloss) and(gloss) therein-living(gloss)
+[of-establisher](sthāpakasya) [always](sadā) [increase](vṛddhiḥ) [and](ye) [there-living](tatropajīvinaḥ)
 
 ## mukta-m0-p78-v1928
-artisans(gloss) work-doers(gloss) all(gloss) go(gloss) to-shiva-temple(gloss)
+[artisans](śilpinaḥ) [work-doers](karmakartāraḥ) [all](sarve) [go](yānti) [shiva-temple](śivālayam)
 
 ## mukta-m0-p78-v1929
-enjoyment-liberation-giving(gloss) to-be-known(gloss) otherwise(gloss) but(gloss) reversal(gloss)
+[enjoyment-liberation-giving](bhuktimuktipradaṃ) [known](jñeyam) [otherwise](anyathā) [reversal](viparyayaḥ)
 
 ## mukta-m0-p78-v1930
-then(gloss) chandeshvara(gloss) god(gloss) install(gloss) by-rite(gloss) guru(gloss)
+[then](tataḥ) [candesvara](caṇḍeśvaram) [god](devaṃ) [establish](sthāpayet) [by-rite](vidhinā) [guru](guruḥ)
 
 ## mukta-m0-p78-v1931
-with-rochana(gloss) eye-disease-destroying(gloss) with-fruit-offering(gloss) and(gloss) pleasing(gloss)
+[with-rocanā](rocanayā) [eye-disease-destroyer](akṣirogaghnaḥ) [fruit-offering](phalijyāṃ) [and](ca) [pleasing](priyaṅkaraḥ)
 
 ## mukta-m0-p78-v1932
-naga-flower(gloss) for-abundance(gloss) seven-days(gloss) and(gloss) fruit(gloss) in-order(gloss)
+[naga-flower](nāgapuṣpaṃ) [for-prosperity](subhikṣāya) [seven-days](saptāhaṃ) [and](ca) [fruit](phalaṃ) [in-order](kramāt)
 
 ## mukta-m0-p78-v1933
-sandal-aloes-camphor-saffron-etc(gloss) with(gloss) anointing(gloss)
+[sandal-agar-camphor-saffron-etc](candanāgurukapūrakuṅkumādyaiḥ) [and](ca) [anointing](lepanam)
 
 ## mukta-m0-p78-v1934
-with-collyrium(gloss) rochana(gloss) and(gloss) indeed(gloss) mirror(gloss) by-man(gloss) but(gloss)
+[with-goat](ajena) [collyrium](rocanāṃ) [and](ca) [mirror](darpaṇaṃ) [by-man](puruṣeṇa) [indeed](tu)
 
 ## mukta-m0-p78-v1935
-bracelet(gloss) waist-cord(gloss) and(gloss) silk-band(gloss) and(gloss) whatever(gloss) may-be(gloss)
+[bracelet](kaṭakaṃ) [waist-cord](kaṭisūtraṃ) [and](ca) [silk-band](paṭṭabandhaṃ) [and](ca) [whatever-be](yadbhavet)
 
 ## mukta-m0-p78-v1936
-sometimes(gloss) by-that-very(gloss) with-secrets(gloss) or(gloss) all(gloss) these(gloss) cause-to-be-given(gloss)
+[sometimes](kvacit) [by-that](tena) [secret-or](guhyairvā) [all-these](sarvāṇyetāni) [cause-give](dāyayet)
 
 ## mukta-m0-p78-v1937
-having-bowed(gloss) staff-like(gloss) slowly(gloss) go(gloss) clockwise(gloss)
+[bowing](praṇamya) [staff-like](daṇḍavad) [both](bhamau) [slowly](śanair) [go](gacchet) [circumambulation](pradakṣiṇam)
 
 ## mukta-m0-p78-v1938
-good-deed(gloss) bad-deed(gloss) or(gloss) indeed(gloss) from-ignorance(gloss) from-knowledge(gloss) done(gloss)
+[good-deed](sukṛtaṃ) [bad-deed](duṣkṛtaṃ) [or](vāpi) [ignorance](ajñānāt) [knowledge](jñānataḥ) [done](kṛtam)
 
 ## mukta-m0-p78-v1939
-at-that-time(gloss) to-be-given(gloss) fee(gloss) to-shiva-yogin(gloss)
+[at-that-time](tasminkāle) [to-be-given](pradātavyā) [fee](dakṣiṇā) [to-shiva-yogin](śivayogine)
 
 ## mukta-m0-p78-v1940
-to-son(gloss) to-wife(gloss) half(gloss) to-be-given(gloss) to-initiates(gloss) and(gloss) quarter(gloss)
+[to-son-body-half](putrakāyārdhato) [given](deyā) [to-initiates](samayibhyaḥ) [and](ca) [foot-fee](pādikā)
 
 ## mukta-m0-p78-v1941
-according-to-ability(gloss) to-twice-born(gloss) give(gloss) gift(gloss) according-to-rite(gloss)
+[according-ability](yathāśakti) [to-twice-born](dvijātibhyo) [give-gift](dadyāddānaṃ) [according-rite](yathāvidhi)
 
 ## mukta-m0-p78-v1942
-musicians(gloss) singers(gloss) dancers(gloss) with-sound(gloss) indeed(gloss) satisfy(gloss)
+[musicians](tauryikān) [singers](gāyakān) [dancers](nartṛn) [with-sound](nādyena) [please](toṣayet)
 
 ## mukta-m0-p78-v1943
-one-night(gloss) three-nights(gloss) or(gloss) seven-nights(gloss) then(gloss) also(gloss) or(gloss)
+[one-night](ekarātraṃ) [three-night](trirātraṃ) [or](vā) [seven-night](saptarātram) [also](athāpi) [or](vā)
 
 ## mukta-m0-p78-v1944
-from-man-etc(gloss) daytime-purity(gloss) knowledge-etc(gloss) that-hundred-times(gloss)
+[from-male-etc](pumādibhyo) [day-purity](divāśuddhiṃ) [knowledge-etc](vidyādi) [hundred-fold](tacchatāvṛtam)
 
 ## mukta-m0-p78-v1945
-firm(gloss)
+[firm](sthirā)
 
 ## mukta-m0-p78-v1946
-quarter-parts(gloss) and(gloss) four-directions(gloss) having-dug(gloss) one-by-one(gloss) but(gloss) from-corner(gloss)
+[yuga-parts](yugabhāgāḥ) [in-four-directions](caturdikṣu) [omitting](luptvā) [one-by-one](ekaikaṃ) [from-corner](koṇataḥ)
 
 ## mukta-m0-p78-v1947
-to-be-installed(gloss) in-them(gloss) lingas(gloss) with-their-union(gloss) by-rite(gloss)
+[to-be-placed](sthāpyāni) [in-them](teṣu) [lingas](liṅgāni) [with-association](tatsaṅgayābhiḥ) [by-rite](vidhānataḥ)
 
 ## mukta-m0-p78-v1948
-of-the-inferior(gloss) but(gloss) rite(gloss) thus(gloss) of-the-superior(gloss) installation-first(gloss)
+[of-inferior](hīnānāṃ) [but](tu) [rite-thus](vidhiśvāyaṃ) [of-superior](jyeṣṭhānāṃ) [placement-first](sthitipūrvakam)
 
 ## mukta-m0-p78-v1949
-there(gloss) bring(gloss) great-linga(gloss) by-yantra-yoga(gloss) wise-one(gloss)
+[there](tatra) [bring](ānayet) [great-linga](mahāliṅgaṃ) [by-yantra-yoga](yantrayogena) [wise](buddhimān)
 
 ## mukta-m0-p78-v1950
-in-middle(gloss) and(gloss) eight-rasa-joined(gloss) with-firm-wood(gloss) adorned(gloss)
+[in-middle](madhye) [and](ca) [eight-spoke-joined](aṣṭārasaṃyuktaṃ) [firm-wood](dṛḍhakāṣṭhena) [adorned](maṇḍitam)
