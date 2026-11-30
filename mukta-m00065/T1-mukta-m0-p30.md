@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[tarjani-anāmikā-parva](tarjanyanāmikāparva) [sapāda-yava-varjitam](sapādayavavarjitam)
+tarjani-anāmikā-parva sapāda-yava-varjitam
 
 ## mukta-m0-p30-v727
-[dvyaṅgula-aṅguṣṭhaka-granthi](dvyaṅgulo'ṅguṣṭhakagranthi) [āsām](āsāṃ) [parva-ardha-gā](parvārdhagā) [nakhāḥ](nakhāḥ)
+dvyaṅgula-aṅguṣṭhaka-granthi-āsām parva-ardha-gā nakhāḥ
 
 ## mukta-m0-p30-v728
-[nāsa-utsedha](nāsotsedhaḥ) [sa-vistāra](savistāraḥ) [dvyaṅgula](dvyaṅgulo) [dvipuṭa](dvipuṭaḥ) [śubha](śubhaḥ)
+nāsā-utsedhaḥ sa-vistāra-ud-dvyaṅgulaḥ dvi-puṭaḥ śubhaḥ
 
 ## mukta-m0-p30-v729
-[dvya-ardha](dvyardhaṃ) [yava](yavaṃ) [puṭe](puṭe) [sthūle](sthūle) [madhye](madhye) [vaśa](vaśa) [stri-bhiḥ](stribhir) [yava](yavaḥ)
+dvi-ardhaṃ yavaṃ puṭe sthūle madhye vaśaḥ stri-bhiḥ yavaḥ
 
 ## mukta-m0-p30-v730
-[adha-apara-aṅgulaka](adhe'paro'ṅgulakaṃ) [tu](tu) [dvyaṅgule](dvyaṅgule) [cibuka-sthiti](cibukasthitiḥ)
+adhaḥ apara-aṅgulakaṃ tu dvyaṅgule cibuka-sthitiḥ
 
 ## mukta-m0-p30-v731
-[nāsikā-mūla-pārśve](nāsikāmūlapārśve) [tu](tu) [locane](locane) [dvyaṅgula-āyate](dvyaṅgulāyate)
+nāsikā-mūla-pārśve tu locane dvyaṅgula-āyate
 
 ## mukta-m0-p30-v732
-[indīvara-abja-patra-ābhā](indīvarābjapatrābhā) [paṭola-phala-vat](paṭolaphalavat) [striyāḥ](striyāḥ)
+indīvara-abja-patra-ābhā paṭola-phala-vat striyāḥ
 
 ## mukta-m0-p30-v733
-[pañcama-aṃśa](pañcamāṃśaṃ) [bhavet](bhave) [jyotiḥ](jyotiḥ) [sṛkkaṇī-sūtra-tulyatā](sṛkkaṇīsūtratulyataḥ)
+pañcama-aṃśaṃ bhavet jyotiḥ sṛkkaṇī-sūtra-tulyatā
 
 ## mukta-m0-p30-v734
-[ardha-aṅgula-samā](ardhāṅgulasamā) [droṇī](droṇī) [sārdha-dvyaṅgula-dīrghatā](sārdhadvyaṅguladīrghatā)
+ardha-aṅgula-samā droṇī sa-ardha-dvyaṅgula-dīrghatā
 
 ## mukta-m0-p30-v735
-[tayoḥ](tayora) [atara-mātra-ardha](taramātrārdhaṃ) [striyām](striyāṃ) [yava-ardha-vistṛte](yavārdhavistṛte)
+tayoḥ antara-mātra-ardhaṃ striyāṃ yava-ardha-vistṛte
 
 ## mukta-m0-p30-v736
-[karṇau](karṇau) [netra-dayā-āyāmau](netradayāyāmau) [tad-ardha-adhika-vistara](tadardhādvistarastayoḥ) [tayoḥ](tayoḥ)
+karṇau netra-daya-āyāmau tad-ardhāt vistaraḥ tayoḥ
 
 ## mukta-m0-p30-v737
-[kalā-ardha](kalārdhaṃ) [tuḍhukau](tuḍhukau) [khalvau](khalvau) [pāśau](pāśau) [kuryāt](kuryāt) [yathā-ipsitau](yathepsitau)
+kalā-ardhaṃ (tadukau khalvau?) pāśau kuryāt yathā-īpsitau
 
 ## mukta-m0-p30-v738
-[indra-saṅkhyā-aṅgula](indrasaṅkhyāṅgulaṃ) [paścāt](paścāt) [karṇayoḥ](karṇayor) [antara](antaraṃ) [viduḥ](viduḥ)
+indra-saṅkhyā-aṅgulaṃ paścāt karṇayoḥ antaraṃ viduḥ
 
 ## mukta-m0-p30-v739
-[lalāṭa-aṣṭāṅgula-āyāma](lalāṭo'ṣṭāṅgulāyāma) [tri-aṅgula](tryaṅgulaḥ) [śaṅkha](śaṅkhaḥ) [ucyate](ucyate)
+lalāṭaḥ aṣṭāṅgula-āyāmaḥ tri-aṅgulaḥ śaṅkhaḥ ucyate
 
 ## mukta-m0-p30-v740
-[sapta-aṅgulau](saptāṅgulau) [kapolau](kapolau) [tu](tu) [sa-aṅgulau](sāṅgulau) [sa-yava-ucchrayau](sayavocchrayau)
+sapta-aṅgulau kapolau tu sa-aṅgulau sa-yava-ucchrayau
 
 ## mukta-m0-p30-v741
-[hanū](hanū) [kalā-tri-dīrghau](kalātradīrghau) [vdi-kalaśa](vdikalaśa) [cibuka-udgama](cibukodgamaḥ)
+hanū kalā tra-dīrghau vdi-kalaḥ cibuka-udgamaḥ
 
 ## mukta-m0-p30-v742
-[skandha-aṣṭāṅgula-vistāra](skandho'ṣṭāṅgulavistāra) [tad-āyāma](tadāyāma) [catuṣ-kalā](catuṣkalā)
+skandhaḥ aṣṭāṅgula-vistāraḥ tad-āyāmaḥ catuṣ-kalā
 
 ## mukta-m0-p30-v743
-[vistāra](vistāraḥ) [kūrpara](kūrparas) [tasmāt](tasmāt) [bhūta-aṅgulaiḥ](bhūtāṅgulaiḥ) [yavaiḥ](yavaiḥ) [tathā](tathā)
+vistāraḥ kūrparaḥ tasmāt bhūta-aṅgulaiḥ yavaiḥ tathā
 
 ## mukta-m0-p30-v744
-[catur-aṅgula-vistāra](caturaṅgulavistāro) [maṇibandha](maṇibandhaḥ) [prakīrtita](prakīrtitaḥ)
+caturaṅgula-vistāraḥ maṇibandhaḥ prakīrtitaḥ
 
 ## mukta-m0-p30-v745
-[stanayoḥ](stanayor) [antara](antaraṃ) [tāla](tālaṃ) [tayoḥ](tayoḥ) [prāntau](prāntau) [dvi-netrakau](dvinetrakau)
+stanayoḥ antaraṃ tālaṃ tayoḥ prāntau dvi-netrakau
 
 ## mukta-m0-p30-v746
-[nābhiḥ](nābhiḥ) [pradakṣiṇa-āvartā](pradakṣiṇāvartā) [nimnata-ardha-aṅgula-uditā](nimnato'rdhāṅguloditā)
+nābhiḥ pradakṣiṇa-āvartā nimnataḥ ardha-aṅgula-uditā
 
 ## mukta-m0-p30-v747
-[hṛt-viṃśatyaṅgula](hṛdviṃśatyaṅgulaṃ) [prokta](proktaṃ) [nābhi-deśa](nābhideśaḥ) [caturdaśa](caturdaśa)
+hṛd-viṃśati-aṅgulaṃ proktaṃ nābhi-deśaḥ caturdaśa
 
 ## mukta-m0-p30-v748
-[pañcādaśa-aṅgula](pañcādaśāṅgulaṃ) [vakṣa](vakṣo) [hṛt-deśa](hṛddeśaḥ) [pañcabhiḥ](pañcabhiḥ) [vinā](vinā)
+pañcādaśa-aṅgulaṃ vakṣaḥ hṛd-deśaḥ pañcabhiḥ vinā
 
 ## mukta-m0-p30-v749
-[kaṭi](kaṭiḥ) [saṃveṣṭanena](saṃveṣṭanena) [uktā](uktā) [śatāt](śatāt) [ca](ca) [dvi-adhika-aṅgulā](dvyadhikāṅgulā)
+kaṭiḥ saṃveṣṭanena uktā śatāt ca dvi-adhika-aṅgulā
 
 ## mukta-m0-p30-v750
-[catuḥ-netra-pravistārau](caturnetrapravistārau) [gaja-kumbha-upamau](gajakumbhopamau) [śubhau](śubhau)
+catur-netra-pravistārau gaja-kumbha-upamau śubhau
