@@ -5,13 +5,13 @@
 [pāpiṣṭhānām](pāpiṣṭhānām) [iha](iha) [ācāraḥ](ācāro) [yathā](yathā) [sarva-jugupsitam](sarvajugupsitam)
 
 ## mukta-m0-p07-v152
-[karoti](karoti) [tadvat](tadvat) [pretya](pretyāpi) [api](pretyāpi) [para-ānanda-sukham](parānaṃdasukhaṃ) [bhavet](bhavet)
+[karoti](karoti) [tadvat](tadvat) [pretya](pretyāpi) [api](pretyāpi) [parānanda-sukham](parānaṃdasukhaṃ) [bhavet](bhavet)
 
 ## mukta-m0-p07-v153
 [sukhasya](sukhasya) [saṃbhavaḥ](saṃbhavonānya) [na](saṃbhavonānya) [anya](saṃbhavonānya) [vartmanā](vartmanā) [padma-locane](padmalocane)
 
 ## mukta-m0-p07-v154
-[sa](sa) [eva](eva) [mārgaḥ](mārgodumārgo) [dur-mārgaḥ](mārgodumārgo) [aparaḥ](aparaḥ) [parikīrtitaḥ](parikīrtitaḥ)
+[sa](sa) [eva](eva) [mārga-udumārgaḥ](mārgodumārgo) [aparaḥ](aparaḥ) [parikīrtitaḥ](parikīrtitaḥ)
 
 ## mukta-m0-p07-v155
 [teṣu](teṣu) [sarvatra](sarvatra) [sāmyena](sāmyena) [liṅga-ānandaḥ](liṃgānaṃdaḥ) [pravartate](pravartate)
@@ -35,7 +35,7 @@
 [na](na) [kauṭilyam](kauṭilyaṃ) [ca](ca) [manasaḥ](manaso) [na](na) [drohaḥ](droho) [na](na) [abhimānatā](abhimānatā)
 
 ## mukta-m0-p07-v162
-[suṣupsāyām](suṣupsāyāṃ) [param](paraṃ) [nidrā](nidrā) [na](nānyaḥ) [anyaḥ](nānyaḥ) [kaḥ api](ko'pi) [mano-jvaraḥ](manojvaraḥ)
+[suṣupsāyām](suṣupsāyāṃ) [param](paraṃ) [nidrā](nidrā) [na](nānyaḥ) [anyaḥ](nānyaḥ) [kaḥ](ko'pi) [api](ko'pi) [mano-jvaraḥ](manojvaraḥ)
 
 ## mukta-m0-p07-v163
 [nānā-mārga-kṛta-ārohaḥ](nānāmārgakṛtārohaḥ) [kutrāpi](kutrāpya) [dṛḍha-lambanaḥ](dṛdalaṃbanaḥ)
@@ -44,7 +44,7 @@
 [ataḥ](ataḥ) [sarvāsu](sarvāsu) [jātiṣu](jātiṣvapyakhaṃḍita) [api](jātiṣvapyakhaṃḍita) [akhaṇḍita](jātiṣvapyakhaṃḍita) [parākramam](parākramam)
 
 ## mukta-m0-p07-v165
-[ānanda-nātham](ānaṃdanāthamīśānaṃ) [īśānam](ānaṃdanāthamīśānaṃ) [na](na) [vindanti](viṃdaṃtidurāśayāḥ) [dur-āśayāḥ](viṃdaṃtidurāśayāḥ)
+[ānanda-nātham](ānaṃdanāthamīśānaṃ) [īśānam](ānaṃdanāthamīśānaṃ) [na](na) [vindanti](viṃdaṃtidurāśayāḥ) [durāśayāḥ](viṃdaṃtidurāśayāḥ)
 
 ## mukta-m0-p07-v166
 [iti](ityānaṃdatantre) [ānanda-tantre](ityānaṃdatantre) [caturthaḥ](caturthaḥ) [paṭalaḥ](paṭalaḥ)
@@ -53,13 +53,13 @@
 [mantra-mānanda](maṃtramānaṃda) [devyāḥ](devyāśca) [ca](devyāśca) [śruṇu](śruṇuvīraniṣevite) [vīra-niṣevite](śruṇuvīraniṣevite)
 
 ## mukta-m0-p07-v168
-[samasta-siddhi-janaka](samastasiddhijanakasāṃdrānaṃda) [sāndra-ānanda](samastasiddhijanakasāṃdrānaṃda) [mahodayaḥ](mahodayaḥ)
+[samasta-siddhi-janaka](samastasiddhijanakasāṃdrānaṃda) [sāṃdra-ānanda](samastasiddhijanakasāṃdrānaṃda) [mahodayaḥ](mahodayaḥ)
 
 ## mukta-m0-p07-v169
-[nāthāya](nāthāyeti) [iti](nāthāyeti) [padam](padaṃ) [paścāt](paścāt) [procyā](procyabrūyāṃ) [brūyām](procyabrūyāṃ) [nava-ātmikām](navātmikām)
+[nāthāya](nāthāyeti) [iti](nāthāyeti) [padam](padaṃ) [paścāt](paścāt) [proca](procyabrūyāṃ) [brūyām](procyabrūyāṃ) [nava-ātmikām](navātmikām)
 
 ## mukta-m0-p07-v170
-[praṇava-ādiḥ](praṇavādirmahāmaṃtraḥ) [mahā-mantraḥ](praṇavādirmahāmaṃtraḥ) [proktaḥ](prokto) [viṃśati](viṃśati) [varṇa-vān](varṇavān)
+[praṇava-ādi](praṇavādirmahāmaṃtraḥ) [mahā-mantraḥ](praṇavādirmahāmaṃtraḥ) [proktaḥ](prokto) [viṃśati](viṃśati) [varṇa-vān](varṇavān)
 
 ## mukta-m0-p07-v171
 [nava-ātma-mithuna-ākhyā](navātmamithunākhyā) [ca](ca) [mahā-ānanda-kalā-ātmikā](mahānaṃdakalātmikā)
