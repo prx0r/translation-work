@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p40-v976
-secondary (gauṇaḥ) or-in-field (kṣetre'thavā) six-door-one-faced (ṣaḍdorekavaktraḥ) praised (praśasyate)
+secondary(gauṇaḥ) in-field(kṣetre) or(athavā) six-doreka-faced(ṣaḍdorekavaktraḥ) praised(praśasyate)
 
 ## mukta-m0-p40-v977
-in-order (yathākramaṃ) always (sadā) with-six-right-left-hands (ṣaḍbhirdakṣiṇottarapāṇibhiḥ)
+in-order(yathākramaṃ) always(sadā) by-six(ṣaḍbhiḥ) right-left-hands(dakṣiṇottarapāṇibhiḥ)
 
 ## mukta-m0-p40-v978
-bearing-power (bibhrachaktiṃ) in-hand (kare) right (yāmye) cock (tāmracūḍaṃ) and-other (tathetare)
+bearing-power(bibhrachaktiṃ) in-hand(kare) right(yāmye) cock(tāmracūḍaṃ) and-other(tathetare)
 
 ## mukta-m0-p40-v979
-peacock-mounted (śikhyārūḍhastu) śarva-this (śārvo'yaṃ) all-ornament-covered (sarvālaṅkārabhaṣitaḥ)
+peacock-mounted(śikhyārūḍhaḥ) but(tu) śarva-this(śārvo'yaṃ) all-ornament-adorned(sarvālaṅkārabhaṣitaḥ)
 
 ## mukta-m0-p40-v980
-stone-gold-etc-metals-or (śilāhemādilohairvā) bull (vṛṣaṃ) make-as-desired (kuryādyathepsitam)
+stone-gold-etc-metals(śilāhemādilohaiḥ) or(vā) bull(vṛṣaṃ) make(kuryāt) as-desired(yathepsitam)
 
 ## mukta-m0-p40-v981
-common (sādhāraṇeṣu) liṅgas (liṅgeṣu) by-context-prescribed (prastāvādvihito) bull (vṛṣaḥ)
+common-liṅgas(sādhāraṇeṣu liṅgeṣu) from-context(prastāvāt) prescribed(vihitaḥ) bull(vṛṣaḥ)
 
 ## mukta-m0-p40-v982
-liṅga-three-part-deprived (liṅgatryaṃśojhitaḥ) to-be-made (kāryaḥ) that-twice-length-figure (taddvirāyativigrahaḥ)
+linga-third-part-omitted(liṅgatryaṃśojhitaḥ) to-be-made(kāryaḥ) that-double-length-form(taddvirāyativigrahaḥ)
 
 ## mukta-m0-p40-v983
-auspicious-opened-eye-mark (śubhonmolitadṛglakṣma) liṅga-head-head (liṅgamastakamastakaḥ)
+auspicious-opened-eye-mark(śubhonmolitadṛglakṣma) linga-head-head(liṅgamastakamastakaḥ)
 
 ## mukta-m0-p40-v984
-by-length-square-etc-inches (dairghyāccaturaśotyaśāscāṅgulaṃ) by-that-measurement (tena kalpanam)
+from-length(dairghyāt) square-angled-angula(caturaśotyaśāscāṅgulaṃ) by-that(tena) construction(kalpanam)
 
 ## mukta-m0-p40-v985
-eight-eye-breadth (aṣṭanetrapṛthutvaṃ) be (syāt) high (proccaiḥ) that-face-length (tadvaktradīrghatā)
+eight-eye-breadth(aṣṭanetrapṛthutvaṃ) be(syāt) high-that-face-length(proccaistadvaktradīrghatā)
 
 ## mukta-m0-p40-v986
-string-part (tantribhāgaṃ) but (tu) star (tārā) be (syāt) light (jyotiḥ) that-fifth-part (tatpañcamāṃśataḥ)
+string-part(tantribhāgaṃ) but(tu) star(tārā) be(syāt) light(jyotiḥ) that-fifth-part(tatpañcamāṃśataḥ)
 
 ## mukta-m0-p40-v987
-nose-inch-measure-round (nāsāṅgulapramāvṛttā) two-eye (dvinetraṃ) hollow-interior (śuṣirāntaram)
+nose-angula-measure-round(nāsāṅgulapramāvṛttā) two-eye(dvinetraṃ) hollow-interior(śuṣirāntaram)
 
 ## mukta-m0-p40-v988
-five-eye (pañcanetraṃ) but (tu) breadth (vistāraṃ) that-above (tadūrdhva) but (tu) increases (vivardhate)
+five-eye(pañcanetraṃ) but(tu) breadth(vistāraṃ) that-above(tadūrdhva) but(tu) increases(vivardhate)
 
 ## mukta-m0-p40-v989
-four-eye-both (caturnetrobhayoḥ) side (pārśve) face-measure (vaktramānaṃ) but (tu) joined (sandhitaḥ)
+four-eye(caturnetraḥ) both-sides(pārśve) face-measure(vaktramānaṃ) but(tu) joined(sandhitaḥ)
 
 ## mukta-m0-p40-v990
-that-base (tanmūle) seven-breadth (saptavistāraṃ) ear-base-accompanied (karṇamūlasamanvitam)
+that-base(tanmūle) seven-breadth(saptavistāraṃ) ear-base-accompanied(karṇamūlasamanvitam)
 
 ## mukta-m0-p40-v991
-half-inch-equal (aṅgulārdhasamaṃ) as-far-as (yāvat) base (mūlaṃ) five-round (pañcakavartulam)
+half-angula-equal(aṅgulārdhasamaṃ) until(yāvat) base(mūlaṃ) five-round(pañcakavartulam)
 
 ## mukta-m0-p40-v992
-from-ear-base (karṇamūlāt) but (tu) nose-half (nāsārdhaṃ) thread-laugh (sūtrahāsāt) bring-equal (nayetsamam)
+from-ear-base(karṇamūlāt) but(tu) nose-half(nāsārdhaṃ) thread-smile(sūtrahāsāt) bring-same(nayetsamam)
 
 ## mukta-m0-p40-v993
-conch-base (śaṅkhamūla) two-eye (dvinetraṃ) be (syāt) as-front (yathāgre) eye-foot (netrapādakam)
+conch-base(śaṅkhamūla) two-eye(dvinetraṃ) be(syāt) as-front(netrapādakam)
 
 ## mukta-m0-p40-v994
-side-lump (pārśvapiṇḍī) two-eye-half (dvinetrārdhaṃ) six-eye-front-hole (ṣaḍnetrāgrāvaṭuḥ) remembered (smṛtaḥ)
+side-lump(pārśvapiṇḍī) two-eye-half(dvinetrārdhaṃ) six-eye-front-occiput(ṣaḍnetrāgrāvaṭuḥ) remembered(smṛtaḥ)
 
 ## mukta-m0-p40-v995
-two-eye-height-above (dvinetrocchrayatordhvaṃ) be (syāt) round-above (vṛttamūrdhvaṃ) as (yathā) become (bhavet)
+two-eye-height-upward(dvinetrocchrayatordhvaṃ) be(syāt) round-upward(vṛttamūrdhvaṃ) as(yathā) be(bhavet)
 
 ## mukta-m0-p40-v996
-joint-eye-excess (sandhirnetrādhikaḥ) said (proktaḥ) four-eye-calf (caturnetropajaṅghikā)
+joint-eye-excess(sandhirnetrādhikaḥ) stated(proktaḥ) four-eye-shin(caturnetropajaṅghikā)
 
 ## mukta-m0-p40-v997
-ankle-half (gulphārdhaṃ) hoof-eye (khurikānetraṃ) of-foot (pādasya) by-measure (parimāṇataḥ)
+ankle-half(gulphārdhaṃ) hoof-eye(khurikānetraṃ) of-foot(pādasya) measure(parimāṇataḥ)
 
 ## mukta-m0-p40-v998
-fourteen-etc (caturdaśādi) that-word (tadvaca) three-less (trihīne) and-calf (copajaṅghrikā)
+fourteen-etc(caturdaśādi) that-word(tadvaca) three-less(trihīne) and-shin(copajaṅghrikā)
 
 ## mukta-m0-p40-v999
-six-eye-end (ṣaḍnetrāntaḥ) thus-known (tathājñeyā) therefore (tasmāt) be (syāt) tail-continuity (pucchasantatiḥ)
+six-eye-end(ṣaḍnetrāntaḥ) thus-known(tathājñeyā) therefore(tasmāt) be(syāt) tail-continuity(pucchasantatiḥ)
 
 ## mukta-m0-p40-v1000
-three-palm (tālatrayaṃ) very-long (pradīrghaṃ) be (syāt) palm-half (tālārdhaṃ) hair-collection (keśasaṃhatiḥ)
+three-palm(tālatrayaṃ) very-long(pradīrghaṃ) be(syāt) half-palm(tālārdhaṃ) hair-mass(keśasaṃhatiḥ)
