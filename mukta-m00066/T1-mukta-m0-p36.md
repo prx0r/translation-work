@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-[not](na) [anything](kiṃcid) [even](api) [I-know](jānāmi) [lord](nātha) [awaken](bodhaya) [awaken](bodhaya)
+na(not) kiṃcidapi(anything) jānāmi(I-know) nātha(lord) bodhaya(enlighten) bodhaya(enlighten)
 
 ## mukta-m0-p36-v877
-[for-happiness-cause](etat) [sukhyanidānāya] [well-being-sign](svastiliṃgāya) [to-śambhu](śaṃbhave)
+etat(this) saukhya(happiness)+nidānāya(for-cause) svasti(welfare)+liṃgāya(to-linga) śaṃbhave(to-Shambhu)
 
 ## mukta-m0-p36-v878
-[may-this-be-offering-to-śiva](śivārpaṇamidaṃ) [bhūyāt](bhūyāt) [again](punaḥ) [be-offering-to-śiva](śivārpaṇam)
+śiva(offering-to-Shiva)+arpaṇam idam(this) bhūyāt(may-be) punaḥ(again) astu(may-be) śiva(offering-to-Shiva)+arpaṇam
 
 ## mukta-m0-p36-v879
-[withered](mlānā) [lotus-stalk](padmamṛṇālī) [like](iva) [garland](mālike) [his](asya) [chest](vakṣasi)
+mlānā(withered) padma(lotus)+mṛṇālī(stalk) iva(like) mālikā(garland)+eva(indeed) asya(his) vakṣasi(on-chest)
 
 ## mukta-m0-p36-v880
-[absorbed-absorbed-syllable](līnalīnākṣaraṃ) [afterwards](paścāt) [slow-slow-syllable](maṃdamaṃdākṣaraṃ) [again](punaḥ)
+līna(merged)+līna(merged) akṣaram(syllable) paścāt(then) maṃda(slow)+maṃda(slow) akṣaram(syllable) punaḥ(again)
 
 ## mukta-m0-p36-v881
-[thus-etc-quality-messenger](evamādiguṇādūtyāḥ) [sixth-offering](ṣaḍāhuti) [great-festival](mahotsave)
+evam(such)+ādi(etc) guṇa(virtues) dūtyāḥ(messenger's) ṣaḍ(six)+āhuti(offerings) mahotsave(great-festival)
 
 ## mukta-m0-p36-v882
-[six-six-taste-endowed](ṣaṣṭhiṣaḍrasasaṃpanna) [much-food-giving](bahubhojanadāyinī)
+ṣaṣṭhi(sixth) ṣaḍ(six)+rasa(tastes) saṃpannā(endowed) bahu(much)+bhojana(food) dāyinī(giving)
 
 ## mukta-m0-p36-v883
-[six-limb-deity-form](ṣaḍaṃgadevatā) [rūpā](rūpā) [by-all-ritual-doers](sarvadākriyatāṃbudhaiḥ)
+ṣaḍ(six)+aṃga(limbs) devatā(deity) rūpā(form) sarvadā(always) kriyatām(let-be-done) budhaiḥ(by-wise)
 
 ## mukta-m0-p36-v884
-[of-heroine](nāyikāyāḥ) [ca](ca) [by-opening](vidṛtyā) [comfort-rest](sukhaśrāṃtiḥ) [arises](pravartate)
+nāyikāyāḥ(of-heroine) ca(and) vidṛtyā(by-opening) sukha(happiness)+śrāṃtiḥ(rest) pravartate(arises)
 
 ## mukta-m0-p36-v885
-[sugar-nectar-mixed](śarkarāmṛtasaṃmiśraṃ) [purified-soup-seasoned](śuddhiyūṣasanādhitam)
+śarkarā(sugar) amṛta(nectar) saṃmiśram(mixed) śuddhi(purity)+yūṣa(soup) sanādhitam(seasoned)
 
 ## mukta-m0-p36-v886
-[himself](svayaṃ) [that-remainder](tadavaśiṣṭaṃ) [ca](ca) [drink](pibed) [devotion](bhakti) [bowed](bharānataḥ)
+svayam(self) tad(that) avaśiṣṭam(remaining) ca(and) pibet(drink) bhakti(devotion) bharānataḥ(filled-with)
 
 ## mukta-m0-p36-v887
-[mantra](maṃtraṃ) [ca](ca) [of-ānanda-deva](ānaṃdadevasya) [hundreds](śataśaḥ) [or-thousands](vāsahasraśaḥ)
+maṃtram(mantra) ca(and) ānaṃdadevasya(of-Anandadeva) śataśaḥ(hundreds) vā(or) sahasraśaḥ(thousands)
 
 ## mukta-m0-p36-v888
-[improper-yantra](ayuktayaṃtraḥ) [should-chant](prajaped) [deity-curse](devatāśāpam) [would-obtain](āpnuyāt)
+ayukta(improper) yantraḥ(yantra) prajaped(recite) devatā(deity) śāpam(curse) āpnuyāt(obtain)
 
 ## mukta-m0-p36-v889
-[thus](evaṃ) [chanted](japte) [supreme-bliss-form](parānaṃdarūpi) [liṅga-great-lord](liṃgamaheśvaraḥ)
+evam(thus) japte(recited) parānaṃda(supreme-bliss) rūpī(form) liṃga(Linga) maheśvaraḥ(Maheshvara)
 
 ## mukta-m0-p36-v890
-[as-long-as-chants](yāvajjapati) [hero](vīraḥ) [this](ayaṃ) [messenger-rest](dūtiviśrāṃti) [for-cause](hetave)
+yāvat(while) japati(recites) vīraḥ(hero) ayam(this) dūti(messenger) viśrāṃti(rest) hetave(for-cause)
 
 ## mukta-m0-p36-v891
-[thus](iththaṃ) [by-steps](krameṇa) [rest](viśrāṃtiṃ) [having-gone](gatāyāṃ) [messenger-body](dūtikātanau)
+iththam(thus) krameṇa(in-order) viśrāṃtim(rest) gatāyām(having-gone) dūtikā(messenger's) tanau(body)
 
 ## mukta-m0-p36-v892
-[moon-crescent-meaning](caṃdrarekhārthāṃ) [by-gula](gulinā) [raised](pronnatā) [moon-moonlight](caṃdracaṃdrikā)
+caṃdra(moon)+rekhā(crescent) arthām(for-sake) gulinā(with-gula) pronnatā(raised) caṃdra(moon)+caṃdrikā(moonlight)
 
 ## mukta-m0-p36-v893
-[atasī](atasī) [flower-like](puṣpasaṃkāśā) [triangle-form](trikoṇākāratāṃ) [gone](gatā)
+atasī(flax) puṣpa(flower) saṃkāśā(resembling) trikoṇa(triangle) ākāratām(form) gatā(gone)
 
 ## mukta-m0-p36-v894
-[long-flowing](ciradravā) [api](api) [lord-one](nāthaika) [by-well-formed-thumb](kluptairaṃguṣṭha) [kisses](cuṃbanaiḥ)
+ciradravā(long-flowing) api(even) nātha(lord) eka(one) kluptaiḥ(arranged) aṃguṣṭha(thumb) cuṃbanaiḥ(kisses)
 
 ## mukta-m0-p36-v895
-[navel-palm-falls](nābhaucapeṭa) [patanaiḥ](patanaiḥ) [buttock-hand-rubbings](nitaṃbe) [hastamardanaiḥ](hastamardanaiḥ)
+nābhau(on-navel) capeṭa(slap) patanaiḥ(falls) nitaṃbe(on-buttocks) hasta(hand) mardanaiḥ(massages)
 
 ## mukta-m0-p36-v896
-[own-essence](nijaṃrasaṃ) [flowing-indeed](sravaṃtyeva) [heroine-moon-moonlight](nāyikācaṃdracaṃdrikā)
+nijam(own) rasaṃ(juice) sravantī(flowing) eva(indeed) nāyikā(heroine) caṃdra(moon)+caṃdrikā(moonlight)
 
 ## mukta-m0-p36-v897
-[flour-wine-fragrance](paiṣṭimadyasamāmodaṃ) [arrow-flower-abundant-splendor](bāṇapuṣpolbaṇadyuti)
+paiṣṭi(grain) madya(wine) samāmodam(fragrance) bāṇa(arrow)+puṣpa(flower) ulbaṇa(intense) dyuti(splendor)
 
 ## mukta-m0-p36-v898
-[attainment-accomplishment-procreation](prāptisiddhiprajananaṃ) [all-sovereignty-named-speech](sarvaiśvaryākhyavāṅmayam)
+prāpti(attainment) siddhi(accomplishment) prajananam(procreation) sarva(all)+aiśvarya(sovereignty) ākhya(called) vāṅmayam(speech)
 
 ## mukta-m0-p36-v899
-[all-disease-pacifying](samastavyādhiśamanaṃ) [light-cool-pure](laghuśītalanirmalam)
+samasta(all) vyādhi(disease) śamanam(pacification) laghu(light) śītala(cool) nirmalam(pure)
 
 ## mukta-m0-p36-v900
-[then-chanted](tadājapeditaṃ) [mantra](maṃtraṃ) [ca](ca) [palāmbā-presiding-deity](palāṃbādhidaivatam)
+tadā(then) japeditam(recited) maṃtram(mantra) ca(and) palāmbā(Palamba) adhidaivatam(presiding-deity)
