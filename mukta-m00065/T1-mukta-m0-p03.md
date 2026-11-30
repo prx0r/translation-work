@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-[mahā-ratnam](mahāratnaṃ) [mahā-mūlyam](mahāmūlyaṃ) [guṇa-yuktam](guṇayuktaṃ) [yajet](yajet) [sadā](sadā)
+great-gem(mahāratnaṃ) great-value(mahāmūlyaṃ) virtue-endowed(guṇayuktaṃ) worship-always(yajetsadā)
 
 ## mukta-m0-p03-v52
-[supratāpaḥ](supratāpo) [yaśaḥ](yaśaś) [ca](ca) [āyuḥ](āyur) [bhaveran](bhaveyur) [nṛpateḥ](nṛpateś) [ciram](ciram)
+good-splendor(supratāpo) fame-and-life-should-arise(yaśaścāyurbhaveyur) of-king-for-long(nṛpateściram)
 
 ## mukta-m0-p03-v53
-[nīlam](nīlaṃ) [pītam](pītaṃ) [sitam](sitaṃ) [ca](ca) [api](api) [śastam](śastaṃ) [ratnam](ratnam) [anirmitam](anirmitam)
+blue(nīlaṃ) yellow(pītaṃ) white(sitaṃ) and-also(cāpi) auspicious(śastaṃ) gem+unmade(ratnamanirmitam)
 
 ## mukta-m0-p03-v54
-[śaṅkha-sphaṭika-saṃkāśam](śaṅkhasphaṭikasaṃkāśaṃ) [javā-ārambhāt](javārambhād) [alad-yuti](aladyuti)
+conch-crystal-resembling(śaṅkhasphaṭikasaṃkāśaṃ) hibiscus-beginning-red-glow(javārambhādaladyuti)
 
 ## mukta-m0-p03-v55
-[dhauta-āsyābhaḥ](dhautāsyābho) [dvijātīnām](dvijātīnāṃ) [nṛpa-arhau](nṛpārhau) [pīta-raktakau](pītaraktakau)
+washed-mouth-like(dhautāsyābho) of-twice-born(dvijātīnāṃ) king-worthy-or-first(nṛpārhau) yellow-red(nṛpādau? no) yellow-red(pītaraktakau)
 
 ## mukta-m0-p03-v56
-[tat-liṅgam](talliṅgam) [āyuṣaḥ](āyuṣo) [vṛddhaye](vṛddhayai) [sarva-roga-vināśakam](sarvarogavināśakam)
+that-mark(talliṅgam) for-life-increase(āyuṣo+vṛddhayai) all-disease-destroying(sarvarogavināśakam)
 
 ## mukta-m0-p03-v57
-[śakra-agni](śakrāgni) [casamitraye](casamitroye) [caturdhā](caturdhā) [tat](tat) [kvacit](kvacin) [matam](matam)
+indra-fire-friend-born(śakrāgni(gnī)+casamitroye) fourfold-thus-sometimes(caturdhā+tatkvacinmatam)
 
 ## mukta-m0-p03-v58
-[śarad-ambu-nibham](śaradambunibhaṃ) [svaccham](svacchaṃ) [snigdham](snigdhaṃ) [ca](ca) [sphaṭikam](sphāṭikaṃ) [hitam](hitam)
+autumn-water-like(saradambunibhaṃ) clear(svacchaṃ) smooth(snigdhaṃ) crystal(hitam? no) crystal(sphāṭikaṃ) beneficial(hitam)
 
 ## mukta-m0-p03-v59
-[sa-garbha-mūrmi-saṃyuktam](sagarbhamūrmisaṃyuktaṃ) [jyotir-mukta-ghanam](jyotirmuktaghanaṃ) [tyajet](tyajet)
+with-embryo-wave-joined(sagarbhamūrmisaṃyuktaṃ) light-pearl-dense(jyotirmuktaghanaṃ) reject(tyajet)
 
 ## mukta-m0-p03-v60
-[sthūlam](sthūlaṃ) [dīrgham](dīrgha) [kuśam](kuśaṃ) [hrasvam](hrasvaṃ) [madhya-ādyanteṣu](madhyādyanteṣu) [vā](vā) [kṛśam](kṛśam)
+thick(sthūlaṃ) long(dīrgha) kuśa(kuśaṃ) short(hrasvaṃ) in-middle-etc(madhyādyanteṣu) or-thin(vā+kṛśam)
 
 ## mukta-m0-p03-v61
-[anya-jāti-vilagnam](anyajātivilagnaṃ) [ca](ca) [viddham](viddhaṃ) [bhīti-karam](bhītikaraṃ) [tyajet](tyajet)
+other-born-clinging(anyajātivilagnaṃ) pierced(viddhaṃ) fear-causing(bhītikaraṃ) reject(tyajet)
 
 ## mukta-m0-p03-v62
-[sphaṭikam](sphāṭikaṃ) [liṅgam](liṅgam) [iṣṭa-artham](iṣṭārthaṃ) [mṛtyu-jit](mṛtyujit) [kāma-dam](kāmadaṃ) [yajet](yajet)
+crystal-lingam(sphāṭikaṃ+liṅgam) desired-purpose(iṣṭārthaṃ) death-conquering-desire-giving(mṛtyujitkāmadaṃ) worship(yajet)
 
 ## mukta-m0-p03-v63
-[liṅgam](liṅgaṃ) [sadā-agnihotra-ābham](sadāgnihotrābhaṃ) [pūjya](pūjya) [na](no) [doṣa-kṛt](doṣakṛt) [nṛṇām](nṛṇām)
+lingam-always-fire-sacrifice-like(liṅgaṃ+sadāgnihotrābhaṃ) worshipful(pūjya) no-fault-causing(no+doṣakṛnnṛṇām)
 
 ## mukta-m0-p03-v64
-[sadā](sadā) [nimnena](nimnena) [siddhiḥ](siddhiḥ) [syāt](syāt) [ucce](ucce) [tu](tu) [uccā](uccā) [same](same) [samā](samā)
+always-low-with-success(sadā+nimnena+siddhiḥ) high-higher(syāducce+tūccā) equal-equal(same+samā)
 
 ## mukta-m0-p03-v65
-[ratna-liṅgam](ratnaliṅgaṃ) [dvidhā-ākhyātam](dvidhākhyātaṃ) [sva-pīṭham](svapīṭhaṃ) [dhātu-pīṭha-jam](dhātupīṭhajam)
+gem-lingam-twofold(ratnaliṅgaṃ+dvidhākhyātaṃ) own-pedestal(svapīṭhaṃ) metal-pedestal-born(dhātupīṭhajam)
 
 ## mukta-m0-p03-v66
-[cala-liṅgam](calaliṅgaṃ) [dvidhā-kāryam](dvidhākāryaṃ) [dhātu-ratna-mayam](dhāturatnamayaṃ) [śubham](śubham)
+movable-lingam-twofold(calaliṅgaṃ+dvidhākāryaṃ) metal-gem-made(dhāturatnamayaṃ) auspicious(śubham)
 
 ## mukta-m0-p03-v67
-[kṣudra-ratna-uttham](kṣudraratnottham) [api](apyevaṃ) [sva-mānā](svamānā) [dvara-ratna-jam](dvararatnajam)
+small-gem-born(kṣudraratnotthamapyevaṃ) own-measure(svamānā) two-gem-born(dvararatnajam)
 
 ## mukta-m0-p03-v68
-[vaiśyānām](vaiśyānāṃ) [manmatha-antam](manmathāntaṃ) [syāt](syāt) [śūdrāṇām](śūdrāṇāṃ) [dvādaśa-avadhiḥ](dvādaśāvadhiḥ)
+of-vaiśyas-manmatha-end(vaiśyānāṃ+manmathāntaṃ) of-śūdras-twelve-limit(śūdrāṇāṃ+dvādaśāvadhiḥ)
 
 ## mukta-m0-p03-v69
-[calam](calaṃ) [tat-ūrdhvam](tadūrdhvaṃ) [devānām](devānāṃ) [trayoviṃśati-kāṅgulam](trayoviṃśatikāṅgulam)
+movable-above-gods(cal+tadūrdhvaṃ+devānāṃ) twenty-three-angulas(trayoviṃśatikāṅgulam)
 
 ## mukta-m0-p03-v70
-[acalam](acalam) [khadrūbha-sthāyi](khadrūbhasthāyi) [karāt](karād) [anavasāmakam](anavasāmakam)
+immovable-lead-based(acalaṃ+khadrūbhasthāyi) hand-nine-measure(karādanavasāmakam)
 
 ## mukta-m0-p03-v71
-[saḍḍhatam](saḍḍhataṃ) [miśrakam](miśrakaṃ) [liṅgam](liṅgaṃ) [na](na) [ūrdhvam](ūrdhvaṃ) [ca](ca) [sthiram](sthiram) [iṣyate](iṣyate)
+six-cubits-mixed(liṅgaṃ+saḍḍhataṃ+miśrakaṃ) not-above-and-stable(nordhvaṃ+ca+sthiramiṣyate)
 
 ## mukta-m0-p03-v72
-[ṣaḍḍhastān](ṣaḍḍhastān) [na](nā) [adhikam](adhikaṃ) [vārkṣam](vārkṣaṃ) [pārthivam](pārthivaṃ) [śailavat](śailavat) [sadā](sadā)
+six-cubits-not-more-tree-born(ṣaḍḍhastānnādhikaṃ+vārkṣaṃ) earth-born-rock-like(pārthivaṃ+śailavatsadā)
 
 ## mukta-m0-p03-v73
-[yakṣa-rakṣaḥ-asura-vyāla](yakṣarakṣo'suravyāla) [gandharva-apsarasām](gandharvāpsarasāṃ) [kvacit](kvacit)
+yakṣa-rākṣasa-asura-serpent(yakṣarakṣo'suravyāla) gandharva-apsaras-sometimes(gandharvāpsarasāṃ+kvacit)
 
 ## mukta-m0-p03-v74
-[pariṇāha-ucchrayābhyām](pariṇāhocchrayābhyāṃ) [ca](ca) [devānām](devānām) [ekaviṃśatiḥ](ekaviṃśatiḥ)
+circumference-height-by(devānāmekaviṃśatiḥ) twenty-one(pariṇāhocchrayābhyāṃ+ca? no) twenty-one-angulas(devānāmekaviṃśatiḥ)
 
 ## mukta-m0-p03-v75
-[pañcāṅgulam](pañcāṅgulaṃ) [tu](tu) [paiṣṭyādyam](paiṣṭyādyaṃ) [phalajam](phalajaṃ) [sva-pramāṇataḥ](svapramāṇataḥ)
+five-angulas-pastry-first(pañcāṅgulaṃtu+paiṣṭyādyaṃ) fruit-born-own-measure(phalajaṃ+svapramāṇataḥ)
