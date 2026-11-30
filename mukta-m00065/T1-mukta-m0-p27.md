@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-sasaptadaśabhiḥ (with-seventeen) cāṃśaiḥ (and-parts) paridhiḥ (circumference) syāt (is) samāṃśake (equal-parts)
+[with-seventeen-parts](sasaptadaśabhiś) [and-parts](cāṃśaiḥ) [circumference](paridhiḥ) [should-be](syāt) [in-equal-parts](samāṃśake)
 
 ## mukta-m0-p27-v652
-sārdha-dvi-tribhujaiḥ (with-half-two-three-arms) viṣṇuḥ (Vishnu) sāṅghry-eka-tribhujaiḥ (with-feet-one-three-arms) haraḥ (Shiva)
+[with-two-and-a-half-triangles](sārdhadvitribhujaiḥ) [viṣṇu](viṣṇuḥ) [with-one-foot-triangle](sāṅghryekatribhujaiḥ) [hara](haraḥ)
 
 ## mukta-m0-p27-v653
-yava-garbhe (barley-womb) bhavet (becomes) puṣṭiḥ (nourishment) pāna-annam (drink-food) jaṭhara-unnate (belly-raised)
+[in-grain-cavity](yavagarbhe) [becomes](bhavet) [nourishment](puṣṭiḥ) [drink-food](pānānnaṃ) [in-raised-belly](jaṭharonnate)
 
 ## mukta-m0-p27-v654
-sama-kukṣau (equal-belly) bhayam (fear) hanyāt (destroys) sthūla-mūle (thick-root) tu (indeed) arogatā (health)
+[in-equal-belly](samakukṣau) [fear](bhayaṃ) [destroys](hanyāt) [thick-root](sthūlamūle) [disease-freedom](arogatā)
 
 ## mukta-m0-p27-v655
-nimne (in-depression) ca (and) luñcite (plucked) kuryāt (does) dhana-dhānya-vināśanam (wealth-grain-destruction)
+[in-depression](nimne) [and](ca) [plucked](luñcite) [does](kuryāt) [wealth-grain-destruction](dhanadhānyavināśanam)
 
 ## mukta-m0-p27-v656
-chidra-anvitam (hole-endowed) ca (and) sadbhāyā (good-wife) lalāṭe (on-forehead) nimnaka (depressed) sutam (son)
+[with-holes](chidrānvitaṃ) [and](ca) [good-fortune](sadbhāyā) [on-forehead](lalāṭe) [depressed](nimnaka) [son](sutam)
 
 ## mukta-m0-p27-v657
-madhye (in-middle) kṛśam (thin) ca (and) śokāya (for-grief) durbhikṣa-dam (famine-dam) adhaḥ (below) kṛśam (thin)
+[in-middle](madhye) [thin](kṛśaṃ) [and](ca) [for-grief](śokāya) [famine](durbhikṣam) [below](adhaḥ) [thin](kṛśam)
 
 ## mukta-m0-p27-v658
-vraṇita-āmaya-vṛddhiḥ (wound-disease-increase) ca (and) durbhikṣam (famine) ca (and) ati-koṭare (in-deep-cavity)
+[wounded-disease-increase](vraṇitāmayavṛddhiś) [and](ca) [famine](durbhikṣaṃ) [in-deep-navel](cātikoṭare)
 
 ## mukta-m0-p27-v659
-dhana-ghnam (wealth-destroying) pṛṣṭha-nimnam (back-depressed) syāt (is) rogām (disease) pārśve (side) tathā (and) udare (belly)
+[wealth-destroying](dhanaghnaṃ) [back-depressed](pṛṣṭhanimnaṃ) [should-be](syāt) [disease](rogaṃ) [on-side](pārśve) [and](tathā) [in-belly](udare)
 
 ## mukta-m0-p27-v660
-samyak (properly) su-nirvraṇam (well-unwounded) dhautam (washed) tadā (then) cinhāni (marks) lakṣayet (observe)
+[properly](samyak) [well-unwounded](sunirvraṇaṃ) [washed](dhautaṃ) [then](tadā) [marks](cinhāni) [observe](lakṣayet)
 
 ## mukta-m0-p27-v661
-makara-ādarśa-cāpobhiḥ (crocodile-mirror-bow) srak (garland) maṇḍala (circle) toraṇāḥ (arches)
+[with-crocodile-mirror-bow](makarādarśacāpobhiḥ) [garland-necklace-arches](srakkamaṇḍalutoraṇāḥ)
 
 ## mukta-m0-p27-v662
-śrīvatsa (Srivatsa) nandikāvarta (Nandikavarta) ratha (chariot) hāra (necklace) ibha (elephant) bhūṣaṇaiḥ (ornaments)
+[with-śrīvatsa-nandī-āvarta-chariot-garland-elephant-ornaments](śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
 
 ## mukta-m0-p27-v663
-mayūra (peacock) vāji (horse) vāsobhiḥ (garments) taru (tree) vajra (thunderbolt) pavitrakāḥ (purifiers)
+[with-peacock-feather-garments](mayūravājivāsobhiḥ) [tree-vajra-purifiers](taruvajrapavitrakāḥ)
 
 ## mukta-m0-p27-v664
-liṅga-aṅge (mark-limb) yatra tatra (wherever) syāt (is) nṛpa-rāṣṭra-vivṛddhi-dāḥ (kingdom-prosperity-giving)
+[on-limb](liṅgāṅge) [where](yatra) [there](tatra) [should-be](syāt) [king-realm-increase-giving](nṛparāṣṭravivṛddhidāḥ)
 
 ## mukta-m0-p27-v665
-karaṅka (skull) kaṅka (heron) gṛdhra (vulture) ahi (snake) śyena (hawk) kāka (crow) khara (donkey) ākhubhiḥ (rats)
+[with-skull-vulture-eagle-snake-hawk-crow-donkey-mouse](karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
 
 ## mukta-m0-p27-v666
-yajamāna (sacrificer) prajā (subjects) rājñām (kings) liṅgam (mark) bhīṣa (fear) kadāyakam (giving) [mū: strī-śoka]
+[of-sacrificer-people-kings](yajamānaprajārājñāṃ) [mark](liṅgaṃ) [fear-giving](bhīśa) [kadāyakam](kadāyakam)
 
 ## mukta-m0-p27-v667
-ete (these) ca (and) pārthivā (earthly) varṇā (colors) liṅga-cinhāni (mark-signs) bhūtaye (for-prosperity)
+[these](ete) [and](ca) [royal](pārthivā) [colors](varṇā) [mark-signs](liṅgacinhāni) [for-prosperity](bhūtaye)
 
 ## mukta-m0-p27-v668
-ete (these) ca (and) vāruṇā (watery) varṇā (colors) prajā-āyur-dhana-lābha-dāḥ (progeny-life-wealth-gain-giving)
+[these](ete) [and](ca) [varuṇa](vāruṇā) [colors](varṇā) [people-life-wealth-gain-giving](prajāyurdhanalābhadāḥ)
 
 ## mukta-m0-p27-v669
-āgneyā (fiery) agni-santrāsa (fire-fear) durbhikṣa (famine) vyādhi (disease) vardhanāḥ (increasing)
+[āgneya](āgneyā) [fire-terror-famine-disease-increasing](agnisantrāsadurbhikṣavyādhivardhanāḥ)
 
 ## mukta-m0-p27-v670
-vāyavyā (airy) vāyu-santrāsa (wind-fear) kalaha (strife) ādvega (agitation) kārakāḥ (causing)
+[vāyavya](vāyavyā) [wind-terror-strife-speed-causing](vāyusantrāsakalahādvegakārakāḥ)
 
 ## mukta-m0-p27-v671
-sādhane (in-ritual) ca (and) astra-liṅgam (weapon-mark) ca (and) dig-liṅgam (direction-mark) ca (and) eva (indeed) vakṣyate (will-be-said)
+[in-rite](sādhane) [and](ca) [three-marked](astriliṅgaṃ) [and](ca) [direction-marked](digliṅgaṃ) [also](caiva) [will-be-spoken](vakṣyate)
 
 ## mukta-m0-p27-v672
-tryasram (triangle) ca (and) aśeṣa-siddhi-artham (for-complete-success) vedāsram (Veda-triangle) ca (and) īpsita-pradam (desired-giving)
+[triangular](tryasraṃ) [and](ca) [for-complete-success](aśeṣasiddhyarthaṃ) [vedic-triangular](vedāsraṃ) [and](ca) [desired-giving](epsitapradam)
 
 ## mukta-m0-p27-v673
-saptāsram (heptagon) dveṣa-kṛt (hatred-making) khyātam (known) aṣṭāsram (octagon) kīrti-vardhanam (fame-increasing)
+[seven-cornered](saptāsraṃ) [hatred-causing](dveṣakṛt) [known](khyātam) [eight-cornered](aṣṭāsraṃ) [fame-increasing](kīrtivardhanam)
 
 ## mukta-m0-p27-v674
-rudrāsram (Rudra-triangle) roga-vṛddhi-artham (for-disease-increase) bhaya-ghnam (fear-destroying) dvādaśāsrakam (dodecagon)
+[rudra-cornered](rudrāsraṃ) [disease-increasing](rogavṛddhyarthaṃ) [fear-destroying](bhayaghnaṃ) [twelve-cornered](dvādaśāsrakam)
 
 ## mukta-m0-p27-v675
-tithi-asram (lunar-day-angle) puṇya-kṛt (merit-making) liṅgam (mark) vikāra-asram (modification-angle) sukha-pradam (happiness-giving)
+[tithi-cornered](tithyasraṃ) [merit-causing](puṇyakṛt) [mark](liṅgaṃ) [change-cornered](vikārāsraṃ) [happiness-giving](sukhapradam)

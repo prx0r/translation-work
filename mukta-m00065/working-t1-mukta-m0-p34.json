@@ -7,7 +7,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "haraḥ",
+"surface": "hara",
 "quick_gloss": "hara"
 },
 {
@@ -15,24 +15,24 @@
 "quick_gloss": "ca"
 },
 {
-"surface": "bahurūpaḥ",
-"quick_gloss": "bahu+rūpa"
+"surface": "bahurūpa",
+"quick_gloss": "bahu-rūpa"
 },
 {
 "surface": "ca",
 "quick_gloss": "ca"
 },
 {
-"surface": "tryambakaḥ",
-"quick_gloss": "tri+ambaka"
+"surface": "tryambaka",
+"quick_gloss": "tri-ambaka"
 },
 {
 "surface": "ca",
 "quick_gloss": "ca"
 },
 {
-"surface": "sureśvaraḥ",
-"quick_gloss": "sura+īśvara"
+"surface": "sureśvara",
+"quick_gloss": "sura-īśvara"
 }
 ]
 },
@@ -45,11 +45,15 @@
 "tokens": [
 {
 "surface": "sadyaḥ",
-"quick_gloss": "sadyaḥ"
+"quick_gloss": "sadya"
 },
 {
-"surface": "prabhṛtijau",
-"quick_gloss": "prabhṛti+jau"
+"surface": "prabhṛti",
+"quick_gloss": "prabhṛti"
+},
+{
+"surface": "jau",
+"quick_gloss": "jau"
 },
 {
 "surface": "dvau",
@@ -60,8 +64,20 @@
 "quick_gloss": "dvau"
 },
 {
-"surface": "tadvatkuḍyabjasaṃyutāḥ",
-"quick_gloss": "tadvat+kuḍya+abja+saṃyutāḥ"
+"surface": "tadvat",
+"quick_gloss": "tadvat"
+},
+{
+"surface": "kuḍya",
+"quick_gloss": "kuḍya"
+},
+{
+"surface": "abja",
+"quick_gloss": "abja"
+},
+{
+"surface": "saṃyutāḥ",
+"quick_gloss": "saṃyutāḥ"
 }
 ]
 },
@@ -74,15 +90,27 @@
 "tokens": [
 {
 "surface": "vṛṣasthā",
-"quick_gloss": "vṛṣa+sthā"
+"quick_gloss": "vṛṣa-sthā"
 },
 {
 "surface": "varadāḥ",
-"quick_gloss": "vara+dāḥ"
+"quick_gloss": "vara-dāḥ"
 },
 {
-"surface": "kuṇḍīśūlapaṅkajapāṇayaḥ",
-"quick_gloss": "kuṇḍī+śūla+paṅkaja+pāṇayaḥ"
+"surface": "kuṇḍī",
+"quick_gloss": "kuṇḍī"
+},
+{
+"surface": "śūla",
+"quick_gloss": "śūla"
+},
+{
+"surface": "paṅkaja",
+"quick_gloss": "paṅkaja"
+},
+{
+"surface": "pāṇayaḥ",
+"quick_gloss": "pāṇayaḥ"
 }
 ]
 },
@@ -95,7 +123,7 @@
 "tokens": [
 {
 "surface": "śaṅkhacakrabhṛtaṃ",
-"quick_gloss": "śaṅkha+cakra+bhṛtam"
+"quick_gloss": "śaṅkha-cakra-bhṛtam"
 },
 {
 "surface": "vāme",
@@ -107,7 +135,7 @@
 },
 {
 "surface": "śāntigadābhṛtam",
-"quick_gloss": "śānti+gadā+bhṛtam"
+"quick_gloss": "śānti-gadā-bhṛtam"
 }
 ]
 },
@@ -120,15 +148,15 @@
 "tokens": [
 {
 "surface": "śrīvatsakaustubhoraskaṃ",
-"quick_gloss": "śrīvatsa+kaustubha+uraskaṃ"
+"quick_gloss": "śrīvatsa-kaustubha-uraskaṃ"
 },
 {
 "surface": "pīnāṅgaṃ",
-"quick_gloss": "pīna+aṅgam"
+"quick_gloss": "pīna-aṅgaṃ"
 },
 {
 "surface": "pṛthuvakṣasam",
-"quick_gloss": "pṛthu+vakṣasam"
+"quick_gloss": "pṛthu-vakṣasam"
 }
 ]
 },
@@ -141,15 +169,15 @@
 "tokens": [
 {
 "surface": "prasannavadanaṃ",
-"quick_gloss": "prasanna+avadanam"
+"quick_gloss": "prasanna-vadanaṃ"
 },
 {
 "surface": "saumyaṃ",
-"quick_gloss": "saumyam"
+"quick_gloss": "saumyaṃ"
 },
 {
 "surface": "sarvābharaṇabhūṣitam",
-"quick_gloss": "sarva+ābharaṇa+bhūṣitam"
+"quick_gloss": "sarva-ābharaṇa-bhūṣitam"
 }
 ]
 },
@@ -162,7 +190,7 @@
 "tokens": [
 {
 "surface": "śaṅkhacakradhare",
-"quick_gloss": "śaṅkha+cakra+dhare"
+"quick_gloss": "śaṅkha-cakra-dhare"
 },
 {
 "surface": "kārye",
@@ -170,7 +198,7 @@
 },
 {
 "surface": "tatsaumyāgneyapārśvataḥ",
-"quick_gloss": "tat+saumya+āgneya+pārśvataḥ"
+"quick_gloss": "tat-saumya-agneya-pārśvataḥ"
 }
 ]
 },
@@ -182,12 +210,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "vāme",
-"quick_gloss": "vāme"
-},
-{
-"surface": "abhayapradaṃ",
-"quick_gloss": "abhaya+pradam"
+"surface": "vāme'bhayapradaṃ",
+"quick_gloss": "vāme-abhaya-pradaṃ"
 },
 {
 "surface": "śeṣe",
@@ -195,11 +219,11 @@
 },
 {
 "surface": "śaṅkhahastaṃ",
-"quick_gloss": "śaṅkha+hastam"
+"quick_gloss": "śaṅkha-hastaṃ"
 },
 {
 "surface": "dvibhāhukam",
-"quick_gloss": "dvi+bhāhukam"
+"quick_gloss": "dvi-bhāhukam"
 }
 ]
 },
@@ -212,11 +236,11 @@
 "tokens": [
 {
 "surface": "kruddha",
-"quick_gloss": "kruddhaḥ"
+"quick_gloss": "kruddha"
 },
 {
-"surface": "udyatahastaḥ",
-"quick_gloss": "udyata+hastaḥ"
+"surface": "udyatahastaśca",
+"quick_gloss": "udyata-hastaś"
 },
 {
 "surface": "ca",
@@ -224,7 +248,7 @@
 },
 {
 "surface": "prāsādasthaḥ",
-"quick_gloss": "prāsāda+sthaḥ"
+"quick_gloss": "prāsāda-sthaḥ"
 },
 {
 "surface": "sadā",
@@ -245,19 +269,19 @@
 "tokens": [
 {
 "surface": "sandaṣṭauṣṭhapuṭaḥ",
-"quick_gloss": "sandaṣṭa+oṣṭha+puṭaḥ"
+"quick_gloss": "sandaṣṭa-oṣṭha-puṭaḥ"
 },
 {
 "surface": "kruddho",
 "quick_gloss": "kruddhaḥ"
 },
 {
-"surface": "viṣṇuḥ",
-"quick_gloss": "viṣṇuḥ"
+"surface": "viṣṇu",
+"quick_gloss": "viṣṇu"
 },
 {
 "surface": "aṣṭabhujo",
-"quick_gloss": "aṣṭa+bhujaḥ"
+"quick_gloss": "aṣṭa-bhujaḥ"
 },
 {
 "surface": "mataḥ",
@@ -274,11 +298,11 @@
 "tokens": [
 {
 "surface": "cakraṃ",
-"quick_gloss": "cakram"
+"quick_gloss": "cakraṃ"
 },
 {
 "surface": "cāpaṃ",
-"quick_gloss": "cāpam"
+"quick_gloss": "cāpaṃ"
 },
 {
 "surface": "ca",
@@ -286,7 +310,7 @@
 },
 {
 "surface": "khetaṃ",
-"quick_gloss": "khetam"
+"quick_gloss": "khetaṃ"
 },
 {
 "surface": "ca",
@@ -294,11 +318,11 @@
 },
 {
 "surface": "śaṅkhaṃ",
-"quick_gloss": "śaṅkham"
+"quick_gloss": "śaṅkhaṃ"
 },
 {
 "surface": "vāmakare",
-"quick_gloss": "vāma+kare"
+"quick_gloss": "vāma-kare"
 },
 {
 "surface": "tathā",
@@ -314,12 +338,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ekāsyaḥ",
-"quick_gloss": "eka+āsyaḥ"
+"surface": "ekāsyaśca",
+"quick_gloss": "eka-āsyaś"
 },
 {
-"surface": "caturāsyaḥ",
-"quick_gloss": "catur+āsyaḥ"
+"surface": "ca",
+"quick_gloss": "ca"
+},
+{
+"surface": "caturāsyaśca",
+"quick_gloss": "catur-āsyaś"
 },
 {
 "surface": "ca",
@@ -327,7 +355,7 @@
 },
 {
 "surface": "trimukho",
-"quick_gloss": "tri+mukhaḥ"
+"quick_gloss": "tri-mukhaḥ"
 },
 {
 "surface": "vā",
@@ -352,19 +380,27 @@
 "tokens": [
 {
 "surface": "tattryaṃśavistaraṃ",
-"quick_gloss": "tat+tri+aṃśa+vistaram"
+"quick_gloss": "tat-tryaṃśa-vistaraṃ"
 },
 {
-"surface": "caiva",
-"quick_gloss": "ca+eva"
+"surface": "ca",
+"quick_gloss": "ca"
 },
 {
-"surface": "puccho'dhaṃ",
-"quick_gloss": "pucchaḥ+adham"
+"surface": "eva",
+"quick_gloss": "eva"
+},
+{
+"surface": "puccho",
+"quick_gloss": "pucchaḥ"
+},
+{
+"surface": "adhaṃ",
+"quick_gloss": "adhaṃ"
 },
 {
 "surface": "saptabhāgaśaḥ",
-"quick_gloss": "sapta+bhāgaśaḥ"
+"quick_gloss": "sapta-bhāgaśaḥ"
 }
 ]
 },
@@ -381,7 +417,7 @@
 },
 {
 "surface": "kroḍasamīpasthau",
-"quick_gloss": "kroḍa+samīpa+sthau"
+"quick_gloss": "kroḍa-samīpa-sthau"
 },
 {
 "surface": "pādau",
@@ -389,7 +425,7 @@
 },
 {
 "surface": "jaṭharapārśvataḥ",
-"quick_gloss": "jaṭhara+pārśvataḥ"
+"quick_gloss": "jaṭhara-pārśvataḥ"
 }
 ]
 },
@@ -402,7 +438,7 @@
 "tokens": [
 {
 "surface": "ardhāṅgulaṃ",
-"quick_gloss": "ardha+aṅgulam"
+"quick_gloss": "ardha-aṅgulaṃ"
 },
 {
 "surface": "tu",
@@ -410,11 +446,11 @@
 },
 {
 "surface": "tannetraṃ",
-"quick_gloss": "tat+netram"
+"quick_gloss": "tat-netraṃ"
 },
 {
 "surface": "dvisārdhaikārdhabhāgataḥ",
-"quick_gloss": "dvi+sārdha+eka+ardha+bhāgataḥ"
+"quick_gloss": "dvi-sārdha-eka-ardha-bhāgataḥ"
 }
 ]
 },
@@ -427,19 +463,19 @@
 "tokens": [
 {
 "surface": "śeṣaṃ",
-"quick_gloss": "śeṣam"
+"quick_gloss": "śeṣaṃ"
 },
 {
 "surface": "rohitavat",
-"quick_gloss": "rohita+vat"
+"quick_gloss": "rohita-vat"
 },
 {
-"surface": "kuryān",
-"quick_gloss": "kuryān"
+"surface": "kuryāt",
+"quick_gloss": "kuryāt"
 },
 {
 "surface": "matsyarūpadhare",
-"quick_gloss": "matsya+rūpa+dhare"
+"quick_gloss": "matsya-rūpa-dhare"
 },
 {
 "surface": "vibhau",
@@ -456,15 +492,15 @@
 "tokens": [
 {
 "surface": "taddvyaṃśamadhyato",
-"quick_gloss": "tat+dvyaṃśa+madhyataḥ"
+"quick_gloss": "tat-dvyaṃśa-madhyataḥ"
 },
 {
 "surface": "vṛttaṃ",
-"quick_gloss": "vṛttam"
+"quick_gloss": "vṛttaṃ"
 },
 {
 "surface": "kalāhīnaṃ",
-"quick_gloss": "kalā+hīnam"
+"quick_gloss": "kalā-hīnaṃ"
 },
 {
 "surface": "tu",
@@ -485,7 +521,7 @@
 "tokens": [
 {
 "surface": "dviguṇaṃ",
-"quick_gloss": "dvi+guṇam"
+"quick_gloss": "dvi-guṇaṃ"
 },
 {
 "surface": "pādato",
@@ -497,11 +533,11 @@
 },
 {
 "surface": "grīvāṃ",
-"quick_gloss": "grīvām"
+"quick_gloss": "grīvāṃ"
 },
 {
 "surface": "mastakasaṃyutām",
-"quick_gloss": "mastaka+saṃyutām"
+"quick_gloss": "mastaka-saṃyutām"
 }
 ]
 },
@@ -514,7 +550,7 @@
 "tokens": [
 {
 "surface": "nāsākṣinakhakarṇādi",
-"quick_gloss": "nāsā+akṣi+nakha+karṇa+ādi"
+"quick_gloss": "nāsā-akṣi-nakha-karṇa-ādi"
 },
 {
 "surface": "jñātvā",
@@ -522,7 +558,7 @@
 },
 {
 "surface": "kūrmaṃ",
-"quick_gloss": "kūrmam"
+"quick_gloss": "kūrmaṃ"
 },
 {
 "surface": "vivartayet",
@@ -543,19 +579,19 @@
 },
 {
 "surface": "tadvaktrabhāge",
-"quick_gloss": "tat+vaktra+bhāge"
+"quick_gloss": "tat-vaktra-bhāge"
 },
 {
 "surface": "ca",
 "quick_gloss": "ca"
 },
 {
-"surface": "dairghyāt",
+"surface": "dairghyātsaptāṅgulau",
 "quick_gloss": "dairghyāt"
 },
 {
-"surface": "saptāṅgulau",
-"quick_gloss": "sapta+aṅgulau"
+"surface": "sapta-aṅgulau",
+"quick_gloss": "sapta-aṅgulau"
 },
 {
 "surface": "matau",
@@ -580,7 +616,7 @@
 },
 {
 "surface": "tryaṅgule",
-"quick_gloss": "tri+aṅgule"
+"quick_gloss": "tri-aṅgule"
 },
 {
 "surface": "vaktre",
@@ -588,7 +624,7 @@
 },
 {
 "surface": "sitarṣikalikopame",
-"quick_gloss": "sita+ṛṣi+kalikā+upame"
+"quick_gloss": "sita-ṛṣi-kalikā-upame"
 }
 ]
 },
@@ -601,7 +637,11 @@
 "tokens": [
 {
 "surface": "prāṅmānādyavahīnaṃ",
-"quick_gloss": "prāṅ+māna+ādi+avahīnam"
+"quick_gloss": "prāṅ-mānāt"
+},
+{
+"surface": "yavahīnaṃ",
+"quick_gloss": "yavahīnaṃ"
 },
 {
 "surface": "tu",
@@ -609,7 +649,7 @@
 },
 {
 "surface": "cakragāruṇalocanam",
-"quick_gloss": "cakra+gāruṇa+locanam"
+"quick_gloss": "cakra-gāruṇa-locanam"
 }
 ]
 },
@@ -622,11 +662,11 @@
 "tokens": [
 {
 "surface": "gadācakrābjaśaṅkhāḍhyam",
-"quick_gloss": "gadā+cakra+abja+śaṅkha+āḍhyam"
+"quick_gloss": "gadā-cakra-abja-śaṅkha-āḍhyam"
 },
 {
 "surface": "ālīḍhakaraṇe",
-"quick_gloss": "ālīḍha+karaṇe"
+"quick_gloss": "ālīḍha-karaṇe"
 },
 {
 "surface": "sthitam",
@@ -643,11 +683,11 @@
 "tokens": [
 {
 "surface": "evaṃ",
-"quick_gloss": "evam"
+"quick_gloss": "evaṃ"
 },
 {
 "surface": "varāharūpaṃ",
-"quick_gloss": "varāha+rūpam"
+"quick_gloss": "varāha-rūpaṃ"
 },
 {
 "surface": "syād",
@@ -655,7 +695,7 @@
 },
 {
 "surface": "vanamālāvibhūṣitam",
-"quick_gloss": "vanamālā+vibhūṣitam"
+"quick_gloss": "vanamālā-vibhūṣitam"
 }
 ]
 },
@@ -668,11 +708,11 @@
 "tokens": [
 {
 "surface": "narāṅgaṃ",
-"quick_gloss": "nara+aṅgam"
+"quick_gloss": "nara-aṅgaṃ"
 },
 {
 "surface": "siṃhavaktraṃ",
-"quick_gloss": "siṃha+vaktram"
+"quick_gloss": "siṃha-vaktraṃ"
 },
 {
 "surface": "ca",
@@ -680,11 +720,11 @@
 },
 {
 "surface": "vṛttākṣaṃ",
-"quick_gloss": "vṛtta+akṣam"
+"quick_gloss": "vṛtta-akṣaṃ"
 },
 {
 "surface": "bhrukuṭīyutam",
-"quick_gloss": "bhrukuṭī+yutam"
+"quick_gloss": "bhrukuṭī-yutam"
 }
 ]
 }
