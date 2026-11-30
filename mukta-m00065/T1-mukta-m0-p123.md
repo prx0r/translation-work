@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-[scent](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense-etc](dhūpādyaṃ) [with-unbroken-rice](sākṣataṃ) [and](ca) [sacred-thread](pavitrakam)
+[fragrance](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense+etc](dhūpādyaṃ) [with+rice](sākṣataṃ) [and](ca) [purifier](pavitrakam)
 
 ## mukta-m0-p123-v3052
-[Shiva](śivaṃ) [offer](nivedayen) [on-head](mūrdhni) [by-exhalation-made-nectar](recakenāmṛtīkṛtam)
+[shiva](śivaṃ) [should-offer](nivedayen) [on+head](mūrdhni) [by+exhalation](recakena) [made-nectar](āmṛtīkṛtam)
 
 ## mukta-m0-p123-v3053
-[morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [clean](śuddhaḥ) [worship](pūjāṃ) [do](kuryāt) [according-to-wealth](svavittataḥ)
+[morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [clean](śuddhaḥ) [worship](pūjāṃ) [should-do](kuryāt) [according-to+wealth](svavittataḥ)
 
 ## mukta-m0-p123-v3054
-[with-five-sweets](pañcabhirmadhuraiḥ) [bathing](snānaṃ) [with-water-intervals](jalāntarair) [drying](virukṣaṇam)
+[with+five+sweets](pañcabhirmadhuraiḥ) [bathing](snānaṃ) [with+water+sprinkling](jalāntarairvirukṣaṇam)
 
 ## mukta-m0-p123-v3055
-[eight-limbed](aṣṭāṅgo) [arghya](rghaṃ) [giving](pradāya) [then](atha) [anointing](samālabhya) [worship](prapūjayet)
+[eight-limbed](aṣṭāṅgo) [arghya](rghaṃ) [having-given](pradāyātha) [having-anointed](samālabhya) [should-worship](prapūjayet)
 
 ## mukta-m0-p123-v3056
-[with-cloths](vastraiḥ) [covered](saṃchāditaṃ) [house](veśma) [with-pots-fans-ornaments](ghaṭācāmarabhūṣaṇaiḥ)
+[with+cloths](vastraiḥ) [covered](saṃchāditaṃ) [dwelling](veśma) [with+jars+chowries+ornaments](ghaṭācāmarabhūṣaṇaiḥ)
 
 ## mukta-m0-p123-v3057
-[with-banana-mango-garlands](kadalīcūtamālābhir) [with-born-seed-ornaments](jātabījasarocakaiḥ)
+[with+banana+mango+garlands](kadalīcūtamālābhir) [born+seed+relish](jātabījasarocakaiḥ)
 
 ## mukta-m0-p123-v3058
-[with-dance-songs](nṛtyagītaiḥ) [arts](kalair) [instruments](vādyair) [spend-night](nayedrātriṃ) [great-festivals](mahotsavaiḥ)
+[with+dance+song](nṛtyagītaiḥ) [gentle](kalair) [with+instruments](vādyair) [should-spend+night](nayedrātriṃ) [with+great+festivals](mahotsavaiḥ)
 
 ## mukta-m0-p123-v3059
-[with-devotion](bhakttyā) [satisfy](santoṣayet) [all](sarvān) [with-cloth-gifts-etc-foods](vastradānādibhojanaiḥ)
+[with+devotion](bhakttyā) [should-please](santoṣayet) [all](sarvān) [with+cloth+gifts+food](vastradānādibhojanaiḥ)
 
 ## mukta-m0-p123-v3060
-[all-sin-freed](sarvapāpavinirmukto) [Rudra-world](rudraloke) [exalted](mahīyate)
+[freed+from+all+sins](sarvapāpavinirmukto) [in+rudra+world](rudraloke) [is-honored](mahīyate)
 
 ## mukta-m0-p123-v3061
-[bed-sleeping](khaṭvāśayanam) [false-speech](ithyokti) [women-travel](strīyātrā) [meat-avoider](miṣavarjakaḥ)
+[false+speech+on+bed](khaṭvāśayanamithyokti) [journey+of+women+meat+avoiding](strīyātrāmiṣavarjakaḥ)
 
 ## mukta-m0-p123-v3062
-[worship](pūjāṃ) [doing](kṛtvā) [Shiva](śivaṃ) [bowing](natvā) [sacred-thread](pavitraṃ) [and](ca) [release](visarjayet)
+[worship](pūjāṃ) [having-done](kṛtvā) [shiva](śivaṃ) [having-bowed](natvā) [purifier](pavitraṃ) [and](ca) [should-release](visarjayet)
 
 ## mukta-m0-p123-v3063
-[doing](kṛtvā) [throw](kṣipet) [sacred-threads](pavitrāṇi) [Shiva-fire](śivāgnau) [or](vā) [ever-water](sadāmbhasi)
+[having-done](kṛtvā) [should-cast](kṣipet) [purifiers](pavitrāṇi) [in+shiva+fire](śivāgnau) [or](vā) [in+water](sadāmbhasi)
 
 ## mukta-m0-p123-v3064
-[becomes](syāt) [penance-descender](prāyaścityadhogāmī) [done](kṛto) [Rudra](rudro) [for-years](bda) [millions](koṭiśaḥ)
+[becomes+expiation+descending](syātprāyaścityadhogāmī) [done](kṛto) [rudra](rudro) [million+times](bda+koṭiśaḥ)
 
 ## mukta-m0-p123-v3065
-[copper-linga-worship](tāmraliṅgārcanāt) [sun](arkaḥ) [pisaca](piśāco) [from-bamboo-birth](vaṃśasambhavāt)
+[copper+linga+worship+sun](tāmraliṅgārcanādarkaḥ) [demon](piśāco) [from+lineage](vaṃśasambhavāt)
 
 ## mukta-m0-p123-v3066
-[lead-born](sīsajā) [yakshas](dguhyakāḥ) [all](sarve) [iron](lohāt) [rakshasa-asura-destroyers](rakṣo'surāntakāḥ)
+[lead-born](sīsajā) [yakshas](dguhyakāḥ) [all](sarve) [iron](lohā) [rakshas+asura+ender](drakṣo'surāntakāḥ)
 
 ## mukta-m0-p123-v3067
-[ruby](padmarāgāt) [from-fire](dhutāśaḥ) [and](ca) [sapphire-worship](indranīlārcanāt) [Vishnu](hariḥ)
+[from+ruby](padmarāgāddhutāśaśca) [fire](hutāśaḥ) [and](ca) [from+indranila+worship](indranīlārcanāddhariḥ) [hari](hariḥ)
 
 ## mukta-m0-p123-v3068
-[coral-mouth-worship](vaidrumāsyārcanāt) [nagas](nāgāḥ) [Venus](śukraḥ) [from-crystal](kārketanāt) [always](sadā)
+[from+coral+face+worship](vaidrumāsyārcanānnāgāḥ) [serpents](nāgāḥ) [venus](śukraḥ) [from+cat's-eye](kārketanātsadā) [always](sadā)
 
 ## mukta-m0-p123-v3069
-[Paulastya](paulastyo) [Jupiter-born](jīvajātibhyaḥ) [eight](aṣṭai) [siddhas-kinnaras](siddhakinnarāḥ)
+[paulastya](paulastyo) [from+jiva+species](jīvajātibhyaṣṭai) [eight](aṣṭai) [from+cat's-eye?](ṭṭibhātsiddhakinnarāḥ) [siddhas+kinnaras](siddhakinnarāḥ)
 
 ## mukta-m0-p123-v3070
-[Ashvins](aśvinau) [from-baked-clay](pakvamṛdbhūtāt) [Gandharvas](gandharvāḥ) [from-wife-birth](dārasambhavāt)
+[ashvins](aśvinau) [from+baked+clay](pakvamṛdbhūtād) [gandharvas](gandharvā) [from+wife+born](dārasambhavāt)
 
 ## mukta-m0-p123-v3071
-[tortoise](kūrmakauśi) [leader](nayināyakaḥ) [Vasuki](vāsuki)
+[kurma+kaushika](kūrmakauśi) [from+earth](kasabhūtād) [vasuki+nayinayaka](vāsukinayināyakaḥ)
 
 ## mukta-m0-p123-v3072
-[from-linga-installation-worship](liṅgasaṃsthāpanārcanāt)
+[from+linga+installation+worship](liṅgasaṃsthāpanārcanāt)
 
 ## mukta-m0-p123-v3073
-[soma-drinkers](somapāḥ)
+[soma+drinkers](somapāḥ)
 
 ## mukta-m0-p123-v3074
-[various-fruit-born-lingas](nānāphalotthaliṅgāni) [by-rite](vidhinā) [served](sevitāni) [and](ca)
+[various+fruit+born+lingas](nānāphalotthaliṅgāni) [by+rite](vidhinā) [served](sevitāni) [and](ca)
 
 ## mukta-m0-p123-v3075
-[from-sand](saikatāt) [Vishvakarma](viśvakarmā) [and](ca) [Indra](śacīśo) [salt](lavaṇo) [from-birth](dbhavāt)
+[from+sand](saikatād) [vishvakarma](viśvakarmā) [and](ca) [shachi+lord](śacīśo) [from+salt](lavaṇo) [born](dbhavāt)
