@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[knot](granthi) [form](rūpa) [elevated](unnata) [knot](granthi) [belly](jaṭhara) [disease](āmaya) [giving](dāyaka)
+[knot+form+raised+knot](granthi+rūpa+unnata+granthir) [belly+disease+giver](jaṭhara+āmaya+dāyaka)
 
 ## mukta-m0-p21-v502
-[frost](tuṣāraṃ) [that](tad) [know](vijānīyā) [son](putra) [grief](śoka) [pain](ārti) [giving](dāyakam)
+[frost](tuṣāraṃ) [that](tad) [one-should-know](vijānīyā) [son+sorrow+pain+giver](putra+śoka+ārti+dāyakam)
 
 ## mukta-m0-p21-v503
-[gold](hema) [sound](ghoṣa) [disease](āmayaṃ) [copper](tāmra) [that](tad) [bad](duṣṭaṃ) [piṅgalā](piṅgalā) [view](mate)
+[gold+sound+disease](hema+ghoṣa+āmayaṃ) [copper](tāmra) [that+defective](tad+duṣṭaṃ) [Piṅgalā+opinion](piṅgalā+mate)
 
 ## mukta-m0-p21-v504
-[people](janaṃ) [kills](hanty) [iron](āyasa) [afflicted](ākrāntā) [stone](śilā) [copper](tāmrāt) [also](ca) [artisan](śilpinam)
+[person](janaṃ) [kills+iron+overrun](hanty+āyasā+ākrāntā) [stone](śilā) [copper](tāmī) [and](ca) [artisan](śilpinam)
 
 ## mukta-m0-p21-v505
-[black](kṛṣṇaḥ) [yellow](pītaḥ) [red](aruṇaḥ) [dot](binduḥ) [he](saḥ) [grief](śoka) [fear](bhaya) [disease](roga) [giving](daḥ)
+[black](kṛṣṇaḥ) [yellow+red](pīto+'ruṇo) [spot](binduḥ) [that](sa) [sorrow+fear+disease+giver](śoka+bhaya+roga+daḥ)
 
 ## mukta-m0-p21-v506
-[yellow](pīte) [wealth](dhana) [loss](kṣayaḥ) [maker](kartuḥ) [black](kṛṣṇe) [bondage](bandhaḥ) [both](dvayoḥ) [twofold](dvidhā)
+[in-yellow](pīte) [wealth+loss](dhana+kṣayaḥ) [of-maker](kartuḥ) [in-black](kṛṣṇe) [bondage](bandho) [of-two](dvayor) [twofold](dvidhā)
 
 ## mukta-m0-p21-v507
-[line](rekhā) [line](rekhā) [pierced](anubiddhā) [or](vā) [earthly](pārthivaṃ) [that](sā) [destroys](vināśayet)
+[line](rekhā) [line+pierced](rekhā+nubiddhā) [or](vā) [king](pārthivaṃ) [that](sā) [would-destroy](vināśayet)
 
 ## mukta-m0-p21-v508
-[mistress](svāmidhnī) [and](ca) [four](catuḥ) [cut](chinnā) [many](bahu) [cut](chinnā) [family](kula) [ender](antakṛt)
+[master+killing](svāmi+dhnī) [and](ca) [four+cut](catuś+chinnā) [many+cut](bahu+chinnā) [family+end+making](kula+anta+kṛt)
 
 ## mukta-m0-p21-v509
-[fly](makṣikā) [fly-shaped](makṣikākārā) [by-that](tayā) [leprosy](kuṣṭhaṃ) [very](su) [terrible](dāruṇam)
+[fly](makṣikā) [fly+shaped](makṣikā+kārā) [by-that](tayā) [leprosy](kuṣṭhaṃ) [very+terrible](su+dāruṇam)
 
 ## mukta-m0-p21-v510
-[then](tadā) [various](nānā) [diseases](gadān) [makes](kuryāt) [maker](kartuḥ) [and](ca) [eva](eva) [no](na) [doubt](saṃśayaḥ)
+[then](tadā) [various](nānā) [diseases](gadān) [would-cause](kuryāt) [of-maker+and+indeed](kartuś+ca+eva) [no](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p21-v511
-[abandon](tyājyaṃ) [that](tadā) [threefold](tridhā) [mark](liṅgaṃ) [king](nṛpa) [realm](rāṣṭra) [subjects](prajā) [seeking](arthinā)
+[to-be-abandoned](tyājyaṃ) [then](tadā) [threefold](tridhā) [mark](liṅgaṃ) [king+realm+subjects+seeker](nṛpa+rāṣṭra+prajā+rthinā)
 
 ## mukta-m0-p21-v512
-[left](vāma) [side](pārśva) [resting](āśritaḥ) [somewhat](kiṃcit) [kills](hanyāt) [realm](rāṣṭraṃ) [with-king](sarājakam)
+[left+side+resting](vāma+pārśva+āśritaḥ) [somewhat](kiṃcid) [auspicious](dhanyād) [realm](rāṣṭraṃ) [with+king](sa+rājakam)
 
 ## mukta-m0-p21-v513
-[all](sarva) [colors](varṇāḥ) [very](bhṛśaṃ) [indeed](nūnaṃ) [life-taking](prāṇahṛt) [black](kṛṣṇa) [shame](hīrikā)
+[all+colored](sarva+varṇā) [exceedingly](bhṛśaṃ) [certainly](nūnaṃ) [life+taking+black+diamond](prāṇa+hṛt+kṛṣṇa+hīrikā)
 
 ## mukta-m0-p21-v514
-[elevated](unnataḥ) [seen](lakṣyate) [who](yaḥ) [ca](ca) [cat-foot](viḍālāṅghriḥ) [that](saḥ) [fault-bearing](doṣabhāk)
+[raised](unnato) [is-seen](lakṣyate) [which+and](yaś+ca) [cat+foot](viḍāla+aṅghriḥ) [that](sa) [fault+partaking](doṣa+bhāk)
 
 ## mukta-m0-p21-v515
-[stone](śilāyāḥ) [form](rūpam) [observing](ālakṣya) [abandon](tyajet) [that](tām) [inauspicious](aśubha) [giving](pradām)
+[of-stone](śilāyā) [form+having-observed](rūpam+ālakṣya) [one-should-abandon](tyajet) [that](tām) [inauspicious+giving](aśubha+pradām)
 
 ## mukta-m0-p21-v516
-[small](svalpa) [faults](doṣān) [will-tell](prakṣyāmi) [as](yathā) [in-scriptures](śāstreṣu) [spoken](bhāṣitān)
+[small+faults](svalpa+doṣān) [I-shall-declare](prakṣyāmi) [as](yathā) [in-scriptures](śāstreṣu) [spoken](bhāṣitān)
 
 ## mukta-m0-p21-v517
-[ant-hill](valmīka) [nest](uṣara) [city](city) [fallen](cyut) [warm](koṣṇā) [alkaline](kṣārā) [water](ambu) [middle](madhyagā)
+[anthill+saline-soil+pyre+arisen](valmīka+ūṣara+city+utthā) [lukewarm](koṣṇā) [alkaline+water+middle+going](kṣāra+ambu+madhya+gā)
 
 ## mukta-m0-p21-v518
-[bad-place](kudik) [standing](sthā) [sun](sūrya) [heated](santaptā) [bitter](kadu) [risen](utthā) [methya](methya) [unpolluted](adūṣitā)
+[bad+direction+standing](ku+dik+sthā) [sun+heated](sūrya+santaptā) [bad+arisen+impure+polluted](kad+utthā+methya+dūṣitā)
 
 ## mukta-m0-p21-v519
-[bad](duṣṭa) [life](jīva) [sound](svarā) [which](yā) [ca](ca) [joined](yojitā) [not](na) [other](anya) [work](karmaṇi)
+[evil+creature+sound](duṣṭa+jīva+svarā) [which](yā) [and](ca) [employed](yojitā) [not+other+work](na+anya+karmaṇi)
 
 ## mukta-m0-p21-v520
-[which](yā) [pebble](yopalā) [attached](anulagnā) [that](sā) [oil](sneha) [cutting](vicchitti) [causing](kārikā)
+[which](yā) [stone+attached](y+upala+anulagnā) [that](sā) [oil+interruption+causing](sneha+vicchitti+kārikāḥ)
 
 ## mukta-m0-p21-v521
-[saline](ūṣara) [standing](sthā) [wealth](artha) [heart](hṛt) [know](jñeyā) [mind](citi) [standing](sthā) [pain](duḥkha) [giving](dāyinī)
+[saline-soil+standing+wealth+taking](ūṣara+stha+rtha+hṛj) [to-be-known](jñeyā) [pyre+standing](citi+sthā) [sorrow+giving](duḥkha+dāyinī)
 
 ## mukta-m0-p21-v522
-[stone](pāṣaṇḍa) [impurity](apuṇya) [place](deśa) [standing](sthā) [killing](vadhakṛt) [bhilla](bhilla) [served](sevitā)
+[sinful+impure+place+standing](pāṣa+dā+puṇya+deśa+sthā) [killing+making](vadha+kṛd) [Bhilla+inhabited](bhilla+sevitā)
 
 ## mukta-m0-p21-v523
-[burning](dāhaṃ) [loss](hāniṃ) [ca](ca) [grief](śokaṃ) [ca](ca) [poverty](naiḥsvaṃ) [disease](rogaṃ) [thus](tathā) [brings](āvahet)
+[burning](dāhaṃ) [loss](hāniṃ) [and](ca) [sorrow](śokaṃ) [and](ca) [poverty](naiḥsvaṃ) [disease](rogaṃ) [thus+would-bring](tathā+vahet)
 
 ## mukta-m0-p21-v524
-[liquor](surā) [wing](pakṣi) [fat](vasā) [smell](gandhā) [agitation](udvega) [causing](jananī) [stone](śilā)
+[liquor+bird+fat+smell](surā+pakṣi+vasā+gandhā) [agitation+producing](udvega+jananī) [stone](śilā)
 
 ## mukta-m0-p21-v525
-[diamond](vajra) [burnt](dagdhā) [fire](agni) [burnt](dagdhā) [ca](ca) [king](rājñaḥ) [fire](anala) [fear](bhaya) [giving](pradā)
+[thunderbolt+burnt+fire+burnt](vajra+dagdhā+gni+dagdhā) [and](ca) [of-king](rājño) [fire+fear+giving]('nala+bhaya+pradā)
