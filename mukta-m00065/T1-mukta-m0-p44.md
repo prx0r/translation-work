@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-[rakshodvitaya-kumbhira](rakṣodvitayakumbhīra) [sarpacakrasyaka](sarpacakrāsyakaṃ) [ca](ca) [bham](bham)
+[rakshasa-two-crocodile](rakṣodvitayakumbhīra) [snake-wheel-mouthed](sarpacakrāsyakaṃ) [and](ca) [bee](bham)
 
 ## mukta-m0-p44-v1077
-[ashvinau](aśvinau) [ca](ca) [yamo](yamo) [vahni](vahniḥ) [prajendrendu-haro-aditi](prajendrenduharo'ditiḥ)
+[ashvins](aśvinau) [and](ca) [yama](yamo) [fire](vahniḥ) [prajapati-indra-moon-hara-aditi](prajendrenduharo'ditiḥ)
 
 ## mukta-m0-p44-v1078
-[tvashta](tvaṣṭā) [vayu](vāyuḥ) [surendro-agni](surendro'gnirmitrendrau) [yavat-pampati](yāvatpāmpatiḥ)
+[tvashtar](tvaṣṭā) [wind](vāyuḥ) [indra](surendro'gnirmitrendrau) [yama-lord](yāvatpāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-[vishnu](viṣṇurvasurajaikādipādahirbudhna) [pushaka](pūṣakāḥ)
+[vishnu](viṣṇurvasurajaikādipādahirbudhna) [pushan](pūṣakāḥ)
 
 ## mukta-m0-p44-v1080
-[puman](pumān) [gadi](gadī) [savina](savīṇā) [ca](ca) [yoshitta](yoṣitta) [nmithunam](nmithunaṃ) [dhanu](dhanuḥ)
+[man](pumān) [mace](gadī) [vina](savīṇā) [and](ca) [woman](yoṣitta) [pair](nmithunaṃ) [bow](dhanuḥ)
 
 ## mukta-m0-p44-v1081
-[stri](strī) [naustholka-sibhrit-kanya](naustholkāsibhṛtkanyā) [tuladhara](tulādhāro) [naras-tula](narastulā)
+[woman](strī) [boat-meteor-sword-bearer](naustholkāsibhṛtkanyā) [balance-holder](tulādhāro) [man](narastulā)
 
 ## mukta-m0-p44-v1082
-[mesadyah](meṣādyāḥ) [panca](pañca) [caiva-anye](caivānye) [svanama-tulya-rupaka](svanāmatulyarūpakāḥ)
+[aries-etc-five](meṣādyāḥ) [and-other](pañca) [caivānye](caivānye) [same-named-forms](svanāmatulyarūpakāḥ)
 
 ## mukta-m0-p44-v1083
-[hema-bha](hemābhaḥ) [sakiriti](sakirīṭaśca) [devaraja](devarājaḥ) [suravrita](surāvṛtaḥ)
+[golden](hemābhaḥ) [crowned](sakirīṭaśca) [king-of-gods](devarājaḥ) [surrounded-by-gods](surāvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-[chagastha](chāgasthaḥ) [sakshasutra-ugra](sākṣasūtrograḥ) [saptarchi](saptārciḥ) [shakti-dharaka](śaktidhārakaḥ)
+[goat-seated](chāgasthaḥ) [rosary-fierce](sākṣasūtrograḥ) [seven-flamed](saptārciḥ) [spear-holder](śaktidhārakaḥ)
 
 ## mukta-m0-p44-v1085
-[rakta-hrik-pasha-bhrit-krishno](raktahṛkpāśabhṛtkṛṣṇo) [mahisha-stho-ugra-dutavan](mahiṣasthogradūtavān)
+[red-hearted-noose-holder-krishna](raktahṛkpāśabhṛtkṛṣṇo) [buffalo-seated](mahiṣasthogradūtavān)
 
 ## mukta-m0-p44-v1086
-[pum-sthita](puṃsthita) [khadga-hasta](khaḍgahastaśca) [nilabho](nīlābho) [rakshasa-vrita](rākṣasāvṛtaḥ)
+[man-seated](puṃsthita) [sword-handed](khaḍgahastaśca) [blue](nīlābho) [rakshasa-surrounded](rākṣasāvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-[sarva-abharana-samyukto](sarvābharaṇasaṃyukto) [varuna](varūṇaḥ) [pita-vastra-bhrit](pītavastrabhṛt)
+[all-ornamented](sarvābharaṇasaṃyukto) [varuna](varūṇaḥ) [yellow-garmented](pītavastrabhṛt)
 
 ## mukta-m0-p44-v1088
-[rakta-ksho](raktakṣo) [rakta-vasa](raktavāsaśca) [mrigastha](mṛgasthaścaṅkuśī) [dhvaji](dhvajī)
+[red-eyed](raktakṣo) [red-garmented](raktavāsaśca) [deer-seated](mṛgasthaścaṅkuśī) [bannered](dhvajī)
 
 ## mukta-m0-p44-v1089
-[dhanesho](dhaneśo) [varada](varadaḥ) [karyo](kāryo) [nanabharaṇa-mandita](nānābharaṇamaṇḍitaḥ)
+[wealth-lord](dhaneśo) [boon-giver](varadaḥ) [to-be-made](kāryo) [variously-ornamented](nānābharaṇamaṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-[ishano-hindu-bhrit-caite](īśāno'hīndubhṛccaite) [lokapala](lokapālā) [dvibahava](dvibāhavaḥ)
+[ishana](īśāno'hīndubhṛccaite) [world-guardians](lokapālā) [two-armed](dvibāhavaḥ)
 
 ## mukta-m0-p44-v1091
-[vishvakarma](viśvakarmā) [sada](sadā) [gauro](gauro) [jnana-mudra-aksha-sutra-bhrit](jñānamudrākṣasūtrabhṛt)
+[vishvakarma](viśvakarmā) [always-white](sadā) [gauro](gauro) [knowledge-mudra-rosary-holder](jñānamudrākṣasūtrabhṛt)
 
 ## mukta-m0-p44-v1092
-[alidha-karana-saktam](ālīḍhakaraṇāsaktaṃ) [mahakaya](mahākāyaṃ) [subhishanam](subhīṣaṇam)
+[alidha-posture-attached](ālīḍhakaraṇāsaktaṃ) [great-bodied](mahākāyaṃ) [very-fierce](subhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-[pita-dhvaja-dharam](pītadhvajadharaṃ) [vame](vāme) [tarjanim](tarjanīṃ) [va](vā) [hridagratah](hṛdagrataḥ)
+[yellow-banner-holder](pītadhvajadharaṃ) [left](vāme) [threatening-gesture](tarjanīṃ) [or](vā) [heart-front](hṛdagrataḥ)
 
 ## mukta-m0-p44-v1094
-[sampidya](saṃpīḍya) [rakasan](rākasān) [padbhyam](padbhyāṃ) [munchan-nadam](muñcannādaṃ) [marutsutam](marutsutam)
+[pressing](saṃpīḍya) [rakshasas](rākasān) [with-feet](padbhyāṃ) [releasing-cry](muñcannādaṃ) [maruts-son](marutsutam)
 
 ## mukta-m0-p44-v1095
-[skandha-yaksha-anvita](skandhayakṣānvitā) [nityam](nityaṃ) [kartavya](kartavyā) [yoshidanvita](yoṣidanvitāḥ)
+[shoulder-yaksha-accompanied](skandhayakṣānvitā) [always](nityaṃ) [to-be-made](kartavyā) [woman-accompanied](yoṣidanvitāḥ)
 
 ## mukta-m0-p44-v1096
-[malabhrito-thava](mālābhṛto'thavā) [hrishta](hṛṣṭāḥ) [khastha](khasthā) [vidyadhara](vidyādharāḥ) [sada](sadā)
+[garland-holder](mālābhṛto'thavā) [delighted](hṛṣṭāḥ) [sky-dwelling](khasthā) [vidyadharas](vidyādharāḥ) [always](sadā)
 
 ## mukta-m0-p44-v1097
-[pinga-varvara-kesha-ashva](piṅgavarvara[mū: carcara]keśāśva) [vetala](vetālā) [vikrita-anana](vikṛtānanāḥ)
+[tawny-varvara-haired](piṅgavarvara) [horse](keśāśva) [vetalas](vetālā) [distorted-faced](vikṛtānanāḥ)
 
 ## mukta-m0-p44-v1098
-[kapala-malina](kapālamālinaḥ) [shula-dharina](śūladhārīṇaḥ) [kshetrapalaka](kṣetrapālakāḥ)
+[skull-garlanded](kapālamālinaḥ) [spear-holders](śūladhārīṇaḥ) [field-protectors](kṣetrapālakāḥ)
 
 ## mukta-m0-p44-v1099
-[krisha](kṛśā) [mahodara](mahodarāḥ) [preta](pretā) [khalva-galla](khalva[g: khalu]gallāśca) [lomasha](lomaśāḥ)
+[thin](kṛśā) [big-bellied](mahodarāḥ) [pretas](pretā) [khalu-galla](khalva) [hairy](lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-[svanga-varna-dhara](svāṅgavarṇadharāḥ) [sarva](sarvā) [yathoktam](yathoktaṃ) [brahmayamale](brahmayāmale)
+[own-color-bearing](svāṅgavarṇadharāḥ) [all](sarvā) [as-stated](yathoktaṃ) [brahmayamala](brahmayāmale)
