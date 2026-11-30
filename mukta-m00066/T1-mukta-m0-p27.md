@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-beating(first) action cause tell lord
+[tāḍana](tāḍana) [pramukhaṃ](pramukhaṃ) [karma](karma) [taṃ](taṃ) [hetuṃ](hetuṃ) [kathaya](kathaya) [prabho](prabho)
 
 ## mukta-m0-p27-v652
-delusion moment moment-messenger enjoy playful-action
+[mohaṃ](mohaṃ) [kṣaṇe](kṣaṇe) [kṣaṇe](kṣaṇe) [dūtyā](dūtyā) [bhajaṃte](bhajaṃte) [narma](narma) [karmaṇi](karmaṇi)
 
 ## mukta-m0-p27-v653
-therefore-laziness obtained not melt indeed messengers
+[tasmāt](tasmāt) [alasatāṃ](alasatāṃ) [prāptāḥ](prāptāḥ) [na](na) [dravaṃti](dravaṃti) [eva](eva) [dūtikāḥ](dūtikāḥ)
 
 ## mukta-m0-p27-v654
-delays pleasure give that-delay happiness-where
+[vilaṃbate](vilaṃbate) [ratiṃ](ratiṃ) [dātuṃ](dātuṃ) [tad](tad) [vilaṃbāt](vilaṃbāt) [sukhaṃ](sukhaṃ) [kutaḥ](kutaḥ)
 
 ## mukta-m0-p27-v655
-they awakened enthusiasm begin pleasure-sacrifice
+[tāḥ](tāḥ) [prabuddhāḥ](prabuddhāḥ) [samutsāhaṃ](samutsāhaṃ) [ārabhaṃte](ārabhaṃte) [rata](rata) [adhvare](adhvare)
 
 ## mukta-m0-p27-v656
-messenger-runs much butter-like fire
+[dūtyā](dūtyā) [udravati](udravati) [bahuśaḥ](bahuśaḥ) [navanītam](navanītam) [iva](iva) [agninā](agninā)
 
 ## mukta-m0-p27-v657
-dissolution meaning-dissolution and then striking-dissolution beloved
+[layaṃ](layaṃ) [artha](artha) [layaṃ](layaṃ) [ca](ca) [api](api) [tadā](tadā) [ghaṭṭa](ghaṭṭa) [layaṃ](layaṃ) [priye](priye)
 
 ## mukta-m0-p27-v658
-moving-messenger-body blissfulness lead
+[acaran](acaran) [dūtikā](dūtikā) [gātra](gātra) [mānaṃda](mānaṃda) [mayatāṃ](mayatāṃ) [nayet](nayet)
 
 ## mukta-m0-p27-v659
-oneself extremely steady-self meditating linga-key
+[svayam](svayam) [atyaṃta](atyaṃta) [dhīra](dhīra) [ātmā](ātmā) [bhāvayan](bhāvayan) [liṃga](liṃga) [kuṃcikām](kuṃcikām)
 
 ## mukta-m0-p27-v660
-eternal-bliss essence world-pervading contemplate
+[nitya](nitya) [ānaṃda](ānaṃda) [mayaṃ](mayaṃ) [tatvaṃ](tatvaṃ) [jagat](jagat) [vyāptaṃ](vyāptaṃ) [viciṃtayat](viciṃtayat)
 
 ## mukta-m0-p27-v661
-this indeed great-sacrifice austerity this supreme
+[ayam](ayam) [eva](eva) [mahā](mahā) [yajñaḥ](yajñaḥ) [tapaḥ](tapaḥ) [ca](ca) [idam](idam) [anuttamam](anuttamam)
 
 ## mukta-m0-p27-v662
-this vow great-merit bliss-nonduality-giving
+[idaṃ](idaṃ) [vrataṃ](vrataṃ) [mahā](mahā) [puṇyam](puṇyam) [ānaṃda](ānaṃda) [advaita](advaita) [dāyakaṃ](dāyakaṃ)
 
 ## mukta-m0-p27-v663
-drop-emission named sacrifice-concluding-rite called
+[biṃdu](biṃdu) [vikṣaraṇaṃ](vikṣaraṇaṃ) [nāma](nāma) [yajña](yajña) [avabhṛthaḥ](avabhṛthaḥ) [ucyate](ucyate)
 
 ## mukta-m0-p27-v664
-as as time-length steadiness-bond greatly
+[yathā](yathā) [yathā](yathā) [kāla](kāla) [dairghyaṃ](dairghyaṃ) [dhairya](dhairya) [baṃdhena](baṃdhena) [bhūyasā](bhūyasā)
 
 ## mukta-m0-p27-v665
-fire mouth mercury-like not steadiness-follow
+[agniḥ](agniḥ) [mukhe](mukhe) [pārada](pārada) [vat](vat) [na](na) [dhairyaṃ](dhairyaṃ) [anudhāvati](anudhāvati)
 
 ## mukta-m0-p27-v666
-how becomes fierce-lord stopped white-limb
+[kathaṃ](kathaṃ) [bhavati](bhavati) [caṇḍīśa](caṇḍīśa) [prastabdhaṃ](prastabdhaṃ) [śukla](śukla) [maṃgake](maṃgake)
 
 ## mukta-m0-p27-v667
-extremely-wonder-causing if-white retention
+[atyaṃta](atyaṃta) [āścarya](āścarya) [janakaṃ](janakaṃ) [yadi](yadi) [śuklasya](śuklasya) [dhāraṇā](dhāraṇā)
 
 ## mukta-m0-p27-v668
-not-even effort arises white-retention
+[na](na) [tu](tu) [kena](kena) [api](api) [yatnena](yatnena) [jāyate](jāyate) [śukla](śukla) [dhāraṇā](dhāraṇā)
 
 ## mukta-m0-p27-v669
-desire-tantras much by-enjoyers performed
+[kāma](kāma) [tantreṣu](tantreṣu) [bahuśaḥ](bahuśaḥ) [bhogibhiḥ](bhogibhiḥ) [yat](yat) [anuṣṭhitam](anuṣṭhitam)
 
 ## mukta-m0-p27-v670
-that-I-say great-fortunate stopping nectar-prosperity
+[tadvat](tadvat) [āmi](āmi) [mahābhāge](mahābhāge) [staṃbhanaṃ](staṃbhanaṃ) [rasa](rasa) [saṃpadām](saṃpadām)
 
 ## mukta-m0-p27-v671
-delight somehow matured one-nectar wise
+[naṃdavyate](naṃdavyate) [katham](katham) [api](api) [prauḍhaṃ](prauḍhaṃ) [eka](eka) [rasa](rasa) [budhaiḥ](budhaiḥ)
 
 ## mukta-m0-p27-v672
-all elements goddess own-place made-refuge
+[sarve](sarve) [api](api) [dhātavaḥ](dhātavaḥ) [devī](devī) [sva](sva) [sva](sva) [sthāne](sthāne) [kṛta](kṛta) [āśrayāḥ](āśrayāḥ)
 
 ## mukta-m0-p27-v673
-channels-wheels all residing even mercury-lord
+[nāḍī](nāḍī) [cakreṣu](cakreṣu) [sarveṣu](sarveṣu) [vasan](vasan) [api](api) [rasa](rasa) [īśvaraḥ](īśvaraḥ)
 
 ## mukta-m0-p27-v674
-some-say brow-middle some heart-gem
+[kecit](kecit) [vadaṃti](vadaṃti) [bhrū](bhrū) [madhye](madhye) [kecit](kecit) [hṛdi](hṛdi) [pare](pare) [maṇau](maṇau)
 
 ## mukta-m0-p27-v675
-some urva-thigh goddess some hip-peak
+[kecit](kecit) [ūrvoḥ](ūrvoḥ) [tale](tale) [devi](devi) [kecit](kecit) [jaghana](jaghana) [sīmani](sīmani)

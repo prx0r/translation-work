@@ -8,11 +8,7 @@
 "tokens": [
 {
 "surface": "gāṃdharvastu",
-"quick_gloss": "gandharva-veda"
-},
-{
-"surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "gandharva-science-but"
 },
 {
 "surface": "mahān",
@@ -40,8 +36,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "yastūbhayaprakāreṇa",
-"quick_gloss": "that-which"
+"surface": "yaḥ",
+"quick_gloss": "who"
+},
+{
+"surface": "tūbhayaprakāreṇa",
+"quick_gloss": "by-both-modes"
 },
 {
 "surface": "saṃtoṣayati",
@@ -74,7 +74,7 @@
 },
 {
 "surface": "pracakṣate",
-"quick_gloss": "they-call"
+"quick_gloss": "declare"
 }
 ]
 },
@@ -99,7 +99,7 @@
 },
 {
 "surface": "śṛṃgārorasa",
-"quick_gloss": "shringara-rasa"
+"quick_gloss": "erotic-rasa"
 },
 {
 "surface": "ujvalaḥ",
@@ -132,7 +132,7 @@
 },
 {
 "surface": "smṛtiḥ",
-"quick_gloss": "remembered"
+"quick_gloss": "memory"
 }
 ]
 },
@@ -145,7 +145,7 @@
 "tokens": [
 {
 "surface": "sacānukūladā",
-"quick_gloss": "with-favorable"
+"quick_gloss": "with-favorable-giving"
 },
 {
 "surface": "catyordarśanasparśanātmakaḥ",
@@ -212,7 +212,7 @@
 "tokens": [
 {
 "surface": "nītiśāstramidaṃ",
-"quick_gloss": "polity-science"
+"quick_gloss": "polity-science-this"
 },
 {
 "surface": "sarvaṃ",
@@ -237,11 +237,11 @@
 },
 {
 "surface": "svacānaṃda",
-"quick_gloss": "self-bliss"
+"quick_gloss": "own-bliss"
 },
 {
 "surface": "svarūpakaḥ",
-"quick_gloss": "own-form"
+"quick_gloss": "nature-form"
 }
 ]
 },
@@ -254,11 +254,11 @@
 "tokens": [
 {
 "surface": "ityaṣṭādaśavidyānāṃ",
-"quick_gloss": "thus"
+"quick_gloss": "thus-eighteen-sciences"
 },
 {
 "surface": "tātparyaṃ",
-"quick_gloss": "purpose"
+"quick_gloss": "purport"
 },
 {
 "surface": "samyagīritam",
@@ -286,8 +286,12 @@
 "quick_gloss": "its-form"
 },
 {
-"surface": "pṛthak pṛthak",
-"quick_gloss": "separate-separate"
+"surface": "pṛthak",
+"quick_gloss": "separate"
+},
+{
+"surface": "pṛthak",
+"quick_gloss": "separate"
 }
 ]
 },
@@ -312,7 +316,7 @@
 },
 {
 "surface": "tattatsiddhāṃta vartinām",
-"quick_gloss": "of-established-doctrines"
+"quick_gloss": "that-doctrine-followers"
 }
 ]
 },
@@ -324,12 +328,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "anānaṃda",
-"quick_gloss": "non-bliss"
-},
-{
-"surface": "svarūpatvāt",
-"quick_gloss": "own-form"
+"surface": "anānaṃda svarūpatvāt",
+"quick_gloss": "non-bliss-nature"
 },
 {
 "surface": "śilāvasthānviḍaṃbhayan",
@@ -346,7 +346,7 @@
 "tokens": [
 {
 "surface": "tad doṣānnijayoṣāpi",
-"quick_gloss": "by-that-fault"
+"quick_gloss": "that-fault"
 },
 {
 "surface": "dṛṣadbhāvaṃ",
@@ -354,7 +354,7 @@
 },
 {
 "surface": "kilāgamat",
-"quick_gloss": "indeed"
+"quick_gloss": "indeed-attained"
 }
 ]
 },
@@ -367,7 +367,7 @@
 "tokens": [
 {
 "surface": "sa eva",
-"quick_gloss": "that-alone"
+"quick_gloss": "he-alone"
 },
 {
 "surface": "mokṣonānyo'sti",
@@ -375,7 +375,7 @@
 },
 {
 "surface": "duḥkhākāravivarjitaḥ",
-"quick_gloss": "free-from-suffering-form"
+"quick_gloss": "sorrow-form-free"
 }
 ]
 },
@@ -392,7 +392,7 @@
 },
 {
 "surface": "liṃgasthamadhikṛtyapravartate",
-"quick_gloss": "linga-abiding"
+"quick_gloss": "linga-seated"
 }
 ]
 },
@@ -405,7 +405,7 @@
 "tokens": [
 {
 "surface": "ityānaṃdataṃtre",
-"quick_gloss": "thus"
+"quick_gloss": "thus-bliss-tantra"
 },
 {
 "surface": "tṛtīyaḥ",
@@ -430,7 +430,7 @@
 },
 {
 "surface": "yo'yamīśvaraḥ",
-"quick_gloss": "this"
+"quick_gloss": "who-this"
 },
 {
 "surface": "pratipāditaḥ",
@@ -455,11 +455,15 @@
 },
 {
 "surface": "tyeva",
-"quick_gloss": "only"
+"quick_gloss": "indeed"
 },
 {
-"surface": "bhogamātra parāṅmukhān",
-"quick_gloss": "enjoyment-turned-away"
+"surface": "bhogamātra",
+"quick_gloss": "enjoyment-only"
+},
+{
+"surface": "parāṅmukhān",
+"quick_gloss": "averse"
 }
 ]
 },
@@ -497,7 +501,7 @@
 "tokens": [
 {
 "surface": "mūrkhapravṛttayaḥ",
-"quick_gloss": "foolish-conducts"
+"quick_gloss": "foolish-conduct"
 },
 {
 "surface": "kecit",
@@ -505,7 +509,7 @@
 },
 {
 "surface": "hitāhitaparāṅmukhāḥ",
-"quick_gloss": "benefit-harm-turned-away"
+"quick_gloss": "benefit-harm-averse"
 }
 ]
 },
@@ -518,7 +522,7 @@
 "tokens": [
 {
 "surface": "vināśameva",
-"quick_gloss": "to-destruction"
+"quick_gloss": "destruction-only"
 },
 {
 "surface": "gacchaṃti",
@@ -526,7 +530,7 @@
 },
 {
 "surface": "niṃdatolaiṃgamīśvaram",
-"quick_gloss": "blame"
+"quick_gloss": "blame-linga-lord"
 }
 ]
 },
@@ -567,7 +571,11 @@
 "quick_gloss": "of-elements"
 },
 {
-"surface": "ca svarūpaṃ",
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "svarūpaṃ",
 "quick_gloss": "own-form"
 },
 {
