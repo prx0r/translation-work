@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-[worlds](lokānāṃ) [auspicious](śubha)+[increase](vṛddhi)+[giving](dāyakam)+[this](idaṃ) [vessel](pātraṃ) [second](dvitīyaṃ) [salutation](namaḥ)
-
+[worlds](lokānāṃ) [auspicious-increase-giving](śubhavṛddhidāyakam) [this](idaṃ) [vessel](pātraṃ) [second](dvitīyaṃ) [salutation](namaḥ)
 ## mukta-m0-p46-v1127
-[protect](pāyāt) [fifth](pañcama)+[m-letter](kāra)+[principle](tattva)+[accompanied](sahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [salutation](namaḥ)
-
+[may-it-protect](pāyāt) [five-syllable-principle-accompanied](pañcamakāratattvasahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [salutation](namaḥ)
 ## mukta-m0-p46-v1128
-[that](tat)+[vessel](pātraṃ)+[and](ca) [all](samasta)+[merit](puṇya)+[happiness](sukha)+[giving](daṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [salutation](namaḥ)
-
+[that-vessel](tatpātrañca) [all-merit-happiness-giving](samastapuṇyasukhadaṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [salutation](namaḥ)
 ## mukta-m0-p46-v1129
-[drunk](pīta)+[Brahma](brahma)+[essence](rasaṃ) [always](sada)+[raised](udyata)+[hand](karaṃ) [vessel](pātraṃ) [I-worship](bhaje) [fivefold](pañcakam)
-
+[yellow-brahma-essence](pītabrahmarasaṃ) [always-raised-hand](sadodyatakaraṃ) [vessel](pātraṃ) [i-worship](bhaje) [fivefold](pañcakam)
 ## mukta-m0-p46-v1130
-[glorious](śrīmat) [beautiful-one](sundarī) [satisfaction](tarpaṇaṃ) [liquid](drava)+[essence](rasaṃ) [vessel](pātraṃ)+[and](ca) [sixth](ṣaṣṭhaṃ) [I-worship](bhaje)
-
+[glorious](śrīmat) [beautiful](sundarī) [libation](tarpaṇaṃ) [liquid-essence](dravarasaṃ) [vessel](pātrañca) [sixth](ṣaṣṭhaṃ) [i-worship](bhaje)
 ## mukta-m0-p46-v1131
-[vessel](pātraṃ) [seventh](saptama)+[filling](pūraṇe) [world](bhava)+[fear](bhaya)+[joy](ānanda)+[excessive](adhikaḥ) [protect](pātu) [me](mām)
-
+[vessel](pātraṃ) [seventh-filling](saptamapūraṇe) [world-fear-joy-more](bhavabhayānando'dhikaḥ) [may-it-protect](pātu) [me](mām)
 ## mukta-m0-p46-v1132
-[vessel](pātraṃ)+[and](ca)+[eighth](aṣṭamam) [eight](aṣṭa)+[siddhi](siddhi)+[making](karaṇaṃ) [mature](prauḍha) [pleased](prasannaṃ) [always](sadā)
-
+[vessel](pātrañcāṣṭamam) [eight-siddhi-making](aṣṭasiddhikaraṇaṃ) [mature](prauḍha) [pleased](prasannaṃ) [always](sadā)
 ## mukta-m0-p46-v1133
-[vessel](pātraṃ) [which](yat)+[ninth](nava)+[lord](nātha)+[power](śakti)+[accompanied](sahitaṃ) [all](sarva)+[purpose](artha)+[accomplishment](siddhi)+[giving](pradam)
-
+[vessel](pātraṃ) [which](yannavanāthaśaktisahitaṃ) [all-purpose-accomplishment-giving](sarvārthasiddhipradam)
 ## mukta-m0-p46-v1134
-[thus](iti) [glorious](śrī)+[all](sarva)+[bliss](ānanda)+[lord](nātha)+[composed](viracite) [all](sarva)+[ecstasy](ullāsa)+[thirty-five](pañcatriṃśat)+[ecstasy](ullāsaḥ)
-
+[thus](iti) [glorious-all-bliss-lord-composed](śrīsarvānandanāthaviracite) [all-joy-thirty-five-joy](sarvvollāsepañcatriṃśadullāsaḥ)
 ## mukta-m0-p46-v1135
-[option](vikalpo) [not-here](nātra) [to-be-done](kartavyaḥ) [done](kṛte)+[and](ca) [death](maraṇaṃ) [may-be](bhavet)
-
+[alternative](vikalpo) [not-here](nātra) [to-be-done](kartavyaḥ) [done](kṛte) [and](ca) [death](maraṇaṃ) [would-be](bhavet)
 ## mukta-m0-p46-v1136
-[being-given](dīyamānaṃ) [great](mahā)+[mantra](mantraṃ) [I-tell](kathayāmi) [listen](śṛṇu) [dear](priye)
-
+[being-given](dīyamānaṃ) [great-mantra](mahāmantraṃ) [i-tell](kathayāmi) [listen](śṛṇu) [beloved](priye)
 ## mukta-m0-p46-v1137
-[having-accepted](svīkṛtya) [fortunate](subhage) [goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
-
+[accepting](svīkṛtya) [auspicious](subhage) [goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
 ## mukta-m0-p46-v1138
-[own](sva)+[vessel](pātre) [cause](kāraṇe) [mixed](miśraṃ) [drink](pived) [bliss](ānanda)+[cause](hetave)
-
+[own-vessel](svapātre) [cause](kāraṇe) [mixed](miśraṃ) [let-one-drink](pivedānandahetave)
 ## mukta-m0-p46-v1139
-[power](śakti)+[form](rūpā) [great](mahā)+[goddess](devī) [pure](kevala)+[bliss](ānanda)+[increasing](varddhinī)
-
+[power-form](śaktirūpā) [great-goddess](mahādevī) [pure-bliss-increasing](kevalānandavarddhinī)
 ## mukta-m0-p46-v1140
-[of-practitioner](sādhakasya) [action](kriyā)+[bliss](ānande) [radiant](tejīyo) [form](rūpa)+[bearing](dhāriṇī)
-
+[of-practitioner](sādhakasya) [action-bliss](kriyānande) [radiant](tejīyo) [form-bearing](rūpadhāriṇī)
 ## mukta-m0-p46-v1141
-[thus](tathā) [woman](nārī) [of-man](narasya)+[also](api) [all](sarva)+[work](kārya)+[manifesting](prakāśikā)
-
+[thus](tathā) [woman](nārī) [of-man](narasyāpi) [all-works-revealing](sarvakāryaprakāśikā)
 ## mukta-m0-p46-v1142
-[having-accepted](svīkṛtya) [cause](kāraṇaṃ) [goddess](devi) [afterwards](paścāt) [works](kāryāṇi) [accomplish](sādhayet)
-
+[accepting](svīkṛtya) [cause](kāraṇaṃ) [goddess](devi) [afterwards](paścāt) [works](kāryāṇi) [accomplish](sādhayet)
 ## mukta-m0-p46-v1143
-[breath-control](prāṇāyāmaṃ) [in-third](gṛtīye) [and](ca) [in-fourth](caturthe) [japa](japa)+[should-take](māharet)
-
+[breath-control](prāṇāyāmaṃ) [third](gṛtīye) [and](ca) [fourth](caturthe) [japa](japamāharet)
 ## mukta-m0-p46-v1144
-[fifth](pañcamaṃ) [vessel](pātra)+[accompanied](sahitaṃ) [of-circle](cakrasya) [characteristic](lakṣaṇaṃ) [O-Śiva](śive)
-
+[fifth](pañcamaṃ) [vessel-accompanied](pātrasahitaṃ) [of-cakra](cakrasya) [mark](lakṣaṇaṃ) [śiva](śive)
 ## mukta-m0-p46-v1145
-[sexual-union](maithunaṃ) [supreme](parama)+[goddess](īśāni) [tenth](daśama)+[bliss](ānanda)+[should-practice](mācaret)
-
+[sexual-union](maithunaṃ) [supreme-goddess](parameśāni) [tenth](daśamānandamācaret)
 ## mukta-m0-p46-v1146
-[sound](nāda)+[dot](bindu)+[made](mayaṃ) [seat](pīṭhaṃ) [swan](haṃsa)+[pair](yugmaṃ) [manifested](prakāśitam)
-
+[sound-bindu-seat](nādabindumayaṃ) [pīṭhaṃ](pīṭhaṃ) [haṃsa-pair](haṃsayugmaṃ) [manifested](prakāśitam)
 ## mukta-m0-p46-v1147
-[in-heart](hṛdaye) [meditate](cintayed) [god](devaṃ) [two](dvi)+[armed](bhujaṃ) [power](śakti)+[united](saṃyutam)
-
+[in-heart](hṛdaye) [meditate](cintayeddevaṃ) [two-armed](dvibhujaṃ) [with-power](śaktisaṃyutam)
 ## mukta-m0-p46-v1148
-[being-consciousness](saccit) [happiness](sukha)+[desired](abhīṣṭa)+[boon](vara)+[giving](pradānam)
-
+[true-consciousness-bliss-desired-boon-giving](saccit sukhābhīṣṭavarāpradānam)
 ## mukta-m0-p46-v1149
-[gentle](manda)+[smile](smitaṃ) [full](pūrṇa)+[compassion](kṛpā)+[treasury](nidhānam)
-
+[gentle-smile](mandasmitaṃ) [full-compassion-treasury](pūrṇakṛpānidhānam)
 ## mukta-m0-p46-v1150
-[glorious](śrī)+[guru](guruṃ) [always](nityam) [I](ahaṃ) [bow](namāmi)
+[glorious-guru](śrīdguruṃ) [always](nityamahaṃ) [i-bow](namāmi)
