@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p78-v1926
-rāṣṭre(in-kingdom) subhikṣamārogyaṃ(abundance-health) kuryāt(would-do) caurādi(thief-etc) nāśanam(destruction)
+[in-kingdom](rāṣṭre) [abundance-health](subhikṣamārogyaṃ) [should-make](kuryāt) [thief-etc-destruction](caurādināśanam)
 
 ## mukta-m0-p78-v1927
-sthāpakasya(of-installer) sadā(always) vṛddhiḥ(increase) ye(who) ca(and) tatropajīvinaḥ(there-living)
+[establisher](sthāpakasya) [always](sadā) [growth](vṛddhiḥ) [those](ye) [there](tatra) [living](upajīvinaḥ)
 
 ## mukta-m0-p78-v1928
-śilpinaḥ(artisans) karmakartāraḥ(work-doers) sarve(all) yānti(go) śivālayam(Śiva-temple)
+[artisans](śilpinaḥ) [work-doers](karmakartāraḥ) [all](sarve) [go](yānti) [to-śiva-temple](śivālayam)
 
 ## mukta-m0-p78-v1929
-bhuktimuktipradaṃ(enjoyment-liberation-giving) jñeyam(to-be-known) anyathā(otherwise) tu(but) viparyayaḥ(reversal)
+[enjoyment-liberation-giving](bhuktimuktipradam) [to-be-known](jñeyam) [otherwise](anyathā) [indeed](tu) [reversal](viparyayaḥ)
 
 ## mukta-m0-p78-v1930
-tataḥ(then) caṇḍeśvaram(Caṇḍeśvara) devaṃ(god) sthāpayet(would-install) vidhinā(by-rite) guruḥ(guru)
+[then](tataḥ) [caṇḍeśvara](caṇḍeśvaram) [god](devam) [should-establish](sthāpayet) [by-rite](vidhinā) [guru](guruḥ)
 
 ## mukta-m0-p78-v1931
-rocanayā(with-rocanā) akṣirogaghnaḥ(eye-disease-destroying) phalijyāṃ(fruit-offering) ca(and) priyaṅkaraḥ(pleasing)
+[with-rocanā](rocanayā) [eye-disease-destroying](akṣirogaghnaḥ) [with-phala-offering](phalijyām) [dear](priyaṅkaraḥ)
 
 ## mukta-m0-p78-v1932
-nāgapuṣpaṃ(nāga-flower) subhikṣāya(for-abundance) saptāhaṃ(seven-days) ca(and) phalaṃ(fruit) kramāt(in-order)
+[nāga-flower](nāgapuṣpam) [for-abundance](subhikṣāya) [seven-days](saptāham) [then](ca) [fruit](phalam) [in-order](kramāt)
 
 ## mukta-m0-p78-v1933
-candanāgurukapūrakuṅkumādyaiḥ(sandal-aloes-camphor-saffron-etc) ca(and) lepanam(anointing)
+[sandal-aguru-camphor-saffron-etc](candanāgurukapūrakuṅkumādyaiḥ) [anointing](ca) [lepanam](lepanam)
 
 ## mukta-m0-p78-v1934
-ajena(by-goat) rocanāṃ(rocanā) caiva(and-indeed) darpaṇaṃ(mirror) puruṣeṇa(by-man) tu(but)
+[with-goat-ghee](ajena) [rocanā](rocanām) [and](ca) [eva](eva) [mirror](darpaṇam) [by-man](puruṣeṇa) [tu](tu)
 
 ## mukta-m0-p78-v1935
-kaṭakaṃ(bracelet) kaṭisūtraṃ(waist-cord) ca(and) paṭṭabandhaṃ(silk-band) ca(and) yat(whatever) bhavet(may-be)
+[bracelet](kaṭakam) [waist-cord](kaṭisūtram) [ca](ca) [silk-band](paṭṭabandham) [ca](ca) [whatever](yadbhavet)
 
 ## mukta-m0-p78-v1936
-kvacit(sometimes) tenaiva(by-that-indeed) guhyaiḥ(secret-things) vā(or) sarvāṇyetāni(all-these) dāyayet(would-cause-give)
+[sometimes](kvacit) [by-that](tena) [eva](eva) [with-secrets](guhyaiḥ) [vā](vā) [all](sarvāṇi) [these](etāni) [should-give](dāyayet)
 
 ## mukta-m0-p78-v1937
-praṇamya(having-bowed) daṇḍavad(staff-like) bhamau(both) śanair(slowly) gacchet(would-go) pradakṣiṇam(circumambulation)
+[having-bowed](praṇamya) [staff-like](daṇḍavad) [bhamau](bhamau) [slowly](śanaiḥ) [should-go](gacchet) [circumambulating](pradakṣiṇam)
 
 ## mukta-m0-p78-v1938
-sukṛtaṃ(good-deed) duṣkṛtaṃ(bad-deed) vāpi(or-even) ajñānāt(from-ignorance) jñānataḥ(from-knowledge) kṛtam(done)
+[good-deed](sukṛtam) [bad-deed](duṣkṛtam) [vā](vā) [api](api) [from-ignorance](ajñānāt) [from-knowledge](jñānataḥ) [done](kṛtam)
 
 ## mukta-m0-p78-v1939
-tasminkāle(at-that-time) pradātavyā(to-be-given) dakṣiṇā(fee) śivayogine(to-Śiva-yogin)
+[at-that-time](tasminkāle) [should-be-given](pradātavyā) [fee](dakṣiṇā) [to-śiva-yogin](śivayogine)
 
 ## mukta-m0-p78-v1940
-putrakāyārdhato(to-son-body-half) deyā(to-be-given) samayibhyaḥ(to-initiates) ca(and) pādikā(foot-fee)
+[to-son](putrakāya) [half](ardhataḥ) [should-give](deyā) [to-initiates](samayibhyaḥ) [ca](ca) [quarter](pādikā)
 
 ## mukta-m0-p78-v1941
-yathāśakti(according-to-ability) dvijātibhyaḥ(to-twice-born) dadyāt(would-give) dānaṃ(gift) yathāvidhi(according-to-rite)
+[according-to-ability](yathāśakti) [to-twice-born](dvijātibhyaḥ) [should-give](dadyāt) [gift](dānam) [according-to-rite](yathāvidhi)
 
 ## mukta-m0-p78-v1942
-tauryikān(musicians) gāyakān(singers) nartṛn(dancers) nādyena(with-sound) tu(but) toṣayet(would-please)
+[musicians](tauryikān) [singers](gāyakān) [dancers](nartṛn) [with-sound](nādyena) [tu](tu) [should-please](toṣayet)
 
 ## mukta-m0-p78-v1943
-ekarātraṃ(one-night) trirātraṃ(three-nights) vā(or) saptarātram(seven-nights) athāpi(then-even) vā(or)
+[one-night](ekarātram) [three-nights](trirātram) [vā](vā) [seven-nights](saptarātram) [atha](atha) [api](api) [vā](vā)
 
 ## mukta-m0-p78-v1944
-pumādibhyaḥ(from-men-etc) divāśuddhiṃ(day-purity) vidyādi(knowledge-etc) tacchatāvṛtam(that-hundred-fold)
+[from-men-etc](pumādibhyaḥ) [day-purity](divāśuddhim) [knowledge-etc](vidyādi) [that-hundred-times](tacchatāvṛtam)
 
 ## mukta-m0-p78-v1945
-sthirā(firm)
+[firm](sthirā)
 
 ## mukta-m0-p78-v1946
-yugabhāgāḥ(yuga-parts) caturdikṣu(in-four-directions) luptvā(having-removed) ekaikaṃ(one-by-one) tu(but) koṇataḥ(from-corner)
+[quarter-parts](yugabhāgāḥ) [four-directions](caturdikṣu) [having-covered](luptvā) [one-by-one](ekaikam) [tu](tu) [from-corner](koṇataḥ)
 
 ## mukta-m0-p78-v1947
-sthāpyāni(to-be-installed) teṣu(in-them) liṅgāni(liṅgas) tatsaṅgayābhiḥ(with-their-association) vidhānataḥ(by-rite)
+[should-be-placed](sthāpyāni) [in-them](teṣu) [liṅgas](liṅgāni) [with-their-union](tatsaṅgayā) [by-rite](bhirvidhānataḥ)
 
 ## mukta-m0-p78-v1948
-hīnānāṃ(of-inferior) tu(but) vidhiśvāyaṃ(rite-thus) jyeṣṭhānāṃ(of-superior) sthitipūrvakam(with-establishment-first)
+[of-inferior](hīnānām) [tu](tu) [rite](vidhiḥ) [svāyaṃ](svāyaṃ) [of-superior](jyeṣṭhānām) [establishment-first](sthitipūrvakam)
 
 ## mukta-m0-p78-v1949
-tatra(there) ānayet(would-bring) mahāliṅgaṃ(great-liṅga) yantrayogena(by-yantra-yoga) buddhimān(wise-one)
+[there](tatra) [should-bring](ānayet) [great-liṅga](mahāliṅgam) [by-yantra-yoga](yantrayogena) [wise](buddhimān)
 
 ## mukta-m0-p78-v1950
-madhye(in-middle) ca(and) aṣṭārasaṃyuktaṃ(eight-spoked-joined) dṛḍhakāṣṭhena(with-firm-wood) maṇḍitam(adorned)
+[in-middle](madhye) [ca](ca) [eight-rasa-joined](aṣṭārasaṃyuktam) [firm-wood-decorated](dṛḍhakāṣṭhena) [maṇḍitam](maṇḍitam)

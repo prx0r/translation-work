@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p51-v1251
-[therefore+linga+following](tasmālliṅgānugaṃ) [pedestal](pīṭhaṃ) [to-be-made](kartavyaṃ) [in-life-of-maker](kartṛjīvane)
+therefore-linga-following pedestal should-be-made maker-life
 
 ## mukta-m0-p51-v1252
-[if](yadi) [is](syāt) [is-afflicted](pīḍyate) [by-diseases](rogaiḥ) [maker](kartā) [kingdom](rāṣṭraṃ) [guru+so](gurūstathā)
+if-be afflicted diseases maker kingdom guru-thus
 
 ## mukta-m0-p51-v1253
-[by-height](ucchrayeṇa) [of-three-lingas](triliṅgānāṃ) [not](na) [less](nyūno) [not](na) [greater](adhiko) [of-hari](hareḥ)
+height three-lingas not-less not-more hari
 
 ## mukta-m0-p51-v1254
-[by-sages+half+more](munisārdhādhikaiḥ) [shambhu](śambhuṃ) [should-make](kuryāt) [wealthy](āḍhyaṃ) [of-vasu](vasoḥ) [hari](harim)
+sages-plus-one shambhu make wealthy vasu-hari
 
 ## mukta-m0-p51-v1255
-[one-fourth+less+eighth-part](pādonāṣṭāṃśato) [brahma](brahmā) [to-be-made](kāryaṃ) [and+not+wealthy](cānāḍhyakaṃ) [sometimes](kvacit)
+quarter-eighth brahma sometimes made non-wealthy
 
 ## mukta-m0-p51-v1256
-[one](ekaṃ) [in-god-worshipped](surārcite) [linga](liṅge) [brahma](brahmā) [in-seventh-part](saptāṃśake) [certainly](dhruvam)
+one sura-worshipped linga brahma seven-parts certainly
 
 ## mukta-m0-p51-v1257
-[white+etc+color+varna](sitādivarṇāvarṇānāṃ) [pedestal+beginning](pīṭhādyā) [not](na) [colorless-born](vivarṇajāḥ)
+white-etc colors pedestal-etc not color-born
 
 ## mukta-m0-p51-v1258
-[gem-born](ratnajā) [or+then](vātha) [by-metals](lohairvā) [especially](viśeṣāt) [for-fame](kīrtaye) [now](adhunā)
+jewel-born or metal special fame-now
 
 ## mukta-m0-p51-v1259
-[vaidurya+etc+best](vaiḍūryādyuttame) [always](nityaṃ) [gold-born](hemajā) [pedestal-base](piṇḍikā) [excellent](varā)
+vaidurya-etc best always gold-born base best
 
 ## mukta-m0-p51-v1260
-[part+three+more](bhāgadrayamathikaṃ) [or](vā) [should-place](vinyaset) [in-pedestal-pit](piṇḍikāvaṭau)
+three-parts-plus or place base-pit
 
 ## mukta-m0-p51-v1261
-[girdle+etc+division](mekhalādivibhāgo) [of-it](asyāḥ) [as-before](pūrvavat) [declared](samudāhṛtaḥ)
+girdle-etc division its previous-described
 
 ## mukta-m0-p51-v1262
-[not](na) [less](nyūnaṃ) [not](na) [greater](adhikaṃ) [than-measure](mānāt) [beautiful](śobhanaṃ) [pit](śvabhram) [will-be](iṣyate)
+not-less not-more measure beautiful pit-desired
 
 ## mukta-m0-p51-v1263
-[pedestal-fault](pīṭhadoṣāt) [destruction](kṣayo) [of-woman](nāryāḥ) [maker](kāro) [to-make](kartuṃ) [and](ca) [always](sarvadā)
+pedestal-fault decay woman maker always
 
 ## mukta-m0-p51-v1264
-[for-enjoyment+liberation+both+attainment](bhuktimuktyubhayaprāptyai) [other](anyaḥ) [of-desired](kāmyasya) [for-cause](hetave)
+enjoyment-liberation-both-attainment other desired cause
 
 ## mukta-m0-p51-v1265
-[lotus+half+moon+number+named](padmārdhendugaṇākhyā) [and](ca) [desire-giving](kāmadā) [auspicious+head](śubhamastake)
+lotus-half-moon-number named desire-giving auspicious-head
 
 ## mukta-m0-p51-v1266
-[two-girdle](dvimekhalā) [and](ca) [four-cornered](vedāsrā) [auspicious](bhadrā) [yoga+prosperity-giving](yogarddhidāyinī)
+two-girdle veda-arrows auspicious yoga-prosperity-giving
 
 ## mukta-m0-p51-v1267
-[six-cornered](ṣaḍasrā) [life-giving](āyuḥpradā) [vajra](vajrī) [with-three-girdles](mekhalātritayānvitā)
+six-arrows life-giving vajra girdle-three-endowed
 
 ## mukta-m0-p51-v1268
-[circular](maṇḍalā) [full-moon-like](pūrṇacandrābhā) [quick+wealth-giving](tvarthadā) [five-girdle](pañcamekhalā)
+circle full-moon-like purpose-giving five-girdle
 
 ## mukta-m0-p51-v1269
-[moon+water+best](candrāmburuparāmai) [by-ka+fire+part+date](kāgnidyaṃśaistithi) [divided](bhājitaiḥ)
+moon-water-form-supreme fire-portion-tithi divided
 
 ## mukta-m0-p51-v1270
-[round](vṛttā) [lotus-cup-shaped](padmapuṭākārā) [central](karṇiko) [fear-kissed](bhayacumbitā)
+round lotus-cup-shaped karṇika fear-kissed
 
 ## mukta-m0-p51-v1271
-[eight-cornered](aṣṭakoṇā) [group-named](gaṇākhyātā) [liberation-giving](muktidā) [is+two-girdle](syāddvimekhalā)
+eight-cornered gaṇa-named liberation-giving two-girdle
 
 ## mukta-m0-p51-v1272
-[previously-said+girdle+pit+stalk+etc+endowed](pūrvoktamekhalāgartanālakādisamanvitā)
+previously-said girdle-pit-stalk-etc endowed
 
 ## mukta-m0-p51-v1273
-[width+height+stalk+etc](vistarokchrayanālādi) [all](sarbaṃ) [previously-said](pūrvoṃditaṃ) [in-order](kramāt)
+width-height-stalk-etc all previous-mentioned order
 
 ## mukta-m0-p51-v1274
-[wrapping](saṃveṣṭya) [should-make-round](vartayet) [pedestal-base](piṇḍīṃ) [of-maker](kartuḥ) [desire-accomplishing](kāmaprasādhikam)
+encircling make base maker desire-accomplishing
 
 ## mukta-m0-p51-v1275
-[maruti](mārūtīṃ) [wealth-giving](dhānadīṃ) [raudri](raudrīṃ) [vaishnavi](vaiṣṇāvīṃ) [brahma-born](brahmajāṃ) [always](sadā)
+mārūtī dhānadī raudrī vaiṣṇavī brahma-born always
