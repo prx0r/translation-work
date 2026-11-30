@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p01-v1
-bliss-deity-abode in-this linga great-goddess
+[bliss-deity-abode](ānaṃdadevatāsthānam) [in-this](asmin) [linga](liṃge) [great-lady](maheśvari)
 
 ## mukta-m0-p01-v2
-when by-own-power-descent awakened he reflection-possessing
+[when](yadā) [by-own-power-descent](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [reflective](vimarśavān)
 
 ## mukta-m0-p01-v3
-then he teacher by-shakti-gaze of-his new-self
+[then](tadā) [he](sa) [teacher](deśikaḥ) [by-Śaivī](śaivyā) [by-vision](dṛṣṭyā) [of-him](tasya) [new-self](navātmanaḥ)
 
 ## mukta-m0-p01-v4
-another-again may-become of-kaulika great-soul
+[another-indeed](anyadeva) [again-become](punarbhūyāt) [of-Kaulika](kaulikasya) [great-soul](mahātmanaḥ)
 
 ## mukta-m0-p01-v5
-clan birth and character and eight bonds declared
+[clan](kulaṃ) [birth-and](jātiśca) [conduct-and](śīlaṃ) [also-eight](cāpyaṣṭau) [bonds](pāśāḥ) [declared](prakīrtitāḥ)
 
 ## mukta-m0-p01-v6
-of-his devotee whole body good-field called
+[of-him](tasya) [devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good-field-called](sukṣetramucyate)
 
 ## mukta-m0-p01-v7
-shakti by-power-unfolding mantra by-mantra-instruction
+[Śākti](śāktiḥ) [by-power-unfolding](śaktyunmīlanena) [mantric](māṃtrī) [by-mantra-instruction](maṃtropadeśataḥ)
 
 ## mukta-m0-p01-v8
-by-these three also initiations initiated man
+[by-these](etābhiḥ) [three-and-indeed](tisṛbhiścaiva) [by-initiations](dīkṣābhiḥ) [initiated](dīkṣito) [man](naraḥ)
 
 ## mukta-m0-p01-v9
-knowledge-linga-form he becomes by-vasana-destruction
+[cognition-linga-nature](bodhaliṃgasvarūpo) [he](asau) [arises](jāyate) [from-vasanā-destruction](vāsanākṣayāt)
 
 ## mukta-m0-p01-v10
-woman-hated world-hated laziness and fickleness
+[women-hated](stridviṣṭaṃ) [world-hated](lokavidviṣṭam) [laziness](ālasyaṃ) [and-indeed](caiva) [fickleness](cāpalam)
 
 ## mukta-m0-p01-v11
-other-wife-touching and other-harm thinking
+[adultery-touch](paradārāvamarśaṃ) [and](ca) [treachery-thought](paradrohasya) [thinking](ciṃtanam)
 
 ## mukta-m0-p01-v12
-excessive-harsh-character excessive-misery excessive-greed
+[excessive-harshness](atiniṣṭuraśīlatvam) [excessive-misery](atidainyam) [excessive-greed](atigrahaḥ)
 
 ## mukta-m0-p01-v13
-such faults great-faults of-teacher indeed by-gaze
+[such-etc](ityādayo) [great-faults](mahādoṣāḥ) [of-teacher-indeed](deśikasyaiva) [from-seeing](vīkṣaṇāt)
 
 ## mukta-m0-p01-v14
-arts knowledge and attachment and destiny time indeed and
+[kalā](kalā) [vidyā](vidyā) [and](ca) [rāga](rāgaśca) [niyati](niyatiḥ) [kāla](kāla) [indeed](eva) [and](ca)
 
 ## mukta-m0-p01-v15
-by-these indeed intense powers by-coverings
+[by-these-indeed](etābhireva) [fierce](tīvrābhiḥ) [powers](śaktibhiḥ) [by-kañcukas](kañcukāṭamabhiḥ)
 
 ## mukta-m0-p01-v16
-by-them jivahood attained like-samsarin acts
+[by-them](tābhiḥ) [jīva-hood](jivatvam) [obtained](āpannaḥ) [like-saṃsārin](saṃsārīva) [struggles](viceṣṭate)
 
 ## mukta-m0-p01-v17
-from-here-there seized jiva by-itself itself-reflecting
+[from-here-there](itastato) [taken](hṛtaṃ) [jīva](jīvaḥ) [by-himself-indeed](svayameva) [his-own-reflecting](svamāmṛśan)
 
 ## mukta-m0-p01-v18
-reflection not by-capacity in-dirty mirror as
+[reflection](pratibimba) [not](na) [from-capacity](sāmarthyān) [in-dirty](maline) [mirror](darpaṇe) [as](yathā)
 
 ## mukta-m0-p01-v19
-therefore by-impurity-destruction shiva-state-attainment-cause
+[therefore](tasmāt) [by-impurity-destruction](malapraṇāśena) [Śiva-state-attainment-cause](śivatāpattikāraṇā)
 
 ## mukta-m0-p01-v20
-beginningless-ignorance-subject impurity-mass great if
+[beginningless-ignorance-subject](anādyavidyāvaśato) [impurity-mass-great](malarāśirmahān) [if](yadi)
 
 ## mukta-m0-p01-v21
-time-fire-million-like blazing burning bond blazing
+[time-fire-million-like-blazing](kālāgnikoṭivaddīptāṃ) [burning](dahaṃtīṃ) [bond](pāśam) [blazing](ujvalām)
 
 ## mukta-m0-p01-v22
-own shakti-mantra meditate guru-gaze-pure
+[own](nijāṃ) [power-mantra](śaktimanuṃ) [meditate](dhyāyed) [guru-vision-pure](guruvīkṣaṇanirmalām)
 
 ## mukta-m0-p01-v23
-so-long meditation this to-be-done all-impurity-cutting
+[so-long](tāvad) [meditation-this](dhyānamidaṃ) [to-be-done](kāryaṃ) [all-bad-impurity-cutting](sarvadurmalakartanam)
 
 ## mukta-m0-p01-v24
-by-itself shines self fortune-vessel
+[by-itself-indeed](svayameva) [shines](prakāśeta) [own-self](svātmā) [fortune-vessel](saubhāgyabhājanam)
 
 ## mukta-m0-p01-v25
-shines
+[shines](bhāsate)
