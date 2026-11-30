@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-itya-eteṣām-abhāve tu rasendram vajra-saṃyutam
+thus-of-these(ityeteṣām) absence(abhāve) but(tu) mercury(rasendram) diamond-joined(vajrasaṃyutam)
 
 ## mukta-m0-p05-v102
-gavya-sarja-yutaiḥ ca eva lepyam varṇaka-puṣṭaye
+cow's+sal-resin-joined(gavyasarjayutaiḥ) and(ca) indeed(eva) plastering(lepyam) color-nourishment(varṇakapuṣṭaye)
 
 ## mukta-m0-p05-v103
-sat-vāra-ṛkṣa-ṛtu-yuktena hi cāru-lagna-samanvite
+good-door-constellation-season-joined(sadvārarkṣartuyuktena) indeed(hi) beautiful-adhered-endowed(cārulagnasamanvite)
 
 ## mukta-m0-p05-v104
-divya-āntarikṣa-bhaumāni śubha-aśubha-phala-āptaye
+celestial-atmospheric-terrestrial(divyāntarikṣabhaumāni) auspicious-inauspicious-fruit-obtaining(śubhāśubhaphalāptaye)
 
 ## mukta-m0-p05-v105
-ityādi śubha-kṛt-divyam ataḥ aśubha-karam tu idam
+etc(ityādi) auspicious-doing-divine(śubhakṛddivyam) therefore(ataḥ) inauspicious-doing(aśubhakaram) but(tu) this(idam)
 
 ## mukta-m0-p05-v106
-dig-dāhaḥ tīvra-vātaḥ ca candra-sūrya-upamardanam
+direction-burning(digdāhaḥ) fierce-wind(tīvravātaḥ) and(ca) moon-sun-eclipse(candrasūryopamardanam)
 
 ## mukta-m0-p05-v107
-vāsa-vṛkṣa-agra-saṃsthāyi bali-bhuk-madhura-ārutiḥ
+dwelling-tree-top-situated(vāsavṛkṣāgrasaṃsthāyi) offering-eater-sweet-cry(balibhuṅmadhurārutiḥ)
 
 ## mukta-m0-p05-v108
-pāṃśu-asṛk-varṣaṇam ghoram āntarikṣam aśobhanam
+dust-blood-raining(pāṃśvasṛgvarṣaṇam) terrible(ghoram) atmospheric(āntarikṣam) inauspicious(aśobhanam)
 
 ## mukta-m0-p05-v109
-dadhi-akṣata-yavāḥ dūrvā dīpaḥ gorocanā dhvajaḥ
+curd-unbroken-rice-barley(dadhyakṣatayavāḥ) doob-grass(dūrvā) lamp(dīpaḥ) cow-bile(gorocanā) banner(dhvajaḥ)
 
 ## mukta-m0-p05-v110
-go-vṛṣaḥ ca kharaḥ vājī bhasma-akṣaḥ bhūpatiḥ dvipaḥ
+cow-bull(govṛṣaḥ) and(ca) donkey(kharaḥ) horse(vājī) ash-eyed(bhasmākṣaḥ) king(bhūpatiḥ) elephant(dvipaḥ)
 
 ## mukta-m0-p05-v111
-śivaḥ śiva-uda-kuṃbha-sthaḥ kauśikaḥ vāmataḥ śubhaḥ
+shiva(śivaḥ) shiva-water-pot-situated(śivodakuṃbhasthaḥ) kushika(kauśikaḥ) left(vāmataḥ) auspicious(śubhaḥ)
 
 ## mukta-m0-p05-v112
-mukta-keśaḥ parākṣepaḥ kṣāraḥ aṅgāraḥ ca dāru ca
+loose-haired(muktakeśaḥ) throwing(parākṣepaḥ) alkali(kṣāraḥ) charcoal(aṅgāraḥ) and(ca) wood(dāru) and(ca)
 
 ## mukta-m0-p05-v113
-chinna-aṅgaḥ alocanaḥ rogī kapālī bhū-prakampanaḥ
+cut-limbed(chinnāṅgaḥ) eyeless(alocanaḥ) sick(rogī) skull-bearer(kapālī) earth-tremor(bhūprakampanaḥ)
 
 ## mukta-m0-p05-v114
-kṣut-kṣāma-unmattakau tantuḥ ca auṣadhī-īṣaṇa-sañcayaḥ
+hunger-emaciated-mad(kṣutkṣāmonmattakau) thread(tantuḥ) and(ca) herb-search-collection(auṣadhīṣaṇasañcayaḥ)
 
 ## mukta-m0-p05-v115
-pakṣa-ardha-ardham tu saṃtyajya prasthānam kriyate śubhe
+fortnight-half-half(pakṣārdhārdham) but(tu) abandoning(saṃtyajya) departure(prasthānam) done(kriyate) auspicious(śubhe)
 
 ## mukta-m0-p05-v116
-vedase syāt vite yātā tu agni-daṇḍa-anatikramāt
+veda(vedase) for(syāt) two(vite) travelers(yātā) but(tu) fire-staff-not-crossing(agnidaṇḍānatikramāt)
 
 ## mukta-m0-p05-v117
-iṣṭa-ādau śaṅkaram śastam prāg-īśa-indu-vanam vrajet
+desired-beginning(iṣṭādau) shankara(śaṅkaram) auspicious(śastam) east-lord-moon-forest(prāgīśenduvanam) go(vrajet)
 
 ## mukta-m0-p05-v118
-budha-arka-indu-site jīve vārkṣe prāg-uttara-sthite
+mercury-sun-moon-venus(budhārkendusite) jupiter(jīve) tree(vārkṣe) east-north-situated(prāguttarasthite)
 
 ## mukta-m0-p05-v119
-eka-antarāsu tārāsu śeṣe ca aniṣṭa-karmaṇi
+one-interval(ekāntarāsu) stars(tārāsu) remainder(śeṣe) and(ca) inauspicious-action(aniṣṭakarmaṇi)
 
 ## mukta-m0-p05-v120
-niṣadhaḥ nīla-gandha-ākhyaḥ śaṅgī-ketuḥ naga-adhipāḥ
+nishadha(niṣadhaḥ) blue-scent-named(nīlagandhākhyaḥ) shanki-ketu(śaṅgīketurnagādhipāḥ)
 
 ## mukta-m0-p05-v121
-nanda-ākhyaḥ malayaḥ vindhyaḥ ujjayantaḥ atha ṛkṣakaḥ
+nanda-named(nandākhyaḥ) malaya(malayaḥ) vindhya(vindhyaḥ) ujjayanta(ujjayantaḥ) then(atha) rishyaka(ṛkṣakaḥ)
 
 ## mukta-m0-p05-v122
-yojanāni daśa eteṣām girīṇām nikaṭe vanam
+yojanas(yojanāni) ten(daśa) of-these(eteṣām) mountains(girīṇām) near(nikaṭe) forest(vanam)
 
 ## mukta-m0-p05-v123
-etat-kṣetra-utthitāḥ ye tu pāṣāṇāḥ taravaḥ śubhāḥ
+this-field-risen(etatkṣetrotthitāḥ) who(ye) but(tu) stones(pāṣāṇāḥ) trees(taravaḥ) auspicious(śubhāḥ)
 
 ## mukta-m0-p05-v124
-sa-ācāryaḥ sādhakaḥ śilpi-janaiḥ parivataḥ śubhaiḥ
+with-teacher(sācāryaḥ) practitioner(sādhakaḥ) artisan-people(śilpijanaiḥ) surrounded(parivṛtaḥ) auspicious(śubhaiḥ)
 
 ## mukta-m0-p05-v125
-dhyātvā adhaḥ prākṛtam tattvam śiva-tattva-mayīm mahīm
+meditating(dhyātvā) below(adhaḥ) material(prākṛtam) principle(tattvam) shiva-principle-made(śivatattvamayīm) earth(mahīm)
