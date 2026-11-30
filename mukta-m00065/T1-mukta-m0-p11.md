@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p11-v251
-skull-bowl [skull-garland] and [hook] sword-roar
+[karoṭaṃ](karoṭaṃ) [skull-bowl](muṇḍamālaṃ) [ca](ca) [snake-hood](kaṅkoṭaṃ) [sword-roar](khaḍgarāvaṇam)
+
 ## mukta-m0-p11-v252
-terrible-laugh-remnant [growling] evil-frightening
+[terrible-laugh](ghorāṭṭahāsamucchiṣṭaṃ) [growling](ghurghuraṃ) [evil-frightening](duṣṭatrāsakam)
+
 ## mukta-m0-p11-v253
-yama-bell and [bhuta-call] poison-distinction unborn-born
+[yama-bell](yamaghaṇṭaṃ) [ca](ca) [bhūta-invocation](bhūtāhvaṃ) [poison-difference](viṣabhedam) [unborn-born](ajātajam)
+
 ## mukta-m0-p11-v254
-again-lakh-division [broken] scripture-collection
+[again-lakṣa-difference](punarlakṣavibhedana) [broken](grabhinnaḥ) [scripture-collection](śāstrasaṅgrahaḥ)
+
 ## mukta-m0-p11-v255
-from-sages men disciples all-scripture-descenders
+[from-sages](ṛṣibhyo) [humans](mānuṣāḥ) [disciples](śiṣyāḥ) [all-scriptures-descenders](sarvaśāstrāvatārakāḥ)
+
 ## mukta-m0-p11-v256
-thus conventional spoken shambhu-naga-five
+[thus](iti) [conventional](sāmayikaṃ) [spoken](proktaṃ) [by-śambhu-five-nāgas](śambhunāgamapañcakam)
+
 ## mukta-m0-p11-v257
-single-bowl-food in-terrible left left-nectar likewise
+[single-eating](ekatrabhojanaṃ) [terrible](ghore) [left](vāme) [left-nectar](vāmāmṛtaṃ) [thus](tathā)
+
 ## mukta-m0-p11-v258
-should-practice vows five who that teacher called
+[should-practice](ācaret) [vows](samayān) [five](pañca) [who](yaḥ) [he](saḥ) [teacher](ācāryaḥ) [called](ucyate)
+
 ## mukta-m0-p11-v259
-that-necessary indeed to-be-done otherwise fall becomes
+[that-certainly](tadavaśyaṃ) [indeed](hi) [to-be-done](kartavyam) [otherwise](anyathā) [fall](patanaṃ) [becomes](bhavet)
+
 ## mukta-m0-p11-v260
-six-acts indeed to-be-done by-shiva-teacher not by-others
+[six-acts](ṣaṭkarmāṇi) [indeed](tu) [to-be-done](kāryāṇi) [by-śiva-teacher](śivācāryeṇa) [not](no) [by-others](paraiḥ)
+
 ## mukta-m0-p11-v261
-initiation and installation etc six-acts always of-teacher
+[initiation](dīkṣāṃ) [ca](ca) [installation](sthāpanaṃ) [ceti](ceti) [six-acts](ṣaṭkarmāṇi) [always](sadā) [of-teacher](guroḥ)
+
 ## mukta-m0-p11-v262
-leagues five abandoning by-teacher-command then-practice
+[krośas](krośān) [five](pañca) [abandoning](parityajya) [by-teacher-command](gurvādeśāt) [then](tadā) [should-do](ācaret)
+
 ## mukta-m0-p11-v263
-practitioner accomplishes-success teacher initiates-beasts
+[practitioner](sādhakaḥ) [should-accomplish](sādhayet) [siddhi](siddhiḥ) [teacher](ācāryaḥ) [should-initiate](dīkṣayet) [beasts](paśūn)
+
 ## mukta-m0-p11-v264
-installation-etc-rite of-him not from-recitation-first birth
+[installation-etc-rite](pratiṣṭhādikriyā) [of-him](tasya) [not](na) [from-recitation](pāṭhād) [agra](agra) [birth](janmanaḥ)
+
 ## mukta-m0-p11-v265
-method indicated some which said in-parameshvara
+[method](yuktiḥ) [is-indicated](saṃsūcyate) [some](kācid) [which](yā) [spoken](uktā) [in-pārameśvara](pārameśvare)
+
 ## mukta-m0-p11-v266
-not-stone-first shiva-ness there in-ray far shiva
+[not-in-stone-etc](nāśmādau) [śiva-ness](śivatā) [there](tatra) [indeed](hi) [in-ray](āṃśave) [far](dūrataḥ) [śiva](śivaḥ)
+
 ## mukta-m0-p11-v267
-chandala that inedible-food sinner no-doubt here
+[caṇḍāla](cāṇḍālo) [he](asau) [uneatable-food](abhojyānnaḥ) [sinner](pātakī) [not](na) [here](atra) [doubt](saṃśayaḥ)
+
 ## mukta-m0-p11-v268
-other-gotra kusha fall hell-dweller becomes twice-born-lowest
+[other-gotra](anyagotre) [kuśa](kuśā) [fall](pātāt) [hell-dweller](nārakī) [would-be](syāt) [twice-born-lowest](dvijādhamaḥ)
+
 ## mukta-m0-p11-v269
-page-34 linga-etc-establishers who and those chandala-equal twice-born
+[p.34](p.) [liṅga-etc-installers](liṅgādisthāpakāḥ) [ye](ye) [ca](ca) [te](te) [caṇḍāla-equal](cāṇḍālasamāḥ) [twice-born](dvijāḥ)
+
 ## mukta-m0-p11-v270
-to-be-regarded brahmin-like shudra shudra-than-more-sinful indeed he
+[should-be-considered](mantavyo) [brāhmaṇa-like](vipravat) [śūdra](śūdraḥ) [from-śūdra](śūdrāt) [more-sinful](pāpataraḥ) [tu](tu) [saḥ](saḥ)
+
 ## mukta-m0-p11-v271
-from-conduct accomplished vasishtha-etc by-vyasa-said in-bharata
+[by-conduct](vṛttāt) [siddhas](siddhāḥ) [vasiṣṭha-etc](vasiṣṭhādyāḥ) [by-vyāsa-spoken](vyāsenoktaṃ) [ca](ca) [in-bhārata](bhārate)
+
 ## mukta-m0-p11-v272
-in-hell falls quickly doer with-own-ancestors
+[in-hell](narake) [falls](patati) [quickly](kṣipraṃ) [doer](kartā) [with-ancestors](svapitṛbhiḥ) [saha](saha)
+
 ## mukta-m0-p11-v273
-own-brahminhood gone their brahmin-killing and established
+[own-brāhmaṇhood](svabrāhmaṇyaṃ) [gone](gataṃ) [their](teṣāṃ) [brahmahatyā](brahmahatyāṃ) [ca](ca) [established](saṃsthitam)
+
 ## mukta-m0-p11-v274
-they cruel destroyers known sacrifice-patron-destruction-bringing
+[they](te) [cruel](krūrāḥ) [destroyers](dhvaṃsakāḥ) [known](jñeyāḥ) [sacrificer-destruction-causing](yajamānakṣayāvahāḥ)
+
 ## mukta-m0-p11-v275
-gift-worship-etc-unworthy becomes destroyed brahmin-woman like-returning
+[gift-worship-etc-unworthy](dānārcanādyanarhaḥ) [syāt](syāt) [destroyed](vinaṣṭā) [brāhmaṇī](brāhmaṇī) [yathā](yathā)

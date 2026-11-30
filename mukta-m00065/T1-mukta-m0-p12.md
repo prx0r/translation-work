@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p12-v276
-thus-like(vedāḥ) vedas(kuviprasthāḥ) bad-brahmins(kartuḥ) of-maker(syuraśubhapradāḥ) become-inauspicious-giving
-
+so-like vedas bad-brahmin-standings doer's become inauspicious-giving
 ## mukta-m0-p12-v277
-these(ete) shaivas(śaivāḥ) called(samākhyātāḥ) not(na) these(tvete) brahmins(brāhmaṇāḥ) ever(kvacin)
-
+these shaivas called not these brahmins ever
 ## mukta-m0-p12-v278
-of-purified(saṃskṛtānāṃ) because(yataḥ) their(teṣāṃ) perish(naśyante) former-births(pūrvajātayaḥ)
-
+of-purified because-theirs perish former-births
 ## mukta-m0-p12-v279
-separate(pṛthak) mantras(mantrāḥ) agamas(āgamāḥ) their(eṣāṃ) vows(vratāni) sacrifices(kratavaḥ) separate(pṛthak)
-
+separate mantras-agamas theirs vows sacrifices separate
 ## mukta-m0-p12-v280
-foolish(mugdhāḥ) do(kurvanti) who(ye) brahmins(viprāḥ) shiva-installation(śivādisthāpanaṃ) in-kali(kalau)
-
+foolish do who brahmins shiva-etc-installation in-kali
 ## mukta-m0-p12-v281
-so(tathā) indeed(eva) in-shiva-worships(śivayāgeṣu) not(na) mantras(mantrāḥ) vaidika-etc(vaidikādayaḥ)
-
+likewise in-shiva-sacrifices not mantras vaidika-etc
 ## mukta-m0-p12-v282
-not(na) door(dvāraṃ) pavilion-etc(maṇḍapādi) and(ca) installation(sthāpanaṃ) not(na) in-shiva-etc(śivādike)
-
+not door pavilion-etc and installation not in-shiva-etc
 ## mukta-m0-p12-v283
-therefore(tasmāt) by-shaiva-mantra(śaivena+mantreṇa) install(pratiṣṭheta) shiva-etc(śivādikam)
-
+therefore by-shaiva mantra install shiva-etc
 ## mukta-m0-p12-v284
-by-shiva-mantras(śivamantraiḥ) of-them(tayoḥ) properly(samyak) shiva-hood(śivatvaṃ) not(na) by-other-mantra(nānyamantrataḥ)
-
+by-shiva-mantras of-those properly shiva-ness not-by-other-mantra
 ## mukta-m0-p12-v285
-not(na) by-other-doctrine-mantras(nānyadarśanamantraiḥ) or(vā) installation(pratiṣṭhā) of-shiva(śivasya) but(tu)
-
+not-by-other-doctrine-mantras or installation be of-shiva but
 ## mukta-m0-p12-v286
-not(na) also(ca) shaiva-rite(śaivī+kriyā) in-veda(vede) not(na) also(ca) sword-etc-siddhis(khaḍgadi+siddhayaḥ)
-
+not and shaiva-rite in-veda not and sword-etc-powers
 ## mukta-m0-p12-v287
-agnishtoma-etc(agniṣṭomādayaḥ) sacrifices(yajñāḥ) veda-declared(vedoktāḥ) by-ishvara(īśvareṇa) but(tu)
-
+agnishtoma-etc sacrifices veda-declared by-ishvara but
 ## mukta-m0-p12-v288
-siddhanta-installation(siddhāntasthāpanaṃ) initiation(dīkṣāṃ) not(na) declared(uktam) in-vedas(vedeṣu) by-shambhu(śaṃbhunā)
-
+siddhanta-installation initiation not-said in-vedas by-shambhu
 ## mukta-m0-p12-v289
-by-own-mantra-seed(svamantrabījajāḥ) gods(devāḥ) not(na) by-many-syllable-pomp(bahvakṣaraḍambarāt)
-
+own-mantra-seed-born gods not from-many-syllable-pomp
 ## mukta-m0-p12-v290
-not(na) these(ete) shiva-path-knowers(śivādhvatattvajñāḥ) praisers(stāvakāḥ) people-pleasers(janarañjakāḥ)
-
+not-these shiva-path-tattva-knowers praisers people-pleasing
 ## mukta-m0-p12-v291
-by-praise(stutyā) alone(eva) installation(sthāpanaṃ) not(na) be(syāt) shiva-linga(śivaliṅge) movable-immovable(calācale)
-
+by-praise-only installation not be in-shiva-linga movable-immovable
 ## mukta-m0-p12-v292
-by-shaiva-teachers(śaivācāryaiḥ) but(tu) that(sā) be-done(kāryā) rudra-brahma-sun-wheel(rudrabrahmārkacakriṇām)
-
+by-shaiva-teachers but that done of-rudra-brahma-sun-wheel-possessors
 ## mukta-m0-p12-v293
-yaksha-rakshasa-yoginis(yakṣarākṣasayoginyaḥ) hosts(gaṇāḥ) gauris(gauryaḥ) and(tathā) others(aparāḥ)
-
+yaksha-rakshasa-yogini hosts gauris and-others
 ## mukta-m0-p12-v294
-even-in-self-evident(svasaṃvedye) blinded-by-passion(rāgāndhāḥ) brahmins(dvijāḥ) ishvara-blasphemers(īśvaranindakāḥ)
-
+self-known even passion-blind brahmins ishvara-blasphemers
 ## mukta-m0-p12-v295
-they(te) also(api) rejectable(tyājyāḥ) at-installation(pratiṣṭhādau) from-afar(dūrāt) buddhist-brahmins(bauddhadvijādayaḥ)
-
+they-too rejectable at-installation-beginning from-afar buddhist-brahmins-etc
 ## mukta-m0-p12-v296
-shiva-installation(śivādisthāpanaṃ) be-done(kāryaṃ) not(na) by-others(nānyaiḥ) brahmins-etc(brāhmaṇādibhiḥ)
-
+shiva-etc-installation to-be-done not-by-others but brahmins-etc
 ## mukta-m0-p12-v297
-own-duties(svakaṃ) devoted(abhiratāḥ) brahmins(viprāḥ) shaiva-etc(śaivādyāḥ) kapila-end(kāpilāntakāḥ)
-
+own-duty-devoted brahmins shaiva-etc kapila-end
 ## mukta-m0-p12-v298
-with-own-six-duties(svaṣaṭkarmānvitaḥ) always(nityaṃ) not(na) other-duties(nānyakarmā) brahmin(dvijaḥ) be(bhavet)
-
+own-six-duties-endowed always not-other-duty twice-born be
 ## mukta-m0-p12-v299
-teaching(adhyāpanam) etc(iti) be(syuḥ) six-duties(ṣaṭkarmāṇi) always(sadā) in-brahmin(dvije)
-
+teaching etc be and six-duties always in-twice-born
 ## mukta-m0-p12-v300
-grass-etc-value-alms-food(tṛṇādimūlyabhikṣānnavṛttiḥ) be(syāt) brahmin(varaḥ) excellent(brāhmaṇaḥ)
+grass-etc-price-begging-food-livelihood be brahmin best
