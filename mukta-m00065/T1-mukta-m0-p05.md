@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-thus these absence but mercury diamond+joined
+[thus](ityeteṣām) [absence](abhāve) [but](tu) [mercury](rasendraṃ) [diamond-joined](vajrasaṃyutam)
 
 ## mukta-m0-p05-v102
-gavya sarja yutaiḥ ca eva lepyam varṇaka puṣṭaye
+[ghee-gum-joined](gavyasarjayutaiścaiva) [anoint](lepyaṃ) [color-nourishment](varṇakapuṣṭaye)
 
 ## mukta-m0-p05-v103
-good door constellation season joined indeed beautiful ascendant endowed
+[auspicious-door-constellation-season](sadvārarkṣartuyuktenhi) [beautiful-adhered](cārulagnasamanvite)
 
 ## mukta-m0-p05-v104
-divine celestial terrestrial auspicious inauspicious fruit attainment
+[divine-atmospheric-earthly](divyāntarikṣabhaumāni) [auspicious-inauspicious-result](śubhāśubhaphalāptaye)
 
 ## mukta-m0-p05-v105
-thus etc auspicious doing divine therefore inauspicious doing this
+[thus-etc](ityādi) [auspicious-doing-divine](śubhakṛddivyam) [but-inauspicious-doing](ato'śubhakaraṃ) [this](tvidam)
 
 ## mukta-m0-p05-v106
-direction burning fierce wind and moon sun eclipse
+[dig-burning](digdāha) [violent-wind](stīvravātaśca) [moon-sun-eclipse](candrasūryopamardanam)
 
 ## mukta-m0-p05-v107
-Indra tree tip standing offering eating sweet sound
+[tree-top-standing](vāsavṛkṣāgrasaṃsthāyi) [offering-sweet-cry](balibhuṅmadhurārutiḥ)
 
 ## mukta-m0-p05-v108
-dust blood raining terrible celestial inauspicious
+[dust-blood-raining](pāṃśvasṛgvarṣaṇaṃ) [terrible](ghoram) [atmospheric](āntarikṣam) [inauspicious](aśobhanam)
 
 ## mukta-m0-p05-v109
-curd unbroken rice grass lamp cow bile banner
+[curd-rice-durvā](dadhyakṣatayavā) [lamp](dīpo) [gorocana](gorocanā) [banner](dhvajaḥ)
 
 ## mukta-m0-p05-v110
-cow bull and donkey horse ash eyed king elephant
+[cow-bull](govṛṣaśca) [donkey](kharo) [horse](vājī) [ash-eye](bhasmākṣo) [king](bhūpati) [elephant](dvipaḥ)
 
 ## mukta-m0-p05-v111
-Shiva Shiva water pot standing Kausika left auspicious
+[shiva](śivaḥ) [shiva-water-pot](śivodakuṃbhasthaḥ) [owl](kauśiko) [left](vāmataḥ) [auspicious](śubhaḥ)
 
 ## mukta-m0-p05-v112
-loose hair throwing alkali charcoal and wood and
+[loose-haired](muktakeśaḥ) [throwing](parākṣepaḥ) [alkali](kṣāro) [charcoal](aṅgāraśca) [wood](dāru) [ca](ca)
 
 ## mukta-m0-p05-v113
-cut limbed eyeless sick skull bearer earth trembling
+[cut-limbed](chinnāṅgo) [eyeless](alocano) [diseased](rogī) [skull-bearer](kapālī) [earth-trembling](bhūprakampanaḥ)
 
 ## mukta-m0-p05-v114
-hunger thirst mad two thread and herbs search collection
+[hunger-thirst-mad](kṣutkṣāmonmattakau) [thread](tantuścauṣadhīṣaṇasañcayaḥ)
 
 ## mukta-m0-p05-v115
-half half indeed abandoning departure done auspicious
+[half-fortnight](pakṣārdhārdhaṃ) [tu](tu) [abandoning](saṃtyajya) [departure](prasthānaṃ) [done](kriyate) [auspicious](śubhe)
 
 ## mukta-m0-p05-v116
-Veda be two travelers but fire staff not crossing
+[veda](vedase) [syāt](syādvite) [yātā](yātā) [tvagnidaṇḍānatikramāt](tvagnidaṇḍānatikramāt)
 
 ## mukta-m0-p05-v117
-desired beginning Shankara auspicious east lord moon forest go
+[beginning](iṣṭādau) [shankara](śaṅkaraṃ) [auspicious](śastaṃ) [east-lord-moon-forest](prāgīśenduvanaṃ) [go](vrajet)
 
 ## mukta-m0-p05-v118
-Mercury sun moon Venus Jupiter tree east north standing
+[mercury-sun-moon-venus](budhārkendusite) [jupiter](jīve) [vārkṣe](vārkṣe) [east-north-standing](prāguttarasthite)
 
 ## mukta-m0-p05-v119
-one interval stars remainder and inauspicious action
+[one-interval](ekāntarāsu) [stars](tārāsu) [remainder](śeṣe) [inauspicious-action](cāniṣṭakarmaṇi)
 
 ## mukta-m0-p05-v120
-Nishadha blue scent named Shankha banner mountain lord
+[niṣadha](niṣadho) [blue-scent-named](nīlagandhākhyaḥ) [śaṅgī](śaṅgī) [banner](ketu) [mountain-lord](nagādhipāḥ)
 
 ## mukta-m0-p05-v121
-Nanda named Malaya Vindhya Ujjayanta then Rikshaka
+[nanda-named](nandākhyo) [malaya](malayo) [vindhya](vindhya) [ujjayanta](ujjayanto'tha) [ṛkṣaka](ṛkṣakaḥ)
 
 ## mukta-m0-p05-v122
-yojanas ten these mountains near forest
+[yojanas](yojanāni) [ten](daśaiteṣāṃ) [mountains](girīṇāṃ) [near](nikaṭe) [forest](vanam)
 
 ## mukta-m0-p05-v123
-this field risen those indeed stones trees auspicious
+[this-field-born](etatkṣetrotthitā) [those](ye) [tu](tu) [stones-trees](pāṣāṇāstaravaḥ) [auspicious](śubhāḥ)
 
 ## mukta-m0-p05-v124
-with teacher practitioner artisan people surrounded auspicious
+[with-teacher](sācāryaḥ) [sādhaka](sādhakaḥ) [artisan-people](śilpijanaiḥ) [surrounded](parivataḥ) [auspicious](śubhaiḥ)
 
 ## mukta-m0-p05-v125
-meditating below natural principle Shiva principle filled earth
+[meditating-below](dhyātvādhaḥ) [natural](prākṛtaṃ) [principle](tattvaṃ) [shiva-principle-earth](śivatattvamayīṃ) [mahīm](mahīm)
