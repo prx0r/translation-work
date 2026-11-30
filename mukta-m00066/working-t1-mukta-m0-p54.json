@@ -41,11 +41,11 @@
 },
 {
 "surface": "madhyadeśe",
-"quick_gloss": "in-middle-region"
+"quick_gloss": "middle-region"
 },
 {
 "surface": "tatraiva",
-"quick_gloss": "there-itself"
+"quick_gloss": "there-indeed"
 },
 {
 "surface": "kuharīkṛtaḥ",
@@ -65,8 +65,12 @@
 "quick_gloss": "pot"
 },
 {
-"surface": "ityasya",
+"surface": "iti",
 "quick_gloss": "thus"
+},
+{
+"surface": "asya",
+"quick_gloss": "of-this"
 },
 {
 "surface": "śabdasya",
@@ -74,7 +78,7 @@
 },
 {
 "surface": "vācyatām",
-"quick_gloss": "denotability"
+"quick_gloss": "denotedness"
 },
 {
 "surface": "avagāhate",
@@ -106,8 +110,12 @@
 "quick_gloss": "potsherd-mass"
 },
 {
-"surface": "tvamīhate",
+"surface": "tvam",
 "quick_gloss": "state"
+},
+{
+"surface": "īhate",
+"quick_gloss": "desires"
 }
 ]
 },
@@ -128,7 +136,7 @@
 },
 {
 "surface": "prabhajate",
-"quick_gloss": "becomes"
+"quick_gloss": "splits"
 },
 {
 "surface": "dhūliśabdasya",
@@ -136,7 +144,7 @@
 },
 {
 "surface": "vācyatām",
-"quick_gloss": "denotability"
+"quick_gloss": "denotedness"
 }
 ]
 },
@@ -156,12 +164,20 @@
 "quick_gloss": "again"
 },
 {
-"surface": "vegāttra",
+"surface": "vegāt",
 "quick_gloss": "by-force"
 },
 {
-"surface": "sareṇutvamicchati",
+"surface": "tra",
+"quick_gloss": "limb"
+},
+{
+"surface": "sareṇutvam",
 "quick_gloss": "dust-state"
+},
+{
+"surface": "icchati",
+"quick_gloss": "desires"
 }
 ]
 },
@@ -186,11 +202,11 @@
 },
 {
 "surface": "ghūrṇate",
-"quick_gloss": "whirls"
+"quick_gloss": "revolves"
 },
 {
 "surface": "vāyumaṇḍale",
-"quick_gloss": "in-wind-orb"
+"quick_gloss": "wind-circle"
 }
 ]
 },
@@ -206,8 +222,12 @@
 "quick_gloss": "mutually"
 },
 {
-"surface": "śabdanirvācyāsta",
-"quick_gloss": "word-indescribable"
+"surface": "śabda",
+"quick_gloss": "word"
+},
+{
+"surface": "nirvācyāḥ",
+"quick_gloss": "not-expressible"
 },
 {
 "surface": "te",
@@ -231,20 +251,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tatrāropitarūpatvaṃ",
+"surface": "tatra",
 "quick_gloss": "there"
 },
 {
+"surface": "āropitarūpatvaṃ",
+"quick_gloss": "superimposed-form-state"
+},
+{
 "surface": "ghaṭādeḥ",
-"quick_gloss": "pot-etc"
+"quick_gloss": "of-pot-etc"
 },
 {
 "surface": "kārayan",
-"quick_gloss": "making"
+"quick_gloss": "causing"
 },
 {
 "surface": "budhaḥ",
-"quick_gloss": "wise-one"
+"quick_gloss": "wise"
 }
 ]
 },
@@ -256,12 +280,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "guṇāntarasamāsaṃga",
+"surface": "guṇāntara",
 "quick_gloss": "quality-other"
 },
 {
-"surface": "mātrādevakathaṃ",
-"quick_gloss": "measure-only"
+"surface": "samāsaṃga",
+"quick_gloss": "conjunction"
+},
+{
+"surface": "mātrāt",
+"quick_gloss": "measure"
+},
+{
+"surface": "eva",
+"quick_gloss": "eva"
+},
+{
+"surface": "kathaṃ",
+"quick_gloss": "how"
 },
 {
 "surface": "mṛdi",
@@ -282,7 +318,7 @@
 },
 {
 "surface": "tasya",
-"quick_gloss": "his"
+"quick_gloss": "of-him"
 },
 {
 "surface": "samāropaṃ",
@@ -294,7 +330,7 @@
 },
 {
 "surface": "tasya",
-"quick_gloss": "his"
+"quick_gloss": "of-him"
 },
 {
 "surface": "punar",
@@ -323,7 +359,7 @@
 },
 {
 "surface": "kalahe",
-"quick_gloss": "disputes"
+"quick_gloss": "in-dispute"
 },
 {
 "surface": "hetavaḥ",
@@ -331,7 +367,7 @@
 },
 {
 "surface": "pratipāditāḥ",
-"quick_gloss": "shown"
+"quick_gloss": "explained"
 }
 ]
 },
@@ -343,20 +379,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "varṇātmakāstu",
-"quick_gloss": "sound-formed"
+"surface": "varṇātmakāḥ",
+"quick_gloss": "sound-natured"
+},
+{
+"surface": "tu",
+"quick_gloss": "but"
 },
 {
 "surface": "ye",
 "quick_gloss": "those"
 },
 {
-"surface": "śabdāstatra",
+"surface": "śabdāḥ",
 "quick_gloss": "words"
 },
 {
-"surface": "nityatvamekakaḥ",
-"quick_gloss": "eternality"
+"surface": "tatra",
+"quick_gloss": "there"
+},
+{
+"surface": "nityatvam",
+"quick_gloss": "eternity"
+},
+{
+"surface": "ekakaḥ",
+"quick_gloss": "one"
 }
 ]
 },
@@ -372,12 +420,20 @@
 "quick_gloss": "therefore"
 },
 {
-"surface": "pravṛddhavairāṇāṃ",
+"surface": "pravṛddha",
 "quick_gloss": "grown"
 },
 {
-"surface": "vādināmabhivalgatām",
-"quick_gloss": "disputants"
+"surface": "vairāṇāṃ",
+"quick_gloss": "hostility"
+},
+{
+"surface": "vādinām",
+"quick_gloss": "of-disputants"
+},
+{
+"surface": "abhivalgatām",
+"quick_gloss": "boasting"
 }
 ]
 },
@@ -394,7 +450,7 @@
 },
 {
 "surface": "pāṇḍitya",
-"quick_gloss": "scholarship"
+"quick_gloss": "panditry"
 },
 {
 "surface": "graha",
@@ -414,16 +470,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tadgaveṣaṇamārgeṇa",
+"surface": "tad",
 "quick_gloss": "that"
 },
 {
+"surface": "gaveṣaṇamārgeṇa",
+"quick_gloss": "search-path"
+},
+{
 "surface": "tat",
-"quick_gloss": "same"
+"quick_gloss": "that"
 },
 {
 "surface": "samāna",
-"quick_gloss": "equal"
+"quick_gloss": "same"
 },
 {
 "surface": "samādhinā",
@@ -439,8 +499,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "viruddhabhāṣaṇe",
+"surface": "viruddha",
 "quick_gloss": "contradictory"
+},
+{
+"surface": "bhāṣaṇe",
+"quick_gloss": "speech"
 },
 {
 "surface": "jāti",
@@ -451,8 +515,12 @@
 "quick_gloss": "refutation"
 },
 {
-"surface": "sthānakalpanaiḥ",
+"surface": "sthāna",
 "quick_gloss": "place"
+},
+{
+"surface": "kalpanaiḥ",
+"quick_gloss": "invention"
 }
 ]
 },
@@ -464,16 +532,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "paścātkope",
+"surface": "paścāt",
 "quick_gloss": "afterward"
+},
+{
+"surface": "kope",
+"quick_gloss": "anger"
 },
 {
 "surface": "sati",
 "quick_gloss": "being"
 },
 {
-"surface": "galoccoṣakāraṇa",
+"surface": "galam",
 "quick_gloss": "throat"
+},
+{
+"surface": "śoṣakāraṇa",
+"quick_gloss": "drying"
 },
 {
 "surface": "ghoṣaṇaiḥ",
@@ -489,12 +565,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "punastena",
+"surface": "punar",
 "quick_gloss": "again"
 },
 {
+"surface": "tena",
+"quick_gloss": "by-that"
+},
+{
 "surface": "prakāreṇa",
-"quick_gloss": "in-that-way"
+"quick_gloss": "manner"
 },
 {
 "surface": "keśākeśi",
@@ -502,7 +582,7 @@
 },
 {
 "surface": "kṛte",
-"quick_gloss": "made"
+"quick_gloss": "done"
 },
 {
 "surface": "raṇe",
@@ -523,11 +603,19 @@
 },
 {
 "surface": "saṃvṛtavegānāṃ",
-"quick_gloss": "closed"
+"quick_gloss": "closed-velocity"
 },
 {
-"surface": "vādināṃdveṣaveśmasu",
-"quick_gloss": "disputants"
+"surface": "vādināṃ",
+"quick_gloss": "of-disputants"
+},
+{
+"surface": "dveṣa",
+"quick_gloss": "hatred"
+},
+{
+"surface": "veśmasu",
+"quick_gloss": "houses"
 }
 ]
 },
@@ -539,16 +627,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "siddhāntitaiśca",
+"surface": "siddhāntitaiḥ",
 "quick_gloss": "established"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "svamanaḥ",
 "quick_gloss": "own-mind"
 },
 {
-"surface": "śuddhairanyaiśca",
+"surface": "śuddhaiḥ",
 "quick_gloss": "pure"
+},
+{
+"surface": "anyaiḥ",
+"quick_gloss": "others"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "ninditaiḥ",
@@ -568,16 +668,24 @@
 "quick_gloss": "confused"
 },
 {
-"surface": "kurvatāmeṣa",
+"surface": "kurvatām",
 "quick_gloss": "making"
+},
+{
+"surface": "eṣa",
+"quick_gloss": "this"
 },
 {
 "surface": "teṣāṃ",
 "quick_gloss": "their"
 },
 {
-"surface": "panthāniraṅkuśaḥ",
+"surface": "panthāniḥ",
 "quick_gloss": "path"
+},
+{
+"surface": "aṅkuśaḥ",
+"quick_gloss": "unrestrained"
 }
 ]
 },
@@ -597,8 +705,16 @@
 "quick_gloss": "sixteen"
 },
 {
-"surface": "padārthaistairmahākālīḥ",
+"surface": "padārthaiḥ",
 "quick_gloss": "categories"
+},
+{
+"surface": "taiḥ",
+"quick_gloss": "those"
+},
+{
+"surface": "mahākālīḥ",
+"quick_gloss": "great-Kali"
 }
 ]
 },
@@ -622,8 +738,12 @@
 "quick_gloss": "there"
 },
 {
-"surface": "duḥsamāpaśaracchataiḥ",
+"surface": "duḥsamāpa",
 "quick_gloss": "hard-to-end"
+},
+{
+"surface": "śaracchataiḥ",
+"quick_gloss": "autumn-hundreds"
 }
 ]
 },
@@ -648,7 +768,7 @@
 },
 {
 "surface": "vāmena",
-"quick_gloss": "left"
+"quick_gloss": "by-left"
 },
 {
 "surface": "nirṇayaḥ",

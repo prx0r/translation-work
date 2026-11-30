@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "citte",
-"quick_gloss": "mind"
+"quick_gloss": "in-mind"
 },
 {
 "surface": "iti",
@@ -20,7 +20,7 @@
 },
 {
 "surface": "procya",
-"quick_gloss": "saying"
+"quick_gloss": "having-spoken"
 },
 {
 "surface": "reto",
@@ -28,11 +28,11 @@
 },
 {
 "surface": "muṃcadvayaṃ",
-"quick_gloss": "releasing-two"
+"quick_gloss": "two-releases"
 },
 {
 "surface": "vadet",
-"quick_gloss": "say"
+"quick_gloss": "should-say"
 }
 ]
 },
@@ -52,8 +52,12 @@
 "quick_gloss": "mantra"
 },
 {
-"surface": "japanneva",
+"surface": "japan",
 "quick_gloss": "reciting"
+},
+{
+"surface": "eva",
+"quick_gloss": "indeed"
 },
 {
 "surface": "liṃgatāṃḍavam",
@@ -61,7 +65,7 @@
 },
 {
 "surface": "ācaret",
-"quick_gloss": "perform"
+"quick_gloss": "should-perform"
 }
 ]
 },
@@ -74,15 +78,15 @@
 "tokens": [
 {
 "surface": "sphurad",
-"quick_gloss": "flashing"
+"quick_gloss": "throbbing"
 },
 {
-"surface": "gupigupit",
-"quick_gloss": "hidden-hidden"
+"surface": "gupi",
+"quick_gloss": "hidden"
 },
 {
 "surface": "kāraṃ",
-"quick_gloss": "sound"
+"quick_gloss": "act"
 },
 {
 "surface": "vimuṃcati",
@@ -103,15 +107,19 @@
 "tokens": [
 {
 "surface": "yamunāsalilair",
-"quick_gloss": "yamuna-water"
+"quick_gloss": "yamuna-waters"
 },
 {
 "surface": "īśāḥ",
 "quick_gloss": "lords"
 },
 {
-"surface": "saṃśekaphalamaśnute",
-"quick_gloss": "sprinkling-fruit"
+"surface": "saṃśekaphalam",
+"quick_gloss": "bathing-fruit"
+},
+{
+"surface": "aśnute",
+"quick_gloss": "obtain"
 }
 ]
 },
@@ -182,11 +190,15 @@
 },
 {
 "surface": "parākāṣṭhā",
-"quick_gloss": "supreme-limit"
+"quick_gloss": "highest-limit"
 },
 {
-"surface": "rasasaubhāgyaśālinī",
-"quick_gloss": "rasa-fortune-having"
+"surface": "rasasaubhāgya",
+"quick_gloss": "rasa-beauty"
+},
+{
+"surface": "śālinī",
+"quick_gloss": "possessing"
 }
 ]
 },
@@ -219,7 +231,7 @@
 },
 {
 "surface": "iva",
-"quick_gloss": "iva"
+"quick_gloss": "like"
 },
 {
 "surface": "sarvaśaḥ",
@@ -252,7 +264,7 @@
 },
 {
 "surface": "tathā",
-"quick_gloss": "tathā"
+"quick_gloss": "and"
 }
 ]
 },
@@ -265,7 +277,7 @@
 "tokens": [
 {
 "surface": "ākāśagamane",
-"quick_gloss": "sky-going"
+"quick_gloss": "in-sky-going"
 },
 {
 "surface": "ca",
@@ -277,7 +289,7 @@
 },
 {
 "surface": "parakāya",
-"quick_gloss": "other-body"
+"quick_gloss": "into-another-body"
 },
 {
 "surface": "praveśane",
@@ -306,7 +318,7 @@
 },
 {
 "surface": "bhūtavetāla",
-"quick_gloss": "bhuta-vetala"
+"quick_gloss": "spirit-vetala"
 },
 {
 "surface": "vīkṣaṇe",
@@ -351,16 +363,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "mahāliṃgamaheśāna",
+"surface": "mahāliṃgama",
 "quick_gloss": "great-linga"
 },
 {
-"surface": "svarasaiś",
+"surface": "heśāna",
+"quick_gloss": "great-lord"
+},
+{
+"surface": "svarasaiḥ",
 "quick_gloss": "own-juices"
 },
 {
 "surface": "cāṃdracaṃdrikaiḥ",
-"quick_gloss": "moonlight"
+"quick_gloss": "moon-rays"
 }
 ]
 },
@@ -373,7 +389,7 @@
 "tokens": [
 {
 "surface": "saptakūpāraparyaṃta",
-"quick_gloss": "seven-wells"
+"quick_gloss": "seven-wells-limit"
 },
 {
 "surface": "vāpikīrti",
@@ -394,19 +410,15 @@
 "tokens": [
 {
 "surface": "etadāhuti",
-"quick_gloss": "this-offering"
+"quick_gloss": "at-this-offering-time"
 },
 {
 "surface": "velāyāṃ",
-"quick_gloss": "time"
+"quick_gloss": "velāyāṃ"
 },
 {
 "surface": "dūtikā",
 "quick_gloss": "messenger"
-},
-{
-"surface": "va",
-"quick_gloss": "va"
 },
 {
 "surface": "sthitiṃ",
@@ -414,7 +426,7 @@
 },
 {
 "surface": "bruve",
-"quick_gloss": "say"
+"quick_gloss": "says"
 }
 ]
 },
@@ -426,20 +438,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ānaṃda",
-"quick_gloss": "bliss"
-},
-{
-"surface": "sukhasaṃbhārād",
-"quick_gloss": "happiness-abundance"
+"surface": "ānaṃda+sukhasaṃbhārāt",
+"quick_gloss": "bliss-joy-abundance"
 },
 {
 "surface": "ati",
 "quick_gloss": "ati"
 },
 {
-"surface": "maṃtharatātanau",
+"surface": "maṃtharatā",
 "quick_gloss": "slowness"
+},
+{
+"surface": "tanau",
+"quick_gloss": "body"
 }
 ]
 },
@@ -463,8 +475,12 @@
 "quick_gloss": "tu"
 },
 {
-"surface": "kṣaṇe+kṣaṇe",
-"quick_gloss": "moment-moment"
+"surface": "kṣaṇe",
+"quick_gloss": "moment"
+},
+{
+"surface": "kṣaṇe",
+"quick_gloss": "moment"
 }
 ]
 },
@@ -476,8 +492,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ramaṇasyabhujā",
-"quick_gloss": "lover-arm"
+"surface": "ramaṇasya",
+"quick_gloss": "of-lover"
+},
+{
+"surface": "bhujā",
+"quick_gloss": "arm"
 },
 {
 "surface": "śleṣaṃ",
@@ -493,7 +513,7 @@
 },
 {
 "surface": "tathā",
-"quick_gloss": "tathā"
+"quick_gloss": "and"
 }
 ]
 },
@@ -506,7 +526,7 @@
 "tokens": [
 {
 "surface": "nitaṃbabiṃbakaṃ",
-"quick_gloss": "hip-orb"
+"quick_gloss": "hips"
 },
 {
 "surface": "paścāt",
@@ -535,7 +555,7 @@
 },
 {
 "surface": "vicchinnapunaruktaṃ",
-"quick_gloss": "broken-again"
+"quick_gloss": "broken"
 },
 {
 "surface": "ca",
@@ -556,7 +576,7 @@
 "tokens": [
 {
 "surface": "asaṃbaṃdhārthanaṃ",
-"quick_gloss": "unconnected-meaning"
+"quick_gloss": "unrelated-meaning"
 },
 {
 "surface": "kiṃcit",
@@ -593,11 +613,15 @@
 },
 {
 "surface": "namastubhyaṃ",
-"quick_gloss": "salute"
+"quick_gloss": "salutation"
 },
 {
-"surface": "punasteracitoṃjaliḥ",
+"surface": "punar",
 "quick_gloss": "again"
+},
+{
+"surface": "teracitoṃjaliḥ",
+"quick_gloss": "folded-hands"
 }
 ]
 },
@@ -622,7 +646,7 @@
 },
 {
 "surface": "vegaṃ",
-"quick_gloss": "force"
+"quick_gloss": "speed"
 },
 {
 "surface": "na",
@@ -638,7 +662,7 @@
 },
 {
 "surface": "ratim",
-"quick_gloss": "delight"
+"quick_gloss": "desire"
 }
 ]
 },
@@ -659,11 +683,19 @@
 },
 {
 "surface": "rasadroṇyāṃ",
-"quick_gloss": "rasa-trough"
+"quick_gloss": "flesh-vessel"
 },
 {
-"surface": "majjayasyevanirghṛṇā",
-"quick_gloss": "immerse"
+"surface": "majjayasya",
+"quick_gloss": "drown"
+},
+{
+"surface": "eva",
+"quick_gloss": "eva"
+},
+{
+"surface": "nirghṛṇā",
+"quick_gloss": "cruel"
 }
 ]
 },
@@ -688,15 +720,19 @@
 },
 {
 "surface": "sarvāṃgaṃ",
-"quick_gloss": "all-limb"
+"quick_gloss": "all-limbs"
 },
 {
 "surface": "muṃcamāṃ",
 "quick_gloss": "release-me"
 },
 {
-"surface": "muṃcavallabha",
-"quick_gloss": "release-beloved"
+"surface": "muṃca",
+"quick_gloss": "release"
+},
+{
+"surface": "vallabha",
+"quick_gloss": "beloved"
 }
 ]
 }
