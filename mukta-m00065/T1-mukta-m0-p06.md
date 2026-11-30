@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p06-v126
-directions+purifying by+weapon for+obstacle-destruction teacher
+[directions](diśaḥ) [purifying](virecya) [by-weapon](cāstreṇa) [for-obstacle-destruction](vighnanāśāya) [teacher](daiśikaḥ)
+
 ## mukta-m0-p06-v127
-mantra-protection-rite doing chant devoted-deity
+[mantra-protection-rite](mantrarakṣāvidhi) [having-done](kṛtvā) [chant](saṃjapa) [chosen-deity](niṣṭadevatām)
+
 ## mukta-m0-p06-v128
-thus characteristic-collection linga-substance-determination-forest-entry named first-rite
+[thus](iti) [in-lakṣaṇa-samuccaya](lakṣaṇasamuccaye) [liṅga-dravya-determination-forest-entry](liṅgadravyanirṇayavanapraveśo) [named](nāma) [first-rite](prathamovidhiḥ)
+
 ## mukta-m0-p06-v129
-own-form told properly desirable-undesirable and in-action
+[own-form](svarūpaṃ) [is-told](kathyate) [properly](samyag) [auspicious-and-inauspicious](iṣṭāniṣṭa) [and](ca) [in-action](karmaṇi)
+
 ## mukta-m0-p06-v130
-steady scripture-meaning-doer and agent who sattvic best
+[steadfast](dhīraḥ) [scripture-meaning-doer](śāstrārthakārī) [and](ca) [agent](kartā) [who](yaḥ) [sāttvika](sātviko) [best](varaḥ)
+
 ## mukta-m0-p06-v131
-atheist logician cruel agent who tamasic lowest
+[atheist](nāstikaḥ) [logician](tārkikaḥ) [cruel](krūraḥ) [agent](kartā) [who](yaḥ) [tāmasa](tāmaso) [lowest](adhamaḥ)
+
 ## mukta-m0-p06-v132
-therefore those teachers sought who in-those-scriptures spoken
+[therefore](tasmāt) [those](te) [gurus](guravo) [to-be-sought](anveṣyā) [who](ye) [in-those-scriptures](tacchāstreṣu) [spoken](bhāṣitāḥ)
+
 ## mukta-m0-p06-v133
-antarvedi-installation-Shravasti teachers best
+[antarvedī](antarvedī) [installation](pratiṣṭhāna) [śrāvastī](śrāvastyā) [gurus](guravo) [best](varāḥ)
+
 ## mukta-m0-p06-v134
-Anga-born and thus seven these middle remembered
+[āṅgas](āṅgā) [jāṭa-born](jāṭodbhavāḥ) [and](ca) [iti](iti) [seven](sapta) [these](ete) [middle](madhyamāḥ) [remembered](smṛtāḥ)
+
 ## mukta-m0-p06-v135
-Viraja Dravida-Paundra and eight these teachers low
+[vīra-born](vīrajā) [drāviḍa](drāviḍā) [pauṇḍra](pauṇḍrāḥ) [and](ca) [eight](aṣṭa) [these](ete) [gurus](guravo) [lowest](adhamāḥ)
+
 ## mukta-m0-p06-v136
-Vanga-Gandhara-Paulinga these seven outcaste considered
+[vāṅga](vāṅgagā) [gāndhāra](gāndhāra) [pauliṅga](pauliṅgā) [these](ete) [seven](sapta) [outcaste-born](antyajā) [considered](matāḥ)
+
 ## mukta-m0-p06-v137
-Saurashtra Devarashtra and eight these condemned strongly
+[saurāṣṭra](saurāṣṭrā) [devarāṣṭra](devarāṣṭrāḥ) [and](ca) [eight](aṣṭa) [these](ete) [strongly](bhṛśam) [blamed](ninditā)
+
 ## mukta-m0-p06-v138
-low-etc in-auspicious not-desired Aryavarta indeed fault-giving
+[lowest-etc](adhamādyāḥ) [auspicious](śubhe) [not-desired](neṣṭā) [in-āryāvarta](āryāvarte) [indeed](hi) [fault-giving](doṣadāḥ)
+
 ## mukta-m0-p06-v139
-which region middle-part be Aryavarta that praised
+[which](yo) [region](deśo) [middle-part](madhyabhāgaḥ) [would-be](syāt) [āryāvarta](āryāvartaḥ) [that](sa) [celebrated](kīrtitaḥ)
+
 ## mukta-m0-p06-v140
-gotra-range-joined convention-etc-joined-characteristics
+[gotra-gocara-joined](gotragocarasaṃyuktāḥ) [samaya-etc-joined-lakṣaṇa](samayādyuktalakṣaṇāḥ)
+
 ## mukta-m0-p06-v141
-initiation-quality-filled who know then samhita
+[initiation-quality-filled](dīkṣāguṇenasaṃpūrṇāṃ) [who](ye) [know](jānanti) [then](atha) [saṃhitā](saṃhitām)
+
 ## mukta-m0-p06-v142
-Bharyavarta-born Shaivas all-characteristics-marked
+[bhāryāvarta-born](bhāryāvartodbhavāḥ) [śaivas](śaivāḥ) [all-lakṣaṇa-marked](sarvalakṣaṇalakṣitāḥ)
+
 ## mukta-m0-p06-v143
-pitha-abode-etc-kunda-knowers installation-place-knowers
+[pīṭha-abode-etc-kuṇḍa-knowers](pīṭhadhāmādikuṇḍajñāḥ) [installation-place-veda-knowers](pratiṣṭhāsthānavedakāḥ)
+
 ## mukta-m0-p06-v144
-greed-delusion-abandoned peaceful controlled non-envious
+[greed-delusion-abandoned](lobhamohaparityaktāḥ) [peaceful](śāntā) [controlled](dāntā) [free-from-envy](vimatsarāḥ)
+
 ## mukta-m0-p06-v145
-sattvic skillful capable five-shrauta-meaning-knowers
+[sāttvika](sātvikā) [skillful](nipuṇā) [dexterous](dakṣāḥ) [five-śrauta-meaning-knowers](pañcaśrautārthavedakāḥ)
+
 ## mukta-m0-p06-v146
-firm-vow not-enemy-of-people truth-speaking creature-loving
+[firm-vow](dṛḍhavratā) [people-harmless](janadrohi) [truthful-speech](satyavāg) [creature-loving](bhūtavatsalāḥ)
+
 ## mukta-m0-p06-v147
-initiated in-Shiva-scripture in-this four Brahmin-etc
+[initiated](dīkṣitāḥ) [in-śiva-śāstra](śivaśāstre) [indeed](smiṃ) [four](catvāro) [brāhmaṇa-etc](brāhmaṇādayaḥ)
+
 ## mukta-m0-p06-v148
-joined in-Shiva-principle who Shiva-form obtained
+[united](yojitaḥ) [in-śiva-tattva](śivatattve) [who](yaḥ) [śiva-form](śivarūpam) [obtained](avāptavān)
+
 ## mukta-m0-p06-v149
-of-Shudra-etc and by-mantras joined superiority be
+[from-śūdra-etc](śūdrādīnāṃ) [thus](tathā) [by-mantras](mantrairyuktānāṃ) [superiority](śreṣṭhatā) [would-be](bhavet)
+
 ## mukta-m0-p06-v150
-likewise by-mantra-union four-varna Shiva be
+[thus](tathaiva) [by-mantra-union](mantrasaṃyogāt) [four-varṇa](cāturvarṇaḥ) [śiva](śivī) [becomes](bhavet)
