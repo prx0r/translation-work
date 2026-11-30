@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p52-v1276
-[thread+middle](sūtramadhye) [half+thread+by](ardhasūtreṇa) [fish-acc](matsyān) [corner-loc](koṇeṣu) [everywhere](sarvataḥ)
+[gloss](sūtramadhye) [gloss](ardhasūtreṇa) [gloss](matsyān) [gloss](koṇeṣu) [gloss](sarvataḥ)
 
 ## mukta-m0-p52-v1277
-[veda+corner-acc](vedāsraṃ) [pedestal+field-acc](piṇḍikākṣetraṃ) [kuṇḍa-gen-pl+also](kuṇḍānāmapi) [always](sarvadā)
+[gloss](vedāsraṃ) [gloss](piṇḍikākṣetraṃ) [gloss](kuṇḍānāmapi) [gloss](sarvadā)
 
 ## mukta-m0-p52-v1278
-[from-middle](madhyāt) [middle-gone](madhyagataṃ) [thread](sūtraṃ) [corner](koṇaṃ) [encircling](saṃveṣdya) [and-another](cāparam)
+[gloss](madhyāt) [gloss](madhyagataṃ) [gloss](sūtraṃ) [gloss](koṇaṃ) [gloss](saṃveṣdya) [gloss](cāparam)
 
 ## mukta-m0-p52-v1279
-[that+thread+two+yoga+from](tatsūtradvayasaṃyogāt) [accomplish](sādhayed) [or](vā) [three-leaf-acc](triparṇikām)
+[gloss](tatsūtradvayasaṃyogāt) [gloss](sādhayedvā) [gloss](triparṇikām)
 
 ## mukta-m0-p52-v1280
-[revolving](saṃbhrāmya) [from-middle](madhyataḥ) [thread](sūtraṃ) [accomplish](sādhayed) [half-moon-acc](ardhacandrikām)
+[gloss](saṃbhrāmya) [gloss](madhyataḥ) [gloss](sūtraṃ) [gloss](sādhayedardhacandrikām)
 
 ## mukta-m0-p52-v1281
-[demon+fire+north+directions-loc](rakṣo'gnisaumyakāṣṭhāsu) [that](ta) [three-thread+three-corner-acc](trisūtryatrikoṇikām)
+[gloss](rakṣo'gnisaumyakāṣṭhāsu) [gloss](ta) [gloss](trisūtryatrikoṇikām)
 
 ## mukta-m0-p52-v1282
-[middle+below+thread+revolving-instr](madhyādhasūtrasaṃbhrāntaiḥ) [pedestal](piṇḍikā) [round](vartulā) [becomes](bhavet)
+[gloss](madhyādhasūtrasaṃbhrāntaiḥ) [gloss](piṇḍikā) [gloss](vartulā) [gloss](bhavet)
 
 ## mukta-m0-p52-v1283
-[fourth+corner+circle-gen-dual+middle](turyāsravṛttayormadhye) [yama+two](yamandvoḥ) [thread+casting](sūtrapātanam)
+[gloss](turyāsravṛttayormadhye) [gloss](yamandvoḥ) [gloss](sūtrapātanam)
 
 ## mukta-m0-p52-v1284
-[becomes](bhavet) [six-corner+pedestal](ṣaḍasrikāpiṇḍī) [remaining-line+removal-from](śeṣarekhāvithopanāt)
+[gloss](bhavetṣaḍasrikāpiṇḍī) [gloss](śeṣarekhāvithopanāt)
 
 ## mukta-m0-p52-v1285
-[thread+middle+half](sūtramadhyārdha) [with-circle-from](sabṛttāt) [lotus](abjā) [may-be](syāt) [previously+taught](pūrvacoditā)
+[gloss](sūtramadhyārdhasabṛttādabjā) [gloss](syāt) [gloss](pūrvacoditā)
 
 ## mukta-m0-p52-v1286
-[middle+thread+half](madhyasūtrārdha) [by-portion](bhāgena) [corners-acc](koṇāni) [reduce](hrāsayet) [then](atha)
+[gloss](madhyasūtrārdhabhāgena) [gloss](koṇāni) [gloss](hrāsayedatha)
 
 ## mukta-m0-p52-v1287
-[by-corners](koṇaiḥ) [thread+bounded-instr](sūtraparicchinnaiḥ) [make](kuryāt) [eight-corner-acc](aṣṭāsrikāṃ) [always](sadā)
+[gloss](koṇaiḥ) [gloss](sūtraparicchinnaiḥ) [gloss](kuryādaṣṭāsrikāṃ) [gloss](sadā)
 
 ## mukta-m0-p52-v1288
-[cutting](saṃchidya) [corners-acc+and](asrīṃśca) [cutting](saṃchidya) [having-made](kṛtvā) [but](tu) [ten-corner-acc](daśamāstrikam)
+[gloss](saṃchidyāsrīṃśca) [gloss](saṃchidya) [gloss](kṛtvātudaśamāstrikam)
 
 ## mukta-m0-p52-v1289
-[to-be-made](kartavyā) [sixteen-parts-instr](ṣoḍakāṃśaiḥ) [but](tu) [pedestal](piṇḍikā) [keśava+refuge](keśavāśrayā)
+[gloss](kartavyā) [gloss](ṣoḍakāṃśaistu) [gloss](piṇḍikā) [gloss](keśavāśrayā)
 
 ## mukta-m0-p52-v1290
-[as-before](pūrvavat) [sixteen-parts-instr](yoḍaśaṃśaiḥ) [but](tu) [make](kuryāt) [thirty-two-corner-acc](dvātriṃśadasrikām)
+[gloss](pūrvavatyoḍaśaṃśaistu) [gloss](kuryāddvātriṃśadasrikām)
 
 ## mukta-m0-p52-v1291
-[southeast](āgneyī) [bodhi-leaf-like](bodhipatrābhā) [pintaro+fire+burning+maker](pintarogāgnidāhakṛt)
+[gloss](āgneyī) [gloss](bodhipatrābhā) [gloss](pintarogāgnidāhakṛt)
 
 ## mukta-m0-p52-v1292
-[three-corner](trikoṇā) [demon-born-acc](rākṣasājāṃ) [but](tu) [place](deśo) [covering-maker](cchadakarī) [always](sadā)
+[gloss](trikoṇā) [gloss](rākṣasājāṃ) [gloss](deśo) [gloss](cchadakarī) [gloss](sadā)
 
 ## mukta-m0-p52-v1293
-[northwest](vāyavyā) [and](ca) [six-corner](ṣaḍasrā) [said](uktā) [enemy+expulsion+maker](śatrūccāṭanakārikā)
+[gloss](vāyavyā) [gloss](ca) [gloss](ṣaḍasroktā) [gloss](śatrūccāṭanakārikā)
 
 ## mukta-m0-p52-v1294
-[fierce](raudrī) [eight-corner](tvaṣṭāsrikā) [to-be-known](jñeyā) [liberation-giver](muktidā) [samsara-destroyer](sārināśinī)
+[gloss](raudrī) [gloss](tvaṣṭāsrikā) [gloss](jñeyā) [gloss](muktidā) [gloss](sārināśinī)
 
 ## mukta-m0-p52-v1295
-[thirty-two-corner](dvātriṃśadasrikā) [fire](vāhnī) [heaven-named+fruit+giver](svargākhyāphaladāyinī)
+[gloss](dvātriṃśadasrikā) [gloss](vāhnī) [gloss](svargākhyāphaladāyinī)
 
 ## mukta-m0-p52-v1296
-[half-moon-like](ardhacandropamā) [blue](nīlaṃ) [remainder](śeṣaḥ) [bow-like](kodaṇḍavad) [becomes](bhavet)
+[gloss](ardhacandropamā) [gloss](nīlaṃ) [gloss](śeṣaḥ) [gloss](kodaṇḍavadbhavet)
 
 ## mukta-m0-p52-v1297
-[pedestal-acc](piṇḍīmām) [head-etc-gen](mastakādīnāṃ) [does](karoti) [thus](evaṃ) [kind](vidhaṃ) [fruit](phalam)
+[gloss](piṇḍīmāmastakādīnāṃ) [gloss](karotyevaṃ) [gloss](vidhaṃ) [gloss](phalam)
 
 ## mukta-m0-p52-v1298
-[bhaga+linga+marked](bhagaliṅgāṅkita) [all](sarvaṃ) [three-worlds](trailokyaṃ) [moving+nonmoving](sacarācaram)
+[gloss](bhagaliṅgāṅkita) [gloss](sarvaṃ) [gloss](trailokyaṃ) [gloss](sacarācaram)
 
 ## mukta-m0-p52-v1299
-[shiva+linga](śivaliṅgaṃ) [supreme](paraṃ) [that+ca](taccaṃ) [from-their+union](tayoryogāt) [great+fruit](mahatphalam)
+[gloss](śivaliṅgaṃ) [gloss](paraṃ) [gloss](taccaṃ) [gloss](tayoryogāt) [gloss](mahatphalam)
 
 ## mukta-m0-p52-v1300
-[petal+foot+cavity](dalāṅghrigartikā) [tortoise](kūrmoṃ) [veda+corner](vedāsrā) [linga+cavity](valiṅgartinī)
+[gloss](dalāṅghrigartikā) [gloss](kūrmoṃ) [gloss](vedāsrā) [gloss](valiṅgartinī)
