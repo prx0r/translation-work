@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p26-v626
-[sometimes](kvacit) [particle](kaṇaṃ) [by-entry](praveśena) [marking](lāñchayitvā) [sword](asi) [striking](śātanam)
+kvacit (sometimes) kaṇa (particle) praveśena (by entering) lāñchayitvā (having marked) asi (sword) śātanam (cutting)
 
 ## mukta-m0-p26-v627
-[therein](tanmadhye) [thread-confusion](sūtrasambhrānte) [Rudra](rudro) [becomes](bhavati) [round](vartulaḥ)
+tanmadhye (in middle) sūtra (thread) sambhrānte (confused) rudra (Rudra) bhavati (becomes) vartula (round)
 
 ## mukta-m0-p26-v628
-[throw](kṣipedvā) [void-defect-destroying](śūnyadoṣaghnaṃ) [from-hand](hastādekāṅgulaṃ) [gradually](kramāt)
+kṣipet (throw) vā (or) śūnya (void) doṣa (fault) ghna (destroying) hasta (hand) eka (one) aṅgula (finger) kramāt (gradually)
 
 ## mukta-m0-p26-v629
-[sixteenth-part](ṣoḍaśāṃśa) [throw](kṣipedādye) [Veda-part](vedāṃśam) [god-worshipped](amarorcite)
+ṣoḍaśa (sixteen) aṃśa (part) kṣipet (throw) ādye (first) veda (Veda) aṃśa (part) amara (immortal) arcite (worshipped)
 
 ## mukta-m0-p26-v630
-[Pingala's](piṅgalāyā) [opinion](mate) [proclaimed](proktam) [first-god-worshipped](ādyāmarārcitena) [but](tu)
+piṅgalā (Piṅgalā) mate (opinion) prokta (said) ādya (first) amara (immortal) arcita (worshipped) tu (but)
 
 ## mukta-m0-p26-v631
-[become](bhaveyur) [increasing](vardhamānāni) [earth-two-six](vasudviṣaṭ) [hundreds](śatāni) [and](ca)
+bhaveyuḥ (become) vardhamāna (increasing) vasu (wealth) dviṣaṭ (two-six) śata (hundred) ca (and)
 
 ## mukta-m0-p26-v632
-[Visvakarma's](viśvakarmamataṃ) [view](dṛṣṭvā) [speak](vaktavyaṃ) [pedestal-turning](pīṭhavartanam)
+viśvakarma (Viśvakarma) mata (opinion) dṛṣṭvā (seeing) vaktavya (to be said) pīṭha (seat) vartana (turning)
 
 ## mukta-m0-p26-v633
-[that](tacca) [equal-linga](sava-samaṃ) [linga](liṅgaṃ) [in-temple](prāsāde) [or](vā) [in-house](gṛhe) [beneficial](hitam)
+tad (that) ca (and) savasama (equal) liṅga (liṅga) prāsāda (temple) vā (or) gṛha (house) hita (suitable)
 
 ## mukta-m0-p26-v634
-[two](dvau) [feet](pādau) [up-to-knee](jānuparyantaṃ) [four-cornered](caturasre) [Pitamaha](pitāmahaḥ)
+dvau (two) pāda (foot) jānu (knee) paryanta (up to) caturasra (square) pitāmaha (grandfather)
 
 ## mukta-m0-p26-v635
-[up-to-head](āmūrdhaṃ) [from-navel](nābhitaśca) [upward](ūrdhvaṃ) [round-part](vṛttabhāge) [Hara](haraḥ) [himself](svayam)
+āmūrdha (up to head) nābhi (navel) taśca (and from) ūrdhva (upward) vṛtta (round) bhāga (part) hara (Hara) svayam (himself)
 
 ## mukta-m0-p26-v636
-[fivefold](pañcadhā) [manifest-lingas](vyaktaliṅgāni) [equal-pedestals](samapīṭhāni) [those](tāni) [and](ca)
+pañcadhā (fivefold) vyakta (manifest) liṅga (liṅga) sama (equal) pīṭha (seat) tāni (those) ca (and)
 
 ## mukta-m0-p26-v637
-[five-linga](pañcaliṅga) [arrangement](vyavastheyaṃ) [head-turning](śirovartiny) [then](atha) [said](ucyate)
+pañca (five) liṅga (liṅga) vyavasthā (arrangement) iyaṃ (this) śira (head) vartin (situated) atha (then) ucyate (is said)
 
 ## mukta-m0-p26-v638
-[one-by-one](ekaikasya) [four-types](caturbhedaiḥ) [desired-form](kāmyarūpāt) [fruit](phala) [speak](vadet)
+ekaika (each) catur (four) bheda (division) kāmya (desired) rūpa (form) phala (fruit) vadet (would say)
 
 ## mukta-m0-p26-v639
-[long-reign](cirarājya) [giving](prada) [known](khyātaṃ) [umbrella-types](chatrabhedāś) [fourfold](caturvidhāḥ)
+cira (long) rājya (kingdom) prada (giving) khyāta (famous) chatra (umbrella) bheda (division) caturvidha (fourfold)
 
 ## mukta-m0-p26-v640
-[measuring](mānada) [wing](pakṣa) [loss](lopācca) [vast](vipulaṃ) [fame-giving](khyātidaṃ) [becomes](bhavet)
+mānada (measure-giving) pakṣa (wing) lopa (loss) ca (and) vipula (large) khyātida (fame-giving) bhavet (becomes)
 
 ## mukta-m0-p26-v641
-[Shrivas](śrīvāsaṃ) [son-giving](putradaṃ) [Kurtu](kurtu) [Daksha-egg](dakṣāṇḍaṃ) [fourfold](syāccaturvidham)
+śrīvāsa (abode of Śrī) putrada (son-giving) kurtu (Kurtu) dakṣa (Dakṣa) aṇḍa (egg) syāt (would be) caturvidha (fourfold)
 
 ## mukta-m0-p26-v642
-[nourishing](puṣṭidaṃ) [two-decay](dvikṣayāt) [full](pūrṇaṃ) [great-delight-giving](mahāhlādakarasadā)
+puṣṭida (nourishing) dvi (two) kṣaya (decay) pūrṇa (full) mahā (great) hlāda (joy) kara (making) sadā (always)
 
 ## mukta-m0-p26-v643
-[weapon](āyudaṃ) [Kumuda](kumudaṃ) [known](jñeyaṃ) [Chanda](candaṃ) [fourfold](caturvidhaṃ) [opinion](matam)
+āyuda (weapon) kumuda (Kumuda) jñeya (to be known) candra (moon) caturvidha (fourfold) mata (opinion)
 
 ## mukta-m0-p26-v644
-[all-desires-giving](sarvakāmapradaṃ) [proclaimed](proktaṃ) [destruction](vināśaṃ) [two-decay](dvikṣayāc) [for-prosperity](chriye)
+sarva (all) kāma (desire) prada (giving) prokta (said) vināśa (destruction) dvi (two) kṣaya (decay) śriye (for prosperity)
 
 ## mukta-m0-p26-v645
-[belovedness-giving](ballabhatvaprada) [that](tacca) [fourfold](caturdhā) [lead](trapuṣaṃ) [becomes](bhavet)
+ballabha (beloved) tva (state) prada (giving) tad (that) ca (and) caturdhā (fourfold) trapuṣa (tin) bhavet (becomes)
 
 ## mukta-m0-p26-v646
-[do](kuryād) [Brahmin-etc-work](viprādikāryārtham) [one](ekaṃ) [or](vā) [cock-egg](kukkuṭāṇḍakam)
+kuryāt (should do) vipra (brahmin) ādi (etc.) kārya (work) artha (purpose) eka (one) vā (or) kukkuṭa (cock) aṇḍaka (egg)
 
 ## mukta-m0-p26-v647
-[long-life](dīrghāyuṣṭvam) [then](atha) [moon](cendoḥ) [Krikavaku-egg](kṛkavākvaṇḍataḥ) [wisdom](prajñāḥ)
+dīrgha (long) āyuṣ (life) atha (then) candra (moon) kṛkavāku (cock) aṇḍa (egg) prajñā (wisdom)
 
 ## mukta-m0-p26-v648
-[twenty-Jina](jinaviṃśati) [tigers](śārdūlair) [first](ādye) [Brahma-etc-wrapping](brahmādiveṣṭanam)
+jina (Jina) viṃśati (twenty) śārdūla (tiger) ādye (first) brahma (Brahma) ādi (etc.) veṣṭana (enclosure)
 
 ## mukta-m0-p26-v649
-[by-change](vikāreṇa) [by-love](smareṇāṃśa) [third-part](tṛtīyāṃśa) [with-added](yutena) [and](ca)
+vikāra (modification) smara (Kāma) aṃśa (part) tṛtīya (third) aṃśa (part) yuta (joined) ca (and)
 
 ## mukta-m0-p26-v650
-[third-part-share](bhāgatṛtīyabhāgena) [nail-moon](nakhacandrānvitena) [and](ca)
+bhāga (part) tṛtīya (third) bhāga (part) nakha (nail) candra (moon) anvitena (endowed) ca (and)

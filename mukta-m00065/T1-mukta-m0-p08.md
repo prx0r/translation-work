@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p08-v176
-this-accomplished always Śaiva guru-form unborn
+[etat](etatsiddhaṃ) [siddham](etatsiddhaṃ) [sadā](sadā) [śaivam](śaivaṃ) [gururūpam](gururūpamajanmakam) [ajanmakam](gururūpamajanmakam)
 
 ## mukta-m0-p08-v177
-Śiva-ending-named all ash-limbed celibates
+[śivānta](śivāntanāmakāḥ) [nāmakāḥ](śivāntanāmakāḥ) [sarve](sarve) [bhasmāṅgā](bhasmāṅgā) [brahmacāriṇaḥ](brahmacāriṇaḥ)
 
 ## mukta-m0-p08-v178
-distinguish let common guru also thus indeed but
+[viśeṣayātu](viśeṣayātu) [sāmānyā](sāmānyā) [gurur](gururapyevameva) [api](gururapyevameva) [evameva](gururapyevameva) [tu](tu)
 
 ## mukta-m0-p08-v179
-lotus mud-born as so Śaiva not others
+[ambhojam](ambhojaṃ) [paṅkajam](paṅkajaṃ) [yadvat](yadvattadvacchaivā) [tadvat](yadvattadvacchaivā) [śaivāḥ](yadvattadvacchaivā) [na](na) [cetare](cetare)
 
 ## mukta-m0-p08-v180
-so indeed Śiva-linga of Śaivas Pāśupata etc
+[tathaiva](tathaiva) [śivaliṅgānām](śivaliṅgānāṃ) [śaivāḥ](śaivāḥ) [pāśupatādayaḥ](pāśupatādayaḥ)
 
 ## mukta-m0-p08-v181
-linga-difference-fruits joined goes he Raurava certainly
+[liṅgabheda](liṅgabhedaphalairyukto) [phalaiḥ](liṅgabhedaphalairyukto) [yuktaḥ](liṅgabhedaphalairyukto) [yāti](yātyasau) [asau](yātyasau) [rauravam](rauravaṃ) [dhruvam](dhruvam)
 
 ## mukta-m0-p08-v182
-otherwise sin-doer would-be thus command supreme-lord's
+[anyathā](anyathā) [pāpakārī](pāpakārī) [syāt](syādityājñā) [iti](syādityājñā) [ājñā](syādityājñā) [pārameśvarī](pārameśvarī)
 
 ## mukta-m0-p08-v183
-celibate-householder-ness-difference-divided twofold situated
+[brahmacārī](brahmacārīgṛhasthatvabhedabhinnaṃ) [gṛhastha](brahmacārīgṛhasthatvabhedabhinnaṃ) [tvabheda](brahmacārīgṛhasthatvabhedabhinnaṃ) [bhinnaṃ](brahmacārīgṛhasthatvabhedabhinnaṃ) [dvidhā](dvidhā) [sthitam](sthitam)
 
 ## mukta-m0-p08-v184
-desired-desirer-action I-speak now with-distinction
+[kāmya](kāmyakāmikriyāṃ) [kāmikriyām](kāmyakāmikriyāṃ) [vacmi](vacmi) [sāmpratam](sāmprataṃ) [saṃprabhedataḥ](saṃprabhedataḥ)
 
 ## mukta-m0-p08-v185
-enjoyment-liberation-desiring desirer should-do initiation-etc by-command
+[bhukti](bhuktimuktīcchukaḥ) [mukti](bhuktimuktīcchukaḥ) [icchukaḥ](bhuktimuktīcchukaḥ) [kāmī](kāmī) [kuryāt](kuryāddīkṣādimājñayā) [dīkṣādi](kuryāddīkṣādimājñayā) [ājñayā](kuryāddīkṣādimājñayā)
 
 ## mukta-m0-p08-v186
-consecration-etc action-remainder that-done praised
+[pratiṣṭhādi](pratiṣṭhādikriyāśeṣā) [kriyāśeṣā](pratiṣṭhādikriyāśeṣā) [tatkṛtā](tatkṛtā) [saṃpraśasyate](saṃpraśasyate)
 
 ## mukta-m0-p08-v187
-Śiva-authority-conduct who he Sāntānika called
+[śivādhikāra](śivādhikāravṛttiryaḥ) [vṛttiḥ](śivādhikāravṛttiryaḥ) [yaḥ](śivādhikāravṛttiryaḥ) [sa](sa) [sāntānikaḥ](sāntānika) [ucyate](ucyate)
 
 ## mukta-m0-p08-v188
-afterwards should-do marriage and householder he Vatārpaka
+[paścāt](paścātkuryādvivāhaṃ) [kuryāt](paścātkuryādvivāhaṃ) [vivāham](paścātkuryādvivāhaṃ) [ca](ca) [gṛhasthaḥ](gṛhasthaḥ) [sa](sa) [vatārpakaḥ](vatārpakaḥ)
 
 ## mukta-m0-p08-v189
-alms-eating restrained-soul and vow-keeper he proclaimed
+[bhaikṣyāśī](bhaikṣyāśī) [saṃyatātmā](saṃyatātmā) [ca](ca) [vratī](vratī) [sa](sa) [parikīrtitaḥ](parikīrtitaḥ)
 
 ## mukta-m0-p08-v190
-flower-falling-named but maṭhī with-seals desired
+[puṣpapāta](puṣpapātābhidhānaṃ) [abhidhānam](puṣpapātābhidhānaṃ) [tu](tu) [maṭhī](maṭhī) [mudrābhiḥ](mudrābhiriṣyate) [iṣyate](mudrābhiriṣyate)
 
 ## mukta-m0-p08-v191
-good-cloth collyrium oil leads delights indeed him
+[sadvstram](sadvstramañjanaṃ) [mañjanam](sadvstramañjanaṃ) [tailam](tailaṃ) [nayate](nayate) [ramate](ramate) [hi](hi) [tam](tam)
 
 ## mukta-m0-p08-v192
-for-honey vow-keeper and indeed should-choose wise man
+[mākṣāya](mākṣāya) [vratinaṃ](vratinaṃ) [caiva](caiva) [varayet](varayenmatimānnaraḥ) [matimān](varayenmatimānnaraḥ) [naraḥ](varayenmatimānnaraḥ)
 
 ## mukta-m0-p08-v193
-worldly wealth-sharer would-be knowledge-sharer otherworldly
+[laukikaḥ](laukiko) [dravyabhāgī](dravyabhāgī) [syāt](syādvidyābhāk) [vidyābhāk](syādvidyābhāk) [pāralaukikaḥ](pāralaukikaḥ)
 
 ## mukta-m0-p08-v194
-of-brothers guru-absence would-be of-householders own-son
+[bhrātṛṇam](bhrātṛṇaṃ) [gurvabhāve](gurvabhāve) [syāt](syādgṛhasthānāṃ) [gṛhasthānām](syādgṛhasthānāṃ) [svaputrakam](svaputrakam)
 
 ## mukta-m0-p08-v195
-unfit for-Śiva-works bell-related should-remove
+[ayogyāḥ](ayogyāḥ) [śivakāryeṣu](śivakāryeṣu) [ghaṇṭāsambandhinaḥ](ghaṇṭāsambandhino) [haret](haret)
 
 ## mukta-m0-p08-v196
-in-debt in-wealth and in-offering and he indeed one praised
+[ṛṇe](ṛṇe) [dravye](dravye) [ca](ca) [piṇḍe](piṇḍe) [ca](ca) [sa](sa) [evaikaḥ](evaikaḥ) [praśasyate](praśasyate)
 
 ## mukta-m0-p08-v197
-in-four-cow-range middle and Śaiva becomes-eldest supreme
+[caturgocaram](caturgocaramadhye) [madhye](caturgocaramadhye) [ca](ca) [śaivaḥ](śaivo) [jyeṣṭhāyate](jyeṣṭhāyate) [param](param)
 
 ## mukta-m0-p08-v198
-Śaiva-teacher then best should-establish all-deities
+[śaivācāryaḥ](śaivācāryastataḥ) [tataḥ](śaivācāryastataḥ) [śreṣṭhaḥ](śreṣṭhaḥ) [sthāpayet](sthāpayetsarvadevatāḥ) [sarvadevatāḥ](sthāpayetsarvadevatāḥ)
 
 ## mukta-m0-p08-v199
-enjoyment-liberation-giver and not other indeed world-maker-guru
+[bhukti](bhuktimuktipradātā) [mukti](bhuktimuktipradātā) [pradātā](bhuktimuktipradātā) [ca](ca) [nānyaḥ](nānyo) [vai](vai) [viśvakṛt](viśvakṛdguruḥ) [guruḥ](viśvakṛdguruḥ)
 
 ## mukta-m0-p08-v200
-that-absence but should-do own-deity-vow-observers
+[tadabhāve](tadabhāve) [tu](tu) [kartavyāḥ](kartavyāḥ) [svadeva](svadevavratacāriṇaḥ) [vratacāriṇaḥ](svadevavratacāriṇaḥ)
