@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p04-v76
-[ground](sthaṇḍile) [circle](maṇḍale) [worship](pūjya) [initiation-establishment-etc](dīkṣāsthāpanādike)
+[on-ground](sthaṇḍile) [circle](maṇḍale) [worshipable](pūjya) [may-be](syāt) [initiation](dīkṣā)+[installation](sthāpana)+[etc](ādike)
 
 ## mukta-m0-p04-v77
-[lord-honor-giving](prabhumānapradaṃ) [conch](śāṅkhaṃ) [army-cut-elephant-tusk-born](sainyacchinnāgadantajam)
+[lord-honoring](prabhumāna)+[giving](pradaṃ) [conch](śāṅkhaṃ) [army](sainya)+[cut](chinnā)+[elephant-tusk](gadantajaṃ)
 
 ## mukta-m0-p04-v78
-[animā-etc-king-family-born](aṇimādinṛkulyottham) [mutual-year-half](anyonyabdārdhataḥ) [always](sadā)
+[atom-etc](aṇimādi)+[royal-family](nṛkulya)+[born](utthaṃ)+[mutual](anyonya)+[half](ardha)+[always](sadā)
 
 ## mukta-m0-p04-v79
-[rice-flour-born](śālipiṣṭodbhavaṃ) [for-nourishment](puṣṭyai) [sixty-day-rice](ṣāṣṭikaṃ) [nourishment-increasing](puṣṭivardhanam)
+[rice-flour](śālipiṣṭa)+[born](udbhavaṃ) [nourishment](puṣṭyai) [sixty-day-rice](ṣāṣṭikaṃ) [nourishment-increasing](puṣṭivardhanam)
 
 ## mukta-m0-p04-v80
-[enemy-splitting](ripubhedakaraṃ) [mung-born](maudgaṃ) [woman-giving](strīdaṃ) [shyamaka-born](śyāmākasambhavam)
+[enemy-splitting](ripubhedakaraṃ) [mung](maudgaṃ) [woman-giving](strīdaṃ) [shyamaka-born](śyāmākasambhavam)
 
 ## mukta-m0-p04-v81
-[pleasure-making-not-churned](sukhakṛnnāvanītaṃ) [cow-dung](gomayaṃ) [disease-destroying](roganāśanam)
+[pleasure-making](sukhakṛt)+[not-butter](nāvanītaṃ) [indeed](tu) [cow-dung](gomayaṃ) [disease-destroying](roganāśanam)
 
 ## mukta-m0-p04-v82
 [various-fruit-born](nānāphalodbhavaṃ) [linga](liṅgaṃ) [various-desire-giving](nānākāmapradāyakam)
 
 ## mukta-m0-p04-v83
-[in-uprooting](uccāṭane) [dust-born](pāṃśavyaṃ) [root](maulaṃ) [enemy-destruction-bringing](śatrukṣayāvaham)
+[for-uprooting](uccāṭane) [dust-born](pāṃśavyaṃ) [root](maulaṃ) [enemy-destruction-bringing](śatrukṣayāvaham)
 
 ## mukta-m0-p04-v84
-[city-agitating](purakṣobhakaraṃ) [citizen](pauraṃ) [asafoetida](rāmaṭhaṃ) [fierceness-causing](caugryakārakam)
+[city-agitating](purakṣobhakaraṃ) [citizen](pauraṃ) [asafoetida](rāmaṭhaṃ) [harshness-making](caugryakārakam)
 
 ## mukta-m0-p04-v85
-[clay-image-born](mṛdbimbodbhavam) [desired-purpose](iṣṭārthaṃ) [from-smearing](lepāt) [all-wealths](sarvasaṃpadaḥ)
+[clay-image-born](mṛdbimbodbhavam)+[desired-aim](iṣṭārthaṃ) [anointing](lepāt)+[may-be](syuḥ) [all-prosperities](sarvasaṃpadaḥ)
 
 ## mukta-m0-p04-v86
-[that-long-time](tāvatkāla) [worship](saṃpūya) [release](visṛjya) [those](tāni) [who](ke) [throw](kṣipet)
+[so-long](tāvat)+[time](kāla) [indeed](tu) [worship](saṃpūya) [releasing](visṛjya) [those](tāni) [who](ke) [throws](kṣipet)
 
 ## mukta-m0-p04-v87
-[boil-down](niṣkvāthya) [cloth-smear](paṭamālepya) [dry](saṃśoṣya) [wipe](pārimārjya) [and](ca)
+[boiling-down](niṣkvāthya) [cloth](paṭa)+[smearing](mālepya) [drying](saṃśoṣya) [wiping](pārimārjya) [and](ca)
 
 ## mukta-m0-p04-v88
-[metal-bilva-juices](dhātubilvarasair) [draw](lekhyaṃ) [threefold](tridhā) [linga](liṅgaṃ) [cloth-etc](paṭādike)
+[metals](dhātu)+[bilva-juice](bilvarasaiḥ)+[writing](lekhyaṃ) [threefold](tridhā) [linga](liṅgaṃ) [cloth-etc](paṭādike)
 
 ## mukta-m0-p04-v89
-[strength-turning-desire](balasaṃvartanīcchāyā) [sight](dṛṣṭi) [state-dependent](bhāvāśritā) [always](sadā)
+[strength-revolution](balasaṃvartanī)+[desire](icchāyā) [sight](dṛṣṭi) [being](bhāva)+[dependent](āśritā) [always](sadā)
 
 ## mukta-m0-p04-v90
-[compassion-wonder-peace](karuṇādbhutaśāntāḥ) [nine-emotion-natured](navabhāvātmikāḥ) [sometimes](kvacit)
+[compassion](karuṇā)+[wonder](adbhuta)+[peace](śāntāḥ)+[and](ca) [nine-emotions](navabhāva)+[natured](ātmikāḥ) [sometimes](kvacit)
 
 ## mukta-m0-p04-v91
-[by-own-will](svecchayā) [worship-this](pūjayedetan) [clay-made](mṛnmayāni) [called](ucyate) [now](adhunā)
+[by-own-will](svecchayā) [worship](pūjayet)+[this](etan)+[clay-made](mṛnmayāni)+[is-called](ucyate) [now](adhunā)
 
 ## mukta-m0-p04-v92
-[immediate-mantra](sadyomantreṇa) [unripe](cāpakvaṃ) [sequence-nine-hand-etc](kramānnavakarādikam)
+[immediate-mantra](sadyomantreṇa) [and](ca)+[unripe](apakvaṃ) [in-order](kramāt)+[nine-fingers-etc](navakarādikam)
 
 ## mukta-m0-p04-v93
-[twice-born-etc-castes](dvijādijātibhiḥ) [clays](mṛdbhiḥ) [unmanifest-etc](avyaktādi) [by-desire](kāmataḥ)
+[brahmin-etc-born](dvijādijātibhiḥ)+[clays](mṛdbhiḥ)+[unmanifest-etc](avyaktādi) [and](ca) [by-desire](kāmataḥ)
 
 ## mukta-m0-p04-v94
-[wells-cisterns-ponds](vāpīkūpataḍāgeṣu) [from-long-tank](dīrghikāyāḥ) [collect](samāharet)
+[tanks](vāpī)+[wells](kūpa)+[ponds](taḍāgeṣu) [from-long-pool](dīrghikāyāḥ) [let-collect](samāharet)
 
 ## mukta-m0-p04-v95
-[for-nourishment](puṣṭyai) [three-metal-womb](trilohagarbhaṃ) [and](ca) [wealth-treasury-increase](dhanakoṣavivṛddhaye)
+[nourishment](puṣṭyai) [three-metals-womb](trilohagarbhaṃ) [and](ca) [treasure-increase](dhanakoṣavivṛddhaye)
 
 ## mukta-m0-p04-v96
-[left-named](vāmākhyena) [pyre](citāṃ) [making](kṛtvā) [fierce](ghoreṇa) [burn-around](paridāhya) [and](ca)
+[left-named](vāmākhyena) [pyre](citāṃ) [making](kṛtvā) [fierce](ghoreṇa) [burning-around](paridāhya) [and](ca)
 
 ## mukta-m0-p04-v97
-[by-Ishana](īśānena) [taking](gṛhītvā) [then](tu) [purify](saṃskṛtya) [worship](pūjayet)
+[īśāna](īśānena) [taking](gṛhītvā) [indeed](tu) [then](tataḥ) [purifying](saṃskṛtya) [worship](pūjayet)
 
 ## mukta-m0-p04-v98
-[sal-resin-asafoetida-guggulu](sarjahiṅgupuraṃbola) [sesame-oil](matasītailam) [indeed](eva) [and](ca)
+[sarja](sarja)+[asafoetida](hiṅgu)+[pura](puraṃ)+[bola](bola) [sesame-oil](matasītaila)+[indeed](meva) [and](ca)
 
 ## mukta-m0-p04-v99
-[in-clay](mṛdi) [throwing](kṣiptvā) [arranging](vyavasthāpya) [month](māsaṃ) [that](tāṃ) [rub-around](parimṛdya) [and](ca)
+[in-clay](mṛdi) [throwing](kṣiptvā) [arranging](vyavasthāpya) [month](māsaṃ) [that](tāṃ) [rubbing](parimṛdya) [and](ca)
 
 ## mukta-m0-p04-v100
-[hemp-fiber-included](śaṇatatvanvitaṃ) [making](katvā) [clay-made](mṛnmayaṃ) [fashion](ghaṭayet) [auspicious](śubham)
+[hemp-fiber](śaṇatatva)+[having](nvitaṃ) [making](katvā) [clay](mṛnmayaṃ) [fashion](ghaṭayet)+[auspicious](śubham)

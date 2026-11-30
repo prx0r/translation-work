@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "mahāratnaṃ",
-"quick_gloss": "great-gem"
+"quick_gloss": "great-jewel"
 },
 {
 "surface": "mahāmūlyaṃ",
@@ -16,7 +16,7 @@
 },
 {
 "surface": "guṇayuktaṃ",
-"quick_gloss": "virtue-endowed"
+"quick_gloss": "endowed-with-qualities"
 },
 {
 "surface": "yajetsadā",
@@ -48,12 +48,12 @@
 "quick_gloss": "life"
 },
 {
-"surface": "bhavēyuḥ",
-"quick_gloss": "become"
+"surface": "bhaveyuḥ",
+"quick_gloss": "would-be"
 },
 {
 "surface": "nṛpateḥ",
-"quick_gloss": "of-king"
+"quick_gloss": "of-the-king"
 },
 {
 "surface": "ciram",
@@ -86,7 +86,7 @@
 },
 {
 "surface": "api",
-"quick_gloss": "also"
+"quick_gloss": "api"
 },
 {
 "surface": "śastaṃ",
@@ -94,7 +94,7 @@
 },
 {
 "surface": "ratnam",
-"quick_gloss": "gem"
+"quick_gloss": "jewel"
 },
 {
 "surface": "anirmitam",
@@ -114,12 +114,8 @@
 "quick_gloss": "conch-crystal-like"
 },
 {
-"surface": "javārambhāt",
-"quick_gloss": "speed-beginning"
-},
-{
-"surface": "adyuti",
-"quick_gloss": "radiance"
+"surface": "javārambhādaladyuti",
+"quick_gloss": "java-red-glow"
 }
 ]
 },
@@ -132,7 +128,7 @@
 "tokens": [
 {
 "surface": "dhautāsyābho",
-"quick_gloss": "washed-mouth-like"
+"quick_gloss": "washed-white"
 },
 {
 "surface": "dvijātīnāṃ",
@@ -161,7 +157,7 @@
 },
 {
 "surface": "āyuṣo+vṛddhayai",
-"quick_gloss": "for-life-increase"
+"quick_gloss": "for-increase-of-life"
 },
 {
 "surface": "sarvarogavināśakam",
@@ -177,7 +173,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śakrāgnicalamitrottha",
+"surface": "śakrāgni(gnī",
 "quick_gloss": "indra-fire-friend-born"
 },
 {
@@ -210,6 +206,10 @@
 "quick_gloss": "smooth"
 },
 {
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
 "surface": "sphāṭikaṃ",
 "quick_gloss": "crystal"
 },
@@ -236,7 +236,7 @@
 },
 {
 "surface": "tyajet",
-"quick_gloss": "abandon"
+"quick_gloss": "reject"
 }
 ]
 },
@@ -257,7 +257,7 @@
 },
 {
 "surface": "kuśaṃ",
-"quick_gloss": "grass-like"
+"quick_gloss": "kuśa"
 },
 {
 "surface": "hrasvaṃ",
@@ -265,7 +265,7 @@
 },
 {
 "surface": "madhyādyanteṣu+vā+kṛśam",
-"quick_gloss": "middle-etc-thin"
+"quick_gloss": "in-middle-etc-thin"
 }
 ]
 },
@@ -278,7 +278,11 @@
 "tokens": [
 {
 "surface": "anyajātivilagnaṃ",
-"quick_gloss": "other-born-attached"
+"quick_gloss": "other-born-adhering"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "viddhaṃ",
@@ -290,7 +294,7 @@
 },
 {
 "surface": "tyajet",
-"quick_gloss": "abandon"
+"quick_gloss": "reject"
 }
 ]
 },
@@ -311,7 +315,7 @@
 },
 {
 "surface": "iṣṭārthaṃ",
-"quick_gloss": "desired-aim"
+"quick_gloss": "desired-purpose"
 },
 {
 "surface": "mṛtyujitkāmadaṃ",
@@ -343,8 +347,16 @@
 "quick_gloss": "worship"
 },
 {
-"surface": "no+doṣakṛnnṛṇām",
-"quick_gloss": "no-harm-doing-to-men"
+"surface": "no",
+"quick_gloss": "no"
+},
+{
+"surface": "doṣakṛt",
+"quick_gloss": "fault-causing"
+},
+{
+"surface": "nṛṇām",
+"quick_gloss": "of-men"
 }
 ]
 },
@@ -356,16 +368,40 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sadā+nimnena+siddhiḥ+syāt",
-"quick_gloss": "always-low-with-success"
+"surface": "sadā",
+"quick_gloss": "always"
 },
 {
-"surface": "ucce+tūcca",
-"quick_gloss": "high-with-high"
+"surface": "nimnena",
+"quick_gloss": "by-low"
 },
 {
-"surface": "same+samā",
-"quick_gloss": "equal-with-equal"
+"surface": "siddhiḥ",
+"quick_gloss": "success"
+},
+{
+"surface": "syāt",
+"quick_gloss": "would-be"
+},
+{
+"surface": "ucce",
+"quick_gloss": "by-high"
+},
+{
+"surface": "tu",
+"quick_gloss": "tu"
+},
+{
+"surface": "uccā",
+"quick_gloss": "high"
+},
+{
+"surface": "same",
+"quick_gloss": "by-even"
+},
+{
+"surface": "samā",
+"quick_gloss": "even"
 }
 ]
 },
@@ -378,7 +414,7 @@
 "tokens": [
 {
 "surface": "ratnaliṅgaṃ",
-"quick_gloss": "gem-mark"
+"quick_gloss": "jewel-mark"
 },
 {
 "surface": "dvidhākhyātaṃ",
@@ -386,7 +422,7 @@
 },
 {
 "surface": "svapīṭhaṃ",
-"quick_gloss": "own-pedestal"
+"quick_gloss": "with-own-pedestal"
 },
 {
 "surface": "dhātupīṭhajam",
@@ -403,7 +439,7 @@
 "tokens": [
 {
 "surface": "calaliṅgaṃ",
-"quick_gloss": "movable-mark"
+"quick_gloss": "moving-mark"
 },
 {
 "surface": "dvidhākāryaṃ",
@@ -411,7 +447,7 @@
 },
 {
 "surface": "dhāturatnamayaṃ",
-"quick_gloss": "metal-gem-made"
+"quick_gloss": "metal-jewel"
 },
 {
 "surface": "śubham",
@@ -428,7 +464,7 @@
 "tokens": [
 {
 "surface": "kṣudraratnottham",
-"quick_gloss": "small-gem-born"
+"quick_gloss": "small-jewel-born"
 },
 {
 "surface": "apyevaṃ",
@@ -440,7 +476,7 @@
 },
 {
 "surface": "dvararatnajam",
-"quick_gloss": "two-gem-born"
+"quick_gloss": "two-jewel-born"
 }
 ]
 },
@@ -457,7 +493,11 @@
 },
 {
 "surface": "manmathāntaṃ",
-"quick_gloss": "love-end"
+"quick_gloss": "until-love-end"
+},
+{
+"surface": "syāt",
+"quick_gloss": "would-be"
 },
 {
 "surface": "śūdrāṇāṃ",
@@ -478,11 +518,11 @@
 "tokens": [
 {
 "surface": "calaṃ",
-"quick_gloss": "movable"
+"quick_gloss": "moving"
 },
 {
 "surface": "tadūrdhvaṃ",
-"quick_gloss": "above-that"
+"quick_gloss": "that-above"
 },
 {
 "surface": "devānāṃ",
@@ -490,7 +530,7 @@
 },
 {
 "surface": "trayoviṃśatikāṅgulam",
-"quick_gloss": "twenty-three-angula"
+"quick_gloss": "twenty-three-angled"
 }
 ]
 },
@@ -507,11 +547,11 @@
 },
 {
 "surface": "khadrūbhasthāyi",
-"quick_gloss": "lead-based"
+"quick_gloss": "khadrūbha-staying"
 },
 {
 "surface": "karādanavasāmakam",
-"quick_gloss": "hand-from-nine-measure"
+"quick_gloss": "from-hand-nine-sāmaka"
 }
 ]
 },
@@ -569,7 +609,7 @@
 },
 {
 "surface": "śailavatsadā",
-"quick_gloss": "mountain-like-always"
+"quick_gloss": "like-mountain-always"
 }
 ]
 },
@@ -603,7 +643,7 @@
 "tokens": [
 {
 "surface": "pariṇāhocchrayābhyāṃ",
-"quick_gloss": "circumference-height-by"
+"quick_gloss": "circumference-height"
 },
 {
 "surface": "ca",
@@ -628,7 +668,7 @@
 "tokens": [
 {
 "surface": "pañcāṅgulaṃ",
-"quick_gloss": "five-angula"
+"quick_gloss": "five-angled"
 },
 {
 "surface": "tu",
@@ -636,7 +676,7 @@
 },
 {
 "surface": "paiṣṭyādyaṃ",
-"quick_gloss": "of-flour-etc"
+"quick_gloss": "of-paiṣṭya-etc"
 },
 {
 "surface": "phalajaṃ",
@@ -644,7 +684,7 @@
 },
 {
 "surface": "svapramāṇataḥ",
-"quick_gloss": "own-measure"
+"quick_gloss": "by-own-measure"
 }
 ]
 }
