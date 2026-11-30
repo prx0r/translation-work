@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p10-v226
-[hundred-thousand+measure](lakṣa+mātraṃ) [should-chant+mantra](japen+mantraṃ) [then](tataḥ) [accomplished](siddho) [should-become+man](bhaven+naraḥ)
+[hundred-thousand-times](lakṣamātraṃ) [recite](japet) [mantra](mantraṃ) [then](tataḥ) [accomplished](siddhaḥ) [becomes](bhavet) [man](naraḥ)
 
 ## mukta-m0-p10-v227
-[its+tenth-part](tad+daśāṃśaṃ) [and](ca) [musk](kastūrī) [with-camphor](karpūrābhyāṃ) [well-perfumed](suvāsitaiḥ)
+[that-tenth-part](taddaśāṃśaṃ) [and](ca) [musk](kastūrī) [camphor](karpūrābhyāṃ) [with-fragrant](suvāsitaiḥ)
 
 ## mukta-m0-p10-v228
-[its+tenth-part](tad+daśāṃśaṃ) [great-goddess](mahādevi) [brahmins](brāhmaṇān) [should-feed](bhojayet) [beloved](priye)
+[that-tenth-part](taddaśāṃśaṃ) [O-great-goddess](mahādevi) [brahmins](brāhmaṇān) [feed](bhojayet) [dear](priye)
 
 ## mukta-m0-p10-v229
-[with-pleasing](hṛdyaiḥ) [with-milk-rice](pāyasa) [with-cakes+and-others](pūpādyaiḥ) [with-juices+and+indeed](rasaiś+caiva) [with-elixirs](rasāyanaiḥ)
+[with-pleasant](hṛdyaiḥ) [rice-pudding](pāyasa) [cakes-etc](pūpādyaiḥ) [juices](rasaiḥ) [and-also](ca+eva) [elixirs](rasāyanaiḥ)
 
 ## mukta-m0-p10-v230
-[with-liquors+with-meats+and](madyair+māṃsaiś+ca) [with-fishes+and](matsyaiś+ca) [with-various+substances+augmented](nānā+vastū+pabṛṃhitaiḥ)
+[with-wines](madyaiḥ) [meats](māṃsaiḥ) [and](ca) [fishes](matsyaiḥ) [and](ca) [various-objects-enriched](nānāvastūpabṛṃhitaiḥ)
 
 ## mukta-m0-p10-v231
-[should-worship](arcayed) [yoginis](yoginī) [heroes](vīrān) [tenth-part](daśāṃśaṃ) [mantra+practitioner](maṃtra+sādhakaḥ)
+[worship](arcayet) [yogini](yoginī) [heroes](vīrān) [tenth-part](daśāṃśaṃ) [mantra-practitioner](maṃtrasādhakaḥ)
 
 ## mukta-m0-p10-v232
-[bliss+enjoyments](ānaṃda+bhogān) [enjoying](bhugjānaḥ) [on-earth](kṣoṇyāṃ) [plays](khelati) [body+like](kāya+vat)
+[bliss-enjoyments](ānandabhogān) [enjoying](bhugjānaḥ) [on-earth](kṣoṇyāṃ) [plays](khelati) [embodied](kāyavat)
 
 ## mukta-m0-p10-v233
-[extreme+secrecy](ati+guhyātva) [which](yā) [to-be-protected](rakṣyā) [not](na) [to-be-given](deyā) [to-anyone](yasya+kasyacit)
+[extreme-secrecy](atiguhyatva) [which](yā) [to-be-protected](rakṣyā) [not](na) [to-be-given](deyā) [to-anyone](yasyakasyacit)
 
 ## mukta-m0-p10-v234
-[not+argument](a+kutarka) [skilled-to](pravīṇāya) [truth+devoted-to](tattva+niṣṭhāya) [wise-to](dhīmate)
+[without-fallacious-reasoning](akutarka) [skilled](pravīṇāya) [truth-devoted](tattvaniṣṭhāya) [wise](dhīmate)
 
 ## mukta-m0-p10-v235
-[this](eṣā) [knowledge](vidyā) [to-be-given](pradātavyā) [truth](satyaṃ) [truth](satyaṃ) [speak+I](vadāmy+aham)
+[this](eṣā) [knowledge](vidyā) [to-be-given](pradātavyā) [truth](satyaṃ) [truth](satyaṃ) [I-say](vadāmi+aham)
 
 ## mukta-m0-p10-v236
-[this](etad) [knowledge+equal](vidyā+samaṃ) [not](nāsti) [not](na) [been](bhūtaṃ) [not](na) [will-be](bhaviṣyati)
+[this](etad) [knowledge-equal](vidyāsamaṃ) [not-is](nāsti) [not](na) [was](bhūtaṃ) [not](na) [will-be](bhaviṣyati)
 
 ## mukta-m0-p10-v237
-[this+practicing](imām+abhyasyataḥ) [of-person](puṃso) [liberation+path](mokṣa+mārgaḥ) [hand+situated](kara+sthitaḥ)
+[this](imām) [practicing](abhyasyataḥ) [man's](puṃsaḥ) [liberation-path](mokṣamārgaḥ) [in-hand](karasthitaḥ)
 
 ## mukta-m0-p10-v238
-[thus+in-bliss+tantra](ity+ānaṃda+taṃtre) [fifth](paṃcamaḥ) [chapter](paṭalaḥ)
+[thus](iti) [in-Ananda-tantra](ānandatantra) [fifth](paṃcamaḥ) [chapter](paṭalaḥ)
 
 ## mukta-m0-p10-v239
-[worship](yāga) [king+procedure](rāja+kramaḥ) [all+human+goals](sarva+puruṣa+arthaṃ) [great+fruit](mahā+phalam)
+[sacrifice-king-sequence](yāgarājakramaḥ) [for-all-human-aims](sarvapuruṣārthaṃ) [great-fruit](mahāphalam)
 
 ## mukta-m0-p10-v240
-[boon+fearlessness+endowed](vara+abhaya+yutaṃ) [peaceful](śāṃtaṃ) [by-śakti+embraced](śaktyā+śliṣṭaṃ) [mind+captivating](mano+haram)
+[boon-fear-endowed](varābhayayutaṃ) [peaceful](śāntaṃ) [with-shakti-embraced](śaktyāśliṣṭaṃ) [charming](manoharam)
 
 ## mukta-m0-p10-v241
-[immersed](āplāvita) [body](śarīraḥ) [being](sann) [inwardly+should-meditate](aṃtar+dhyāyen) [great-goddess](maheśvarīm)
+[bathed](āplāvita) [body](śarīraḥ) [well](san) [meditate-within](antardhyāyet) [great-goddess](maheśvarīm)
 
 ## mukta-m0-p10-v242
-[split](vibhinna) [six+lotus+born](ṣaṭ+saroja+nma) [light](prakāśa) [own+form](nija+vigrahām)
+[pierced](vibhinna) [six-lotus-born](ṣaṭsarojanma) [manifest](prakāśa) [own-form](nijavigrahām)
 
 ## mukta-m0-p10-v243
-[three](tri) [city](pura) [beautiful](suṃ) [goddess](darīm)
+[Tripurasundari](tripurasundarīm)
 
 ## mukta-m0-p10-v244
-[having-gone-out](nirgamya) [and](ca) [outside+village](bahir+grāmān) [released+urine+feces+distress](mukta+mūtra+mala+vyathaḥ)
+[going-out](nirgamya) [and](ca) [outside-village](bahirgrāmāt) [freed-urine-feces-pain](muktamūtramalavyathaḥ)
 
 ## mukta-m0-p10-v245
-[fragrant+oil+anointed-of](sugaṃdha+taila+liptasya) [paste+rubbed](piṣṭika+udvarti) [of-him](tasya) [and](ca)
+[fragrant-oil-anointed](sugaṃdhatailaliptasya) [paste-rubbed](piṣṭikodvarti) [his](tasya) [and](ca)
 
 ## mukta-m0-p10-v246
-[ever](kadāpi) [kaula-practitioner](kauliko) [from-delusion+not](mohān+na) [dry+bath+should-perform](rūkṣa+snānam+ācaret)
+[ever](kadāpi) [kaulika](kaulikaḥ) [from-delusion](mohāt) [not](na) [dry-bathing](rūkṣasnānam) [should-do](ācaret)
 
 ## mukta-m0-p10-v247
-[on-head+having-placed](mūrdhni+tvā) [root+mantra](mūla+maṃtra) [by-recitation](jāpenāṃ) [water+handful+three](bhoṃ+jali+trayam)
+[having-poured](mūrdhnitvā) [root-mantra](mūlamaṃtra) [recitation](jāpena) [water-triple](bhoṃjalitrayam)
 
 ## mukta-m0-p10-v248
-[with-kuśa-grass](sa+kuśe) [with-flower](sa+ha+puṣpe) [and](ca) [with-fragrance](sa+gaṃdhe) [in-copper+vessel](tāmra+bhājane)
+[with-kusha](sakuśe) [with-flowers](sahapuṣpe) [and](ca) [with-fragrance](sagaṃdhe) [copper-vessel](tāmrabhājane)
 
 ## mukta-m0-p10-v249
-[copper+silver](tāmra+rūpya) [with-gold+and](suvarṇais+tu) [made](racitaṃ) [that+is-praised](tat+praśasyate)
+[copper](tāmra) [silver](rūpya) [gold](suvarṇaiḥ) [indeed](tu) [made](racitaṃ) [that-praised](tatpraśasyate)
 
 ## mukta-m0-p10-v250
-[according-to](yathā) [ability](śakti) [and](ca) [having-satisfied](saṃtarpya) [should-enter+worship+temple](praviśed+yāga+maṃdiram)
+[according-to-ability](yathāśakti) [and](ca) [satisfying](saṃtarpya) [enter](praviśet) [sacrifice-temple](yāgamaṃdiram)
