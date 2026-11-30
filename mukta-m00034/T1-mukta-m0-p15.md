@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[from-movement](calanāt) [of-delusion-form](moharūpasya) [by-progression](kramaṇāt) [of-supreme-consciousness](parasaṃvidaḥ)
+[from-movement](calanāt) [delusion-form](moha-rūpasya) [by-progression](kramaṇāt) [supreme-consciousness](para-saṃvidaḥ)
 
 ## mukta-m0-p15-v352
-[transcendence-of-illumination](uddyotātikramaḥ) [and-also](cāpi) [by-duality](dvaividhyena) [established](vyavasthitaḥ)
+[transcendence-of-illumination](uddyota-atikramaḥ) [and](ca) [api](api) [duality](dvaividhyena) [established](vyavasthitaḥ)
 
 ## mukta-m0-p15-v353
-[one](ekas) [that-transcendence-self](tadvyukramātmā) [other](anyaḥ) [established-in-supreme-space](parākāśapratiṣṭhitaḥ)
+[one](ekaḥ) [that-transcendence-self](tad-vyukrama-ātmā) [other](anyaḥ) [supreme-space-established](parākāśa-pratiṣṭhitaḥ)
 
 ## mukta-m0-p15-v354
-[from-desire-contact](kāmasaṃsargataḥ) [of-that](tasya) [by-return](pratyāvṛttyā) [all-around](samantataḥ)
+[desire-contact](kāma-saṃsargataḥ) [its](tasya) [return](pratyāvṛttyā) [self-all-around](ātma-samantataḥ)
 
 ## mukta-m0-p15-v355
-[object-enjoyment-knowledge](viṣayābhoganirjñāta) [in-nondual-even](nirvikalpe'pi) [what](yat) [clear](sphuṭam)
+[object-enjoyment-known-nondual](viṣaya-ābhoga-nirjñāta-nirvikalpe) [api](api) [that](yat) [clear](sphuṭam)
 
 ## mukta-m0-p15-v356
-[in-inwardness](antarmukhatve) [but](tu) [from-illumination](uddyotāt) [action-nature-of-being-reflection](bhāvāmarśakriyātmakāt)
+[inwardness](antarmukhatve) [tu](tu) [from-illumination](uddyotāt) [being-reflection-action-nature](bhāva-āmarśa-kriyā-ātmakāt)
 
 ## mukta-m0-p15-v357
-[thus](evaṃ) [at-occasion-of-absence-of-outwardness](bahirmukhābhāvāvasare) [indeed](hi) [rising-etc](udayādikam)
+[thus](evaṃ) [outward-absence-occasion](bahirmukha-abhāva-avasare) [indeed](hi) [rising-etc](udaya-ādikam)
 
 ## mukta-m0-p15-v358
-[that](tad) [external-universe](bahirviśvam) [resorting-to](āśritya) [then](tha) [action-nature](kriyātmanaḥ)
+[that](tad) [external-universe](bahir-viśvam) [resorting](āśritya) [*](*) [*](*) [*](*) [tha](tha) [action-self](kriyā-ātmanaḥ)
 
 ## mukta-m0-p15-v359
-[resorting-together](samāśritya) [first](pūrvaṃ) [seat-progression-nature](pīṭhakramātmanā)
+[*](*) [*](*) [*](*) [*](*) [resorting](samāśritya) [formerly](pūrvaṃ) [seat-progression-self](pīṭha-krama-ātmanā)
 
 ## mukta-m0-p15-v360
-[then](tato) [of-universe](viśvasya) [establishment](saṃsthānam) [from-root](āmūlāt) [taught](pratipāditam)
+[then](tato) [of-universe](viśvasya) [establishment](saṃsthānam) [from-root](āmūlāt) [explained](pratipāditam)
 
 ## mukta-m0-p15-v361
-[now](idānīṃ) [by-which](yena) [form](rūpeṇa) [all-forms](sarvākāraṃ) [dissolves](vilīyate)
+[now](idānīṃ) [by-which](yena) [form](rūpeṇa) [all-form](sarva-ākāraṃ) [dissolves](vilīyate)
 
 ## mukta-m0-p15-v362
-[in-harmony](sāmarasye) [even-when-arisen](pravṛtte'pi) [knowledge-union-marked](jñānamelāpalakṣaṇe)
+[harmony](sāmarasye) [arisen](pravṛtte) [api](api) [knowledge-union-marked](jñāna-melāpa-lakṣaṇe)
 
 ## mukta-m0-p15-v363
-[therefore](ataḥ) [without-action](kriyāṃ vinā) [of-them](teṣāṃ) [indeed](hi) [removal](nirharaṇaṃ) [would-be](bhavet)
+[therefore](ataḥ) [action](kriyāṃ) [without](vinā) [their](teṣāṃ) [indeed](hi) [removal](nirharaṇaṃ) [would-be](bhavet)
 
 ## mukta-m0-p15-v364
-[enough](alaṃ) [by-devouring-arisen](grāsapravṛttena) [by-action-immersion](kriyāveśena) [truly](tattvataḥ)
+[enough](alaṃ) [swallowing-proceeding](grāsa-pravṛttena) [action-immersion](kriyā-āveśena) [in-truth](tattvataḥ)
 
 ## mukta-m0-p15-v365
-[made-of-Raudreshvari](raudreśvarīmayaḥ) [expanse](sphāraḥ) [ground-of-supreme-grace](parānugrahabhūmikaḥ)
+[raudreshvari-made](raudreśvarī-mayaḥ) [expansion](sphāraḥ) [supreme-grace-ground](parānugraha-bhūmikaḥ)
 
 ## mukta-m0-p15-v366
-[essence-of-desire-without-conditioning](nissaṃskāraprakāmātmā) [supreme-power](parāśaktiḥ) [proceeds](pravartate)
+[without-impressions-desire-self](nissaṃskāra-prakāma-ātmā) [supreme-power](parāśaktiḥ) [proceeds](pravartate)
 
 ## mukta-m0-p15-v367
-[unveiledness](nirāvaraṇatā) [because](yasmāt) [therefore](ataḥ) [arises](sañjāyate) [clearly](sphuṭam)
+[uncovering](nirāvaraṇatā) [because](yasmāt) [therefore](ataḥ) [arises](sañjāyate) [clearly](sphuṭam)
 
 ## mukta-m0-p15-v368
-[by-stair-progression-form](sopānakramarūpeṇa) [sixty-four](catuṣṣaṣṭiḥ) [determined](nirūpitāḥ)
+[staircase-progression-form](sopāna-krama-rūpeṇa) [sixty-four](catuṣṣaṣṭiḥ) [determined](nirūpitāḥ)
 
 ## mukta-m0-p15-v369
-[by-consciousness-reflection-nature](cidvimarśasvarūpeṇa) [by-forceful-cooking](haṭhapākena) [melting](gālanam)
+[consciousness-reflection-nature](cid-vimarśa-svarūpeṇa) [forceful-cooking](haṭha-pākena) [melting](gālanam)
 
 ## mukta-m0-p15-v370
-[there](tatra) [Raudreshvari-form](raudreśvarīrūpaṃ) [first](prathamaṃ) [of-sixteen-nature](ṣoḍaśātmanaḥ)
+[there](tatra) [raudreshvari-form](raudreśvarī-rūpaṃ) [first](prathamaṃ) [sixteen-self](ṣoḍaśa-ātmanaḥ)
 
 ## mukta-m0-p15-v371
-[to-lead-to-unveiledness](nirāvaraṇatāṃ netuṃ) [arisen](pravṛttaṃ) [from-consciousness-reflection](cidvimarśataḥ)
+[to-uncovering](nirāvaraṇatāṃ) [to-lead](netuṃ) [proceeded](pravṛttaṃ) [from-consciousness-reflection](cid-vimarśataḥ)
 
 ## mukta-m0-p15-v372
-[by-ego](ahaṅkāreṇa) [accomplishment](siddhatvaṃ) [resorting](śritvā) [of-that-rays](tattanmarīcinām)
+[by-ego](ahaṅkāreṇa) [accomplishment](siddhatvaṃ) [resorting](śritvā) [that-rays](tad-tan-marīcinām)
 
 ## mukta-m0-p15-v373
-[entering](āviśya) [object-conditioning-wheel](meyasaṃskāracakraṃ) [there](tatra) [dissolves](pralīyate)
+[entering](āviśya) [object-impressions-wheel](meya-saṃskāra-cakraṃ) [there](tatra) [dissolves](pralīyate)
 
 ## mukta-m0-p15-v374
-[of-mind-conditioning-wheel](mānasaṃskāracakrasya) [of-return-progression-nature](pratyāvṛttikramātmanaḥ)
+[mental-impressions-wheel](māna-saṃskāra-cakrasya) [return-progression-self](pratyāvṛtti-krama-ātmanaḥ)
 
 ## mukta-m0-p15-v375
-[by-meditation-protection-dharmas](mananatrāṇadharmābhyāṃ) [mantra-accomplishment-nature](mantrasiddhamayātmatām)
+[by-meditation-protection-dharmas](manana-trāṇa-dharmābhyāṃ) [mantra-accomplishment-made-selfhood](mantra-siddha-maya-ātmatām)
