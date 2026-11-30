@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p04-v76
-on-ground(sthaṇḍile) on-circle(maṇḍale) worship(pūjya) initiation-placement(syāddīkṣāsthāpanādike)
+sthaṇḍile(on-ground) maṇḍale(in-circle) pūjya(worshipful) syāt(may-be) dīkṣā(initiation) sthāpana(installation) ādike(etc)
 
 ## mukta-m0-p04-v77
-lord-measure-giving(prabhumānapradaṃ) conch(śāṅkhaṃ) army-cut-elephant-tusk-born(sainyacchinnāgadantajam)
+prabhu(lord) māna(honor) pradaṃ(giving) śāṅkhaṃ(conch) sainya(army) chinna(cut) aga(elephant) danta(tusk) jam(born)
 
 ## mukta-m0-p04-v78
-atom-etc-king-born(anyonyabdārdhataḥ) always(sadā)
+aṇimā(etc) ādi(beginning) nṛkulya(man-line) uttha(risen) anyonya(mutual) abda(year) ardha(half) taḥ(from) sadā(always)
 
 ## mukta-m0-p04-v79
-rice-flour-born(śālipiṣṭodbhavaṃ) nourishment(puṣṭyai) six-month-rice(ṣāṣṭikaṃ) nourishment-increasing(puṣṭivardhanam)
+śāli(rice) piṣṭa(flour) udbhavaṃ(born) puṣṭyai(nourishment) ṣāṣṭikaṃ(sixty-day-rice) puṣṭi(nourishment) vardhanam(increasing)
 
 ## mukta-m0-p04-v80
-enemy-splitting(ripubhedakaraṃ) mung-born(maudgaṃ) woman-giving(strīdaṃ) dark-millet-born(śyāmākasambhavam)
+ripu(enemy) bheda(splitting) karaṃ(making) maudgaṃ(mung) strī(woman) daṃ(giving) śyāmāka(millet) sambhavam(born)
 
 ## mukta-m0-p04-v81
-pleasure-making(sukhakṛn) not-butter(nāvanītaṃ) cow-dung(gomayaṃ) disease-destroying(roganāśanam)
+sukha(happiness) kṛt(making) nāvanītaṃ(not-churned) tu(but) gomayaṃ(cow-dung) roga(disease) nāśanam(destroying)
 
 ## mukta-m0-p04-v82
-various-fruit-born(nānāphalodbhavaṃ) linga(liṅgaṃ) various-desire-giving(nānākāmapradāyakam)
+nānā(various) phala(fruit) udbhavaṃ(born) liṅgaṃ(mark) nānā(various) kāma(desire) pradāyakam(giving)
 
 ## mukta-m0-p04-v83
-uprooting(uccāṭane) dust-born(pāṃśavyaṃ) root(maulaṃ) enemy-destruction-bringing(śatrukṣayāvaham)
+uccāṭane(expulsion) tu(but) pāṃśavyaṃ(dust-born) maulaṃ(root) śatru(enemy) kṣaya(destruction) āvaham(bringing)
 
 ## mukta-m0-p04-v84
-city-agitating(purakṣobhakaraṃ) citizen(pauraṃ) asafoetida(caugryakārakam)
+pura(city) kṣobha(agitation) karaṃ(making) pauraṃ(city-born) rāmaṭhaṃ(asafetida) caugrya(harshness) kārakam(making)
 
 ## mukta-m0-p04-v85
-clay-image-born(mṛdbimbodbhavam) desired-aim(miṣṭārthaṃ) by-smearing(lepāt) all-prosperities(syuḥ+sarvasaṃpadaḥ)
+mṛd(clay) bimba(image) udbhavaṃ(born) iṣṭa(desired) arthaṃ(purpose) lepāt(anointing) syuḥ(may-be) sarva(all) saṃpadaḥ(prosperity)
 
 ## mukta-m0-p04-v86
-so-long(tāvatkāla) then(saṃpūya) releasing(visṛjya) those(tāni) who(ke) throws(kṣipet)
+tāvat(that-long) kāla(time) tu(but) saṃpūya(worshipping) visṛjya(releasing) tāni(those) ke(who) kṣipet(throw)
 
 ## mukta-m0-p04-v87
-boiling(niṣkvāthya) cloth-smearing(paṭamālepya) drying(saṃśoṣya) wiping(pārimārjya) and(ca)
+niṣkvāthya(boiling) paṭa(cloth) mālepya(anointing) saṃśoṣya(drying) pārimārjya(cleaning) ca(and)
 
 ## mukta-m0-p04-v88
-metals-bilva-juices(dhātubilvarasair) drawing(lekhyaṃ) threefold(tridhā) linga(liṅgaṃ) on-cloth(paṭādike)
+dhātu(metal) bilva(bael) rasaiḥ(juices) lekhyaṃ(writing) tridhā(threefold) liṅgaṃ(mark) paṭa(cloth) ādike(etc)
 
 ## mukta-m0-p04-v89
-strength-reviving-desire(balasaṃvartanīcchāyā) sight(dṛṣṭi) mood-based(bhāvāśritā) always(sadā)
+bala(strength) saṃvartanī(desire) cchāyā(shadow) dṛṣṭi(vision) bhāva(mood) āśritā(dependent) sadā(always)
 
 ## mukta-m0-p04-v90
-compassionate-wonderful-peaceful(karuṇādbhutaśāntāś) nine-moods(navabhāvātmikāḥ) sometimes(kvicit)
+karuṇā(compassion) adbhuta(wonder) śāntā(peace) ca(and) nava(nine) bhāva(mood) ātmikāḥ(souled) kvacit(sometimes)
 
 ## mukta-m0-p04-v91
-by-own-will(svecchayā) worship(pūjayed) this(etan) clay-made(mṛnmayāny) called(ucyate) now(adhunā)
+svecchayā(will) pūjayet(worship) etat(this) mṛnmayānyucyate(clay-made-called) adhunā(now)
 
 ## mukta-m0-p04-v92
-instant-mantra(sadyomantreṇa) and(ca) unripe(apakvaṃ) in-order(kramān) nine-finger-beginning(navakarādikam)
+sadyo(immediately) mantreṇa(mantra) ca(and) apakvaṃ(unripe) kramāt(order) nava(nine) kara(hand) ādikam(beginning)
 
 ## mukta-m0-p04-v93
-brahmin-etc-born(dvijādijātibhiḥ) clays(mṛdbhiḥ) unmanifest-etc(avyaktādi) by-desire(ca+kāmataḥ)
+dvija(twice-born) ādi(beginning) jātibhiḥ(castes) mṛdbhiḥ(clays) avyakta(unmanifest) ādi(beginning) ca(and) kāmataḥ(desire)
 
 ## mukta-m0-p04-v94
-in-wells-tanks-ponds(vāpīkūpataḍāgeṣu) from-long-pool(dīrghikāyāḥ) collect(samāharet)
+vāpī(well) kūpa(well) taḍāgeṣu(tanks) dīrghikāyāḥ(pond) samāharet(collect)
 
 ## mukta-m0-p04-v95
-for-nourishment(puṣṭyai) three-metal-womb(trilohagarbhaṃ) and(ca) for-treasury-increase(dhanakoṣavivṛddhaye)
+puṣṭyai(nourishment) triloha(three-metals) garbhaṃ(womb) ca(and) dhana(wealth) koṣa(treasury) vivṛddhaye(increase)
 
 ## mukta-m0-p04-v96
-left-named(vāmākhyena) pyre(citāṃ) making(kṛtvā) fierce(ghoreṇa) burning(paridāhya) and(ca)
+vāma(left) ākhyena(called) citāṃ(pyre) kṛtvā(making) ghoreṇa(fierce) paridāhya(burning) ca(and)
 
 ## mukta-m0-p04-v97
-by-ishana(īśānena) taking(gṛhītvā) then(tataḥ) purifying(saṃskṛtya) worship(pūjayet)
+īśānena(īśāna) gṛhītvā(taking) tu(but) tataḥ(then) saṃskṛtya(purifying) pūjayet(worship)
 
 ## mukta-m0-p04-v98
-sal-resin-asafetida-guggulu(sarjahiṅgupuraṃbola) oil(matasītailameva) and(ca)
+sarja(sarja) hiṅgu(asafetida) puraṃbola(purambola) mata(said) sī(sesame) taila(oil) meva(only) ca(and)
 
 ## mukta-m0-p04-v99
-in-clay(mṛdi) putting(kṣiptvā) arranging(vyavasthāpya) month(māsaṃ) that(tāṃ) rubbing(parimṛdya) and(ca)
+mṛdi(clay) kṣiptvā(throwing) vyavasthāpya(arranging) māsaṃ(month) tāṃ(that) parimṛdya(rubbing) ca(and)
 
 ## mukta-m0-p04-v100
-hemp-fiber-with(śaṇatatvanvitaṃ) making(katvā) clay-made(mṛnmayaṃ) fashion(ghaṭayet) auspicious(śubham)
+śaṇa(hemp) tatva(essence) nvitaṃ(possessed) katvā(making) mṛnmayaṃ(clay-made) ghaṭayet(fashion) śubham(auspicious)

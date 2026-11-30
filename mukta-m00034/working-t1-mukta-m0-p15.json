@@ -7,16 +7,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "calanānmoharūpasya",
+"surface": "calanāt",
 "quick_gloss": "motion"
 },
 {
+"surface": "moharūpasya",
+"quick_gloss": "of-delusion-form"
+},
+{
 "surface": "kramaṇāt",
-"quick_gloss": "sequence"
+"quick_gloss": "by-progression"
 },
 {
 "surface": "parasaṃvidaḥ",
-"quick_gloss": "supreme-consciousness"
+"quick_gloss": "of-supreme-consciousness"
 }
 ]
 },
@@ -28,12 +32,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "uddyotātikramaścāpi",
+"surface": "uddyotātikramaḥ",
 "quick_gloss": "illumination-transcendence"
 },
 {
+"surface": "cāpi",
+"quick_gloss": "also"
+},
+{
 "surface": "dvaividhyena",
-"quick_gloss": "duality"
+"quick_gloss": "by-duality"
 },
 {
 "surface": "vyavasthitaḥ",
@@ -49,12 +57,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ekastadvyukramātmānyaḥ",
+"surface": "ekaḥ",
 "quick_gloss": "one"
 },
 {
+"surface": "tadvyukramātmā",
+"quick_gloss": "that-transcendence-self"
+},
+{
+"surface": "anyaḥ",
+"quick_gloss": "other"
+},
+{
 "surface": "parākāśapratiṣṭhitaḥ",
-"quick_gloss": "supreme-space"
+"quick_gloss": "in-supreme-space"
 }
 ]
 },
@@ -66,12 +82,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kāmasaṃsargatastasya",
-"quick_gloss": "desire-union"
+"surface": "kāmasaṃsargataḥ",
+"quick_gloss": "by-desire-contact"
+},
+{
+"surface": "tasya",
+"quick_gloss": "of-that"
 },
 {
 "surface": "pratyāvṛttyā",
-"quick_gloss": "return"
+"quick_gloss": "by-return"
 },
 {
 "surface": "samantataḥ",
@@ -87,16 +107,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "viṣayābhoganirjñātanirvikalpe'pi",
-"quick_gloss": "object-enjoyment"
+"surface": "viṣayābhoganirjñāta",
+"quick_gloss": "object-enjoyment-knowledge"
+},
+{
+"surface": "nirvikalpe",
+"quick_gloss": "in-nondual"
+},
+{
+"surface": "api",
+"quick_gloss": "also"
 },
 {
 "surface": "yat",
-"quick_gloss": "clear"
+"quick_gloss": "what"
 },
 {
 "surface": "sphuṭam",
-"quick_gloss": "manifest"
+"quick_gloss": "clear"
 }
 ]
 },
@@ -109,15 +137,19 @@
 "tokens": [
 {
 "surface": "antarmukhatve",
-"quick_gloss": "inwardness"
+"quick_gloss": "inward-turnedness"
 },
 {
-"surface": "tūddyotād",
-"quick_gloss": "illumination"
+"surface": "tu",
+"quick_gloss": "then"
+},
+{
+"surface": "uddyotāt",
+"quick_gloss": "from-illumination"
 },
 {
 "surface": "bhāvāmarśakriyātmakāt",
-"quick_gloss": "being-reflection-action"
+"quick_gloss": "of-being-reflection-action-form"
 }
 ]
 },
@@ -133,12 +165,20 @@
 "quick_gloss": "thus"
 },
 {
-"surface": "bahirmukhābhāvāvasare",
-"quick_gloss": "outward-absence"
+"surface": "bahirmukhābhāva",
+"quick_gloss": "outward-turned-absence"
 },
 {
-"surface": "hyudayādikam",
-"quick_gloss": "hyudayādikam"
+"surface": "avasare",
+"quick_gloss": "occasion"
+},
+{
+"surface": "hi",
+"quick_gloss": "indeed"
+},
+{
+"surface": "udayādikam",
+"quick_gloss": "rising-etc"
 }
 ]
 },
@@ -154,12 +194,16 @@
 "quick_gloss": "that"
 },
 {
-"surface": "bahirviśvamāśrityā",
-"quick_gloss": "outer-universe"
+"surface": "bahirviśvam",
+"quick_gloss": "external-universe"
+},
+{
+"surface": "āśritya",
+"quick_gloss": "resorting-to"
 },
 {
 "surface": "kriyātmanaḥ",
-"quick_gloss": "action-nature"
+"quick_gloss": "action-self"
 }
 ]
 },
@@ -172,11 +216,11 @@
 "tokens": [
 {
 "surface": "pūrvaṃ",
-"quick_gloss": "previously"
+"quick_gloss": "formerly"
 },
 {
 "surface": "pīṭhakramātmanā",
-"quick_gloss": "seat-sequence"
+"quick_gloss": "seat-progression-self"
 }
 ]
 },
@@ -193,11 +237,15 @@
 },
 {
 "surface": "viśvasya",
-"quick_gloss": "universe"
+"quick_gloss": "of-universe"
 },
 {
-"surface": "saṃsthānamāmūlāt",
+"surface": "saṃsthānam",
 "quick_gloss": "establishment"
+},
+{
+"surface": "āmūlāt",
+"quick_gloss": "from-root"
 },
 {
 "surface": "pratipāditam",
@@ -243,15 +291,19 @@
 "tokens": [
 {
 "surface": "sāmarasye",
-"quick_gloss": "harmony"
+"quick_gloss": "in-harmony"
 },
 {
-"surface": "pravṛtte'pi",
+"surface": "pravṛtte",
 "quick_gloss": "arisen"
 },
 {
+"surface": "api",
+"quick_gloss": "also"
+},
+{
 "surface": "jñānamelāpalakṣaṇe",
-"quick_gloss": "knowledge-melting"
+"quick_gloss": "knowledge-melting-mark"
 }
 ]
 },
@@ -276,7 +328,11 @@
 },
 {
 "surface": "teṣāṃ",
-"quick_gloss": "their"
+"quick_gloss": "of-them"
+},
+{
+"surface": "hi",
+"quick_gloss": "indeed"
 },
 {
 "surface": "nirharaṇaṃ",
@@ -301,11 +357,11 @@
 },
 {
 "surface": "grāsapravṛttena",
-"quick_gloss": "grasping-activity"
+"quick_gloss": "grasping-progression"
 },
 {
 "surface": "kriyāveśena",
-"quick_gloss": "action-immersion"
+"quick_gloss": "by-action-entry"
 },
 {
 "surface": "tattvataḥ",
@@ -322,7 +378,7 @@
 "tokens": [
 {
 "surface": "raudreśvarīmayaḥ",
-"quick_gloss": "rudreshvari-may"
+"quick_gloss": "of-rudreshvari-form"
 },
 {
 "surface": "sphāraḥ",
@@ -330,7 +386,7 @@
 },
 {
 "surface": "parānugrahabhūmikaḥ",
-"quick_gloss": "supreme-grace-stage"
+"quick_gloss": "supreme-grace-level"
 }
 ]
 },
@@ -342,8 +398,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nissaṃskāraprakāmātmā",
+"surface": "nissaṃskāra",
 "quick_gloss": "without-impressions"
+},
+{
+"surface": "prakāmātmā",
+"quick_gloss": "desire-self"
 },
 {
 "surface": "parāśaktiḥ",
@@ -351,7 +411,7 @@
 },
 {
 "surface": "pravartate",
-"quick_gloss": "operates"
+"quick_gloss": "proceeds"
 }
 ]
 },
@@ -367,16 +427,20 @@
 "quick_gloss": "uncoveredness"
 },
 {
-"surface": "yasmādataḥ",
+"surface": "yasmāt",
 "quick_gloss": "because"
 },
 {
+"surface": "ataḥ",
+"quick_gloss": "therefore"
+},
+{
 "surface": "sañjāyate",
-"quick_gloss": "clearly"
+"quick_gloss": "arises"
 },
 {
 "surface": "sphuṭam",
-"quick_gloss": "manifest"
+"quick_gloss": "clearly"
 }
 ]
 },
@@ -389,11 +453,15 @@
 "tokens": [
 {
 "surface": "sopānakramarūpeṇa",
-"quick_gloss": "step-sequence"
+"quick_gloss": "step-progression-form"
 },
 {
-"surface": "catuṣṣaṣṭirnirūpitāḥ",
+"surface": "catuṣṣaṣṭiḥ",
 "quick_gloss": "sixty-four"
+},
+{
+"surface": "nirūpitāḥ",
+"quick_gloss": "determined"
 }
 ]
 },
@@ -406,7 +474,7 @@
 "tokens": [
 {
 "surface": "cidvimarśasvarūpeṇa",
-"quick_gloss": "consciousness-reflection"
+"quick_gloss": "consciousness-reflection-form"
 },
 {
 "surface": "haṭhapākena",
@@ -439,7 +507,7 @@
 },
 {
 "surface": "ṣoḍaśātmanaḥ",
-"quick_gloss": "sixteen-natured"
+"quick_gloss": "of-sixteen-self"
 }
 ]
 },
@@ -452,7 +520,7 @@
 "tokens": [
 {
 "surface": "nirāvaraṇatāṃ",
-"quick_gloss": "uncoveredness"
+"quick_gloss": "to-uncoveredness"
 },
 {
 "surface": "netuṃ",
@@ -460,7 +528,7 @@
 },
 {
 "surface": "pravṛttaṃ",
-"quick_gloss": "engaged"
+"quick_gloss": "proceeds"
 },
 {
 "surface": "cidvimarśataḥ",
@@ -477,7 +545,7 @@
 "tokens": [
 {
 "surface": "ahaṅkāreṇa",
-"quick_gloss": "ego"
+"quick_gloss": "by-ego"
 },
 {
 "surface": "siddhatvaṃ",
@@ -485,7 +553,7 @@
 },
 {
 "surface": "śritvā",
-"quick_gloss": "resorting"
+"quick_gloss": "resorting-to"
 },
 {
 "surface": "tattanmarīcinām",
@@ -531,7 +599,7 @@
 },
 {
 "surface": "pratyāvṛttikramātmanaḥ",
-"quick_gloss": "return-sequence"
+"quick_gloss": "return-progression-self"
 }
 ]
 },
@@ -544,11 +612,11 @@
 "tokens": [
 {
 "surface": "mananatrāṇadharmābhyāṃ",
-"quick_gloss": "manana-protection"
+"quick_gloss": "by-mind-protection-dharmas"
 },
 {
 "surface": "mantrasiddhamayātmatām",
-"quick_gloss": "mantra-accomplished-nature"
+"quick_gloss": "mantra-accomplishment-self"
 }
 ]
 }
