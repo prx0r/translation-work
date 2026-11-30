@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p20-v476
-[thus](iti) [eighteen](aṣṭādaśa) [images](bimbāni) [told](kathitāni) [here](atra) [by-count](saṃkhyayā)
+iti-thus aṣṭādaśa-eighteen bimbāni-images kathitāni-told atra-here saṃkhyayā-by-count
 
 ## mukta-m0-p20-v477
-[become](bhaveyuḥ) [worms](kṛmayo) [in-womb](garbhe) [destruction](nāśo) [of-body-and-purpose](dehārthayos) [therefrom](tataḥ)
+bhaveyuḥ-would-be kṛmayaḥ-worms garbhe-in-womb nāśaḥ-destruction deha+arthayoḥ-of-body-and-wealth tataḥ-thence
 
 ## mukta-m0-p20-v478
-[therefore](tena) [king](rājā) [and](ca) [minister](mantrī) [and](ca) [maker](kārako) [dies](mriyate) [in-order](kramāt)
+tena-by-that rājā-king ca-and mantrī-minister ca-and kāraka-agent mriyate-dies kramāt-in-order
 
 ## mukta-m0-p20-v479
-[on-red-painting](raktacitre) [and](ca) [horned](śṛṅgī) [is](syāt) [by-that](tayā) [grief-fear](śokabhayaṃ) [often](muhuḥ)
+raktacitre-in-red-image ca-and śṛṅgī-horned syāt-would-be tayā-by-that śokabhayaṃ-grief-fear muhuḥ-repeatedly
 
 ## mukta-m0-p20-v480
-[on-black-painting](kṛṣṇacitre) [and](ca) [cow-loss](gonāśaḥ) [he](so) [many-disease-causing](anekavyādhikāraka)
+kṛṣṇacitre-in-black-image ca-and gonāśaḥ-cow-destruction saḥ-he aneka+vyādhi+kāraka-causing-many-diseases
 
 ## mukta-m0-p20-v481
-[seven](sapta) [these](etāni) [indeed](tu) [paintings](citrāṇi) [to-be-known](jñeyāni) [by-external-marks](bāhyalakṣaṇaiḥ)
+sapta-seven etāni-these tu-but citrāṇi-images jñeyāni-to-be-known bāhya+lakṣaṇaiḥ-by-external-signs
 
 ## mukta-m0-p20-v482
-[by-four-modification-difference](caturvikārabhedena) [womb](garbhaṃ) [know](vidyāt) [by-plaster](pralepataḥ)
+catur+vikāra+bhedena-by-four-modification-difference garbhaṃ-womb vidyāt-one-should-know pralepataḥ-from-plastering
 
 ## mukta-m0-p20-v483
-[saurashtri](saurāṣṭrī) [with-palm](tālasaṃyuktaṃ) [with-sauvira](sauvīreṇa) [and](ca) [grind](peṣayet)
+saurāṣṭrī-Saurashtri tāla+saṃyuktaṃ-joined-with-palm sauvīreṇa-with-Sauvira ca-and peṣayet-should-grind
 
 ## mukta-m0-p20-v484
-[bhṛṅgāhī](bhṛṅgāhī) [black-fish](kṛṣṇamatsyaṃ) [or](vā) [knowing](jñātvā) [those](tā) [fault-giving](doṣadās) [abandon](tyajet)
+bhṛṅgāhī-Bhṛṅgāhī kṛṣṇamatsyaṃ-black-fish vā-or jñātvā-having-known tāḥ-those doṣadāḥ-fault-giving tyajet-should-abandon
 
 ## mukta-m0-p20-v485
-[ground-thus](piṣṭavaivaṃ) [equal-part](samabhāgaṃ) [indeed](tu) [woman](nārī) [with-milk](kṣīreṇa) [smear](lepayet)
+piṣṭvā-having-ground evaṃ-thus sama+bhāgaṃ-equal-part tu-but nārī-woman kṣīreṇa-with-milk lepayet-should-anoint
 
 ## mukta-m0-p20-v486
-[by-that](tena) [of-maker](kartuḥ) [becomes](bhavet) [death](mṛtyuḥ) [therefore](tasmāt) [her](tāṃ) [in-water](salile) [throw](kṣipet)
+tena-by-that kartuḥ-of-maker bhavet-would-be mṛtyuḥ-death tasmāt-therefore tāṃ-that salile-in-water kṣipet-should-throw
 
 ## mukta-m0-p20-v487
-[day-night-stayed](ahorātroṣite) [blood](raktaṃ) [to-be-abandoned](tyājyam) [with-turtle-marked](ūrmānvitaṃ) [and](ca) [which](yat)
+ahorātra+uṣite-in-overnight raktaṃ-blood tyājyaṃ-to-be-abandoned ūrmānvitaṃ-wave-possessing ca-and yat-which
 
 ## mukta-m0-p20-v488
-[sharp](tīkṣṇaṃ) [with-rudrajaṭā](rudrajaṭāyuktam) [with-goat-milk](avikṣīraiḥ) [grind](prapeṣya) [and](ca)
+tīkṣṇaṃ-sharp rudrajaṭā+yuktam-joined-with-Rudra's-matted-hair avikṣīraiḥ-with-Avikshira prapeṣya-having-ground ca-and
 
 ## mukta-m0-p20-v489
-[of-two](dvayoḥ) [double-formed](dvirūpakaṃ) [in-womb](garbhe) [knowing](jñātvā) [before](prāg) [fault-giving](doṣadān) [abandon](tyajet)
+dvayoḥ-of-two dvirūpakaṃ-double-form garbhe-in-womb jñātvā-having-known prāgdoṣadān-earlier-fault-giving tyajet-should-abandon
 
 ## mukta-m0-p20-v490
-[of-maker](kartuḥ) [that-family-heart](tatkulahṛt) [certainly](nūnaṃ) [to-teacher](guroḥ) [give](dadyāt) [decay-disease](kṣayāmayam)
+kartuḥ-of-maker tat+kula+hṛt-taking-that-family nūnaṃ-certainly guror-to-teacher dadyāt-should-give kṣayāmayaṃ-consumption-disease
 
 ## mukta-m0-p20-v491
-[by-hammer-blow](ṭaṅkāghātāt) [split-formed](bhidākārī) [joint](sandhiḥ) [maker-destroying](kartṛvināśakaḥ)
+ṭaṅka+āghātāt-from-hammer-strike bhidā+kārī-causing-split sandhiḥ-joint kartṛ+vināśakaḥ-maker-destroying
 
 ## mukta-m0-p20-v492
-[bubble](sphoṭaṃ) [cracked](sphuṭitakaṃ) [know](vidyāt) [weapon-blow-end-giving](śastraghātāntadāyakam)
+sphoṭaṃ-blister sphuṭitakaṃ-cracked vidyāt-one-should-know śastra+ghāta+anta+dāyakam-weapon-strike-end-giving
 
 ## mukta-m0-p20-v493
-[sky-shaped](vyomākāro) [becomes](bhaved) [sky](vyomaḥ) [he](so) [soon](acirāt) [maker-destroying](kartṛnāśakaḥ)
+vyoma+ākāraḥ-sky-shaped bhavet-would-be vyoma-sky saḥ-he acirāt-soon kartṛ+nāśakaḥ-maker-destroying
 
 ## mukta-m0-p20-v494
-[by-that](tayā) [maker-progeny-destruction](kartṛprajānāśaḥ) [quickly](śīghrameva) [no](na) [doubt](saṃśayaḥ)
+tayā-by-that kartṛ+prajā+nāśaḥ-maker-progeny-destruction śīghram-quickly eva-indeed na-no saṃśayaḥ-doubt
 
 ## mukta-m0-p20-v495
-[therefore](tena) [make](kuryāt) [no](na) [marks](liṅgāni) [made](kṛte) [and](ca) [two](dvau) [perish](vinaśyataḥ)
+tena-by-that kuryāt-should-make na-not liṅgāni-marks kṛte-when-done ca-and dvau-two vinaśyataḥ-perish
 
 ## mukta-m0-p20-v496
-[yellow](pītaṃ) [white](sitaṃ) [and](tathā) [black](kṛṣṇaṃ) [red](raktaṃ) [blue](nīlaṃ) [and](ca) [mixed](miśrakam)
+pītaṃ-yellow sitaṃ-white tathā-and kṛṣṇaṃ-black raktaṃ-red nīlaṃ-blue ca-and miśrakaṃ-mixed
 
 ## mukta-m0-p20-v497
-[nine-half](navatyardhaṃ) [great-faults](mahādoṣā) [difference-distinct](bhedabhinno) [thus](iti) [remembered](smṛtāḥ)
+navati+ardhaṃ-ninety-half mahādoṣāḥ-great-faults bhedabhinnaḥ-split-by-difference iti-thus smṛtāḥ-remembered
 
 ## mukta-m0-p20-v498
-[brahma-upendra-division-standing](brahmopendravibhāgasthān) [threefold](tridhā) [in-marks](liṅgeṣu) [fault-giving](doṣadān)
+brahma+upendra+vibhāga+sthān-places-of-Brahma-and-Upendra-division tridhā-threefold liṅgeṣu-in-marks adoṣadān-non-fault-giving
 
 ## mukta-m0-p20-v499
-[vein](śirā) [with-knots-and-grains](granthituṣāraiḥ) [and](ca) [pure](vimalaṃ) [give](dadu) [with-dots](bindubhiḥ)
+śirā-vein granthi+tuṣāraiḥ-with-knot-ashes ca-and vimalaṃ-spotless dadu-gave bindubhiḥ-with-dots
 
 ## mukta-m0-p20-v500
-[cat-ox-camel-jackal-crow-foot-marked](viḍālāśvoṣṭragomāyukākapādāṅkitān) [abandon](tyajet)
+viḍāla+aśva+uṣṭra+gomāyu+kāka+pāda+aṅkitān-marked-with-cat-horse-camel-jackal-crow-feet tyajet-should-abandon
