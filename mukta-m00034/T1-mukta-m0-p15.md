@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[motion](calanāt) [delusion-form](moharūpasya) [succession](kramaṇāt) [supreme-consciousness](parasaṃvidaḥ)
+calanāt-from-movement moharūpasya-of-delusion-form kramaṇāt-by-progression parasaṃvidaḥ-of-supreme-consciousness
 
 ## mukta-m0-p15-v352
-[illumination-transcendence](uddyotātikramaḥ) [also](cāpi) [duality](dvaividhyena) [established](vyavasthitaḥ)
+uddyotātikramaḥ-transcendence-of-illumination ca-and api-also dvaividhyena-by-duality vyavasthitaḥ-established
 
 ## mukta-m0-p15-v353
-[one](ekaḥ) [that-transcendence-self](tadvyukramātmā) [other](anyaḥ) [supreme-space-established](parākāśapratiṣṭhitaḥ)
+ekaḥ-one tadvyukramātmānyaḥ-other-transcending-that parākāśapratiṣṭhitaḥ-established-in-supreme-space
 
 ## mukta-m0-p15-v354
-[desire-contact](kāmasaṃsargataḥ) [its](tasya) [return](pratyāvṛttyā) [all-around](samantataḥ)
+kāmasaṃsargataḥ-from-desire-contact tasya-its pratyāvṛttyā-by-return samantataḥ-everywhere
 
 ## mukta-m0-p15-v355
-[object-enjoyment-knowledge](viṣayābhoganirjñāta) [indeterminate](nirvikalpe) [api](api) [clear](yat) [sphuṭam](sphuṭam)
+viṣayābhoga-nirjñāta-known-through-object-enjoyment nirvikalpe-in-discrimination-free api-even yat-that sphuṭam-clear
 
 ## mukta-m0-p15-v356
-[inwardness](antarmukhatve) [tu](tu) [illumination](uddyotāt) [being-reflection-action](bhāvāmarśakriyātmakāt)
+antarmukhatve-in-inwardness tu-but uddyotāt-from-illumination bhāvāmarśa-kriyātmakāt-consisting-of-awareness-and-action
 
 ## mukta-m0-p15-v357
-[thus](evaṃ) [outward-absence](bahirmukhābhāva) [occasion](avasare) [hi](hi) [rising-etc](udayādikam)
+evaṃ-thus bahirmukhābhāva-vasare-at-time-of-absence-of-outwardness hy-indeed udayādikam-beginning-and-so-forth
 
 ## mukta-m0-p15-v358
-[that](tad) [external-universe](bahirviśvam) [resorting](āśritya) [action-self](kriyātmanaḥ)
+tad-that bahirviśvamāśritya-resting-on-external-universe kriyātmanaḥ-of-action-nature
 
 ## mukta-m0-p15-v359
-[resorting](samāśritya) [before](pūrvaṃ) [seat-succession-self](pīṭhakramātmanā)
+samāśritya-resting-upon pūrvaṃ-first pīṭhakramātmanā-by-seat-progression
 
 ## mukta-m0-p15-v360
-[then](tato) [universe](viśvasya) [establishment](saṃsthānam) [from-root](āmūlāt) [explained](pratipāditam)
+tato-then viśvasya-of-the-universe saṃsthānam-establishment āmūlāt-from-the-root pratipāditam-taught
 
 ## mukta-m0-p15-v361
-[now](idānīṃ) [by-which](yena) [form](rūpeṇa) [all-formed](sarvākāraṃ) [dissolves](vilīyate)
+idānīṃ-now yena-by-which rūpeṇa-form sarvākāraṃ-all-forms vilīyate-dissolves
 
 ## mukta-m0-p15-v362
-[harmony](sāmarasye) [arisen](pravṛtte) [api](api) [knowledge-melting-mark](jñānamelāpalakṣaṇe)
+sāmarasye-in-harmony pravṛtte'pi-though-proceeding jñānamelāpalakṣaṇe-marked-by-knowledge-union
 
 ## mukta-m0-p15-v363
-[therefore](ataḥ) [action](kriyāṃ) [without](vinā) [their](teṣāṃ) [hi](hi) [removal](nirharaṇaṃ) [becomes](bhavet)
+ataḥ-therefore kriyāṃ-action vinā-without teṣāṃ-their hi-indeed nirharaṇaṃ-removal bhavet-would-be
 
 ## mukta-m0-p15-v364
-[enough](alaṃ) [grasping-proceeding](grāsapravṛttena) [action-immersion](kriyāveśena) [truly](tattvataḥ)
+alaṃ-enough grāsapravṛttena-with-devouring-action kriyāveśena-by-immersion-in-action tattvataḥ-in-truth
 
 ## mukta-m0-p15-v365
-[rudreshvari-maya](raudreśvarīmayaḥ) [sphere](sphāraḥ) [supreme-grace-stage](parānugrahabhūmikaḥ)
+raudreśvarīmayaḥ-made-of-raudreśvarī sphāraḥ-expanse parānugrahabhūmikaḥ-ground-of-supreme-grace
 
 ## mukta-m0-p15-v366
-[without-impressions](nissaṃskāra) [desire-self](prakāmātmā) [supreme-power](parāśaktiḥ) [proceeds](pravartate)
+nissaṃskāraprakāmātmā-nature-of-desire-free-from-impressions parāśaktiḥ-supreme-power pravartate-proceeds
 
 ## mukta-m0-p15-v367
-[unveiledness](nirāvaraṇatā) [because](yasmāt) [therefore](ataḥ) [arises](sañjāyate) [clearly](sphuṭam)
+nirāvaraṇatā-uncoveredness yasmāt-because ataḥ-therefore sañjāyate-arises sphuṭam-clearly
 
 ## mukta-m0-p15-v368
-[stair-succession-form](sopānakramarūpeṇa) [sixty-four](catuṣṣaṣṭiḥ) [determined](nirūpitāḥ)
+sopānakramarūpeṇa-in-stair-like-progression catuṣṣaṣṭiḥ-sixty-four nirūpitāḥ-determined
 
 ## mukta-m0-p15-v369
-[consciousness-reflection-self](cidvimarśasvarūpeṇa) [forceful-cooking](haṭhapākena) [melting](gālanam)
+cidvimarśasvarūpeṇa-by-nature-of-consciousness-reflection haṭhapākena-by-forceful-ripening gālanam-melting
 
 ## mukta-m0-p15-v370
-[there](tatra) [rudreshvari-form](raudreśvarīrūpaṃ) [first](prathamaṃ) [sixteen-self](ṣoḍaśātmanaḥ)
+tatra-there raudreśvarīrūpaṃ-form-of-raudreśvarī prathamaṃ-first ṣoḍaśātmanaḥ-of-sixteen-fold
 
 ## mukta-m0-p15-v371
-[unveiledness](nirāvaraṇatāṃ) [to-lead](netuṃ) [proceeds](pravṛttaṃ) [consciousness-reflection](cidvimarśataḥ)
+nirāvaraṇatāṃ-uncoveredness netuṃ-to-lead pravṛttaṃ-proceeding cidvimarśataḥ-from-consciousness-reflection
 
 ## mukta-m0-p15-v372
-[ego](ahaṅkāreṇa) [accomplishment](siddhatvaṃ) [resorting](śritvā) [that-ray](tattanmarīcinām)
+ahaṅkāreṇa-by-ego siddhatvaṃ-accomplishment śritvā-having-taken tattanmarīcinām-of-those-rays
 
 ## mukta-m0-p15-v373
-[entering](āviśya) [object-impression-wheel](meyasaṃskāracakraṃ) [there](tatra) [dissolves](pralīyate)
+āviśya-entering meyasaṃskāracakraṃ-circle-of-object-impressions tatra-there pralīyate-dissolves
 
 ## mukta-m0-p15-v374
-[mental-impression-wheel](mānasaṃskāracakrasya) [return-succession-self](pratyāvṛttikramātmanaḥ)
+mānasaṃskāracakrasya-of-circle-of-mental-impressions pratyāvṛttikramātmanaḥ-by-return-progression
 
 ## mukta-m0-p15-v375
-[thinking-protection-dharma](mananatrāṇadharmābhyāṃ) [mantra-accomplished-self](mantrasiddhamayātmatām)
+mananatrāṇadharmābhyāṃ-by-contemplation-and-protection mantrasiddhamayātmatām-nature-of-mantra-accomplishment

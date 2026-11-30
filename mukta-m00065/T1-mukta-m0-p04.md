@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p04-v76
-[sthaṇḍile](sthaṇḍile) [maṇḍale](maṇḍale) [pūjya](pūjya) [syāt](syāt) [dīkṣā](dīkṣā)+[sthāpana](sthāpana)+[ādike](ādike)
+[on-ground](sthaṇḍile) [circle](maṇḍale) [worship](pūjya) [initiation-establishment-etc](syāddīkṣāsthāpanādike)
 
 ## mukta-m0-p04-v77
-[prabhu](prabhu)+[māna](māna)+[pradaṃ](pradaṃ) [śāṅkhaṃ](śāṅkhaṃ) [sainya](sainya)+[chinna](chinna)+[agadaṃta](agadaṃta)+[jam](jam)
+[lord-honoring](prabhumānapradaṃ) [conch](śāṅkhaṃ) [army-cut-tusk-born](sainyacchinnāgadantajam)
 
 ## mukta-m0-p04-v78
-[aṇimā](aṇimā)+[ādi](ādi)+[nṛkulya](nṛkulya)+[utthaṃ](utthaṃ) [anyonya](anyonya)+[abda](abda)+[ardhataḥ](ardhataḥ) [sadā](sadā)
+[atom-etc-kingly-born](aṇimādinṛkulyottham) [mutual-half-month](anyonyabdārdhataḥ) [always](sadā)
 
 ## mukta-m0-p04-v79
-[śāli](śāli)+[piṣṭa](piṣṭa)+[udbhavaṃ](udbhavaṃ) [puṣṭyai](puṣṭyai) [ṣāṣṭikaṃ](ṣāṣṭikaṃ) [puṣṭi](puṣṭi)+[vardhanaṃ](vardhanaṃ)
+[rice-flour-born](śālipiṣṭodbhavaṃ) [nourishment](puṣṭyai) [sixty-day-rice](ṣāṣṭikaṃ) [nourishment-increasing](puṣṭivardhanam)
 
 ## mukta-m0-p04-v80
-[ripu](ripu)+[bheda](bheda)+[karaṃ](karaṃ) [maudgaṃ](maudgaṃ) [strī](strī)+[daṃ](daṃ) [śyāmāka](śyāmāka)+[sambhavam](sambhavam)
+[enemy-splitting](ripubhedakaraṃ) [mung-born](maudgaṃ) [woman-giving](strīdaṃ) [shyamaka-born](śyāmākasambhavam)
 
 ## mukta-m0-p04-v81
-[sukha](sukha)+[kṛt](kṛt) [nāvanītaṃ](nāvanītaṃ) [tu](tu) [gomayaṃ](gomayaṃ) [roga](roga)+[nāśanaṃ](nāśanaṃ)
+[pleasure-making](sukhakṛnnāvanītaṃ) [but](tu) [cow-dung](gomayaṃ) [disease-destroying](roganāśanam)
 
 ## mukta-m0-p04-v82
-[nānā](nānā)+[phala](phala)+[udbhavaṃ](udbhavaṃ) [liṅgaṃ](liṅgaṃ) [nānā](nānā)+[kāma](kāma)+[pradāyakaṃ](pradāyakaṃ)
+[various-fruit-born](nānāphalodbhavaṃ) [linga](liṅgaṃ) [various-desire-giving](nānākāmapradāyakam)
 
 ## mukta-m0-p04-v83
-[uccāṭane](uccāṭane) [tu](tu) [pāṃśavyaṃ](pāṃśavyaṃ) [maulaṃ](maulaṃ) [śatru](śatru)+[kṣaya](kṣaya)+[āvaham](āvaham)
+[for-uprooting](uccāṭane) [dust-born](tu+pāṃśavyaṃ) [root](maulaṃ) [enemy-destruction-bringing](śatrukṣayāvaham)
 
 ## mukta-m0-p04-v84
-[pura](pura)+[kṣobha](kṣobha)+[karaṃ](karaṃ) [pauraṃ](pauraṃ) [rāmaṭhaṃ](rāmaṭhaṃ) [ca](ca) [ugrya](ugrya)+[kārakaṃ](kārakaṃ)
+[city-agitating](purakṣobhakaraṃ) [citizen](pauraṃ) [asafoetida](rāmaṭhaṃ) [harshness-making](caugryakārakam)
 
 ## mukta-m0-p04-v85
-[mṛt](mṛt)+[bimba](bimba)+[udbhavaṃ](udbhavaṃ) [iṣṭa](iṣṭa)+[arthaṃ](arthaṃ) [lepāt](lepāt) [syuḥ](syuḥ) [sarva](sarva)+[saṃpadaḥ](saṃpadaḥ)
+[clay-image-born](mṛdbimbodbhavam) [desired-aim](iṣṭārthaṃ) [anointing](lepātsyuḥ) [all-prosperities](sarvasaṃpadaḥ)
 
 ## mukta-m0-p04-v86
-[tāvat](tāvat)+[kālaṃ](kālaṃ) [tu](tu) [saṃpūya](saṃpūya) [visṛjya](visṛjya) [tāni](tāni) [ke](ke) [kṣipet](kṣipet)
+[so-long](tāvatkāla) [tu](tu) [worship](saṃpūya) [releasing](visṛjya) [those](tāni) [who](ke) [throws](kṣipet)
 
 ## mukta-m0-p04-v87
-[niṣkvāthya](niṣkvāthya) [paṭa](paṭa)+[mālepya](mālepya) [saṃśoṣya](saṃśoṣya) [pāri](pāri)+[mārjya](mārjya) [ca](ca)
+[boiling](niṣkvāthya) [cloth](paṭam) [anointing](ālepya) [drying](saṃśoṣya) [wiping](pārimārjya) [and](ca)
 
 ## mukta-m0-p04-v88
-[dhātu](dhātu)+[bilva](bilva)+[rasaiḥ](rasaiḥ) [lekhyaṃ](lekhyaṃ) [tridhā](tridhā) [liṅgaṃ](liṅgaṃ) [paṭa](paṭa)+[ādike](ādike)
+[metal-bilva-juice](dhātubilvarasair) [writing](lekhyaṃ) [threefold](tridhā) [linga](liṅgaṃ) [cloth-etc](paṭādike)
 
 ## mukta-m0-p04-v89
-[bala](bala)+[saṃvartanī](saṃvartanī)+[icchāyāḥ](icchāyāḥ) [dṛṣṭi](dṛṣṭi) [bhāva](bhāva)+[āśritā](āśritā) [sadā](sadā)
+[strength-revolution-desire](balasaṃvartanīcchāyā) [sight](dṛṣṭi) [being](bhāvāśritā) [always](sadā)
 
 ## mukta-m0-p04-v90
-[karuṇā](karuṇā) [adbhuta](adbhuta) [śāntāḥ](śāntāḥ) [ca](ca) [nava](nava)+[bhāva](bhāva)+[ātmikāḥ](ātmikāḥ) [kvacit](kvacit)
+[compassionate](karuṇā) [wonderful](dbhuta) [peaceful](śāntāśca) [nine-emotion-souled](navabhāvātmikāḥ) [sometimes](kvacit)
 
 ## mukta-m0-p04-v91
-[svecchayā](svecchayā) [pūjayet](pūjayet) [etan](etan) [mṛnmayāni](mṛnmayāni) [ucyate](ucyate) [adhunā](adhunā)
+[by-own-will](svecchayā) [worship](pūjayed) [this](etan) [clay-made](mṛnmayāny) [called](ucyate) [now](adhunā)
 
 ## mukta-m0-p04-v92
-[sadyaḥ](sadyaḥ)+[mantreṇa](mantreṇa) [ca](ca) [āpakvaṃ](āpakvaṃ) [kramāt](kramāt) [nava](nava)+[kara](kara)+[ādikaṃ](ādikaṃ)
+[immediate-mantra](sadyomantreṇa) [and](ca) [unripe](apakvaṃ) [gradually-nine-hand-etc](kramānnavakarādikam)
 
 ## mukta-m0-p04-v93
-[dvija](dvija)+[ādi](ādi)+[jātibhiḥ](jātibhiḥ) [mṛdbhiḥ](mṛdbhiḥ) [avyakta](avyakta)+[ādi](ādi) [ca](ca) [kāmataḥ](kāmataḥ)
+[brahmin-etc-born-castes](dvijādijātibhiḥ) [clays](mṛdbhiḥ) [unmanifest-etc](avyaktādi) [by-desire](ca+kāmataḥ)
 
 ## mukta-m0-p04-v94
-[vāpī](vāpī)+[kūpa](kūpa)+[taḍāgeṣu](taḍāgeṣu) [dīrghikāyāḥ](dīrghikāyāḥ) [samāharet](samāharet)
+[in-wells-tanks-pools](vāpīkūpataḍāgeṣu) [from-pond](dīrghikāyāḥ) [collect](samāharet)
 
 ## mukta-m0-p04-v95
-[puṣṭyai](puṣṭyai) [triloha](triloha)+[garbhaṃ](garbhaṃ) [ca](ca) [dhana](dhana)+[koṣa](koṣa)+[vivṛddhaye](vivṛddhaye)
+[for-nourishment](puṣṭyai) [three-metal-womb](trilohagarbhaṃ) [ca](ca) [for-treasury-increase](dhanakoṣavivṛddhaye)
 
 ## mukta-m0-p04-v96
-[vāmā](vāmā)+[ākhyena](ākhyena) [citāṃ](citāṃ) [kṛtvā](kṛtvā) [ghoreṇa](ghoreṇa) [paridāhya](paridāhya) [ca](ca)
+[by-vama](vāmākhyena) [pyre](citāṃ) [making](kṛtvā) [fierce](ghoreṇa) [burning](paridāhya) [ca](ca)
 
 ## mukta-m0-p04-v97
-[īśānena](īśānena) [gṛhītvā](gṛhītvā) [tu](tu) [tataḥ](tataḥ) [saṃskṛtya](saṃskṛtya) [pūjayet](pūjayet)
+[by-ishana](īśānena) [taking](gṛhītvā) [tu](tu) [then](tataḥ) [purifying](saṃskṛtya) [worship](pūjayet)
 
 ## mukta-m0-p04-v98
-[sarja](sarja) [hiṅgu](hiṅgu) [puraṃ](puraṃ)+[bola](bola) [matasī](matasī)+[tailaṃ](tailaṃ) [eva](eva) [ca](ca)
+[sarja-hing-puram-bola](sarjahiṅgupuraṃbola) [mata-seed-oil](matasītailameva) [ca](ca)
 
 ## mukta-m0-p04-v99
-[mṛdi](mṛdi) [kṣiptvā](kṣiptvā) [vyavasthāpya](vyavasthāpya) [māsaṃ](māsaṃ) [tāṃ](tāṃ) [parimṛdya](parimṛdya) [ca](ca)
+[in-clay](mṛdi) [throwing](kṣiptvā) [arranging](vyavasthāpya) [month](māsaṃ) [that](tāṃ) [rubbing](parimṛdya) [ca](ca)
 
 ## mukta-m0-p04-v100
-[śaṇa](śaṇa)+[tatva](tatva)+[nvitaṃ](nvitaṃ) [katvā](katvā) [mṛnmayaṃ](mṛnmayaṃ) [ghaṭayet](ghaṭayet) [śubham](śubham)
+[hemp-fiber-included](śaṇatatvanvitaṃ) [making](katvā) [clay-made](mṛnmayaṃ) [fashion](ghaṭayec) [auspicious](chubham)
