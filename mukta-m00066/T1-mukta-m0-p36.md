@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-not-anything-know lord-awaken-awaken
+[not](na) [anything](kiṃcidapi) [know](jānāmi) [lord](nātha) [teach](bodhaya) [teach](bodhaya)
 
 ## mukta-m0-p36-v877
-this bliss-cause for-welfare-linga to-Shambhu
+[this](etat) [happiness-cause](saukhya+nidānāya) [well-being-sign](svasti+liṃgāya) [to-śambhu](śaṃbhave)
 
 ## mukta-m0-p36-v878
-offering-to-Shiva-this be-again again-be offering-to-Shiva
+[śiva-offering](śivārpaṇam) [this](idam) [may-be](bhūyāt) [again](punaḥ) [may-be](astu) [śiva-offering](śivārpaṇam)
 
 ## mukta-m0-p36-v879
-withered lotus-stalk and garland-like his chest
+[withered](mlānā) [lotus-stalk](padma+mṛṇālī) [like](iva) [garland](mālikā) [his](asya) [chest](vakṣasi)
 
 ## mukta-m0-p36-v880
-merged-merged-letter then slow-slow-letter again
+[absorbed](līna) [absorbed](līna) [syllable](akṣaraṃ) [afterwards](paścāt) [slow](manda) [slow](manda) [syllable](akṣaraṃ) [again](punaḥ)
 
 ## mukta-m0-p36-v881
-such-etc-quality-messenger six-offering great-festival
+[thus](evam) [etc](ādi) [qualities](guṇa) [messenger](dūtyāḥ) [sixth-offering](ṣaḍāhuti) [great-festival](mahotsave)
 
 ## mukta-m0-p36-v882
-sixth-six-taste-endowed many-food-giving
+[six](ṣaṣṭhi) [six-tastes](ṣaḍrasa) [endowed](saṃpannā) [many-foods](bahubhojana) [giving](dāyinī)
 
 ## mukta-m0-p36-v883
-six-limb-deity form all-water-doers
+[six-limbs](ṣaḍaṃga) [deities](devatā) [form](rūpā) [always](sarvadā) [to-be-done](kriyatām) [by-immortals](budhaiḥ)
 
 ## mukta-m0-p36-v884
-heroine's and opening bliss-rest proceeds
+[of-heroine](nāyikāyāḥ) [and](ca) [opening](vidṛtyā) [pleasure-rest](sukha+śrāṃtiḥ) [proceeds](pravartate)
 
 ## mukta-m0-p36-v885
-sugar-nectar-mixed purity-soup-seasoned
+[sugar](śarkarā) [nectar](amṛta) [mixed](saṃmiśraṃ) [pure](śuddhi) [soup](yūṣa) [with](sanādhitam)
 
 ## mukta-m0-p36-v886
-self-that-remainder and drink devotion-burden-bowed
+[himself](svayaṃ) [that](tad) [remainder](avaśiṣṭaṃ) [and](ca) [drink](pibet) [devotion](bhakti) [with-reverence](bharānataḥ)
 
 ## mukta-m0-p36-v887
-mantra and Ananda-deva hundred-thousand-times
+[mantra](maṃtraṃ) [and](ca) [of-ānandadeva](ānaṃdadevasya) [hundred-times](śataśaḥ) [or](vā) [thousand-times](sahasraśaḥ)
 
 ## mukta-m0-p36-v888
-unfit-instrument chant deity-curse-obtain
+[unfit](ayukta) [yantra](yaṃtraḥ) [chant](prajaped) [deity-curse](devatā+śāpam) [obtain](āpnuyāt)
 
 ## mukta-m0-p36-v889
-thus chanted supreme-bliss-form linga-Maheshvara
+[thus](evaṃ) [chanted](japte) [supreme-bliss-form](parānaṃda+rūpi) [liṅga](liṃga) [great-lord](maheśvaraḥ)
 
 ## mukta-m0-p36-v890
-as-long-chants hero-this messenger-rest cause
+[as-long-as](yāvat) [chants](japati) [hero](vīraḥ) [this](ayaṃ) [messenger-rest](dūti+viśrāṃti) [for-cause](hetave)
 
 ## mukta-m0-p36-v891
-thus gradually rest gone messenger-body
+[thus](iththaṃ) [by-stages](krameṇa) [rest](viśrāṃtiṃ) [having-gone](gatāyāṃ) [messenger-body](dūtikā+tanau)
 
 ## mukta-m0-p36-v892
-moon-crescent-purpose glue elevated moon-moonlight
+[moon-crescent](caṃdrarekhā) [for](arthāṃ) [guli](gulinā) [raised](pronnatā) [moon-moonlight](caṃdra+caṃdrikā)
 
 ## mukta-m0-p36-v893
-flax flower-like triangle-form gone
+[atasī](atasī) [flower-like](puṣpa+saṃkāśā) [triangle-form](trikoṇa+ākāratāṃ) [gone](gatā)
 
 ## mukta-m0-p36-v894
-long-flowing also lord-one arranged-thumb kisses
+[long-flowing](ciradravā) [also](api) [lord](nātha) [one](eka) [arranged](kluptaiḥ) [thumb](aṃguṣṭha) [kisses](cuṃbanaiḥ)
 
 ## mukta-m0-p36-v895
-navel-slap falls buttock hand-massage
+[navel](nābhai) [slap](capeṭa) [falling](patanaiḥ) [buttocks](nitaṃbe) [hand-rubbing](hasta+mardanaiḥ)
 
 ## mukta-m0-p36-v896
-own-juice flowing indeed heroine-moon-moonlight
+[own](nijaṃ) [essence](rasaṃ) [flowing](sravaṃtyā) [eva](eva) [heroine](nāyikā) [moon-moonlight](caṃdra+caṃdrikā)
 
 ## mukta-m0-p36-v897
-flour-wine-delight arrow-flower-abundant-radiance
+[flour-wine](paiṣṭi+madya) [equal-fragrance](samāmodaṃ) [arrow-flower](bāṇa+puṣpa) [abundant-radiance](ulbaṇa+dyuti)
 
 ## mukta-m0-p36-v898
-attainment-accomplishment-procreation all-lordship-named-speech
+[attainment](prāpti) [success](siddhi) [procreation](prajananaṃ) [all-powers](sarvaiśvarya) [named](ākhya) [speech](vāṅmayam)
 
 ## mukta-m0-p36-v899
-all-disease-pacifying light-cool-pure
+[all-diseases](samasta+vyādhi) [pacifying](śamanaṃ) [light](laghu) [cool](śītala) [pure](nirmalam)
 
 ## mukta-m0-p36-v900
-then-chanted mantra and Palamba-presiding-deity
+[then](tadā) [chanted](japeditaṃ) [mantra](maṃtraṃ) [ca](ca) [palāmbā](palāṃbā) [presiding-deity](adhidaivatam)
