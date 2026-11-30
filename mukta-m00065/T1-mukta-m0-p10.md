@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p10-v226
-[prāvrājya](prāvrājyānnaśyate) [pūrvaṃ](pūrvaṃ) [strīyogāt](strīyogādaparaṃ) [tathā](tathā)
+prāvrājyāt-from-renunciation naśyate-is-destroyed pūrvaṃ-first strīyogāt-from-union-with-woman aparaṃ-later tathā-so
 
 ## mukta-m0-p10-v227
-[trikarṇottha](trikarṇotthāstrikarṇāśca) [trikapānātma](trikapānātma) [karṇakā](karṇakā)
+trikarṇa-otthāḥ-three-eared-born trikarṇāḥ-three-eared ca-and trikapāna-ātma-three-skulled-self karṇakā-ear-born
 
 ## mukta-m0-p10-v228
-[bhasmāṅkura](bhasmāṅkurastu) [katthostha](katthosthastatsutāḥ) [kauśika](kauśikādayaḥ)
+bhasmāṅkuraḥ-ash-sprout tu-indeed kattha-osthaḥ-praiser-of-lips tatsutāḥ-his-sons kauśika-ādayaḥ-kuśika-and-others
 
 ## mukta-m0-p10-v229
-[rāṣṭrakṣaya](rāṣṭrakṣayakarā) [hyete](hyete) [paṣāṇḍinaḥ](paṣāṇḍino) [narāḥ](narāḥ)
+rāṣṭra-kṣaya-karāḥ-kingdom-destroying hyete-these-are ye-ca-those-also paṣāṇḍinaḥ-heretics narāḥ-men
 
 ## mukta-m0-p10-v230
-[śāstrāvalokana](śāstrāvalokanādeva) [caṇḍeśa](caṇḍeśastasya) [śāsaka](śāsakaḥ)
+śāstra-avalokanāt-from-scripture-observation deva-caṇḍeśaḥ-lord-caṇḍeśa tasya-his śāsakaḥ-ruler
 
 ## mukta-m0-p10-v231
-[naraka](narakaṃ) [sadyaḥ](sadyo) [yājñika](yājñikaiḥ) [saha](saha) [daiśika](daiśikaḥ)
+sa-he yāti-goes narakaṃ-hell sadyo-immediately yājñikaiḥ-with-sacrificers saha-with daiśikaḥ-teacher
 
 ## mukta-m0-p10-v232
-[ācaraṇa](ācaraṇānnityamācārya) [iti](iti) [kīrtyate](kīrtyate)
+teṣām-their ācaraṇāt-from-conduct nityam-always ācārya-teacher iti-thus kīrtyate-is-called
 
 ## mukta-m0-p10-v233
-[mānavī](mānavīṃ) [buddhi](buddhiṃ) [kārayet](kārayeddaiśikaṃ) [prati](prati)
+tasmāt-therefore na-not mānavīṃ-human buddhiṃ-intellect kārayet-should-make daiśikaṃ-teacher prati-toward
 
 ## mukta-m0-p10-v234
-[pañcavaktra](pañcavaktrāṇi) [devasya](devasya) [pañcāgama](pañcāgamavivṛddhaye)
+pañca-vaktrāṇi-five-faces devasya-of-the-god pañca-āgama-vivṛddhaye-for-five-āgama-growth
 
 ## mukta-m0-p10-v235
-[dīpta](dīptaṃ) [sūkṣma](sūkṣmaṃ) [sāhasra](sāhasramaṃśuma) [tsuprabha](tsuprabhaṃ) [daśa](daśa)
+dīptaṃ-shining sūkṣmaṃ-subtle ca-and sāhasraṃ-thousand aṃśuma-ray tsuprabhaṃ-very-bright daśa-ten
 
 ## mukta-m0-p10-v236
-[vijaya](vijayaṃ) [pāramaiśvarya](pāramaiśvaryaṃ) [niśvāsodgīta](niśvāsodgītasaṃjñakam)
+vijayaṃ-victory pāramaiśvaryaṃ-supreme-lordship niśvāsa-udgīta-saṃjñakam-named-exhalation-chant
 
 ## mukta-m0-p10-v237
-[narasiṃha](narasiṃhaṃ) [candrahāsa](candrahāsaṃ) [vīra](vīraṃ) [svāyambhu](svāyambhurauravam)
+narasiṃhaṃ-narasiṃha candrahāsaṃ-moon-smile vīraṃ-hero svāyambhu-rauravam-svāyambhu-raurava
 
 ## mukta-m0-p10-v238
-[rudrabheda](rudrabhedāḥ) [samākhyātā](samākhyātā) [daśāṣṭādaśa](daśāṣṭādaśa) [ūrdhvaga](cordhvagāḥ)
+rudra-bhedāḥ-rudra-types samākhyātāḥ-declared daśa-aṣṭādaśa-ten-eighteen ca-and ūrdhvagāḥ-upward-going
 
 ## mukta-m0-p10-v239
-[pañcabhūta](pañcabhūta) [vibhāga](vibhāgaṃ) [śūnyabheda](śūnyabheda) [vinirṇaya](vinirṇayam)
+pañca-bhūta-vibhāgaṃ-five-element-division ca-and śūnya-bheda-vinirṇayam-void-difference-determination
 
 ## mukta-m0-p10-v240
-[kamboja](kambojaṃ) [kambala](kambalaṃ) [kaṅka](kaṅkaṃ) [kālakuṇḍa](kālakuṇḍaṃ) [kaṭāhaka](kaṭāhakam)
+kambojaṃ-kamboja kambalaṃ-kambala kaṅkaṃ-kaṅka kālakuṇḍaṃ-kālakuṇḍa kaṭāhakam-kaṭāhaka
 
 ## mukta-m0-p10-v241
-[gāruḍa](gāruḍasya) [bhedā](tvime) [bhedā](bhedā) [aṣṭāviṃśati](aṣṭāviṃśatirīritāḥ)
+gāruḍasya-of-garuḍa ime-these bhedāḥ-types aṣṭāviṃśatiḥ-twenty-eight īritāḥ-declared
 
 ## mukta-m0-p10-v242
-[asitāṅga](asitāṅgaṃ) [ruru](ruruṃ) [kapālīśa](kapālīśaṃ) [samuccaya](samuccayam)
+asitāṅgaṃ-asitāṅga ruruṃ-ruru caiva-and-indeed kapālīśaṃ-kapālīśa samuccayam-collection
 
 ## mukta-m0-p10-v243
-[bhīmāṅga](bhīmāṅgaṃ) [ḍāmarārāva](ḍāmarārāvaṃ) [bhīma](bhīmaṃ) [vetālamardaka](vetālamardakam)
+bhīmāṅgaṃ-bhīmāṅga ḍāmarārāvaṃ-ḍāmarārāva bhīmaṃ-bhīma vetālamardakam-vetāla-crusher
 
 ## mukta-m0-p10-v244
-[triśira](triśiraṃ) [caikapāda](caikapādaṃ) [tu](tu) [siddhayogeśvarīmatam](siddhayogeśvarīmatam)
+triśiraṃ-triśira ca-and eka-pādaṃ-eka-pāda tu-indeed siddha-yogeśvarī-matam-siddha-yogeśvarī-opinion
 
 ## mukta-m0-p10-v245
-[viśvarikaṇṭha](viśvarikaṇṭha) [saṅkoca](saṅkocaṃ) [tilakodyāna](tilakodyānabhairavam)
+viśvarikaṇṭha-viśvarikaṇṭha saṅkocaṃ-saṅkoca tilakodyāna-bhairavam-tilakodyāna-bhairava
 
 ## mukta-m0-p10-v246
-[catuḥṣaṣṭi](catuḥ) [ṣaṣṭipramāṇa](ṣaṣṭipramāṇāni) [dakṣiṇāsya](dakṣiṇāsyādbhavāni) [ca](ca)
+catuḥ-ṣaṣṭi-pramāṇāni-sixty-four-measures dakṣiṇāsya-āt-from-southern-face bhavāni-born ca-and
 
 ## mukta-m0-p10-v247
-[karapūjā](karapūjāvidhānaṃ) [tu](tu) [vīṇātantra](vīṇātantraṃ) [taduttara](taduttaram)
+kara-pūjā-vidhānaṃ-hand-worship-rite tu-indeed vīṇā-tantraṃ-vīṇā-tantra tad-uttaram-that-after
 
 ## mukta-m0-p10-v248
-[siddhanityodaya](siddhanityodayaṃ) [jyeṣṭha](jyeṣṭhaṃ) [cintāmaṇimahodaya](cintāmaṇimahodayam)
+siddha-nitya-udayaṃ-siddha-eternal-rise jyeṣṭhaṃ-jyeṣṭha cintāmaṇi-mahodayam-cintāmaṇi-great-rise
 
 ## mukta-m0-p10-v249
-[ānandarudrabhadra](ānandarudrabhadrākhyaṃ) [kiṅkara](kiṅkaraṃ) [kiṅkarānuga](kiṅkarānugam)
+ānanda-rudra-bhadra-ākhyaṃ-ānanda-rudra-bhadra-named kiṅkaraṃ-kiṅkara kiṅkara-anugam-kiṅkara-follower
 
 ## mukta-m0-p10-v250
-[vāmada](vāmadaṃ) [vāmadevokta](vāmadevoktaṃ) [caturviṃśatibhedaga](caturviṃśatibhedagam)
+vāmadaṃ-vāmada vāmadeva-uktaṃ-vāmadeva-spoken caturviṃśati-bhedagam-twenty-four-types-going
