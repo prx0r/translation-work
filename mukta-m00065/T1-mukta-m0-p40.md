@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p40-v976
-[gauṇaḥ](gauṇaḥ) [secondary](kṣetre) [in-temple](kṣetre) [or](athavā) [six-faced-with-extra](ṣaḍdorekavaktraḥ) [is-praised](praśasyate)
+[secondary](gauṇaḥ) [in-field](kṣetre) [or](athavā) [six-doreka-faced](ṣaḍdorekavaktraḥ) [praised](praśasyate)
 
 ## mukta-m0-p40-v977
-[in-order](yathākramaṃ) [always](sadā) [with-six](ṣaḍbhiḥ) [right-and-left-hands](dakṣiṇottarapāṇibhiḥ)
+[according-to-order](yathākramaṃ) [always](sadā) [with-six](ṣaḍbhiḥ) [right-left-hands](dakṣiṇottarapāṇibhiḥ)
 
 ## mukta-m0-p40-v978
-[bearing](bibhrat) [śakti](śaktiṃ) [in-hand](kare) [right](yāmye) [peacock](tāmracūḍaṃ) [and](tathā) [other](itare)
+[bearing-power](bibhrachaktiṃ) [in-hand](kare) [right](yāmye) [copper-crested](tāmracūḍaṃ) [and-other](tathetare)
 
 ## mukta-m0-p40-v979
-[mounted-on-peacock](śikhyārūḍhaḥ) [but](tu) [śiva](śārvaḥ) [this](ayaṃ) [adorned-with-all-ornaments](sarvālaṅkārabhaṣitaḥ)
+[peacock-mounted](śikhyārūḍhaḥ) [but](tu) [śarva-this](śārvo'yaṃ) [all-ornament-spoken](sarvālaṅkārabhaṣitaḥ)
 
 ## mukta-m0-p40-v980
-[stone](śilā) [gold](hema) [etc](ādi) [with-metals](lohaiḥ) [or](vā) [bull](vṛṣaṃ) [should-make](kuryāt) [as-desired](yathepsitam)
+[stone-gold-etc-metals](śilāhemādilohaiḥ) [or](vā) [bull](vṛṣaṃ) [should-make](kuryāt) [as-desired](yathepsitam)
 
 ## mukta-m0-p40-v981
-[in-common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [by-context](prastāvāt) [prescribed](vihitaḥ) [bull](vṛṣaḥ)
+[in-common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [from-context](prastāvāt) [prescribed](vihito) [bull](vṛṣaḥ)
 
 ## mukta-m0-p40-v982
-[liṅga](liṅga) [three-parts](trayaṃśa) [minus](ujhitaḥ) [should-be-made](kāryaḥ) [that](tat) [twice-height](dvirāyati) [image](vigrahaḥ)
+[liṅga-third-part-omitted](liṅgatryaṃśojhitaḥ) [to-be-made](kāryaḥ) [that-double-āyati-figure](taddvirāyativigrahaḥ)
 
 ## mukta-m0-p40-v983
-[auspicious](śubha) [opened](unmolita) [eye](dṛg) [mark](lakṣma) [liṅga](liṅga) [top](mastaka) [top](mastakaḥ)
+[auspicious-opened-eye-mark](śubhonmolitadṛglakṣma) [liṅga-head-head](liṅgamastakamastakaḥ)
 
 ## mukta-m0-p40-v984
-[from-length](dairghyāt) [square](caturaśa) [etc](utyaśa) [finger](aṅgulaṃ) [by-that](tena) [measurement](kalpanam)
+[from-length](dairghyāt) [square-etc-portion](caturaśotyaśāḥ) [finger](aṅgulaṃ) [by-that](tena) [planning](kalpanam)
 
 ## mukta-m0-p40-v985
-[eight](aṣṭa) [eye](netra) [width](pṛthutvaṃ) [should-be](syāt) [high](proccaiḥ) [that](tat) [face](vaktra) [length](dīrghatā)
+[eight-eye-breadth](aṣṭanetrapṛthutvaṃ) [may-be](syāt) [high](proccaiḥ) [that-face-length](tadvaktradīrghatā)
 
 ## mukta-m0-p40-v986
-[string](tantri) [part](bhāgaṃ) [but](tu) [star](tārā) [should-be](syāt) [light](jyotiḥ) [that](tat) [fifth](pañcama) [part](aṃśataḥ)
+[string-portion](tantribhāgaṃ) [but](tu) [star](tārā) [may-be](syāt) [light](jyotiḥ) [that-fifth-part](tatpañcamāṃśataḥ)
 
 ## mukta-m0-p40-v987
-[nose](nāsā) [finger](aṅgula) [measure](pramā) [round](vṛttā) [two-eyes](dvinetraṃ) [hollow](śuṣira) [inside](antaram)
+[nose-finger-measure-round](nāsāṅgulapramāvṛttā) [two-eye](dvinetraṃ) [hollow-end](śuṣirāntaram)
 
 ## mukta-m0-p40-v988
-[five](pañca) [eye](netraṃ) [but](tu) [width](vistāraṃ) [that](tat) [above](ūrdhva) [but](tu) [increases](vivardhate)
+[five-eye](pañcanetraṃ) [but](tu) [breadth](vistāraṃ) [that-above](tadūrdhva) [but](tu) [increases](vivardhate)
 
 ## mukta-m0-p40-v989
-[four-eyes](caturnetra) [both](ubhayoḥ) [sides](pārśve) [face](vaktra) [measure](mānaṃ) [but](tu) [joined](sandhitaḥ)
+[four-eye-both](caturnetrobhayoḥ) [side](pārśve) [face-measure](vaktramānaṃ) [but](tu) [joined](sandhitaḥ)
 
 ## mukta-m0-p40-v990
-[that](tat) [base](mūle) [seven](sapta) [width](vistāraṃ) [ear](karṇa) [base](mūla) [with](samanvitam)
+[that-root](tanmūle) [seven-breadth](saptavistāraṃ) [ear-root-endowed](karṇamūlasamanvitam)
 
 ## mukta-m0-p40-v991
-[finger](aṅgula) [half](ardha) [equal](samaṃ) [up-to](yāvat) [base](mūlaṃ) [five](pañcaka) [round](vartula)
+[finger-half-equal](aṅgulārdhasamaṃ) [until](yāvat) [root](mūlaṃ) [five-round](pañcakavartulam)
 
 ## mukta-m0-p40-v992
-[ear](karṇa) [from-base](mūlāt) [but](tu) [nose](nāsā) [half](ardhaṃ) [thread](sūtra) [smile](hāsa) [should-bring](annayet) [equal](samam)
+[from-ear-root](karṇamūlāt) [but](tu) [nose-half](nāsārdhaṃ) [thread-smile](sūtrahāsāt) [lead-equal](nayetsamam)
 
 ## mukta-m0-p40-v993
-[conch](śaṅkha) [base](mūla) [two-eyes](dvinetraṃ) [should-be](syāt) [as](yathā) [front](agre) [eye](netra) [foot](pādakam)
+[conch-root](śaṅkhamūla) [two-eye](dvinetraṃ) [may-be](syāt) [as-before](yathāgre) [eye-foot](netrapādakam)
 
 ## mukta-m0-p40-v994
-[side](pārśva) [mass](piṇḍī) [two-eyes](dvinetra) [half](ardhaṃ) [six-eyes](ṣaḍnetra) [front](agra) [back](avaṭuḥ) [remembered](smṛtaḥ)
+[side-lump](pārśvapiṇḍī) [two-eye-half](dvinetrārdhaṃ) [six-eye-front-tuft](ṣaḍnetrāgrāvaṭuḥ) [remembered](smṛtaḥ)
 
 ## mukta-m0-p40-v995
-[two-eyes](dvinetra) [height](ucchraya) [above](ūrdhvaṃ) [should-be](syāt) [round](vṛtta) [above](ūrdhvaṃ) [as](yathā) [becomes](bhavet)
+[two-eye-height-upward](dvinetrocchrayatordhvaṃ) [may-be](syāt) [round-upward](vṛttamūrdhvaṃ) [as](yathā) [becomes](bhavet)
 
 ## mukta-m0-p40-v996
-[joint](sandhi) [eye](netra) [more](adhikaḥ) [said](proktaḥ) [four-eyes](caturnetra) [calf](upajaṅghikā)
+[joint](sandhiḥ) [eye-excess](netrādhikaḥ) [spoken](proktaḥ) [four-eye-calf](caturnetropajaṅghikā)
 
 ## mukta-m0-p40-v997
-[ankle](gulpha) [half](ardhaṃ) [hoof](khurikā) [eye](netraṃ) [of-foot](pādasya) [from](āt) [measure](parimāṇataḥ)
+[ankle-half](gulphārdhaṃ) [hoof-eye](khurikānetraṃ) [of-foot](pādasya) [from-measure](parimāṇataḥ)
 
 ## mukta-m0-p40-v998
-[fourteen](caturdaśa) [etc](ādi) [that](tat) [speech](vaca) [three](tri) [minus](hīne) [and](ca) [calf](upajaṅghrikā)
+[fourteen-etc](caturdaśādi) [that-word](tadvaca) [three-less](trihīne) [and-calf](copajaṅghrikā)
 
 ## mukta-m0-p40-v999
-[six-eyes](ṣaḍnetra) [end](antaḥ) [thus](tathā) [to-be-known](jñeyā) [therefore](tasmāt) [should-be](syāt) [tail](puccha) [continuity](santatiḥ)
+[six-eye-end](ṣaḍnetrāntaḥ) [and-so](tathā) [to-be-known](jñeyā) [therefore](tasmāt) [may-be](syāt) [tail-continuity](pucchasantatiḥ)
 
 ## mukta-m0-p40-v1000
-[palm](tāla) [three](trayaṃ) [very-long](pradīrghaṃ) [should-be](syāt) [palm](tāla) [half](ardhaṃ) [hair](keśa) [collection](saṃhatiḥ)
+[three-palm](tālatrayaṃ) [very-long](pradīrghaṃ) [may-be](syāt) [palm-half](tālārdhaṃ) [hair-mass](keśasaṃhatiḥ)
