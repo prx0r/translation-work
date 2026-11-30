@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p34-v826
-hara-and bahurūpa-and tryambaka-and sureśvaraḥ
+[hara](haraḥ) [ca](ca) [bahurūpa](bahurūpaḥ) [ca](ca) [tryambaka](tryambakaḥ) [ca](ca) [sureśvara](sureśvaraḥ)
 
 ## mukta-m0-p34-v827
-sadyaḥ-prabhṛti-born two two likewise kuḍya-abja-united
+[sadyaḥ](sadyaḥ) [prabhṛtijau](prabhṛtijau) [dvau](dvau) [dvau](dvau) [tadvat+kuḍya+abja+saṃyutāḥ](tadvatkuḍyabjasaṃyutāḥ)
 
 ## mukta-m0-p34-v828
-vṛṣa-standing boon-givers kuṇḍī-śūla-paṅkaja-handed
+[vṛṣasthāḥ](vṛṣasthāḥ) [varadāḥ](varadāḥ) [kuṇḍī+śūla+paṅkaja+pāṇayaḥ](kuṇḍīśūlapaṅkajapāṇayaḥ)
 
 ## mukta-m0-p34-v829
-śaṅkha-cakra-bearing left remainder śānti-gadā-bearing
+[śaṅkhacakrabhṛtam](śaṅkhacakrabhṛtam) [vāme](vāme) [śeṣe](śeṣe) [śāntigadābhṛtam](śāntigadābhṛtam)
 
 ## mukta-m0-p34-v830
-śrīvatsa-kaustubha-chested broad-limbed broad-chested
+[śrīvatsakaustubhoraskam](śrīvatsakaustubhoraskam) [pīnāṅgam](pīnāṅgam) [pṛthuvakṣasam](pṛthuvakṣasam)
 
 ## mukta-m0-p34-v831
-pleasant-faced gentle all-ornament-adorned
+[prasannavadanam](prasannavadanam) [saumyam](saumyam) [sarvābharaṇabhūṣitam](sarvābharaṇabhūṣitam)
 
 ## mukta-m0-p34-v832
-śaṅkha-cakra-bearer in-work that-gentle-fiery-side-from
+[śaṅkhacakradhare](śaṅkhacakradhare) [kārye](kārye) [tatsaumyāgneyapārśvataḥ](tatsaumyāgneyapārśvataḥ)
 
 ## mukta-m0-p34-v833
-left-fearless-giving remainder śaṅkha-handed two-armed
+[vāme'bhayapradaṃ](vāme'bhayapradaṃ) [śeṣe](śeṣe) [śaṅkhahastaṃ](śaṅkhahastaṃ) [dvibhāhukam](dvibhāhukam)
 
 ## mukta-m0-p34-v834
-angry raised-hand-and temple-seated always considered
+[kruddhaḥ](kruddhaḥ) [udyatahastaḥ](udyatahastaḥ) [ca](ca) [prāsādasthaḥ](prāsādasthaḥ) [sadā](sadā) [mataḥ](mataḥ)
 
 ## mukta-m0-p34-v835
-bitten-lip angry Viṣṇu eight-armed considered
+[sandaṣṭauṣṭhapuṭaḥ](sandaṣṭauṣṭhapuṭaḥ) [kruddhaḥ](kruddhaḥ) [viṣṇuḥ](viṣṇuḥ) [aṣṭabhujaḥ](aṣṭabhujaḥ) [mataḥ](mataḥ)
 
 ## mukta-m0-p34-v836
-disc bow and sword and conch left-hand thus
+[cakram](cakram) [cāpam](cāpam) [ca](ca) [khetam](khetam) [ca](ca) [śaṅkham](śaṅkham) [vāmakare](vāmakare) [tathā](tathā)
 
 ## mukta-m0-p34-v837
-one-faced and four-faced and three-faced or in-Māyā opinion
+[ekāsyaḥ](ekāsyaḥ) [caturāsyaḥ](caturāsyaḥ) [ca](ca) [trimukhaḥ](trimukhaḥ) [vā](vā) [maye](maye) [mate](mate)
 
 ## mukta-m0-p34-v838
-that-three-part-expansion and tail-down seven-parts
+[tattryaṃśavistaram](tattryaṃśavistaram) [ca](ca) [eva](eva) [pucchaḥ](pucchaḥ) [adham](adham) [saptabhāgaśaḥ](saptabhāgaśaḥ)
 
 ## mukta-m0-p34-v839
-hands boar-near-placed feet belly-side-from
+[hastau](hastau) [kroḍasamīpasthau](kroḍasamīpasthau) [pādau](pādau) [jaṭharapārśvataḥ](jaṭharapārśvataḥ)
 
 ## mukta-m0-p34-v840
-half-aṅgula but that-eye twice-half-one-half-part
+[ardhāṅgulam](ardhāṅgulam) [tu](tu) [tat](tat) [netram](netram) [dvisārdhaikārdhabhāgataḥ](dvisārdhaikārdhabhāgataḥ)
 
 ## mukta-m0-p34-v841
-remainder rohita-like make fish-form-bearing lord
+[śeṣam](śeṣam) [rohitavat](rohitavat) [kuryāt](kuryāt) [matsyarūpadhare](matsyarūpadhare) [vibhau](vibhau)
 
 ## mukta-m0-p34-v842
-that-two-part-middle round digit-less but sides
+[taddvyaṃśamadhyataḥ](taddvyaṃśamadhyataḥ) [vṛttam](vṛttam) [kalāhīnam](kalāhīnam) [tu](tu) [pārśvayoḥ](pārśvayoḥ)
 
 ## mukta-m0-p34-v843
-double from-feet length neck head-joined
+[dviguṇam](dviguṇam) [pādataḥ](pādataḥ) [dairghyāt](dairghyāt) [grīvām](grīvām) [mastakasaṃyutām](mastakasaṃyutām)
 
 ## mukta-m0-p34-v844
-nose-eye-nail-ear-etc knowing tortoise turn
+[nāsākṣinakhakarṇādi](nāsākṣinakhakarṇādi) [jñātvā](jñātvā) [kūrmam](kūrmam) [vivartayet](vivartayet)
 
 ## mukta-m0-p34-v845
-jaws that-mouth-part and length seven-aṅgula considered
+[hanū](hanū) [tadvaktrabhāge](tadvaktrabhāge) [ca](ca) [dairghyāt](dairghyāt) [saptāṅgulau](saptāṅgulau) [matau](matau)
 
 ## mukta-m0-p34-v846
-tusks and three-aṅgula mouth white-ṛṣi-sprout-like
+[daṃṣṭre](daṃṣṭre) [ca](ca) [tryaṅgule](tryaṅgule) [vaktre](vaktre) [sitarṣikalikopame](sitarṣikalikopame)
 
 ## mukta-m0-p34-v847
-front-measure-etc-less but disc-Garuḍa-eyed
+[prāṅmānādyavahīnam](prāṅmānādyavahīnam) [tu](tu) [cakragāruṇalocanam](cakragāruṇalocanam)
 
 ## mukta-m0-p34-v848
-mace-disc-lotus-conch-rich half-seated posture situated
+[gadācakrābjaśaṅkhāḍhyam](gadācakrābjaśaṅkhāḍhyam) [ālīḍhakaraṇe](ālīḍhakaraṇe) [sthitam](sthitam)
 
 ## mukta-m0-p34-v849
-thus boar-form be forest-garland-adorned
+[evam](evam) [varāharūpam](varāharūpam) [syāt](syāt) [vanamālāvibhūṣitam](vanamālāvibhūṣitam)
 
 ## mukta-m0-p34-v850
-man-limbed lion-faced and round-eyed brow-furnished
+[narāṅgam](narāṅgam) [siṃhavaktram](siṃhavaktram) [ca](ca) [vṛttākṣam](vṛttākṣam) [bhrukuṭīyutam](bhrukuṭīyutam)

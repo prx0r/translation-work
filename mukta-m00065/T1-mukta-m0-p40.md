@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p40-v976
-gauṇaḥ(secondary) kṣetre(in-field) athavā(or) ṣaḍdorekavaktraḥ(six-mouth-one-face) praśasyate(is-praised)
+[secondary](gauṇaḥ) [in-field](kṣetre) [or](athavā) [six-mouthed](ṣaḍdorekavaktraḥ) [praised](praśasyate)
 
 ## mukta-m0-p40-v977
-yathākramaṃ(in-order) sadā(always) ṣaḍbhiḥ(with-six) dakṣiṇottarapāṇibhiḥ(right-and-left-hands)
+[as-ordered](yathākramaṃ) [always](sadā) [with-six](ṣaḍbhirdakṣiṇottarapāṇibhiḥ)
 
 ## mukta-m0-p40-v978
-bibhrat(bearing) śaktiṃ(śakti) kare(in-hand) yāmye(right) tāmracūḍaṃ(peacock) tathā(and) itare(other)
+[bearing-power](bibhrachaktiṃ) [in-right-hand](kare) [southern](yāmye) [copper-crested](tāmracūḍaṃ) [and-other](tathetare)
 
 ## mukta-m0-p40-v979
-śikhyārūḍhaḥ(mounted-on-peacock) tu(but) śārvaḥ(Śarva) ayam(this) sarvālaṅkārabhūṣitaḥ(adorned-with-all-ornaments)
+[peacock-mounted](śikhyārūḍhastu) [śiva-form](śārvo) [this](ayaṃ) [all-ornamented](sarvālaṅkārabhaṣitaḥ)
 
 ## mukta-m0-p40-v980
-śilā(stone) hema(gold) ādi(etc) lohaiḥ(with-metals) vā(or) vṛṣaṃ(bull) kuryāt(should-make) yathepsitam(as-desired)
+[stone-gold-etc-metals](śilāhemādilohairvā) [bull](vṛṣaṃ) [should-make](kuryādyathepsitam)
 
 ## mukta-m0-p40-v981
-sādhāraṇeṣu(in-common) liṅgeṣu(liṅgas) prastāvāt(by-context) vihitaḥ(prescribed) vṛṣaḥ(bull)
+[in-common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [from-context](prastāvādvihito) [bull](vṛṣaḥ)
 
 ## mukta-m0-p40-v982
-liṅga(liṅga) tryaṃśa(three-parts) ujhitaḥ(minus) kāryaḥ(should-be-made) tat(that) dvirāyati(twice-length) vigrahaḥ(image)
+[liṅga-third-less](liṅgatryaṃśojhitaḥ) [should-be-made](kāryastaddvirāyativigrahaḥ)
 
 ## mukta-m0-p40-v983
-śubha(auspicious) unmolita(opened) dṛg(eye) lakṣma(mark) liṅga(liṅga) mastaka(top) mastaka(top)
+[auspicious-opened-eye-mark](śubhonmolitadṛglakṣma) [liṅga-head-head](liṅgamastakamastakaḥ)
 
 ## mukta-m0-p40-v984
-dairghyāt(from-length) caturaśa(square) utyaśa(measure) aṅgulaṃ(finger) tena(by-that) kalpanam(measurement)
+[from-length](dairghyāccaturaśotyaśāscāṅgulaṃ) [by-that](tena) [measurement](kalpanam)
 
 ## mukta-m0-p40-v985
-aṣṭa(eight) netra(eye) pṛthutvaṃ(breadth) syāt(should-be) proccaiḥ(elevated) tat(that) vaktra(face) dīrghatā(length)
+[eight-eye-breadth](aṣṭanetrapṛthutvaṃ) [would-be](syāproccaistadvaktradīrghatā)
 
 ## mukta-m0-p40-v986
-tantrī(string) bhāgaṃ(part) tu(but) tārā(star) syāt(should-be) jyotiḥ(light) tat(that) pañcama(fifth) aṃśataḥ(part)
+[string-part](tantribhāgaṃ) [but](tu) [star](tārā) [would-be](syājjyotistatpañcamāṃśataḥ)
 
 ## mukta-m0-p40-v987
-nāsā(nose) aṅgula(finger) pramā(measure) vṛttā(round) dvinetraṃ(two-eyes) śuṣira(hollow) antaram(interior)
+[nose-inch-round](nāsāṅgulapramāvṛttā) [two-eyed](dvinetraṃ) [hollow-middle](śuṣirāntaram)
 
 ## mukta-m0-p40-v988
-pañca(five) netraṃ(eye) tu(but) vistāraṃ(width) tat(that) ūrdhva(above) tu(but) vivardhate(increases)
+[five-eyed](pañcanetraṃ) [but](tu) [breadth](vistāraṃ) [above-that](tadūrdhva) [increases](vivardhate)
 
 ## mukta-m0-p40-v989
-catur(four) netra(eye) ubhayoḥ(both) pārśve(sides) vaktra(face) mānaṃ(measure) tu(but) sandhitaḥ(joined)
+[four-eyed-both](caturnetrobhayoḥ) [sides](pārśve) [face-measure](vaktramānaṃ) [but](tu) [joined](sandhitaḥ)
 
 ## mukta-m0-p40-v990
-tat(that) mūle(at-base) sapta(seven) vistāraṃ(width) karṇa(ear) mūla(base) samanvitam(accompanied)
+[at-its-base](tanmūle) [seven-breadth](saptavistāraṃ) [ear-base-endowed](karṇamūlasamanvitam)
 
 ## mukta-m0-p40-v991
-aṅgula(finger) ardha(half) samaṃ(equal) yāvat(until) mūlaṃ(base) pañcaka(five) vartulaṃ(round)
+[half-inch-equal](aṅgulārdhasamaṃ) [until](yāvanmūlaṃ) [five-round](pañcakavartulam)
 
 ## mukta-m0-p40-v992
-karṇa(ear) mūlāt(from-base) tu(but) nāsā(nose) ardhaṃ(half) sūtra(thread) hāsa(smile) annayet(should-bring) samam(equal)
+[from-ear-base](karṇamūlāttu) [nose-half](nāsārdhaṃ) [thread-smile](sūtrahāsānnayetsamam)
 
 ## mukta-m0-p40-v993
-śaṅkha(conch) mūla(base) dvinetraṃ(two-eyes) syāt(should-be) yathā(as) agre(front) netra(eye) pādakam(foot)
+[conch-base](śaṅkhamūla) [two-eyed](dvinetraṃ) [would-be](syādyathāgre) [eye-foot](netrapādakam)
 
 ## mukta-m0-p40-v994
-pārśva(side) piṇḍī(lump) dvinetra(two-eye) ardhaṃ(half) ṣaḍnetra(six-eye) agra(front) avaṭuḥ(hollow) smṛtaḥ(called)
+[side-lump](pārśvapiṇḍī) [half-two-eyed](dvinetrārdhaṃ) [six-eyed-front-tuft](ṣaḍnetrāgrāvaṭuḥ) [remembered](smṛtaḥ)
 
 ## mukta-m0-p40-v995
-dvinetra(two-eye) ucchraya(height) ūrdhvaṃ(above) syāt(should-be) vṛtta(round) ūrdhvaṃ(above) yathā(as) bhavet(becomes)
+[two-eyed-height-above](dvinetrocchrayatordhvaṃ) [would-be](syādvṛttamūrdhvaṃ) [as](yathā) [becomes](bhavet)
 
 ## mukta-m0-p40-v996
-sandhiḥ(joint) netra(eye) adhikaḥ(more) proktaḥ(said) catur(four) netra(eye) upajaṅghikā(calf)
+[joint](sandhirnetrādhikaḥ) [declared](proktaścaturnetropajaṅghikā)
 
 ## mukta-m0-p40-v997
-gulpha(ankle) ardhaṃ(half) khurikā(hoof) netraṃ(eye) pādasya(of-foot) parimāṇataḥ(by-measure)
+[ankle-half](gulphārdhaṃ) [hoof-eyed](khurikānetraṃ) [of-foot](pādasyātparimāṇataḥ)
 
 ## mukta-m0-p40-v998
-caturdaśa(fourteen) ādi(etc) tat(that) vaca(speech) tri(three) hīne(minus) ca(and) upajaṅghrikā(calf)
+[fourteen-etc](caturdaśādi) [that-word](tadvaca) [three-less](trihīne) [up-shank](copajaṅghrikā)
 
 ## mukta-m0-p40-v999
-ṣaḍ(six) netra(eye) antaḥ(end) tathā(and) jñeyā(known) tasmāt(therefore) syāt(should-be) puccha(tail) santatiḥ(continuation)
+[six-eyed-inside](ṣaḍnetrāntastathājñeyā) [therefore](tasmātsyātpucchasantatiḥ)
 
 ## mukta-m0-p40-v1000
-tāla(palm) trayaṃ(three) pradīrghaṃ(very-long) syāt(should-be) tāla(palm) ardhaṃ(half) keśa(hair) saṃhatiḥ(collection)
+[three-palms](tālatrayaṃ) [very-long](pradīrghaṃ) [would-be](syāttālārdhaṃ) [hair-mass](keśasaṃhatiḥ)
