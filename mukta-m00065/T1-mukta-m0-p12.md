@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p12-v276
-[likewise](tadvad) [Vedas](vedāḥ) [of-bad-Brahmins](kuviprasthāḥ) [of-doer](kartuḥ) [would-be](syuḥ) [inauspicious-giving](aśubhapradāḥ)
-
+thus-like vedas bad-brahmins doers would-be inauspicious-giving
 ## mukta-m0-p12-v277
-[these](ete) [Śaivas](śaivāḥ) [called](samākhyātāḥ) [not](na) [but](tu) [these](ete) [Brahmins](brāhmaṇāḥ) [ever](kvacit)
-
+these shaivas called not these brahmins ever
 ## mukta-m0-p12-v278
-[of-purified](saṃskṛtānāṃ) [because](yataḥ) [their](teṣāṃ) [perish](naśyante) [former-births](pūrvajātayaḥ)
-
+purified of-whom their perish previous-births
 ## mukta-m0-p12-v279
-[separately](pṛthak) [mantra-āgamas](mantrāgamāḥ) [of-these](eṣāṃ) [vows](vratāni) [sacrifices](kratavaḥ) [separately](pṛthak)
-
+separate-mantra-agamas theirs vows sacrifices separate
 ## mukta-m0-p12-v280
-[deluded](mugdhāḥ) [do](kurvanti) [who](ye) [Brahmins](viprāḥ) [installation-of-Śiva-etc](śivādisthāpanam) [in-Kali](kalau)
-
+foolish do who brahmins shiva-etc-installation in-kali
 ## mukta-m0-p12-v281
-[likewise](tathaiva) [in-Śiva-worships](śivayāgeṣu) [not](na) [mantras](mantrāḥ) [Vedic-etc](vaidikādayaḥ)
-
+likewise in-shiva-sacrifices not mantras vaidika-etc
 ## mukta-m0-p12-v282
-[not](na) [door](dvāram) [pavilion-etc](maṇḍapādiḥ) [and](ca) [installation](sthāpanam) [not](na) [in-Śiva-etc](śivādike)
-
+not door pavilion-etc and installation not in-shiva-etc
 ## mukta-m0-p12-v283
-[therefore](tasmāt) [by-Śaiva](śaivena) [by-mantra](mantreṇa) [should-install](pratiṣṭheta) [Śiva-etc](śivādikam)
-
+therefore by-shaiva mantra install shiva-etc
 ## mukta-m0-p12-v284
-[by-Śiva-mantras](śivamantraiḥ) [of-those-two](tayoḥ) [properly](samyak) [Śiva-ness](śivatvam) [not](na) [from-other-mantra](anyamantrataḥ)
-
+by-shiva-mantras of-them properly shiva-ness not-by-other-mantra
 ## mukta-m0-p12-v285
-[not](na) [by-other-view-mantras](anyadarśanamantraiḥ) [or](vā) [installation](pratiṣṭhā) [would-be](syāt) [of-Śiva](śivasya) [but](tu)
-
+not-by-other-doctrine-mantras or installation would-be of-shiva but
 ## mukta-m0-p12-v286
-[not](na) [and](ca) [Śaiva-rite](śaivīkriyā) [in-Veda](vede) [not](na) [and](ca) [sword-etc-powers](khaḍgadisiddhayaḥ)
-
+not and shaiva-rite in-veda not and sword-etc-siddhis
 ## mukta-m0-p12-v287
-[Agniṣṭoma-etc](agniṣṭomādayaḥ) [sacrifices](yajñāḥ) [Veda-declared](vedoktāḥ) [by-Īśvara](īśvareṇa) [but](tu)
-
+agnishtoma-etc sacrifices veda-declared by-ishvara but
 ## mukta-m0-p12-v288
-[establishment-of-Siddhānta](siddhāntasthāpanam) [initiation](dīkṣām) [not](na) [said](uktam) [in-Vedas](vedeṣu) [by-Śambhu](śaṃbhunā)
-
+siddhanta-installation initiation not-said in-vedas by-shambhu
 ## mukta-m0-p12-v289
-[born-from-own-mantra-seed](svamantrabījajāḥ) [gods](devāḥ) [not](na) [from-many-syllable-pomp](bahvakṣaraḍambarāt)
-
+own-mantra-seed-born gods not from-many-syllable-pomp
 ## mukta-m0-p12-v290
-[not](na) [these](ete) [knowers-of-Śiva-path-doctrine](śivādhvatattvajñāḥ) [praisers](stāvakāḥ) [people-pleasing](janarañjakāḥ)
-
+not-these shiva-path-tattva-knowers praisers people-pleasing
 ## mukta-m0-p12-v291
-[by-praise](stutyā) [only](eva) [installation](sthāpanam) [not](na) [would-be](syāt) [in-Śiva-liṅga](śivaliṅge) [movable-immovable](calācale)
-
+by-praise-only installation not would-be in-shiva-linga movable-immovable
 ## mukta-m0-p12-v292
-[by-Śaiva-teachers](śaivācāryaiḥ) [but](tu) [that](sā) [to-be-done](kāryā) [of-Rudra-Brahmā-Sun-Cakra](rudrabrahmārkacakriṇām)
-
+by-shaiva-teachers but that done of-rudra-brahma-sun-wheel
 ## mukta-m0-p12-v293
-[Yakṣa-Rākṣasa-Yoginī](yakṣarākṣasayoginyaḥ) [troops](gaṇāḥ) [Gaurīs](gaurayaḥ) [and](tathā) [others](aparāḥ)
-
+yaksha-rakshasa-yoginis ganas gauris likewise-others
 ## mukta-m0-p12-v294
-[in-self-experience](svasaṃvedye) [even](api) [blinded-by-passion](rāgāndhāḥ) [twice-born](dvijāḥ) [God-blasphemers](īśvaranindakāḥ)
-
+self-known even passion-blind brahmins ishvara-blasphemers
 ## mukta-m0-p12-v295
-[they-too](te'pi) [to-be-abandoned](tyājyāḥ) [at-installation-beginning](pratiṣṭhādau) [from-afar](dūrāt) [Buddhist-Brahmins-etc](bauddhadwijādayaḥ)
-
+they too rejectable at-installation-start from-afar buddhist-brahmins-etc
 ## mukta-m0-p12-v296
-[installation-of-Śiva-etc](śivādisthāpanam) [to-be-done](kāryam) [not](na) [by-others](anyaiḥ) [but](tu) [by-Brahmins-etc](brāhmaṇādibhiḥ)
-
+shiva-etc-installation to-be-done not-by-others but brahmins-etc
 ## mukta-m0-p12-v297
-[devoted-to-own-duties](svakarmābhiratāḥ) [Brahmins](viprāḥ) [Śaiva-etc](śaivādyāḥ) [ending-with-Kāpila](kāpilāntakāḥ)
-
+own-duty-devoted brahmins shaiva-etc kapila-end
 ## mukta-m0-p12-v298
-[endowed-with-own-six-duties](svaṣaṭkarmānvitaḥ) [always](nityam) [not](na) [other-duty](anyakarmā) [twice-born](dvijaḥ) [should-be](bhavet)
-
+own-six-duties-endowed always not-other-duty twice-born be
 ## mukta-m0-p12-v299
-[teaching](adhyāpanam) [thus](iti) [are](syuḥ) [and](ca) [six-duties](ṣaṭkarmāṇi) [always](sadā) [in-twice-born](dvije)
-
+teaching thus would-be and six-duties always in-twice-born
 ## mukta-m0-p12-v300
-[livelihood-by-alms-of-grass-etc-value](tṛṇādimūlyabhikṣānnavṛttiḥ) [should-be](syāt) [Brahmin](brāhmaṇaḥ) [best](varaḥ)
+grass-etc-price-begging-food-living would-be brahmin best
