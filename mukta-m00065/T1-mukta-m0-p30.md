@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p30-v726
-[index-finger+middle-finger+joint](tarjanyanāmikāparva) [with-foot-grain-excluded](sapādayavavarjitam)
+[tarjani](tarjany) [anāmikā](anāmikā) [parva](parva) [sapāda](sapāda) [yava](yava) [varjitam](varjitam)
 
 ## mukta-m0-p30-v727
-[two-finger+thumb+knot](dvyaṅgulo'ṅguṣṭhakagranthirāsāṃ) [half-joint+nails](parvārdhagā nakhāḥ)
+[dvyaṅgula](dvyaṅgulo) [aṅguṣṭhaka](aṅguṣṭhaka) [granthi](granthi) [rāsām](rāsāṃ) [parva](parva) [ardha](ardha) [gā](gā) [nakhāḥ](nakhāḥ)
 
 ## mukta-m0-p30-v728
-[nose-height](nāsotsedhaḥ) [with-width+two-finger+double-fold](savistārodvyaṅgulo) [dvikuṭaḥ](dvipuṭaḥ) [auspicious](śubhaḥ)
+[nāsa-utsedha](nāsotsedhaḥ) [sa-vistāra](savistāra) [udvyaṅgula](udvyaṅgulo) [dvipuṭa](dvipuṭaḥ) [śubha](śubhaḥ)
 
 ## mukta-m0-p30-v729
-[one-and-half-grain](dvyardhaṃ) [grain](yavaṃ) [in-fold](puṭe) [thick](sthūle) [middle](madhye) [twenty](vaśa) [three-grains](stribhiryavaḥ)
+[dvyardha](dvyardhaṃ) [yava](yavaṃ) [puṭe](puṭe) [sthūle](sthūle) [madhye](madhye) [vaśa](vaśa) [stribhiḥ](stribhir) [yavaḥ](yavaḥ)
 
 ## mukta-m0-p30-v730
-[below+other+finger](adhe'paro'ṅgulakaṃ) [tu](tu) [two-finger+chin-position](dvyaṅgule cibukasthitiḥ)
+[adhe](adhe) [apara](aparo) [aṅgulaka](aṅgulakaṃ) [tu](tu) [dvyaṅgule](dvyaṅgule) [cibuka](cibuka) [sthiti](sthitiḥ)
 
 ## mukta-m0-p30-v731
-[nose-root+side](nāsikāmūlapārśve) [tu](tu) [eyes+two-finger+length](locane dvyaṅgulāyate)
+[nāsikā](nāsikā) [mūla](mūla) [pārśve](pārśve) [tu](tu) [locane](locane) [dvyaṅgulāyate](dvyaṅgulāyate)
 
 ## mukta-m0-p30-v732
-[blue-lotus+leaf-shine](indīvarābjapatrābhā) [pointed-gourd-fruit-like+woman](paṭolaphalavatstriyāḥ)
+[indīvara](indīvara) [abja](abja) [patra](patra) [ābhā](ābhā) [paṭola](paṭola) [phala](phala) [vat](vat) [striyāḥ](striyāḥ)
 
 ## mukta-m0-p30-v733
-[fifth-part](pañcamāṃśaṃ) [becomes+light](bhavejjyotiḥ) [lip-corner+thread+equal](sṛkkaṇīsūtratulyataḥ)
+[pañcama](pañcama) [aṃśa](aṃśaṃ) [bhavet](bhavet) [jyotiḥ](jyotiḥ) [sṛkkaṇī](sṛkkaṇī) [sūtra](sūtra) [tulyataḥ](tulyataḥ)
 
 ## mukta-m0-p30-v734
-[half-finger+equal](ardhāṅgulasamā) [trough](droṇī) [one-and-half+two-finger+length](sārdhadvyaṅguladīrghatā)
+[ardhāṅgula](ardhāṅgula) [samā](samā) [droṇī](droṇī) [sārdha](sārdha) [dvyaṅgula](dvyaṅgula) [dīrghatā](dīrghatā)
 
 ## mukta-m0-p30-v735
-[their+interval+half](tayora taramātrārdhaṃ) [woman+grain-half+spread](striyāṃ yavārdhavistṛte)
+[tayoḥ](tayor) [atara](atara) [mātra](mātra) [ardha](ardhaṃ) [striyām](striyāṃ) [yava](yava) [ardha](ardha) [vistṛte](vistṛte)
 
 ## mukta-m0-p30-v736
-[ears+eye-length](karṇau netradayāyāmau) [their+half+spread](tadardhādvistarastayoḥ)
+[karṇau](karṇau) [netra](netra) [dayā](dayā) [āyāmau](āyāmau) [tad](tad) [ardha](ardha) [advi](advi) [stara](stara) [tayoḥ](tayoḥ)
 
 ## mukta-m0-p30-v737
-[half-art](kalārdhaṃ) [earrings](tadukau) [khalvau](khalvau) [make+as-desired](kuryādyathepsitau)
+[kalārdha](kalārdhaṃ) [pāśau](pāśau) [kuryāt](kuryāt) [yathā](yathā) [īpsitau](īpsitau)
 
 ## mukta-m0-p30-v738
-[indra-number+finger](indrasaṅkhyāṅgulaṃ) [after+ear+interval+know](paścātkarṇayorantaraṃ viduḥ)
+[indra](indra) [saṅkhyā](saṅkhyā) [aṅgula](aṅgulaṃ) [paścāt](paścāt) [karṇayoḥ](karṇayoḥ) [antara](antaraṃ) [viduḥ](viduḥ)
 
 ## mukta-m0-p30-v739
-[forehead+eight-finger+length](lalāṭo'ṣṭāṅgulāyāmastryaṅgulaḥ) [temple+called](śaṅkha ucyate)
+[lalāṭa](lalāṭaḥ) [aṣṭāṅgula](aṣṭāṅgula) [āyāma](āyāmaḥ) [triaṅgula](triaṅgulaḥ) [śaṅkha](śaṅkhaḥ) [ucyate](ucyate)
 
 ## mukta-m0-p30-v740
-[seven-finger+cheeks](saptāṅgulau kapolau) [tu](tu) [with-finger+with-grain+height](sāṅgulau sayavocchrayau)
+[saptāṅgulau](saptāṅgulau) [kapolau](kapolau) [tu](tu) [sāṅgulau](sāṅgulau) [sa](sa) [yava](yava) [ucchrayau](ucchrayau)
 
 ## mukta-m0-p30-v741
-[jaw+half+three+long](hanū kalā tradīrghau) [four+half+chin+rise](vdikalaścibukodgamaḥ)
+[hanū](hanū) [kalā](kalā) [tridīrghau](tridīrghau) [vdi](vdi) [kalaśa](kalaśa) [cibuka](cibuka) [udgama](udgamaḥ)
 
 ## mukta-m0-p30-v742
-[shoulder+eight-finger+width](skandho'ṣṭāṅgulavistārastadāyāmaścatuṣkalā)
+[skandha](skandhaḥ) [aṣṭāṅgula](aṣṭāṅgula) [vistāra](vistāraḥ) [tad](tad) [āyāma](āyāmaḥ) [catuṣ](catuṣ) [kalā](kalā)
 
 ## mukta-m0-p30-v743
-[width+elbow+from-that](vistāraḥ kūrparastasmādbhūtāṅgulairyavaistathā)
+[vistāra](vistāraḥ) [kūrpara](kūrparaḥ) [tasmāt](tasmāt) [bhūta](bhūta) [aṅgulaiḥ](aṅgulaiḥ) [yavaiḥ](yavaiḥ) [tathā](tathā)
 
 ## mukta-m0-p30-v744
-[four-finger+width](caturaṅgulavistāro) [wrist+declared](maṇibandhaḥ prakīrtitaḥ)
+[caturaṅgula](caturaṅgula) [vistāra](vistāraḥ) [maṇibandha](maṇibandhaḥ) [prakīrtita](prakīrtitaḥ)
 
 ## mukta-m0-p30-v745
-[breasts+interval+tala](stanayorantaraṃ tālaṃ) [their+ends+two-eyes](tayoḥ prāntau dvinetrakau)
+[stanayoḥ](stanayoḥ) [antara](antaraṃ) [tāla](tālaṃ) [tayoḥ](tayoḥ) [prāntau](prāntau) [dvi](dvi) [netrakau](netrakau)
 
 ## mukta-m0-p30-v746
-[navel+clockwise+turn](nābhiḥ pradakṣiṇāvartā) [depressed+half-finger+raised](nimnato'rdhāṅguloditā)
+[nābhi](nābhiḥ) [pradakṣiṇa](pradakṣiṇa) [āvartā](āvartā) [nimnataḥ](nimnataḥ) [ardha](ardha) [aṅgula](aṅgula) [udītā](udītā)
 
 ## mukta-m0-p30-v747
-[heart+twenty+finger](hṛdviṃśatyaṅgulaṃ) [navel+place+fourteen](nābhideśaścaturdaśa)
+[hṛd](hṛd) [viṃśati](viṃśati) [aṅgula](aṅgulaṃ) [prokta](proktaṃ) [nābhi](nābhi) [deśa](deśaḥ) [caturdaśa](caturdaśa)
 
 ## mukta-m0-p30-v748
-[fifteen+finger](pañcādaśāṅgulaṃ) [chest](vakṣo) [heart+place+five+without](hṛddeśaḥ pañcabhirvinā)
+[pañcadaśa](pañcadaśa) [aṅgula](aṅgulaṃ) [vakṣa](vakṣaḥ) [hṛd](hṛd) [deśa](deśaḥ) [pañcabhiḥ](pañcabhiḥ) [vinā](vinā)
 
 ## mukta-m0-p30-v749
-[waist+encirclement+spoken](kaṭiḥ saṃveṣṭanenoktā) [hundred+two+more+finger](śatācca dvyadhikāṅgulā)
+[kaṭi](kaṭiḥ) [saṃveṣṭanena](saṃveṣṭanena) [uktā](uktā) [śatāt](śatāt) [ca](ca) [dvi](dvi) [adhika](adhika) [aṅgulā](aṅgulā)
 
 ## mukta-m0-p30-v750
-[four-eye+spread](caturnetrapravistārau) [elephant-temples+like+auspicious](gajakumbhopamau śubhau)
+[catuḥ](catuḥ) [netra](netra) [pravistārau](pravistārau) [gaja](gaja) [kumbha](kumbha) [upamau](upamau) [śubhau](śubhau)
