@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-[gloss](lokānāṃ) [gloss](śubhavṛddhidāyakamidaṃ) [gloss](pātraṃ) [gloss](dvitīyaṃ) [gloss](namaḥ)
+[of-worlds](lokānāṃ) [auspicious-increase-giving](śubhavṛddhidāyakam) [this](idaṃ) [vessel](pātraṃ) [second](dvitīyaṃ) [salutation](namaḥ)
 
 ## mukta-m0-p46-v1127
-[gloss](pāyāt) [gloss](pañcamakāratattvasahitaṃ) [gloss](pātraṃ) [gloss](tṛtīyaṃ) [gloss](namaḥ)
+[protect](pāyāt) [five-m-letter-principle-accompanied](pañcamakāratattvasahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [salutation](namaḥ)
 
 ## mukta-m0-p46-v1128
-[gloss](tatpātrañca) [gloss](samastapuṇyasukhadaṃ) [gloss](pātraṃ) [gloss](caturthaṃ) [gloss](namaḥ)
+[that-vessel-and](tatpātrañca) [all-merit-happiness-giving](samastapuṇyasukhadaṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [salutation](namaḥ)
 
 ## mukta-m0-p46-v1129
-[gloss](pītabrahmarasaṃ) [gloss](sadodyatakaraṃ) [gloss](pātraṃ) [gloss](bhaje) [gloss](pañcakam)
+[drunk-brahma-essence](pītabrahmarasaṃ) [always-raised-hand](sadodyatakaraṃ) [vessel](pātraṃ) [worship](bhaje) [five](pañcakam)
 
 ## mukta-m0-p46-v1130
-[gloss](śrīmat) [gloss](sundarī) [gloss](tarpaṇaṃ) [gloss](dravarasaṃ) [gloss](pātrañca) [gloss](ṣaṣṭhaṃ) [gloss](bhaje)
+[auspicious](śrīmat) [beautiful](sundarī) [satisfying](tarpaṇaṃ) [liquid-essence](dravarasaṃ) [vessel-and](pātrañca) [sixth](ṣaṣṭhaṃ) [worship](bhaje)
 
 ## mukta-m0-p46-v1131
-[gloss](pātraṃ) [gloss](saptamapūraṇe) [gloss](bhavabhayānando'dhikaḥ) [gloss](pātu) [gloss](mām)
+[vessel](pātraṃ) [seventh-filling](saptamapūraṇe) [world-fear-joy-excess](bhavabhayānando'dhikaḥ) [protect](pātu) [me](mām)
 
 ## mukta-m0-p46-v1132
-[gloss](pātrañcāṣṭamamaṣṭasiddhikaraṇaṃ) [gloss](prauḍha) [gloss](prasannaṃ) [gloss](sadā)
+[vessel-and-eighth](pātrañcāṣṭamam) [eight-accomplishments-making](aṣṭasiddhikaraṇaṃ) [mature](prauḍha) [pleased](prasannaṃ) [always](sadā)
 
 ## mukta-m0-p46-v1133
-[gloss](pātraṃ) [gloss](yannavanāthaśaktisahitaṃ) [gloss](sarvārthasiddhipradam)
+[vessel](pātraṃ) [which-ninth-lord-power-accompanied](yannavanāthaśaktisahitaṃ) [all-purpose-accomplishment-giving](sarvārthasiddhipradam)
 
 ## mukta-m0-p46-v1134
-[gloss](iti) [gloss](śrīsarvānandanāthaviracite) [gloss](sarvvollāsepañcatriṃśadullāsaḥ)
+[thus](iti) [auspicious-all-bliss-lord-composed](śrīsarvānandanāthaviracite) [all-excitement-thirty-five-excitement](sarvvollāsepañcatriṃśadullāsaḥ)
 
 ## mukta-m0-p46-v1135
-[gloss](vikalpo) [gloss](nātra) [gloss](kartavyaḥ) [gloss](kṛte) [gloss](ca) [gloss](maraṇaṃ) [gloss](bhavet)
+[option](vikalpo) [not-here](nātra) [to-be-done](kartavyaḥ) [done-and](kṛte ca) [death](maraṇaṃ) [would-be](bhavet)
 
 ## mukta-m0-p46-v1136
-[gloss](dīyamānaṃ) [gloss](mahāmantraṃ) [gloss](kathayāmi) [gloss](śṛṇu) [gloss](priye)
+[being-given](dīyamānaṃ) [great-mantra](mahāmantraṃ) [I-tell](kathayāmi) [listen](śṛṇu) [dear](priye)
 
 ## mukta-m0-p46-v1137
-[gloss](svīkṛtya) [gloss](subhage) [gloss](devi) [gloss](jayaṃ) [gloss](dehi) [gloss](punaḥ) [gloss](punaḥ)
+[having-accepted](svīkṛtya) [auspicious](subhage) [goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
 
 ## mukta-m0-p46-v1138
-[gloss](svapātre) [gloss](kāraṇe) [gloss](miśraṃ) [gloss](pivedānandahetave)
+[own-vessel](svapātre) [cause](kāraṇe) [mixed](miśraṃ) [drink](pived) [bliss-cause](ānandahetave)
 
 ## mukta-m0-p46-v1139
-[gloss](śaktirūpā) [gloss](mahādevī) [gloss](kevalānandavarddhinī)
+[power-form](śaktirūpā) [great-goddess](mahādevī) [only-bliss-increasing](kevalānandavarddhinī)
 
 ## mukta-m0-p46-v1140
-[gloss](sādhakasya) [gloss](kriyānande) [gloss](tejīyo) [gloss](rūpadhāriṇī)
+[of-practitioner](sādhakasya) [action-bliss](kriyānande) [radiant](tejīyo) [form-bearing](rūpadhāriṇī)
 
 ## mukta-m0-p46-v1141
-[gloss](tathā) [gloss](nārī) [gloss](narasyāpi) [gloss](sarvakāryaprakāśikā)
+[thus](tathā) [woman](nārī) [of-man-also](narasyāpi) [all-work-manifesting](sarvakāryaprakāśikā)
 
 ## mukta-m0-p46-v1142
-[gloss](svīkṛtya) [gloss](kāraṇaṃ) [gloss](devi) [gloss](paścāt) [gloss](kāryāṇi) [gloss](sādhayet)
+[having-accepted](svīkṛtya) [cause](kāraṇaṃ) [goddess](devi) [afterwards](paścāt) [works](kāryāṇi) [accomplish](sādhayet)
 
 ## mukta-m0-p46-v1143
-[gloss](prāṇāyāmaṃ) [gloss](gṛtīye) [gloss](ca) [gloss](caturthe) [gloss](japamāharet)
+[breath-control](prāṇāyāmaṃ) [third](gṛtīye) [and](ca) [fourth](caturthe) [mantra-recitation](japamāharet)
 
 ## mukta-m0-p46-v1144
-[gloss](pañcamaṃ) [gloss](pātrasahitaṃ) [gloss](cakrasya) [gloss](lakṣaṇaṃ) [gloss](śive)
+[fifth](pañcamaṃ) [vessel-accompanied](pātrasahitaṃ) [of-circle](cakrasya) [characteristic](lakṣaṇaṃ) [O-Śiva](śive)
 
 ## mukta-m0-p46-v1145
-[gloss](maithunaṃ) [gloss](parameśāni) [gloss](daśamānandamācaret)
+[sexual-union](maithunaṃ) [supreme-goddess](parameśāni) [tenth-bliss](daśamānandam) [practice](ācaret)
 
 ## mukta-m0-p46-v1146
-[gloss](nādabindumayaṃ) [gloss](pīṭhaṃ) [gloss](haṃsayugmaṃ) [gloss](prakāśitam)
+[sound-dot-made](nādabindumayaṃ) [seat](pīṭhaṃ) [swan-pair](haṃsayugmaṃ) [manifested](prakāśitam)
 
 ## mukta-m0-p46-v1147
-[gloss](hṛdaye) [gloss](cintayeddevaṃ) [gloss](dvibhujaṃ) [gloss](śaktisaṃyutam)
+[in-heart](hṛdaye) [meditate](cintayed) [god](devaṃ) [two-armed](dvibhujaṃ) [power-united](śaktisaṃyutam)
 
 ## mukta-m0-p46-v1148
-[gloss](saccit) [gloss](sukhābhīṣṭavarāpradānam)
+[being-consciousness](saccit) [happiness-desired-boon-giving](sukhābhīṣṭavarāpradānam)
 
 ## mukta-m0-p46-v1149
-[gloss](mandasmitaṃ) [gloss](pūrṇakṛpānidhānam)
+[gentle-smile](mandasmitaṃ) [full-compassion-treasury](pūrṇakṛpānidhānam)
 
 ## mukta-m0-p46-v1150
-[gloss](śrīdguruṃ) [gloss](nityamahaṃ) [gloss](namāmi)
+[auspicious-guru](śrīdguruṃ) [always](nityam) [I](ahaṃ) [bow](namāmi)
