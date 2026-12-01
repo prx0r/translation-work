@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[diseases](rogāṇi) [necessarily](avaśyaṃ) [destroy](nighnaṃti) [nature](svabhāvaḥ) [or](vā) [its](asya) [thing](vastunaḥ)
+[rogāṇi](rogāṇyavaśyaṃ) [avaśyaṃ](rogāṇyavaśyaṃ) [nighnaṃti](nighnaṃti) [svabhāvaḥ](svabhāvo) [vā](vāsya) [asya](vāsya) [vastunaḥ](vastunaḥ)
 
 ## mukta-m0-p21-v502
-[he](sa) [virabhadra](vīrabhadraḥ) [fair-hipped](suśroṇi) [directly](sākṣāt) [destruction](saṃhāra) [bhairava](bhairavaḥ)
+[sa](sa) [vīrabhadraḥ](vīrabhadraḥ) [suśroṇi](suśroṇi) [sākṣāt](sākṣāt) [saṃhāra](saṃhāra) [bhairavaḥ](bhairavaḥ)
 
 ## mukta-m0-p21-v503
-[from-daksha-anger](dakṣakopāt) [blazing](prajvalataḥ) [his](tasya) [limb](aṃgāt) [hair-pore](romakūpataḥ)
+[dakṣa](dakṣakopātprajvalataḥ) [kopāt](dakṣakopātprajvalataḥ) [prajvalataḥ](dakṣakopātprajvalataḥ) [tasya](tasyāṃgādromakūpataḥ) [aṃgāt](tasyāṃgādromakūpataḥ) [roma](tasyāṃgādromakūpataḥ) [kūpataḥ](tasyāṃgādromakūpataḥ)
 
 ## mukta-m0-p21-v504
-[those](tān) [arisen](anuproddhitāḥ) [all](sarve) [diseases](vyādhayaḥ) [various-orders](vividhakramāḥ)
+[tam](tamanuproddhitāḥ) [anuproddhitāḥ](tamanuproddhitāḥ) [sarve](sarve) [vyādhayaḥ](vyādhayovividhakramāḥ) [vividha](vyādhayovividhakramāḥ) [kramāḥ](vyādhayovividhakramāḥ)
 
 ## mukta-m0-p21-v505
-[extremely-unsteady](atyaṃtalolāḥ) [irresistible](urvārāḥ) [blazing](prajvalaṃtaḥ) [always](sadā) [with-him](muṣā)
+[atyaṃta](atyaṃtalolādurvārāḥ) [lolāḥ](atyaṃtalolādurvārāḥ) [durvārāḥ](atyaṃtalolādurvārāḥ) [prajvalaṃtaḥ](prajvalaṃtaḥ) [sadā](sadāmuṣā) [muṣā](sadāmuṣā)
 
 ## mukta-m0-p21-v506
-[him](tam) [resorting](āśritya) [great-being](mahāsatvam) [virabhadra](vīrabhadram) [great-rise](mahodayam)
+[tam](tamāśritya) [āśritya](tamāśritya) [mahā](mahāsatvaṃ) [satvaṃ](mahāsatvaṃ) [vīrabhadraṃ](vīrabhadraṃ) [mahā](mahodayam) [udayam](mahodayam)
 
 ## mukta-m0-p21-v507
-[sinful-natured](pāpaśīlān) [ill-conducted](durācārān) [girl-hating](kanyāvidveṣakāriṇaḥ)
+[pāpa](pāpaśīlān) [śīlān](pāpaśīlān) [durācārān](durācārān) [kanyā](kanyāvidveṣakāriṇaḥ) [vidveṣa](kanyāvidveṣakāriṇaḥ) [kāriṇaḥ](kanyāvidveṣakāriṇaḥ)
 
 ## mukta-m0-p21-v508
-[scripture](āgama) [hostile](drohiṇaḥ) [sinners](pāpān) [vain-quarrel-makers](vṛthākalahakāriṇaḥ)
+[āgama](āgama) [drohiṇaḥ](drohiṇo) [pāpān](pāpān) [vṛthā](vṛthākalahakāriṇaḥ) [kalaha](vṛthākalahakāriṇaḥ) [kāriṇaḥ](vṛthākalahakāriṇaḥ)
 
 ## mukta-m0-p21-v509
-[devour](bhakṣayaṃti) [great-diseases](mahārogāḥ) [drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
+[bhakṣayaṃti](bhakṣayaṃti) [mahā](mahārogāḥ) [rogāḥ](mahārogāḥ) [pibaṃti](pibaṃti) [rudhiraṃ](rudhiraṃ) [bahu](bahu)
 
 ## mukta-m0-p21-v510
-[vṛdhe-](vṛdhe-)
+[vṛdhe](vṛdhe-)
 
 ## mukta-m0-p21-v511
-[vital-point-breaking](marmabheda) [terrible](karālāpāṃ) [righteous-conduct](dhārmikācāra) [blamers](niṃdakān)
+[marmabheda](marmabheda) [karālāpāṃ](karālāpāṃ) [dhārmika](dhārmikācāra) [ācāra](dhārmikācāra) [niṃdakān](niṃdakān)
 
 ## mukta-m0-p21-v512
-[harm](hiṃsaṃti) [diseases](vyādhayaḥ) [severe](tīvrāḥ) [from-his-contact](tatsaṃgāt) [others-too](aparānapi)
+[hiṃsaṃti](hiṃsaṃti) [vyādhayaḥ](vyādhayastīvrāstatsaṃgādaparānapi) [tīvrāḥ](vyādhayastīvrāstatsaṃgādaparānapi) [tat](vyādhayastīvrāstatsaṃgādaparānapi) [saṃgāt](vyādhayastīvrāstatsaṃgādaparānapi) [aparān](vyādhayastīvrāstatsaṃgādaparānapi) [api](vyādhayastīvrāstatsaṃgādaparānapi)
 
 ## mukta-m0-p21-v513
-[fearing](āśaṃkamānaiḥ) [dissolution](vilaya) [great-swan](mahaṃsa) [sought](prārthitaḥ) [formerly](purā)
+[āśaṃkamānaiḥ](āśaṃkamānairvilaya) [vilaya](āśaṃkamānairvilaya) [mahaṃsaṃ](mahaṃsaṃprārthitaḥ) [prārthitaḥ](mahaṃsaṃprārthitaḥ) [purā](purā)
 
 ## mukta-m0-p21-v514
-[supreme-brahman](parabrahmaḥ) [taste-filled](sāsvādamayam) [bliss-giving](ānandadāyakam)
+[parabrahmaḥ](parabrahmaḥ) [sāsvāda](sāsvādamayamānaṃdadāyakam) [mayam](sāsvādamayamānaṃdadāyakam) [ānanda](sāsvādamayamānaṃdadāyakam) [dāyakam](sāsvādamayamānaṃdadāyakam)
 
 ## mukta-m0-p21-v515
-[he](sa) [drop](biṃdu) [hundred-thousand](śatasāhasra) [flow](pravahaḥ) [wind-struck](pavanāhatam)
+[sa](sa) [biṃdu](biṃdu) [śata](śatasāhasra) [sāhasra](śatasāhasra) [pravahaḥ](pravahaḥ) [pavana](pavanāhatam) [āhatam](pavanāhatam)
 
 ## mukta-m0-p21-v516
-[entered](viveśa) [herbs](oṣadhiḥ) [all](sarvāḥ) [moon-formed](somarūpaḥ) [great-essence](mahārasaḥ)
+[viveśa](viveśacauṣadhiḥ) [ca](viveśacauṣadhiḥ) [oṣadhiḥ](viveśacauṣadhiḥ) [sarvāḥ](sarvāḥ) [soma](somarūpomahārasaḥ) [rūpaḥ](somarūpomahārasaḥ) [mahā](somarūpomahārasaḥ) [rasaḥ](somarūpomahārasaḥ)
 
 ## mukta-m0-p21-v517
-[then](tataḥ) [from](prabhṛti) [plants](vīrut) [awaken](sujāgartti) [supreme-nectar](paramāmṛtam)
+[tataḥ](tataḥ) [prabhṛti](prabhṛti) [vīrut](vīrutsujāgartti) [su](vīrutsujāgartti) [jāgartti](vīrutsujāgartti) [parama](paramāmṛtam) [amṛtam](paramāmṛtam)
 
 ## mukta-m0-p21-v518
-[various](vividhaṃ) [medical-treatise](vaidyataṃtraṃ) [tu](tu) [for-fever-etc-removal](jvarādīnāṃ vinuttaye)
+[vividhaṃ](vividhaṃ) [vaidya](vaidyataṃtraṃ) [taṃtraṃ](vaidyataṃtraṃ) [tu](tu) [jvara](jvarādīnāṃ) [ādīnāṃ](jvarādīnāṃ) [vinuttaye](vinuttaye)
 
 ## mukta-m0-p21-v519
-[bodily-medicine](śārīravaidyake) [declared](proktāḥ) [decoctions-pills-etc](prakvāthaghuṭikādayaḥ)
+[śārīra](śārīravaidyake) [vaidyake](śārīravaidyake) [proktāḥ](proktāḥ) [prakvātha](prakvāthaghuṭikādayaḥ) [ghuṭikā](prakvāthaghuṭikādayaḥ) [ādayaḥ](prakvāthaghuṭikādayaḥ)
 
 ## mukta-m0-p21-v520
-[as](yathā) [body](dehaḥ) [fever](jvaraṃ) [cold](śītaṃ) [bile](pittaṃ) [phlegm](śleṣma) [waste](malaḥ) [wind](nilaḥ)
+[yathā](yathā) [dehaḥ](dehojvaraṃ) [jvaraṃ](dehojvaraṃ) [śītaṃ](śītaṃ) [pittaṃ](pittaṃ) [śleṣma](śleṣmamalonilaḥ) [malaḥ](śleṣmamalonilaḥ) [nilaḥ](śleṣmamalonilaḥ)
 
 ## mukta-m0-p21-v521
-[so](tathā) [in-living-being](jīve) [diseases](gadāḥ) [declared](proktāḥ) [anger](krodhaḥ) [aversion](udveṣaḥ) [envy](matsaraḥ)
+[tathā](tathā) [jīve](jīve) [gadāḥ](gadāḥ) [proktāḥ](proktāḥ) [krodha](krodhodveṣaścamatsaraḥ) [udveṣaḥ](krodhodveṣaścamatsaraḥ) [ca](krodhodveṣaścamatsaraḥ) [matsaraḥ](krodhodveṣaścamatsaraḥ)
 
 ## mukta-m0-p21-v522
-[disgust](nirvedaḥ) [ca](ca) [terror](paritrāsaḥ) [doubt](śaṃkā) [contemptible-thought](kutsitaciṃtanam)
+[nirvedaḥ](nirvedaśca) [ca](nirvedaśca) [paritrāsaḥ](paritrāsaḥ) [śaṃkā](śaṃkākutsitaciṃtanam) [kutsita](śaṃkākutsitaciṃtanam) [ciṃtanam](śaṃkākutsitaciṃtanam)
 
 ## mukta-m0-p21-v523
-[instability](vikaṃpatvaṃ) [delusion](vimūḍhatvaṃ) [knowledge-light](vidyāloka) [devoid](navarjitam)
+[vikaṃpatvaṃ](vikaṃpatvaṃ) [vimūḍhatvaṃ](vimūḍhatvaṃ) [vidyā](vidyāloka) [loka](vidyāloka) [navarjitam](navarjitam)
 
 ## mukta-m0-p21-v524
-[of-all-contempt](sarvasyakutsā) [habit](śīlatvaṃ) [everywhere](sarvatrāpi) [revulsion](jugupsanam)
+[sarvasya](sarvasyakutsā) [kutsā](sarvasyakutsā) [śīlatvaṃ](śīlatvaṃ) [sarvatra](sarvatrāpi) [api](sarvatrāpi) [jugupsanam](jugupsanam)
 
 ## mukta-m0-p21-v525
-[these](etāḥ) [seen](dṛśā) [one-kinds](naikabhedāḥ) [crores](koṭīnām) [of-crores](apikoṭayaḥ)
+[etā](etā) [dṛśā](dṛśānaikabhedāḥ) [naika](dṛśānaikabhedāḥ) [bhedāḥ](dṛśānaikabhedāḥ) [koṭīnām](koṭīnāmapikoṭayaḥ) [api](koṭīnāmapikoṭayaḥ) [koṭayaḥ](koṭīnāmapikoṭayaḥ)
