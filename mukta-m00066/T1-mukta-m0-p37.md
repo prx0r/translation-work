@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p37-v901
-citte (in-mind) iti (thus) padaṃ (word) procya (having-spoken) reto (semen) muṃcadvayaṃ (two-emissions) vadet (should-say)
+[in-mind](citte) [thus](iti) [word](padaṃ) [having-proclaimed](procya) [semen](reto) [releasing+pair](muṃcadvayaṃ) [should-say](vadet)
 
 ## mukta-m0-p37-v902
-evaṃ (thus) maṃtraṃ (mantra) japan (reciting) eva (indeed) liṃgatāṃḍavam (linga-dance) ācaret (should-perform)
+[thus](evaṃ) [mantra](maṃtraṃ) [reciting+just](japanneva) [liṅga+dance+should-perform](liṃgatāṃḍavamācaret)
 
 ## mukta-m0-p37-v903
-sphurad (throbbing) gupi (hidden) gupit (concealed) kāraṃ (act) vimuṃcati (releases) parāmṛtam (supreme-nectar)
+[throbbing+gupi+gupit+sound](sphuradgupigupitkāraṃ) [releases](vimuṃcati) [supreme+nectar](parāmṛtam)
 
 ## mukta-m0-p37-v904
-yamunā (Yamuna) salilaiḥ (waters) īśāḥ (lords) saṃśeka (sprinkling) phalam (fruit) aśnute (obtains)
+[yamunā+waters+by+lords](yamunāsalilairīśāḥ) [sprinkling+fruit+enjoys](saṃśekaphalamaśnute)
 
 ## mukta-m0-p37-v905
-datte (gives) paśupatatvaṃ (lordship-of-Pashupati) ca (and) yajamāna (sacrificer) mayīṃ (immersed) sthitim (state)
+[gives](datte) [paśupati+state](paśupatatvaṃ) [and](ca) [sacrificer+consisting-of](yajamānamayīṃ) [state](sthitim)
 
 ## mukta-m0-p37-v906
-sarveṣām (of-all) evam (thus) maṃtrāṇām (mantras) svayam (itself) eva (indeed) prakāśatā (manifestation)
+[of-all+even+of-mantras](sarveṣāmevamaṃtrāṇāṃ) [self+even](svayameva) [manifestation](prakāśatā)
 
 ## mukta-m0-p37-v907
-kavitvasya (of-poetry) parākāṣṭhā (supreme-limit) rasa (aesthetic-essence) saubhāgya (fortune) śālinī (possessing)
+[of-poetry](kavitvasya) [highest+limit](parākāṣṭhā) [rasa+fortune+possessing](rasasaubhāgyaśālinī)
 
 ## mukta-m0-p37-v908
-pravṛttiṃ (activity) ca (and) nivṛttiṃ (cessation) ca (and) bhūtānām (of-beings) iva (like) sarvaśaḥ (wholly)
+[activity](pravṛttiṃ) [and](ca) [cessation](nivṛttiṃ) [and](ca) [of-beings+like](bhūtānāmiva) [in-every-way](sarvaśaḥ)
 
 ## mukta-m0-p37-v909
-rasa (essence) siddhiṃ (attainment) pādukāyāḥ (of-sandals) siddhiṃ (power) nidhyaṃjanaṃ (eye-salve) tathā (also)
+[rasa+perfection](rasasiddhiṃ) [of-pādukā](pādukāyāḥ) [perfection](siddhiṃ) [anointing](nidhyaṃjanaṃ) [thus](tathā)
 
 ## mukta-m0-p37-v910
-ākāśa (sky) gamane (going) ca (and) eva (indeed) para (other) kāya (body) praveśane (entering)
+[sky+going](ākāśagamane) [and+indeed](caiva) [other+body](parakāya) [in-entering](praveśane)
 
 ## mukta-m0-p37-v911
-pratimā (image) calane (moving) ca (and) eva (indeed) bhūta (spirit) vetāla (vampire) vīkṣaṇe (seeing)
+[idol+moving](pratimācalane) [and+indeed](caiva) [ghost+vetāla](bhūtavetāla) [in-seeing](vīkṣaṇe)
 
 ## mukta-m0-p37-v912
-pāṭavaṃ (skill) param (supreme) ghatte (achieves) saptama (seventh) āhuti (offering) sādhakaḥ (adept)
+[skill](pāṭavaṃ) [supreme+obtains](paramaṃghatte) [seventh+offering](saptamāhuti) [practitioner](sādhakaḥ)
 
 ## mukta-m0-p37-v913
-mahā (great) liṃga (linga) maheśāna (Maheshana) svarasaiḥ (with-own-juices) cāṃdra (lunar) caṃdrikaiḥ (moonlight)
+[great+liṅga+maheśāna](mahāliṃgamaheśāna) [own-essences+moon+moonbeams](svarasaiścāṃdracaṃdrikaiḥ)
 
 ## mukta-m0-p37-v914
-sapta (seven) kūpa (wells) āra (up-to) paryaṃta (limit) vāpi (pond) kīrti (fame) vivardhanī (increasing)
+[seven+oceans+until](saptakūpāraparyaṃta) [well+fame](vāpikīrti) [increasing](vivardhanī)
 
 ## mukta-m0-p37-v915
-etad (this) āhuti (offering) velāyāṃ (at-time) dūtikā (messenger) va (or) sthitiṃ (state) bruve (I-say)
+[this+offering](etadāhuti) [at-time](velāyāṃ) [dūtikā](dūtikā) [or](va) [state](sthitiṃ) [i-say](bruve)
 
 ## mukta-m0-p37-v916
-ānaṃda (bliss) sukha (pleasure) saṃbhārāt (from-abundance) ati (excessive) maṃthara (slow) tā (state) tanau (body)
+[bliss](ānaṃda) [pleasure+store+exceedingly](sukhasaṃbhārādati) [slow+bodied](maṃtharatātanau)
 
 ## mukta-m0-p37-v917
-mahā (great) ānaṃda (bliss) payorāśau (ocean-of-milk) majjanaṃ (immersion) tu (indeed) kṣaṇe (moment) kṣaṇe (moment)
+[great+bliss+milk+ocean-in](mahānaṃdapayorāśau) [diving](majjanaṃ) [but](tu) [at-moment](kṣaṇe) [at-moment](kṣaṇe)
 
 ## mukta-m0-p37-v918
-ramaṇasya (of-lover) bhujā (arms) śleṣaṃ (embrace) kiṃcit (somewhat) ślathanatā (loosening) tathā (also)
+[of-lover+arm](ramaṇasyabhujā) [embrace](śleṣaṃ) [a-little](kiṃcit) [loosening](chlathanatā) [thus](tathā)
 
 ## mukta-m0-p37-v919
-nitaṃba (hip) biṃbakaṃ (orb) paścāt (behind) kāma (desire) chatrasya (of-umbrella) narttanam (dancing)
+[hip+orb](nitaṃbabiṃbakaṃ) [afterwards](paścāt) [of-love+umbrella](kāmacchatrasya) [dancing](narttanam)
 
 ## mukta-m0-p37-v920
-vaco (speech) vicchinna (broken) vicchinna (broken) punaruktaṃ (repeated) ca (and) bhūyasā (abundantly)
+[speech+broken](vacovicchinna) [broken+repeated](vicchinnapunaruktaṃ) [and](ca) [often](bhūyasā)
 
 ## mukta-m0-p37-v921
-asaṃbaṃdha (unrelated) arthanaṃ (meaning) kiṃcit (somewhat) kiṃcit (somewhat) śuṣkaṃ (dry) ca (and) rodanam (weeping)
+[unconnected+speech](asaṃbaṃdhārthanaṃ) [a-little](kiṃcit) [a-little+dry](kiṃcicchuṣkaṃ) [and](ca) [weeping](rodanam)
 
 ## mukta-m0-p37-v922
-alaṃ (enough) nātha (lord) namas (salutation) tubhyaṃ (to-you) punas (again) tera (your) citoṃjaliḥ (folded-hands)
+[enough](alaṃ) [lord](nātha) [obeisance+to-you](namastubhyaṃ) [again+to-you+made+añjali](punasteracitoṃjaliḥ)
 
 ## mukta-m0-p37-v923
-na (not) sahe (I-endure) bhavato (your) vegaṃ (force) na (not) sahe (I-endure) bhavato (your) ratim (passion)
+[not](na) [not-endure+of-you](sahebhavato) [speed](vegaṃ) [not](na) [not-endure+of-you-two+passion](sahebhavatoratim)
 
 ## mukta-m0-p37-v924
-kimarthaṃ (why) māṃ (me) rasa (nectar) droṇyāṃ (in-trough) majjayasi (you-drown) eva (indeed) nirghṛṇā (cruel)
+[for-what-reason](kimarthaṃ) [flesh+juice+in-bowl](māṃrasadroṇyāṃ) [you-drown+like+cruel](majjayasyevanirghṛṇā)
 
 ## mukta-m0-p37-v925
-khādāmi (I-eat) kiṃ (what) te (your) sarvāṃgaṃ (whole-body) muṃca (release) māṃ (me) muṃca (release) vallabha (beloved)
+[i-eat](khādāmi) [what+of-you](kiṃte) [all+limb](sarvāṃgaṃ) [release+me](muṃcamāṃ) [release+beloved](muṃcavallabha)
