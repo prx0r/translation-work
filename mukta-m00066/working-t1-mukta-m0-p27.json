@@ -12,7 +12,7 @@
 },
 {
 "surface": "pramukhaṃ",
-"quick_gloss": "foremost"
+"quick_gloss": "first"
 },
 {
 "surface": "karmataṃ",
@@ -48,20 +48,16 @@
 "quick_gloss": "moment"
 },
 {
-"surface": "kṣaṇe",
-"quick_gloss": "moment"
-},
-{
-"surface": "dūtyā",
-"quick_gloss": "messenger"
+"surface": "kṣaṇedūtyā",
+"quick_gloss": "moment+messenger"
 },
 {
 "surface": "bhajaṃte",
-"quick_gloss": "enjoy"
+"quick_gloss": "worship"
 },
 {
 "surface": "narmakarmaṇi",
-"quick_gloss": "playful-action"
+"quick_gloss": "playful+action"
 }
 ]
 },
@@ -73,12 +69,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tasmāt",
-"quick_gloss": "therefore"
-},
-{
-"surface": "alasatāṃ",
-"quick_gloss": "laziness"
+"surface": "tasmādalasatāṃ",
+"quick_gloss": "therefore+laziness"
 },
 {
 "surface": "prāptā",
@@ -90,7 +82,7 @@
 },
 {
 "surface": "dravaṃtyeva",
-"quick_gloss": "melt"
+"quick_gloss": "melt+indeed"
 },
 {
 "surface": "dūtikāḥ",
@@ -115,15 +107,15 @@
 },
 {
 "surface": "dātuṃ",
-"quick_gloss": "to-give"
+"quick_gloss": "give"
 },
 {
 "surface": "tadvilaṃbāt",
-"quick_gloss": "from-that-delay"
+"quick_gloss": "from+that+delay"
 },
 {
 "surface": "sukhaṃkutaḥ",
-"quick_gloss": "happiness-where"
+"quick_gloss": "pleasure+where"
 }
 ]
 },
@@ -136,7 +128,7 @@
 "tokens": [
 {
 "surface": "tāḥ",
-"quick_gloss": "they"
+"quick_gloss": "those"
 },
 {
 "surface": "prabuddhāḥ",
@@ -152,7 +144,7 @@
 },
 {
 "surface": "ratādhvare",
-"quick_gloss": "pleasure-rite"
+"quick_gloss": "pleasure+sacrifice"
 }
 ]
 },
@@ -164,24 +156,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dūtyā",
-"quick_gloss": "messenger"
-},
-{
-"surface": "udravati",
-"quick_gloss": "rushes"
+"surface": "dūtyodravati",
+"quick_gloss": "messenger+melt"
 },
 {
 "surface": "bahuśaḥ",
 "quick_gloss": "much"
 },
 {
-"surface": "navanītam",
-"quick_gloss": "like-butter"
-},
-{
-"surface": "ivāgninā",
-"quick_gloss": "by-fire"
+"surface": "navanītamivāgninā",
+"quick_gloss": "butter+like+fire"
 }
 ]
 },
@@ -198,7 +182,7 @@
 },
 {
 "surface": "arthalayaṃ",
-"quick_gloss": "meaning-dissolution"
+"quick_gloss": "meaning+dissolution"
 },
 {
 "surface": "cāpi",
@@ -210,7 +194,7 @@
 },
 {
 "surface": "ghaṭṭalayaṃ",
-"quick_gloss": "strike-dissolution"
+"quick_gloss": "strike+dissolution"
 },
 {
 "surface": "priye",
@@ -227,19 +211,19 @@
 "tokens": [
 {
 "surface": "acaran",
-"quick_gloss": "not-moving"
+"quick_gloss": "not+moving"
 },
 {
 "surface": "dūtikāgātram",
-"quick_gloss": "messenger-limb"
+"quick_gloss": "messenger+limb"
 },
 {
 "surface": "ānaṃdamayatāṃ",
-"quick_gloss": "bliss-filled"
+"quick_gloss": "bliss+filled"
 },
 {
 "surface": "nayet",
-"quick_gloss": "leads"
+"quick_gloss": "lead"
 }
 ]
 },
@@ -260,15 +244,15 @@
 },
 {
 "surface": "dhīrātmā",
-"quick_gloss": "steadfast-soul"
+"quick_gloss": "steadfast+self"
 },
 {
 "surface": "bhāvayan",
-"quick_gloss": "cultivating"
+"quick_gloss": "meditating"
 },
 {
 "surface": "liṃgakuṃcikām",
-"quick_gloss": "linga-key"
+"quick_gloss": "linga+key"
 }
 ]
 },
@@ -281,7 +265,7 @@
 "tokens": [
 {
 "surface": "nityānaṃdamayaṃ",
-"quick_gloss": "eternal-bliss-filled"
+"quick_gloss": "eternal+bliss+filled"
 },
 {
 "surface": "tatvaṃ",
@@ -289,7 +273,7 @@
 },
 {
 "surface": "jagadvyāptaṃ",
-"quick_gloss": "world-pervading"
+"quick_gloss": "world+pervading"
 },
 {
 "surface": "viciṃtayat",
@@ -310,7 +294,7 @@
 },
 {
 "surface": "mahāyajñaḥ",
-"quick_gloss": "great-sacrifice"
+"quick_gloss": "great+sacrifice"
 },
 {
 "surface": "tapaśca",
@@ -343,11 +327,11 @@
 },
 {
 "surface": "mahāpuṇyam",
-"quick_gloss": "great-meritorious"
+"quick_gloss": "great+meritorious"
 },
 {
 "surface": "ānaṃdādvaitadāyakaṃ",
-"quick_gloss": "bliss-nonduality-giving"
+"quick_gloss": "bliss+non+dual+giving"
 }
 ]
 },
@@ -360,7 +344,7 @@
 "tokens": [
 {
 "surface": "biṃduvikṣaraṇaṃ",
-"quick_gloss": "drop-emission"
+"quick_gloss": "drop+flowing"
 },
 {
 "surface": "nāma",
@@ -368,7 +352,7 @@
 },
 {
 "surface": "yajñāvabhṛtha",
-"quick_gloss": "sacrifice-completion"
+"quick_gloss": "sacrifice+completion"
 },
 {
 "surface": "ucyate",
@@ -393,11 +377,11 @@
 },
 {
 "surface": "kāladairghyaṃ",
-"quick_gloss": "time-length"
+"quick_gloss": "time+length"
 },
 {
 "surface": "dhairyabaṃdhena",
-"quick_gloss": "steadiness-bond"
+"quick_gloss": "steadiness+bond"
 },
 {
 "surface": "bhūyasā",
@@ -418,11 +402,11 @@
 },
 {
 "surface": "mukhe",
-"quick_gloss": "in-mouth"
+"quick_gloss": "in+mouth"
 },
 {
 "surface": "pāradavat",
-"quick_gloss": "mercury-like"
+"quick_gloss": "mercury+like"
 },
 {
 "surface": "na",
@@ -463,7 +447,7 @@
 },
 {
 "surface": "śuklamaṃgake",
-"quick_gloss": "white-limb"
+"quick_gloss": "white+limb"
 }
 ]
 },
@@ -475,20 +459,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "atyaṃtāścarya",
+"surface": "atyaṃtāścaryajanakaṃ",
 "quick_gloss": "extremely"
-},
-{
-"surface": "janakaṃ",
-"quick_gloss": "wonder-causing"
 },
 {
 "surface": "yadi",
 "quick_gloss": "if"
 },
 {
-"surface": "śuklasya+dhāraṇā",
-"quick_gloss": "white-retention"
+"surface": "śuklasya",
+"quick_gloss": "white"
+},
+{
+"surface": "dhāraṇā",
+"quick_gloss": "holding"
 }
 ]
 },
@@ -517,7 +501,7 @@
 },
 {
 "surface": "śukladhāraṇā",
-"quick_gloss": "white-retention"
+"quick_gloss": "white+holding"
 }
 ]
 },
@@ -530,7 +514,7 @@
 "tokens": [
 {
 "surface": "kāmataṃtreṣu",
-"quick_gloss": "in-kāma-tantras"
+"quick_gloss": "in+tantra"
 },
 {
 "surface": "bahuśaḥ",
@@ -538,11 +522,11 @@
 },
 {
 "surface": "bhogibhir",
-"quick_gloss": "by-enjoyers"
+"quick_gloss": "by+enjoyers"
 },
 {
 "surface": "yad",
-"quick_gloss": "what"
+"quick_gloss": "which"
 },
 {
 "surface": "anuṣṭhitam",
@@ -567,7 +551,7 @@
 },
 {
 "surface": "mahābhāge",
-"quick_gloss": "great-fortunate"
+"quick_gloss": "great+blessed"
 },
 {
 "surface": "staṃbhanaṃ",
@@ -575,7 +559,7 @@
 },
 {
 "surface": "rasasaṃpadām",
-"quick_gloss": "essence-prosperity"
+"quick_gloss": "essence+wealth"
 }
 ]
 },
@@ -587,12 +571,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "naṃda",
-"quick_gloss": "not"
-},
-{
-"surface": "vyate",
-"quick_gloss": "obtained"
+"surface": "naṃdavyate",
+"quick_gloss": "delights"
 },
 {
 "surface": "kathamapi",
@@ -600,7 +580,7 @@
 },
 {
 "surface": "prauḍham",
-"quick_gloss": "mature"
+"quick_gloss": "matured"
 },
 {
 "surface": "ekorasobudhaiḥ",
@@ -628,12 +608,16 @@
 "quick_gloss": "goddess"
 },
 {
-"surface": "svasvasthāne",
-"quick_gloss": "in-own-place"
+"surface": "svasva",
+"quick_gloss": "own+own"
+},
+{
+"surface": "sthāne",
+"quick_gloss": "place"
 },
 {
 "surface": "kṛtāśrayāḥ",
-"quick_gloss": "made-refuge"
+"quick_gloss": "made+refuge"
 }
 ]
 },
@@ -646,7 +630,7 @@
 "tokens": [
 {
 "surface": "nāḍīcakreṣu",
-"quick_gloss": "in-nāḍī-cakras"
+"quick_gloss": "channel+wheel"
 },
 {
 "surface": "sarveṣu",
@@ -658,7 +642,7 @@
 },
 {
 "surface": "raseśvaraḥ",
-"quick_gloss": "mercury-lord"
+"quick_gloss": "mercury+lord"
 }
 ]
 },
@@ -679,7 +663,7 @@
 },
 {
 "surface": "bhrūmadhye",
-"quick_gloss": "between-brows"
+"quick_gloss": "brow+middle"
 },
 {
 "surface": "kecid",
@@ -687,7 +671,7 @@
 },
 {
 "surface": "hṛdiparemaṇau",
-"quick_gloss": "heart-jewel"
+"quick_gloss": "heart+jewel"
 }
 ]
 },
@@ -704,7 +688,7 @@
 },
 {
 "surface": "ūrvostale",
-"quick_gloss": "on-urvī"
+"quick_gloss": "navel+surface"
 },
 {
 "surface": "devi",
@@ -716,7 +700,7 @@
 },
 {
 "surface": "jaghanasīmani",
-"quick_gloss": "buttock-peak"
+"quick_gloss": "buttocks+summit"
 }
 ]
 }
