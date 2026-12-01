@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p78-v1926
-in-kingdom [rāṣṭre] abundance-health [subhikṣamārogyaṃ] would-do [kuryāt] thief-etc [caurādi] destruction [nāśanam]
+rāṣṭre(in-the-realm) subhikṣam(abundance) ārogyam(health) kuryāt(should-make) caurādi(thieves-etc) nāśanam(destruction)
 
 ## mukta-m0-p78-v1927
-of-installer [sthāpakasya] always [sadā] increase [vṛddhiḥ] and [ca] those [te] therein [tatra] living-on [upajīvinaḥ]
+sthāpakasya(of-the-founder) sadā(always) vṛddhiḥ(growth) ye(who) ca(and) tatropajīvinaḥ(those-living-there)
 
 ## mukta-m0-p78-v1928
-artisans [śilpinaḥ] work-doers [karmakartāraḥ] all [sarve] go [yānti] to-śiva-temple [śivālayam]
+śilpinaḥ(artisans) karmakartāraḥ(workers) sarve(all) yānti(go) śivālayam(śiva-temple)
 
 ## mukta-m0-p78-v1929
-enjoyment-liberation-giving [bhuktimuktipradaṃ] to-be-known [jñeyam] otherwise [anyathā] indeed [tu] reversal [viparyayaḥ]
+bhukti-mukti-pradam(giving-enjoyment-and-liberation) jñeyam(to-be-known) anyathā(otherwise) tu(but) viparyayaḥ(opposite)
 
 ## mukta-m0-p78-v1930
-then [tataḥ] caṇḍeśvara [caṇḍeśvaram] god [devam] install [sthāpayet] by-rite [vidhinā] guru [guruḥ]
+tataḥ(then) caṇḍeśvaram(Caṇḍeśvara) devam(god) sthāpayet(should-install) vidhinā(by-rite) guruḥ(teacher)
 
 ## mukta-m0-p78-v1931
-with-rocanā [rocanayā] eye-disease-destroying [akṣirogaghnaḥ] with-fruit-offering [phalijyāṃ] and [ca] pleasing [priyaṅkaraḥ]
+rocanayā(with-rocanā) akṣi-roga-ghnaḥ(eye-disease-destroying) phalijyām(sacrifice-with-fruits) ca(and) priyaṅkaraḥ(pleasing)
 
 ## mukta-m0-p78-v1932
-nāga-flower [nāgapuṣpaṃ] for-abundance [subhikṣāya] seven-days [saptāhaṃ] and [ca] fruit [phalaṃ] in-order [kramāt]
+nāgapuṣpam(nāga-flower) subhikṣāya(for-abundance) saptāham(seven-days) ca(and) phalam(fruit) kramāt(in-order)
 
 ## mukta-m0-p78-v1933
-sandal-aloewood-camphor-saffron-etc [candanāgurukapūrakuṅkumādyaiḥ] and [ca] anointing [lepanam]
+candana-aguru-kapūra-kuṅkuma-ādyaiḥ(sandalwood-etc) ca(and) lepanam(anointing)
 
 ## mukta-m0-p78-v1934
-goat [ajena] rocanā [rocanāṃ] and [ca] indeed [eva] mirror [darpaṇaṃ] by-man [puruṣeṇa] tu [tu]
+ajena(with-goat) rocanām(rocanā) ca(and) eva(indeed) darpaṇam(mirror) puruṣeṇa(by-man) tu(but)
 
 ## mukta-m0-p78-v1935
-bracelet [kaṭakaṃ] waist-cord [kaṭisūtraṃ] and [ca] silk-band [paṭṭabandhaṃ] and [ca] whatever [yat] may-be [bhavet]
+kaṭakam(bracelet) kaṭisūtram(hip-cord) ca(and) paṭṭabandham(silk-band) ca(and) yat-whatever
 
 ## mukta-m0-p78-v1936
-sometimes [kvacit] by-that [tena] indeed [eva] with-secrets [guhyaiḥ] or [vā] all [sarvāṇi] these [etāni] let-be-given [dāyayet]
+kvacit(sometimes) tena-eva(by-that-very) guhyaiḥ(secret-things) vā(or) sarvāṇi(all-these) etāni(these) dāyayet(should-give)
 
 ## mukta-m0-p78-v1937
-having-bowed [praṇamya] staff-like [daṇḍavad] both [bhamau] slowly [śanaiḥ] go [gacchet] clockwise [pradakṣiṇam]
+praṇamya(bowing) daṇḍavat(like-a-staff) bhamau(?) śanaiḥ(slowly) gacchet(should-go) pradakṣiṇam(clockwise)
 
 ## mukta-m0-p78-v1938
-good-deed [sukṛtaṃ] bad-deed [duṣkṛtaṃ] or [vā] indeed [api] through-ignorance [ajñānāt] through-knowledge [jñānataḥ] done [kṛtam]
+sukṛtam(good-deed) duṣkṛtam(bad-deed) vā(or) api(even) ajñānāt(from-ignorance) jñānataḥ(from-knowledge) kṛtam(done)
 
 ## mukta-m0-p78-v1939
-at-that-time [tasminkāle] to-be-given [pradātavyā] fee [dakṣiṇā] to-śiva-yogin [śivayogine]
+tasminkāle(at-that-time) pradātavyā(to-be-given) dakṣiṇā(fee) śivayogine(śiva-yogin)
 
 ## mukta-m0-p78-v1940
-to-son-like [putrakāyārdhato] to-be-given [deyā] to-initiates [samayibhyaḥ] and [ca] quarter [pādikā]
+putrakāya-ardhataḥ(half-for-son) deyā(to-be-given) samayibhyaḥ(to-initiates) ca(and) pādikā(quarter)
 
 ## mukta-m0-p78-v1941
-according-to-ability [yathāśakti] to-twice-born [dvijātibhyaḥ] give [dadyāt] gift [dānaṃ] according-to-rite [yathāvidhi]
+yathāśakti(according-to-ability) dvijātibhyaḥ(to-twice-born) dadyāt(should-give) dānam(gift) yathāvidhi(according-to-rite)
 
 ## mukta-m0-p78-v1942
-musicians [tauryikān] singers [gāyakān] dancers [nartṛn] with-sound [nādyena] tu [tu] please [toṣayet]
+tauryikān(musicians) gāyakān(singers) nartṛn(dancers) nādyena(with-music) tu(but) toṣayet(should-please)
 
 ## mukta-m0-p78-v1943
-one-night [ekarātraṃ] three-nights [trirātraṃ] or [vā] seven-nights [saptarātram] also [athāpi] or [vā]
+ekarātram(one-night) trirātram(three-nights) vā(or) saptarātram(seven-nights) atha-api(or-even) vā(or)
 
 ## mukta-m0-p78-v1944
-from-man-etc [pumādibhyaḥ] daytime-purity [divāśuddhiṃ] knowledge-etc [vidyādi] that-hundredfold [tacchatāvṛtam]
+pumādibhyaḥ(to-men-etc) divāśuddhim(day-purity) vidyādi(knowledge-etc) tacchatāvṛtam(hundredfold-covered)
 
 ## mukta-m0-p78-v1945
-firm [sthirā]
+sthirā(firm)
 
 ## mukta-m0-p78-v1946
-quarter-parts [yugabhāgāḥ] in-four-directions [caturdikṣu] having-removed [luptvā] one-by-one [ekaikaṃ] from-corner [tu koṇataḥ]
+yugabhāgāḥ(quarter-parts) caturdikṣu(in-four-directions) luptvā(having-erased) ekaikam(one-by-one) tu(but) koṇataḥ(from-corners)
 
 ## mukta-m0-p78-v1947
-to-be-placed [sthāpyāni] in-them [teṣu] liṅgas [liṅgāni] with-their-union [tatsaṅgayā] by-rite [bhirvidhānataḥ]
+sthāpyāni(to-be-placed) teṣu(in-them) liṅgāni(liṅgas) tatsaṅgayābhiḥ(with-their-association) vidhānataḥ(by-rule)
 
 ## mukta-m0-p78-v1948
-of-inferior [hīnānāṃ] tu [tu] rite [vidhiḥ] indeed [śvāyaṃ] of-superior [jyeṣṭhānāṃ] establishment-first [sthitipūrvakam]
+hīnānām(of-the-inferior) tu(but) vidhiḥ(rite) evaṃ(thus) jyeṣṭhānām(of-the-superior) sthiti-pūrvakam(preceded-by-establishment)
 
 ## mukta-m0-p78-v1949
-there [tatra] bring [ānayet] great-liṅga [mahāliṅgaṃ] by-yantra-yoga [yantrayogena] wise [buddhimān]
+tatra(there) ānayet(should-bring) mahāliṅgam(great-liṅga) yantrayogena(by-yantra-yoga) buddhimān(wise-one)
 
 ## mukta-m0-p78-v1950
-in-middle [madhye] and [ca] eight-rasa-joined [aṣṭārasaṃyuktaṃ] with-firm-wood [dṛḍhakāṣṭhena] adorned [maṇḍitam]
+madhye(in-the-middle) ca(and) aṣṭāra-saṃyuktam(joined-with-eight-spokes) dṛḍhakāṣṭhena(with-firm-wood) maṇḍitam(adorned)
