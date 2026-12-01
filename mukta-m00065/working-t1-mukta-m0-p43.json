@@ -8,19 +8,19 @@
 "tokens": [
 {
 "surface": "vedāṃśa",
-"quick_gloss": "vedic-portion"
+"quick_gloss": "veda-part"
 },
 {
 "surface": "pātanāt",
-"quick_gloss": "falling"
+"quick_gloss": "by-falling"
 },
 {
 "surface": "koṇa",
 "quick_gloss": "corner"
 },
 {
-"surface": "marṭāśair",
-"quick_gloss": "mortal-ashes"
+"surface": "marṭāśaiḥ",
+"quick_gloss": "with-mortals"
 },
 {
 "surface": "atha",
@@ -29,6 +29,10 @@
 {
 "surface": "kambalam",
 "quick_gloss": "blanket"
+},
+{
+"surface": "kandharam",
+"quick_gloss": "kh-neck"
 }
 ]
 },
@@ -45,7 +49,7 @@
 },
 {
 "surface": "praveśanāt",
-"quick_gloss": "entry"
+"quick_gloss": "by-entering"
 },
 {
 "surface": "kaṇṭha",
@@ -90,7 +94,7 @@
 },
 {
 "surface": "eva",
-"quick_gloss": "indeed"
+"quick_gloss": "eva"
 },
 {
 "surface": "kuryāt",
@@ -126,11 +130,11 @@
 "quick_gloss": "revanta"
 },
 {
-"surface": "chatradhāra",
-"quick_gloss": "umbrella-holder"
+"surface": "śchatradhāra",
+"quick_gloss": "chatra-holder"
 },
 {
-"surface": "ādibhir",
+"surface": "ādibhiḥ",
 "quick_gloss": "etc"
 },
 {
@@ -185,7 +189,7 @@
 },
 {
 "surface": "tathā",
-"quick_gloss": "and"
+"quick_gloss": "thus"
 },
 {
 "surface": "śvetaṃ",
@@ -193,7 +197,7 @@
 },
 {
 "surface": "kuṇḍikā",
-"quick_gloss": "pitcher"
+"quick_gloss": "kundika"
 },
 {
 "surface": "jāpyamālinam",
@@ -218,11 +222,19 @@
 },
 {
 "surface": "yuvānaṃ",
-"quick_gloss": "youthful"
+"quick_gloss": "youth"
+},
+{
+"surface": "ca",
+"quick_gloss": "ca"
 },
 {
 "surface": "rūpiṇaṃ",
-"quick_gloss": "formed"
+"quick_gloss": "form-bearing"
+},
+{
+"surface": "ca",
+"quick_gloss": "ca"
 },
 {
 "surface": "cāpapāṇinam",
@@ -239,7 +251,7 @@
 "tokens": [
 {
 "surface": "yāmya",
-"quick_gloss": "southern"
+"quick_gloss": "yama"
 },
 {
 "surface": "ekākṣaṃ",
@@ -255,7 +267,7 @@
 },
 {
 "surface": "kuṇḍikā",
-"quick_gloss": "pitcher"
+"quick_gloss": "kundika"
 },
 {
 "surface": "mantramālikam",
@@ -280,11 +292,11 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "ca"
 },
 {
 "surface": "piṅgabhrūśmaśrulocanam",
-"quick_gloss": "tawny-brow-beard-eye"
+"quick_gloss": "tawny-brow-hair-eye"
 }
 ]
 },
@@ -330,7 +342,7 @@
 },
 {
 "surface": "bhūṣaṇāmbarasaṃyutān",
-"quick_gloss": "ornament-clothing"
+"quick_gloss": "ornament-garment-endowed"
 }
 ]
 },
@@ -347,14 +359,14 @@
 },
 {
 "surface": "medham",
-"quick_gloss": "sacrificial-post"
+"quick_gloss": "medha"
 },
 {
 "surface": "eteṣām",
 "quick_gloss": "of-these"
 },
 {
-"surface": "adho",
+"surface": "adhaḥ",
 "quick_gloss": "below"
 },
 {
@@ -391,12 +403,8 @@
 "quick_gloss": "lord"
 },
 {
-"surface": "kuvalaya",
-"quick_gloss": "blue-lotus"
-},
-{
-"surface": "anvitaḥ",
-"quick_gloss": "with"
+"surface": "kuvalayānvitaḥ",
+"quick_gloss": "with-blue-lotus"
 }
 ]
 },
@@ -413,11 +421,11 @@
 },
 {
 "surface": "karkoṭakaḥ",
-"quick_gloss": "karkoṭaka"
+"quick_gloss": "karkotaka"
 },
 {
 "surface": "kaṇṭhe",
-"quick_gloss": "throat"
+"quick_gloss": "at-throat"
 },
 {
 "surface": "śulkarekhātraya",
@@ -425,7 +433,7 @@
 },
 {
 "surface": "anvitaḥ",
-"quick_gloss": "with"
+"quick_gloss": "endowed"
 }
 ]
 },
@@ -442,11 +450,11 @@
 },
 {
 "surface": "mahāpadmaḥ",
-"quick_gloss": "great-lotus"
+"quick_gloss": "mahapadma"
 },
 {
 "surface": "mastake",
-"quick_gloss": "head"
+"quick_gloss": "on-head"
 },
 {
 "surface": "kṛṣṇaśūladhṛk",
@@ -468,6 +476,10 @@
 {
 "surface": "raktadehaḥ",
 "quick_gloss": "red-bodied"
+},
+{
+"surface": "tu",
+"quick_gloss": "tu"
 },
 {
 "surface": "candrārdha",
@@ -496,7 +508,7 @@
 },
 {
 "surface": "kuṇḍikāpucchasaṃyutāḥ",
-"quick_gloss": "pitcher-tail"
+"quick_gloss": "kundika-tail-endowed"
 }
 ]
 },
@@ -508,8 +520,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "bhṛtyāś",
+"surface": "bhṛtyāḥ",
 "quick_gloss": "servants"
+},
+{
+"surface": "ca",
+"quick_gloss": "ca"
 },
 {
 "surface": "ekaphaṇāḥ",
@@ -538,7 +554,7 @@
 "tokens": [
 {
 "surface": "hārakuṇḍalakeyūraiḥ",
-"quick_gloss": "garland-earring-armlet"
+"quick_gloss": "necklace-earring-armlet"
 },
 {
 "surface": "sadābharaṇabhūṣitā",
@@ -567,7 +583,7 @@
 },
 {
 "surface": "śrīkaṇṭhamanasambhavā",
-"quick_gloss": "śrīkaṇṭha-mind-born"
+"quick_gloss": "srikantha-mind-born"
 }
 ]
 },
@@ -592,10 +608,14 @@
 },
 {
 "surface": "kuṇḍikā",
-"quick_gloss": "pitcher"
+"quick_gloss": "kundika"
 },
 {
-"surface": "cākṣasūtrabhṛt",
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "akṣasūtrabhṛt",
 "quick_gloss": "rosary-holder"
 }
 ]
@@ -608,24 +628,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nānā",
-"quick_gloss": "various"
-},
-{
-"surface": "alaṅkāra",
-"quick_gloss": "ornament"
-},
-{
-"surface": "saṃyuktāv",
-"quick_gloss": "with"
+"surface": "nānālaṅkārasaṃyuktāv",
+"quick_gloss": "various-ornament-endowed"
 },
 {
 "surface": "utpalamaṇi",
-"quick_gloss": "lotus-jewel"
+"quick_gloss": "utpala-jewel"
 },
 {
 "surface": "bhṛtkarau",
-"quick_gloss": "holding-hands"
+"quick_gloss": "holder-hands"
 }
 ]
 },
@@ -646,7 +658,7 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "ca"
 },
 {
 "surface": "svotsaṅge",
@@ -667,7 +679,7 @@
 "tokens": [
 {
 "surface": "padmā",
-"quick_gloss": "lotus"
+"quick_gloss": "lotos"
 },
 {
 "surface": "nandanapadmastha",
@@ -692,7 +704,7 @@
 "tokens": [
 {
 "surface": "basukokakapidvikṣa",
-"quick_gloss": "basukoka-kapi-dvikṣa"
+"quick_gloss": "basukoka-kapi-dviksa"
 },
 {
 "surface": "vyāghravyāghrāsyakaṃ",
