@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p01-v1
-[bliss-deity-abode](ānaṃdadevatāsthānam) [in-this](asmin) [linga](liṃge) [O-Maheshvari](maheśvari)
+[bliss+deity+abode](ānaṃdadevatāsthānam) [in-this](asmin) [in-liṅga](liṃge) [O-great-goddess](maheśvari)
 
 ## mukta-m0-p01-v2
-[when](yadā) [by-own-power-descent](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [reflection-possessing](vimarśavān)
+[when](yadā) [own+power+descent](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [endowed-with-reflective-awareness](vimarśavān)
 
 ## mukta-m0-p01-v3
-[then](tadā) [he](sa) [teacher](deśikaḥ) [by-Shiva's](śaivyā) [gaze](dṛṣṭyā) [of-that](tasya) [new-self](navātmanaḥ)
+[then](tadā) [that](sa) [teacher](deśikaḥ) [by-Śaiva](śaivyā) [by-gaze](dṛṣṭyā) [of-that](tasya) [of-ninefold+self](navātmanaḥ)
 
 ## mukta-m0-p01-v4
-[another](anyadeva) [again-may-become](punarbhūyāt) [of-Kaulika](kaulikasya) [great-soul](mahātmanaḥ)
+[other+indeed](anyadeva) [again+may-become](punarbhūyāt) [of-the-Kaulika](kaulikasya) [of-great+soul](mahātmanaḥ)
 
 ## mukta-m0-p01-v5
-[clan](kulaṃ) [birth](jātiḥ) [and](ca) [character](śīlaṃ) [and](ca) [eight](aṣṭau) [fetters](pāśāḥ) [declared](prakīrtitāḥ)
+[family](kulaṃ) [birth+and](jātiśca) [conduct](śīlaṃ) [and+also+eight](cāpyaṣṭau) [bonds](pāśāḥ) [declared](prakīrtitāḥ)
 
 ## mukta-m0-p01-v6
-[of-that](tasya) [devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good-field](sukṣetram) [called](ucyate)
+[of-that](tasya) [of-devotee](bhaktasya) [entire](sakalaṃ) [body](vapuḥ) [good+field+is-called](sukṣetramucyate)
 
 ## mukta-m0-p01-v7
-[Shakti](śāktiḥ) [by-power-unfolding](śaktyunmīlanena) [mantra](māṃtrī) [by-mantra-instruction](maṃtropadeśataḥ)
+[Śākta-initiation](śāktiḥ) [power+unfolding](śaktyunmīlanena) [Mantra-initiation](māṃtrī) [mantra+instruction](maṃtropadeśataḥ)
 
 ## mukta-m0-p01-v8
-[by-these](etābhiḥ) [three](tisṛbhiḥ) [indeed](caiva) [initiations](dīkṣābhiḥ) [initiated](dīkṣitaḥ) [man](naraḥ)
+[by-these](etābhiḥ) [by-three+and+indeed](tisṛbhiścaiva) [by-initiations+initiated](dīkṣābhirdīkṣito) [person](naraḥ)
 
 ## mukta-m0-p01-v9
-[knowledge-linga-nature](bodhaliṃgasvarūpaḥ) [he](asau) [becomes](jāyate) [by-desire-destruction](vāsanākṣayāt)
+[knowledge+liṅga+nature](bodhaliṃgasvarūpo) [this-one]('sau) [becomes](jāyate) [latent-impression+destruction](vāsanākṣayāt)
 
 ## mukta-m0-p01-v10
-[woman-hated](stridviṣṭaṃ) [world-hated](lokavidviṣṭam) [laziness](ālasyaṃ) [and](caiva) [fickleness](cāpalam)
+[woman+hated](stridviṣṭaṃ) [world+hated+sloth](lokavidviṣṭamālasyaṃ) [and+indeed](caiva) [fickleness](cāpalam)
 
 ## mukta-m0-p01-v11
-[other's-wife-touching](paradārāvamarśaṃ) [and](ca) [other's-harm](paradrohasya) [thinking](ciṃtanam)
+[other+wife+touching](paradārāvamarśaṃ) [and](ca) [other+harm](paradrohasya) [contemplation](ciṃtanam)
 
 ## mukta-m0-p01-v12
-[excessive-harsh-character](atiniṣṭuraśīlatvam) [excessive-poverty](atidainyam) [excessive-greed](atigrahaḥ)
+[excessive+harsh](atiniṣṭura) [nature](śīlatvam) [excessive+wretchedness](atidainyam) [excessive+obsession](atigrahaḥ)
 
 ## mukta-m0-p01-v13
-[such](ityādayaḥ) [great-faults](mahādoṣāḥ) [of-teacher](deśikasya) [indeed](eva) [by-sight](vīkṣaṇāt)
+[thus+beginning-with](ityādayo) [great+faults](mahādoṣāḥ) [of-teacher+indeed](deśikasyaiva) [from-gaze](vīkṣaṇāt)
 
 ## mukta-m0-p01-v14
-[kalā](kalā) [vidyā](vidyā) [and](ca) [raga](rāgaḥ) [and](ca) [niyati](niyatiḥ) [time](kālaḥ) [indeed](eva) [and](ca)
+[limitation](kalā) [knowledge](vidyā) [and](ca) [attachment+and](rāgaśca) [necessity](niyatiḥ) [time](kāla) [indeed](eva) [and](ca)
 
 ## mukta-m0-p01-v15
-[by-these](etābhiḥ) [indeed](eva) [fierce](tīvrābhiḥ) [powers](śaktibhiḥ) [by-jackets](kañcukāṭamabhiḥ)
+[by-these+indeed](etābhireva) [by-intense](tīvrābhiḥ) [by-powers](śaktibhiḥ) [by-sheath+coverings](kañcukāṭamabhiḥ)
 
 ## mukta-m0-p01-v16
-[by-them](tābhiḥ) [jiva-hood](jīvatvam) [attained](āpannaḥ) [samsarin-like](saṃsārīva) [acts](viceṣṭate)
+[by-those](tābhir) [individuality+attained](jjivatvamāpannaḥ) [transmigrator+like](saṃsārīva) [acts](viceṣṭate)
 
 ## mukta-m0-p01-v17
-[here-there](itastataḥ) [taken](hṛtaṃ) [jiva](jīvaḥ) [by-itself](svayameva) [itself-reflecting](svamāmṛśan)
+[here+there](itastato) [seized](hṛtaṃ) [soul](jīvaḥ) [by-itself+indeed](svayameva) [self+touching](svamāmṛśan)
 
 ## mukta-m0-p01-v18
-[reflection](pratibimba) [not](na) [by-capacity](sāmarthyāt) [in-dirty](maline) [mirror](darpaṇe) [as](yathā)
+[reflection](pratibimba) [not](na) [from-capacity](sāmarthyān) [in-tarnished](maline) [in-mirror](darpaṇe) [as](yathā)
 
 ## mukta-m0-p01-v19
-[therefore](tasmāt) [by-impurity-destruction](malapraṇāśena) [Shiva-state-attainment](śivatāpatti) [cause](kāraṇā)
+[therefore](tasmān) [impurity+destruction](malapraṇāśena) [Śiva-hood+attainment](śivatāpatti) [cause](kāraṇā)
 
 ## mukta-m0-p01-v20
-[beginningless-ignorance-subject](anādyavidyāvaśataḥ) [mass-of-impurity](malarāśiḥ) [great](mahān) [if](yadi)
+[beginningless+ignorance+by-force](anādyavidyāvaśato) [impurity+mass](malarāśir) [great](mahān) [if](yadi)
 
 ## mukta-m0-p01-v21
-[time-fire-million-like](kālāgnikoṭivat) [blazing](dīptāṃ) [burning](dahaṃtīṃ) [fetter](pāśam) [blazing](ujvalām)
+[time+fire+crore+like+blazing](kālāgnikoṭivaddīptāṃ) [burning](dahaṃtīṃ) [bond](pāśam) [bright](ujvalām)
 
 ## mukta-m0-p01-v22
-[own](nijāṃ) [power-mantra](śaktimanuṃ) [meditate](dhyāyet) [guru-sight-pure](guruvīkṣaṇanirmalām)
+[own](nijāṃ) [power+subtle](śaktimanuṃ) [one-should-meditate](dhyāyed) [guru+gaze+purified](guruvīkṣaṇanirmalām)
 
 ## mukta-m0-p01-v23
-[so-long](tāvat) [meditation](dhyānam) [this](idam) [to-be-done](kāryam) [all-bad-impurity-cutting](sarvadurmalakartanam)
+[so-long](tāvad) [meditation+this](dhyānamidaṃ) [to-be-done](kāryaṃ) [all+bad+impurity+cutting](sarvadurmalakartanam)
 
 ## mukta-m0-p01-v24
-[by-itself](svayameva) [shines](prakāśeta) [self](svātmā) [fortune-vessel](saubhāgyabhājanam)
+[by-itself+indeed](svayameva) [would-shine-forth](prakāśeta) [own+self](svātmā) [good-fortune+receptacle](saubhāgyabhājanam)
 
 ## mukta-m0-p01-v25
 [shines](bhāsate)
