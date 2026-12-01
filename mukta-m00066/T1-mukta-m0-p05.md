@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[gandharva](gāṃdharvaḥ) [tu](tu) [mahan](mahān) [veda](vedaḥ) [bharata-adyaih](bharatādyaiḥ) [pravistrita](pravistṛtaḥ)
-
+[gloss](gāṃdharvaḥ) [gloss](tu) [gloss](mahān) [gloss](vedaḥ) [gloss](bharata-ādyaiḥ) [gloss](pravistṛtaḥ)
 ## mukta-m0-p05-v102
-[yah](yaḥ) [tu](tu) [ubhaya-prakarena](ubhayaprakāreṇa) [samtosayati](saṃtoṣayati) [sat-jananat](sajjanāt)
-
+[gloss](yastu) [gloss](ubhaya-prakāreṇa) [gloss](saṃtoṣayati) [gloss](sajjanāt)
 ## mukta-m0-p05-v103
-[prayah](prāyaḥ) [sangita-sarani](saṃgītasārāṇi) [nadakani](nādakāni) [pracakshate](pracakṣate)
-
+[gloss](prāyaḥ) [gloss](saṃgīta-sārāṇi) [gloss](nādakāni) [gloss](pracakṣate)
 ## mukta-m0-p05-v104
-[bahulyat](bāhulyāt) [pratipadya](pratipādya) [syat](syāt) [shringara-rasa](śṛṃgārorasa) [ujvala](ujvalaḥ)
-
+[gloss](bāhulyāt) [gloss](pratipādya) [gloss](syāt) [gloss](śṛṃgāra-rasaḥ) [gloss](ujvalaḥ)
 ## mukta-m0-p05-v105
-[tena+uparanjitva](tenoparaṃjitatvāt) [va](vā) [tesham](teṣāṃ) [rasa](rasaḥ) [iti](iti) [smriti](smṛtiḥ)
-
+[gloss](tena-uparaṃjita-tvāt-vā) [gloss](teṣāṃ) [gloss](rasaḥ) [gloss](iti) [gloss](smṛtiḥ)
 ## mukta-m0-p05-v106
-[sacanukula-da](sacānukūladā) [catyor-darshana-sparshana-atmaka](catyordarśanasparśanātmakaḥ)
-
+[gloss](sacānukūla-dā) [gloss](catyor-darśana-sparśana-ātmakaḥ)
 ## mukta-m0-p05-v107
-[tat+ca+dvisha](taccadvidhā) [niti-shastra](nītiśāstraṃ) [barhaspatya](bārhaspatyaṃ) [ca](ca) [bhargava](bhārgavam)
-
+[gloss](taccadvidhā) [gloss](nīti-śāstram) [gloss](bārhaspatyam) [gloss](ca) [gloss](bhārgavam)
 ## mukta-m0-p05-v108
-[shadbhih+gunaih](ṣaḍbhirguṇaiḥ) [shaktibhih](śaktibhiḥ) [catisribhih+ca+api](catisṛbhiścāpi) [siddhibhih](siddhibhiḥ)
-
+[gloss](ṣaḍbhiḥ-guṇaiḥ) [gloss](śaktibhiḥ) [gloss](catisṛbhiḥ-ca-api) [gloss](siddhibhiḥ)
 ## mukta-m0-p05-v109
-[niti-shastram+idam](nītiśāstramidaṃ) [sarvam](sarvaṃ) [vitta-sampat-samriddhi-dam](vittasaṃpatsamṛddhidam)
-
+[gloss](nīti-śāstram-idam) [gloss](sarvam) [gloss](vitta-saṃpat-samṛddhi-dam)
 ## mukta-m0-p05-v110
-[tritiya-purushartha](tṛtīyapuruṣārthaḥ) [ayam](ayaṃ) [svacananda](svacānaṃda) [svarupaka](svarūpakaḥ)
-
+[gloss](tṛtīya-puruṣārthaḥ-ayam) [gloss](svacānaṃda) [gloss](svarūpakaḥ)
 ## mukta-m0-p05-v111
-[iti+ashtadasha-vidyanam](ityaṣṭādaśavidyānāṃ) [tatparyam](tātparyaṃ) [samyag+iritam](samyagīritam)
-
+[gloss](iti-aṣṭādaśa-vidyānām) [gloss](tātparyam) [gloss](samyak-īritam)
 ## mukta-m0-p05-v112
-[sarvatra](sarvatra) [shastra-moksha](śāstremokṣaḥ) [asti](asti) [tasya+rūpam](tasyarūpaṃ) [prithak](pṛthak) [prithak](pṛthak)
-
+[gloss](sarvatra) [gloss](śāstre-mokṣaḥ-asti) [gloss](tasya-rūpam) [gloss](pṛthak) [gloss](pṛthak)
 ## mukta-m0-p05-v113
-[no+cet](nocet) [pravritti](pravṛttiḥ) [kena+asyat](kenasyāt) [tat+tat+siddhanta](tattatsiddhāṃta) [vartinam](vartinām)
-
+[gloss](no-cet) [gloss](pravṛttiḥ) [gloss](kena-syāt) [gloss](tat-tat-siddhānta) [gloss](vartinām)
 ## mukta-m0-p05-v114
-[ananda+svarupatvat](anānaṃda) [shila-vastha](śilāvasthān) [vidambhayan](viḍaṃbhayan)
-
+[gloss](anānaṃda) [gloss](svarūpa-tvāt) [gloss](śilā-vasthān-viḍaṃbhayan)
 ## mukta-m0-p05-v115
-[tat](tad) [dosat](doṣāt) [nija-yosha+api](nijayoṣāpi) [drishad-bhavam](dṛṣadbhāvaṃ) [kila+agamat](kilāgamat)
-
+[gloss](tad) [gloss](doṣāt-nija-yoṣā-api) [gloss](dṛṣad-bhāvam) [gloss](kila-āgamat)
 ## mukta-m0-p05-v116
-[sa](sa) [eva](eva) [moksha](mokṣaḥ) [na+anyah](nānyo) [asti](asti) [duhkha-akara-vivarjita](duḥkhākāravivarjitaḥ)
-
+[gloss](sa) [gloss](eva) [gloss](mokṣaḥ-na-anyaḥ-asti) [gloss](duḥkha-ākāra-vivarjitaḥ)
 ## mukta-m0-p05-v117
-[ananda-natha](ānaṃdanātha) [linga-stham](liṃgastham) [adhikritya+pravartate](adhikṛtyapravartate)
-
+[gloss](ānaṃda-nātha) [gloss](liṃga-stham-adhikṛtya-pravartate)
 ## mukta-m0-p05-v118
-[iti+ananda-tantre](ityānaṃdataṃtre) [tritiyah](tṛtīyaḥ) [patalah](paṭalaḥ)
-
+[gloss](iti-ānaṃda-tantre) [gloss](tṛtīyaḥ) [gloss](paṭalaḥ)
 ## mukta-m0-p05-v119
-[linga-ananda-mayah](liṃgānaṃdamayo) [yah](yo) [ayam](yam) [ishvara](īśvaraḥ) [pratipadita](pratipāditaḥ)
-
+[gloss](liṃga-ānaṃda-mayaḥ) [gloss](yaḥ-ayam-īśvaraḥ) [gloss](pratipāditaḥ)
 ## mukta-m0-p05-v120
-[kecit](kecit) [tan](tān) [pujayam](pūjayaṃ) [tyeva](tyeva) [bhoga-matra](bhogamātra) [parangmukhan](parāṅmukhān)
-
+[gloss](kecit-tān) [gloss](pūjayam) [gloss](tyeva) [gloss](bhoga-mātra) [gloss](parāṅmukhān)
 ## mukta-m0-p05-v121
-[anya+api](anyānyapi) [sukha-asaktan](sukhāsaktān) [ati](āti) [samdadhate](saṃdadhate) [hite](hite)
-
+[gloss](anyānyapi) [gloss](sukha-āsaktān-āti) [gloss](saṃdadhate) [gloss](hite)
 ## mukta-m0-p05-v122
-[murkha-pravrittayah](mūrkhapravṛttayaḥ) [kecit](kecit) [hita-ahita-parangmukhah](hitāhitaparāṅmukhāḥ)
-
+[gloss](mūrkha-pravṛttayaḥ) [gloss](kecit) [gloss](hita-ahita-parāṅmukhāḥ)
 ## mukta-m0-p05-v123
-[vinasham+eva](vināśameva) [gacchanti](gacchaṃti) [nimdata-olaimgam-ishvaram](niṃdatolaiṃgamīśvaram)
-
+[gloss](vināśam-eva) [gloss](gacchaṃti) [gloss](niṃdata-olaiṃgam-īśvaram)
 ## mukta-m0-p05-v124
-[na+ashmana+nirmitam](nāśmanānirmitaṃ) [devi](devī) [na+ayasana](nāyasāna) [ca](ca) [darubhih](dārubhiḥ)
-
+[gloss](na-aśmanā-nirmitam) [gloss](devī) [gloss](na-ayasā-na) [gloss](ca) [gloss](dārubhiḥ)
 ## mukta-m0-p05-v125
-[dhatunam](dhātūnāṃ) [ca](ca) [svarupam](svarūpaṃ) [tat+parinamo](tatpariṇāmo) [hi](hi) [retasah](retasaḥ)
+[gloss](dhātūnām) [gloss](ca) [gloss](svarūpam) [gloss](tat-pariṇāmaḥ) [gloss](hi) [gloss](retasaḥ)
