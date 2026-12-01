@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-[rakshas-two-crocodile](rakṣodvitayakumbhīra) [and](ca) [snake-wheel-mouthed](sarpacakrāsyakaṃ) [bham](bham)
+[rakṣaḥ](rakṣodvitayakumbhīra) [dvitaya](rakṣodvitayakumbhīra) [kumbhīra](rakṣodvitayakumbhīra) [sarpa](sarpacakrāsyakaṃ) [cakra](sarpacakrāsyakaṃ) [āsyakaṃ](sarpacakrāsyakaṃ) [ca](ca) [bham](bham)
 
 ## mukta-m0-p44-v1077
-[ashvins](aśvinau) [and](ca) [yama](yamo) [fire](vahniḥ) [prajapati-indra-moon-hara-aditi](prajendrenduharo'ditiḥ)
+[aśvinau](aśvinau) [ca](ca) [yamaḥ](yamaḥ) [vahniḥ](vahniḥ) [prajā](prajendrenduharo'ditiḥ) [indra](prajendrenduharo'ditiḥ) [indu](prajendrenduharo'ditiḥ) [haraḥ](prajendrenduharo'ditiḥ) [aditiḥ](prajendrenduharo'ditiḥ)
 
 ## mukta-m0-p44-v1078
-[tvashta](tvaṣṭā) [wind](vāyuḥ) [indra](surendro) [fire]('gnir) [mitra-indra](mitrendrau) [up-to-lord-of-serpents](yāvatpāmpatiḥ)
+[tvaṣṭā](tvaṣṭā) [vāyuḥ](vāyuḥ) [surendraḥ](surendro'gnirmitrendrau) [agniḥ](surendro'gnirmitrendrau) [mitra](surendro'gnirmitrendrau) [indrau](surendro'gnirmitrendrau) [yāvat](yāvatpāmpatiḥ) [pām](yāvatpāmpatiḥ) [patiḥ](yāvatpāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-[vishnu](viṣṇur) [vasu](vasur) [aja-eka-adi-footed-serpent](ajaikādipādahirbudhna) [pusha](pūṣakāḥ)
+[viṣṇuḥ](viṣṇurvasurajaikādipādahirbudhna) [vasuḥ](viṣṇurvasurajaikādipādahirbudhna) [raja](viṣṇurvasurajaikādipādahirbudhna) [eka](viṣṇurvasurajaikādipādahirbudhna) [ādi](viṣṇurvasurajaikādipādahirbudhna) [pāda](viṣṇurvasurajaikādipādahirbudhna) [ahirbudhna](viṣṇurvasurajaikādipādahirbudhna) [pūṣa](pūṣakāḥ) [kāḥ](pūṣakāḥ)
 
 ## mukta-m0-p44-v1080
-[man](pumān) [mace-holder](gadī) [vina-holder](savīṇā) [and](ca) [woman](yoṣitta) [pair](nmithunaṃ) [bow](dhanuḥ)
+[pumān](pumān) [gadī](gadī) [savīṇā](savīṇā) [ca](ca) [yoṣit](yoṣitta) [nmithunaṃ](nmithunaṃ) [dhanuḥ](dhanuḥ)
 
 ## mukta-m0-p44-v1081
-[woman](strī) [boat-meteor-sword-bearer-girl](naustholkāsibhṛtkanyā) [balance-holder](tulādhāro) [man](narastulā)
+[strī](strī) [nauḥ](naustholkāsibhṛtkanyā) [stha](naustholkāsibhṛtkanyā) [ulkā](naustholkāsibhṛtkanyā) [asi](naustholkāsibhṛtkanyā) [bhṛt](naustholkāsibhṛtkanyā) [kanyā](naustholkāsibhṛtkanyā) [tulā](tulādhāro) [dhāraḥ](tulādhāro) [naraḥ](narastulā) [tulā](narastulā)
 
 ## mukta-m0-p44-v1082
-[aries-etc-five-and-others](meṣādyāḥ) [five](pañca) [also](ca) [eva](evā) [same-named-forms](svanāmatulyarūpakāḥ)
+[meṣa](meṣādyāḥ) [ādyāḥ](meṣādyāḥ) [pañca](pañca) [ca](ca) [eva](caivānye) [anye](caivānye) [sva](svanāmatulyarūpakāḥ) [nāma](svanāmatulyarūpakāḥ) [tulya](svanāmatulyarūpakāḥ) [rūpaka](svanāmatulyarūpakāḥ)
 
 ## mukta-m0-p44-v1083
-[golden](hemābhaḥ) [crowned](sakirīṭaśca) [king-of-gods](devarājaḥ) [surrounded-by-gods](surāvṛtaḥ)
+[hema](hemābhaḥ) [ābhaḥ](hemābhaḥ) [sakirīṭaḥ](sakirīṭaśca) [ca](sakirīṭaśca) [devarājaḥ](devarājaḥ) [surāvṛtaḥ](surāvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-[goat-seated](chāgasthaḥ) [rosary-fierce](sākṣasūtrograḥ) [seven-flamed](saptārciḥ) [spear-holder](śaktidhārakaḥ)
+[chāga](chāgasthaḥ) [sthaḥ](chāgasthaḥ) [sākṣa](sākṣasūtrograḥ) [sūtra](sākṣasūtrograḥ) [ugraḥ](sākṣasūtrograḥ) [saptārciḥ](saptārciḥ) [śakti](śaktidhārakaḥ) [dhārakaḥ](śaktidhārakaḥ)
 
 ## mukta-m0-p44-v1085
-[red-hearted-noose-holder-krishna](raktahṛkpāśabhṛtkṛṣṇo) [buffalo-seated](mahiṣastho) [fierce-messenger](ugradūtavān)
+[rakta](raktahṛkpāśabhṛtkṛṣṇo) [hṛt](raktahṛkpāśabhṛtkṛṣṇo) [pāśa](raktahṛkpāśabhṛtkṛṣṇo) [bhṛt](raktahṛkpāśabhṛtkṛṣṇo) [kṛṣṇaḥ](raktahṛkpāśabhṛtkṛṣṇo) [mahiṣa](mahiṣasthogradūtavān) [stha](mahiṣasthogradūtavān) [ugra](mahiṣasthogradūtavān) [dūta](mahiṣasthogradūtavān) [vān](mahiṣasthogradūtavān)
 
 ## mukta-m0-p44-v1086
-[man-seated](puṃsthita) [sword-handed](khaḍgahastaśca) [blue](nīlābho) [rakshasa-surrounded](rākṣasāvṛtaḥ)
+[puṃsthita](puṃsthita) [khaḍga](khaḍgahastaśca) [hastaḥ](khaḍgahastaśca) [ca](khaḍgahastaśca) [nīla](nīlābho) [ābhaḥ](nīlābho) [rākṣasa](rākṣasāvṛtaḥ) [āvṛtaḥ](rākṣasāvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-[all-ornamented](sarvābharaṇasaṃyukto) [varuna](varūṇaḥ) [yellow-garment-wearer](pītavastrabhṛt)
+[sarva](sarvābharaṇasaṃyukto) [ābharaṇa](sarvābharaṇasaṃyukto) [saṃyuktaḥ](sarvābharaṇasaṃyukto) [varūṇaḥ](varūṇaḥ) [pīta](pītavastrabhṛt) [vastra](pītavastrabhṛt) [bhṛt](pītavastrabhṛt)
 
 ## mukta-m0-p44-v1088
-[red-eyed](raktakṣo) [red-garmented](raktavāsaśca) [deer-seated](mṛgasthaścaṅkuśī) [bannered](dhvajī)
+[rakta](raktakṣo) [akṣaḥ](raktakṣo) [rakta](raktavāsaśca) [vāsaḥ](raktavāsaśca) [ca](raktavāsaśca) [mṛga](mṛgasthaścaṅkuśī) [sthaḥ](mṛgasthaścaṅkuśī) [ca](mṛgasthaścaṅkuśī) [aṅkuśī](mṛgasthaścaṅkuśī) [dhvajī](dhvajī)
 
 ## mukta-m0-p44-v1089
-[wealth-lord](dhaneśo) [boon-giver](varadaḥ) [to-be-made](kāryo) [various-ornament-adorned](nānābharaṇamaṇḍitaḥ)
+[dhaneśaḥ](dhaneśo) [varadaḥ](varadaḥ) [kāryaḥ](kāryo) [nānā](nānābharaṇamaṇḍitaḥ) [ābharaṇa](nānābharaṇamaṇḍitaḥ) [maṇḍitaḥ](nānābharaṇamaṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-[ishana-serpent-moon-bearer](īśāno'hīndubhṛccaite) [world-guardians](lokapālā) [two-armed](dvibāhavaḥ)
+[īśānaḥ](īśāno'hīndubhṛccaite) [ahi](īśāno'hīndubhṛccaite) [indu](īśāno'hīndubhṛccaite) [bhṛt](īśāno'hīndubhṛccaite) [ca](īśāno'hīndubhṛccaite) [ete](īśāno'hīndubhṛccaite) [lokapālāḥ](lokapālā) [dvibāhavaḥ](dvibāhavaḥ)
 
 ## mukta-m0-p44-v1091
-[vishvakarma](viśvakarmā) [always](sadā) [white](gauro) [knowledge-mudra-rosary-wearer](jñānamudrākṣasūtrabhṛt)
+[viśvakarmā](viśvakarmā) [sadā](sadā) [gauraḥ](gauro) [jñāna](jñānamudrākṣasūtrabhṛt) [mudrā](jñānamudrākṣasūtrabhṛt) [akṣa](jñānamudrākṣasūtrabhṛt) [sūtra](jñānamudrākṣasūtrabhṛt) [bhṛt](jñānamudrākṣasūtrabhṛt)
 
 ## mukta-m0-p44-v1092
-[alidha-posture-attached](ālīḍhakaraṇāsaktaṃ) [great-bodied](mahākāyaṃ) [very-terrifying](subhīṣaṇam)
+[ālīḍha](ālīḍhakaraṇāsaktaṃ) [karaṇa](ālīḍhakaraṇāsaktaṃ) [āsaktaṃ](ālīḍhakaraṇāsaktaṃ) [mahā](mahākāyaṃ) [kāyaṃ](mahākāyaṃ) [subhīṣaṇam](subhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-[yellow-banner-holder](pītadhvajadharaṃ) [left](vāme) [threatening-finger](tarjanīṃ) [or](vā) [heart-before](hṛdagrataḥ)
+[pīta](pītadhvajadharaṃ) [dhvaja](pītadhvajadharaṃ) [dharaṃ](pītadhvajadharaṃ) [vāme](vāme) [tarjanīṃ](tarjanīṃ) [vā](vā) [hṛt](hṛdagrataḥ) [agrataḥ](hṛdagrataḥ)
 
 ## mukta-m0-p44-v1094
-[pressing](saṃpīḍya) [rakshasas](rākasān) [with-feet](padbhyāṃ) [releasing](muñcannādaṃ) [maruts-son](marutsutam)
+[saṃpīḍya](saṃpīḍya) [rākasa](rākasān) [padbhyāṃ](padbhyāṃ) [muñcan](muñcannādaṃ) [nādaṃ](muñcannādaṃ) [marut](marutsutam) [sutam](marutsutam)
 
 ## mukta-m0-p44-v1095
-[skanda-yaksha-accompanied](skandhayakṣānvitā) [always](nityaṃ) [to-be-made](kartavyā) [woman-accompanied](yoṣidanvitāḥ)
+[skandha](skandhayakṣānvitā) [yakṣa](skandhayakṣānvitā) [anvitā](skandhayakṣānvitā) [nityaṃ](nityaṃ) [kartavyā](kartavyā) [yoṣit](yoṣidanvitāḥ) [anvitāḥ](yoṣidanvitāḥ)
 
 ## mukta-m0-p44-v1096
-[garland-wearer](mālābhṛto) [or]('thavā) [delighted](hṛṣṭāḥ) [sky-dwelling](khasthā) [vidyadharas](vidyādharāḥ) [always](sadā)
+[mālā](mālābhṛto'thavā) [bhṛtaḥ](mālābhṛto'thavā) [athavā](mālābhṛto'thavā) [hṛṣṭāḥ](hṛṣṭāḥ) [kha](khasthā) [sthā](khasthā) [vidyādharaḥ](vidyādharāḥ) [sadā](sadā)
 
 ## mukta-m0-p44-v1097
-[tawny-varvara-haired](piṅgavarvara) [horse](keśāśva) [vetalas](vetālā) [distorted-faced](vikṛtānanāḥ)
+[piṅga](piṅgavarvara) [varvara](piṅgavarvara) [keśa](keśāśva) [aśva](keśāśva) [vetālā](vetālā) [vikṛta](vikṛtānanāḥ) [ānana](vikṛtānanāḥ)
 
 ## mukta-m0-p44-v1098
-[skull-garlanded](kapālamālinaḥ) [spear-holders](śūladhārīṇaḥ) [field-protectors](kṣetrapālakāḥ)
+[kapāla](kapālamālinaḥ) [mālinaḥ](kapālamālinaḥ) [śūla](śūladhārīṇaḥ) [dhārīṇaḥ](śūladhārīṇaḥ) [kṣetra](kṣetrapālakāḥ) [pālakaḥ](kṣetrapālakāḥ)
 
 ## mukta-m0-p44-v1099
-[thin](kṛśā) [big-bellied](mahodarāḥ) [pretas](pretā) [indeed](khalva) [gallās](gallāśca) [hairy](lomaśāḥ)
+[kṛśā](kṛśā) [mahodarāḥ](mahodarāḥ) [pretā](pretā) [khalu](khalva) [gallāḥ](gallāśca) [ca](gallāśca) [lomaśāḥ](lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-[own-limb-color-bearing](svāṅgavarṇadharāḥ) [all](sarvā) [as-stated](yathoktaṃ) [brahmayamala](brahmayāmale)
+[sva](svāṅgavarṇadharāḥ) [aṅga](svāṅgavarṇadharāḥ) [varṇa](svāṅgavarṇadharāḥ) [dharāḥ](svāṅgavarṇadharāḥ) [sarvā](sarvā) [yathoktaṃ](yathoktaṃ) [brahmayāmale](brahmayāmale)

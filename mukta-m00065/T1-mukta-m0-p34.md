@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p34-v826
-hara-and many-formed-and three-eyed-and lord-of-gods
+[hara](haraḥ) [and](ca) [many+formed](bahu+rūpaḥ) [and](ca) [three+eyed](tri+ambakaḥ) [and](ca) [lord+of-gods](sura+īśvaraḥ)
 
 ## mukta-m0-p34-v827
-sadyaḥ-born two two likewise-wall-lotus-joined
+[sadyaḥ-etc](sadyaḥ) [beginning-with+born](prabhṛti+jau) [two](dvau) [two](dvau) [similarly+wall+lotus+joined](tadvat+kuḍya+abja+saṃyutāḥ)
 
 ## mukta-m0-p34-v828
-bull-standing boon-givers kundī-trident-lotus-handed
+[bull+standing](vṛṣa+sthāḥ) [boon-giving](varadāḥ) [water-pot+trident+lotus](kuṇḍī+śūla+paṅkaja+) [having-hands](pāṇayaḥ)
 
 ## mukta-m0-p34-v829
-conch-disc-bearing on-left remainder peace-mace-bearing [gh: hand]
+[conch+discus+bearing](śaṅkha+cakra+bhṛtaṃ) [on-left](vāme) [on-rest](śeṣe) [peace+mace+bearing](śānti+gadā+bhṛtam)
 
 ## mukta-m0-p34-v830
-srivatsa-kaustubha-chested stout-limbed broad-chested
+[śrīvatsa+kaustubha](śrīvatsa+kaustubha+) [having-chest](uraskaṃ) [stout+limbed](pīna+aṅgaṃ) [broad+chested](pṛthu+vakṣasam)
 
 ## mukta-m0-p34-v831
-serene-faced gentle all-ornament-adorned
+[cheerful+faced](prasanna+vadanaṃ) [gentle](saumyaṃ) [all+ornaments](sarva+ābharaṇa+) [adorned](bhūṣitam)
 
 ## mukta-m0-p34-v832
-conch-disc-bearer in-work [gh: bearers works] that-gentle-fire-side
+[conch+discus](śaṅkha+cakra+) [holders](dhare) [should-be-made](kārye) [its+northern+southern+sides](tat+saumya+āgneya+pārśvataḥ)
 
 ## mukta-m0-p34-v833
-on-left fearlessness-giving remainder conch-handed two-armed
+[on-left](vāme) [fearlessness+giving]('bhaya+pradaṃ) [on-rest](śeṣe) [conch+handed](śaṅkha+hastaṃ) [two+armed](dvi+bāhukam)
 
 ## mukta-m0-p34-v834
-angry raised-hand-and temple-dwelling always considered
+[angry](kruddha) [raised+hand](udyata+hastaḥ) [and](ca) [temple+standing](prāsāda+sthaḥ) [always](sadā) [considered](mataḥ)
 
 ## mukta-m0-p34-v835
-bitten-lip angry vishnu eight-armed considered
+[bitten+lip+fold](sandaṣṭa+oṣṭha+puṭaḥ) [angry](kruddho) [Viṣṇu](viṣṇur) [eight+armed](aṣṭa+bhujo) [considered](mataḥ)
 
 ## mukta-m0-p34-v836
-disc bow and sword and conch left-hand likewise
+[discus](cakraṃ) [bow](cāpaṃ) [and](ca) [shield](khetaṃ) [and](ca) [conch](śaṅkhaṃ) [left+hand](vāma+kare) [likewise](tathā)
 
 ## mukta-m0-p34-v837
-one-faced and four-faced and three-faced or in-maya considered
+[one+faced](eka+āsyaḥ) [four+faced](catur+āsyaḥ) [and](ca) [three+faced](tri+mukho) [or](vā) [by-me](maye) [considered](mate)
 
 ## mukta-m0-p34-v838
-that-three-part-expansion and-also tail-down seven-parts
+[its+third-part+width](tat+tryaṃśa+vistaraṃ) [and+indeed](ca+iva) [tail+below](puccho+'dhaṃ) [seven+parts-wise](sapta+bhāgaśaḥ)
 
 ## mukta-m0-p34-v839
-hands boar-near-standing feet belly-side
+[two-hands](hastau) [lap+near+standing](kroḍa+samīpa+sthau) [two-feet](pādau) [belly+sides-at](jaṭhara+pārśvataḥ)
 
 ## mukta-m0-p34-v840
-half-angula indeed that-eye twice-half-one-half-part
+[half+finger](ardha+aṅgulaṃ) [indeed](tu) [its+eye](tat+netraṃ) [two+with-half+one+half+part-wise](dvi+sārdha+eka+ardha+bhāgataḥ)
 
 ## mukta-m0-p34-v841
-remainder rohita-like make fish-form-bearer lord [variants: of-hari-rite]
+[rest](śeṣaṃ) [rohita+like+should-make](rohita+vat+kuryān) [fish+form+bearing](matsya+rūpa+dhare) [lord](vibhau)
 
 ## mukta-m0-p34-v842
-that-two-part-middle round digit-less indeed sides
+[its+two-parts+from-middle](tat+dvyaṃśa+madhyataḥ) [round](vṛttaṃ) [digit+devoid](kalā+hīnaṃ) [indeed](tu) [on-sides](pārśvayoḥ)
 
 ## mukta-m0-p34-v843
-double from-feet length neck head-joined
+[two+times](dvi+guṇaṃ) [from-foot](pādato) [from-length+neck](dairghyāt+grīvāṃ) [head+joined](mastaka+saṃyutām)
 
 ## mukta-m0-p34-v844
-nose-eye-nail-ear-etc knowing turtle turn
+[nose+eye+nail+ear+etc](nāsā+akṣi+nakha+karṇa+ādi) [having-known](jñātvā) [tortoise](kūrmaṃ) [should-fashion](vivartayet)
 
 ## mukta-m0-p34-v845
-jaws that-mouth-part and length seven-angulas considered
+[two-jaws](hanū) [its+face+part](tat+vaktra+bhāge) [and](ca) [in-length+seven+fingers](dairghyāt+sapta+aṅgulau) [considered](matau)
 
 ## mukta-m0-p34-v846
-tusks and three-angulas mouth white-rishi-bud-like
+[two-tusks](daṃṣṭre) [and](ca) [three+fingers](tri+aṅgule) [in-face](vaktre) [white+ṛṣi+bud+resembling](sita+ṛṣi+kalikā+upame)
 
 ## mukta-m0-p34-v847
-east-measure-etc-lacking indeed disc-garuda-eyed [gh: eyes]
+[previous+measure](prāṅ+māna+) [first+devoid](ādya+avahīnaṃ) [indeed](tu) [discus+Garuḍa+eyed](cakra+gāruṇa+locanam)
 
 ## mukta-m0-p34-v848
-mace-disc-lotus-conch-rich alidha-posture situated
+[mace+discus+lotus+conch](gadā+cakra+abja+śaṅkha+) [endowed](āḍhyam) [ālīḍha+posture](ālīḍha+karaṇe) [standing](sthitam)
 
 ## mukta-m0-p34-v849
-thus boar-form be forest-garland-adorned
+[thus](evaṃ) [boar+form](varāha+rūpaṃ) [should-be](syād) [forest+garland+adorned](vana+mālā+vibhūṣitam)
 
 ## mukta-m0-p34-v850
-man-limbed [gh: best-limbed] lion-faced and round-eyed brow-furnished [variants: face]
+[man+limbed](nara+aṅgaṃ) [lion+faced](siṃha+vaktraṃ) [and](ca) [round+eyed](vṛtta+akṣaṃ) [frown+endowed](bhrukuṭī+yutam)
