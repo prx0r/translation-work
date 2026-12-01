@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[gloss](gāṃdharvaḥ) [gloss](tu) [gloss](mahān) [gloss](vedaḥ) [gloss](bharata-ādyaiḥ) [gloss](pravistṛtaḥ)
+[gandharva+but](gāṃdharvastu) [great+veda](mahān+vedaḥ) [by-bharata+and-others](bharata+ādyaiḥ) [expanded](pravistṛtaḥ)
+
 ## mukta-m0-p05-v102
-[gloss](yastu) [gloss](ubhaya-prakāreṇa) [gloss](saṃtoṣayati) [gloss](sajjanāt)
+[who+indeed](yastu) [by-both+methods](ubhaya+prakāreṇa) [satisfies](saṃtoṣayati) [from-good-people](sajjanāt)
+
 ## mukta-m0-p05-v103
-[gloss](prāyaḥ) [gloss](saṃgīta-sārāṇi) [gloss](nādakāni) [gloss](pracakṣate)
+[mostly](prāyaḥ) [music+essences](saṃgīta+sārāṇi) [sound-based](nādakāni) [they-declare](pracakṣate)
+
 ## mukta-m0-p05-v104
-[gloss](bāhulyāt) [gloss](pratipādya) [gloss](syāt) [gloss](śṛṃgāra-rasaḥ) [gloss](ujvalaḥ)
+[due-to-abundance](bāhulyāt) [to-be-presented](pratipādya) [should-be](syāt) [erotic+rasa](śṛṃgāraḥ+rasaḥ) [brilliant](ujvalaḥ)
+
 ## mukta-m0-p05-v105
-[gloss](tena-uparaṃjita-tvāt-vā) [gloss](teṣāṃ) [gloss](rasaḥ) [gloss](iti) [gloss](smṛtiḥ)
+[by-that+being-colored+or](tena+uparañjitatvāt+vā) [of-them](teṣāṃ) [rasa](rasaḥ) [thus](iti) [tradition](smṛtiḥ)
+
 ## mukta-m0-p05-v106
-[gloss](sacānukūla-dā) [gloss](catyor-darśana-sparśana-ātmakaḥ)
+[with+favorable+giving](sa+cānukūla+dā) [of-the-two](catyoḥ) [seeing+touching+nature](darśana+sparśana+ātmakaḥ)
+
 ## mukta-m0-p05-v107
-[gloss](taccadvidhā) [gloss](nīti-śāstram) [gloss](bārhaspatyam) [gloss](ca) [gloss](bhārgavam)
+[and+that](tat+ca) [twofold](dvidhā) [polity+science](nīti+śāstram) [of-bṛhaspati](bārhaspatyam) [and](ca) [of-bhṛgu](bhārgavam)
+
 ## mukta-m0-p05-v108
-[gloss](ṣaḍbhiḥ-guṇaiḥ) [gloss](śaktibhiḥ) [gloss](catisṛbhiḥ-ca-api) [gloss](siddhibhiḥ)
+[with-six+qualities](ṣaḍbhiḥ+guṇaiḥ) [with-powers+and](śaktibhiḥ+ca) [with-three+and+also](tisṛbhiḥ+ca+api) [with-accomplishments](siddhibhiḥ)
+
 ## mukta-m0-p05-v109
-[gloss](nīti-śāstram-idam) [gloss](sarvam) [gloss](vitta-saṃpat-samṛddhi-dam)
+[polity+science+this](nīti+śāstram+idam) [all](sarvaṃ) [wealth+prosperity+abundance+giving](vitta+saṃpat+samṛddhi+dam)
+
 ## mukta-m0-p05-v110
-[gloss](tṛtīya-puruṣārthaḥ-ayam) [gloss](svacānaṃda) [gloss](svarūpakaḥ)
+[third+human-goal+this](tṛtīya+puruṣa+arthaḥ+ayam) [own+and+bliss+nature](sva+ca+ānaṃda+svarūpakaḥ)
+
 ## mukta-m0-p05-v111
-[gloss](iti-aṣṭādaśa-vidyānām) [gloss](tātparyam) [gloss](samyak-īritam)
+[thus](iti) [of-eighteen+sciences](aṣṭādaśa+vidyānām) [purport](tātparyam) [properly+declared](samyak+īritam)
+
 ## mukta-m0-p05-v112
-[gloss](sarvatra) [gloss](śāstre-mokṣaḥ-asti) [gloss](tasya-rūpam) [gloss](pṛthak) [gloss](pṛthak)
+[everywhere](sarvatra) [in-scripture+liberation+is](śāstre+mokṣaḥ+asti) [its+form](tasya+rūpam) [separately](pṛthak) [separately](pṛthak)
+
 ## mukta-m0-p05-v113
-[gloss](no-cet) [gloss](pravṛttiḥ) [gloss](kena-syāt) [gloss](tat-tat-siddhānta) [gloss](vartinām)
+[not+if](na+cet) [engagement](pravṛttiḥ) [by-what+would-be](kena+syāt) [of-each+doctrine+abiders](tat+tat+siddhāṃta+vartinām)
+
 ## mukta-m0-p05-v114
-[gloss](anānaṃda) [gloss](svarūpa-tvāt) [gloss](śilā-vasthān-viḍaṃbhayan)
+[not+bliss+nature+because-of](an+ānaṃda+svarūpatvāt) [stone+state](śilā+avasthām) [mimicking](viḍaṃbhayan)
+
 ## mukta-m0-p05-v115
-[gloss](tad) [gloss](doṣāt-nija-yoṣā-api) [gloss](dṛṣad-bhāvam) [gloss](kila-āgamat)
+[that+fault+from](tat+doṣāt) [own+wife+even](nija+yoṣā+api) [stone+nature](dṛṣat+bhāvam) [indeed+went](kila+agamat)
+
 ## mukta-m0-p05-v116
-[gloss](sa) [gloss](eva) [gloss](mokṣaḥ-na-anyaḥ-asti) [gloss](duḥkha-ākāra-vivarjitaḥ)
+[that](saḥ) [indeed](eva) [liberation+not+other+is](mokṣaḥ+na+anyaḥ+asti) [suffering+form+devoid](duḥkha+ākāra+vivarjitaḥ)
+
 ## mukta-m0-p05-v117
-[gloss](ānaṃda-nātha) [gloss](liṃga-stham-adhikṛtya-pravartate)
+[bliss+lord](ānaṃda+nātha) [linga+abiding](liṅga+stham) [having-taken-as-subject](adhikṛtya) [proceeds](pravartate)
+
 ## mukta-m0-p05-v118
-[gloss](iti-ānaṃda-tantre) [gloss](tṛtīyaḥ) [gloss](paṭalaḥ)
+[thus](iti) [in-ananda+tantra](ānaṃda+tantre) [third](tṛtīyaḥ) [chapter](paṭalaḥ)
+
 ## mukta-m0-p05-v119
-[gloss](liṃga-ānaṃda-mayaḥ) [gloss](yaḥ-ayam-īśvaraḥ) [gloss](pratipāditaḥ)
+[linga+bliss+consisting](liṅga+ānaṃda+mayaḥ) [who+this](yaḥ+ayam) [lord](īśvaraḥ) [taught](pratipāditaḥ)
+
 ## mukta-m0-p05-v120
-[gloss](kecit-tān) [gloss](pūjayam) [gloss](tyeva) [gloss](bhoga-mātra) [gloss](parāṅmukhān)
+[some](kecit) [them](tān) [worship+indeed](pūjayanti+eva) [enjoyment+only+averse](bhoga+mātra+parāṅmukhān)
+
 ## mukta-m0-p05-v121
-[gloss](anyānyapi) [gloss](sukha-āsaktān-āti) [gloss](saṃdadhate) [gloss](hite)
+[others+also](anyān+api) [pleasure+attached](sukha+āsaktān) [excessively](ati) [place](saṃdadhate) [in-welfare](hite)
+
 ## mukta-m0-p05-v122
-[gloss](mūrkha-pravṛttayaḥ) [gloss](kecit) [gloss](hita-ahita-parāṅmukhāḥ)
+[foolish+conducts](mūrkha+pravṛttayaḥ) [some](kecit) [benefit+harm+averse](hita+ahita+parāṅmukhāḥ)
+
 ## mukta-m0-p05-v123
-[gloss](vināśam-eva) [gloss](gacchaṃti) [gloss](niṃdata-olaiṃgam-īśvaram)
+[destruction+indeed](vināśam+eva) [they-go](gacchaṃti) [reviling](niṃdantaḥ) [linga+lord](laiṅgam+īśvaram)
+
 ## mukta-m0-p05-v124
-[gloss](na-aśmanā-nirmitam) [gloss](devī) [gloss](na-ayasā-na) [gloss](ca) [gloss](dārubhiḥ)
+[not+by-stone+made](na+aśmanā+nirmitaṃ) [goddess](devī) [not+by-iron+not](na+ayasā+na) [and](ca) [by-wood](dārubhiḥ)
+
 ## mukta-m0-p05-v125
-[gloss](dhātūnām) [gloss](ca) [gloss](svarūpam) [gloss](tat-pariṇāmaḥ) [gloss](hi) [gloss](retasaḥ)
+[of-elements](dhātūnām) [and](ca) [own-form](sva+rūpam) [that](tat) [transformation](pariṇāmaḥ) [indeed](hi) [of-semen](retasaḥ)
