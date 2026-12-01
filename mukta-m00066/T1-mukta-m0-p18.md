@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p18-v426
-anaṃgaśakti(anaṃgaśakti) aṣṭau(aṣṭau) tu(tu) pūjanīyā(pūjanīyā) manīṣibhiḥ(manīṣibhiḥ)
+[anaṃga-śakti](anaṃgaśaktayoṣṭau) [aṣṭau](aṣṭau) [tu](tu) [pūjanīya](pūjanīyā) [manīṣi](manīṣibhiḥ)
 
 ## mukta-m0-p18-v427
-anaṃga(anaṃga) madana(madana) anaṃga(anaṃga) madanāturayā(madanāturayā) saha(saha)
+[anaṃga](anaṃgamadanānaṃga) [madana](madana) [anaṃga](anaṃga) [madana-ātura](madanāturayā) [saha](saha)
 
 ## mukta-m0-p18-v428
-anaṃgamālinī(anaṃgamālinī) ca(ca) aṣṭau(aṣṭau) pūjanīyā(pūjanīyā) vidhānataḥ(vidhānataḥ)
+[anaṃga-mālinī](anaṃgamālinī) [ca](cāṣṭau) [aṣṭau](aṣṭau) [pūjanīya](pūjanīyā) [vidhāna](vidhānataḥ)
 
 ## mukta-m0-p18-v429
-ānaṃda(ānaṃda) cakram(cakram) ānaṃda(ānaṃda) kolāhala(kolāhala) vivarddhanam(vivarddhanam)
+[ānanda-cakra](ānaṃdacakramānaṃda) [ānanda](ānaṃda) [kolāhala](kolāhalavivarddhanam) [vivardhana](vivarddhanam)
 
 ## mukta-m0-p18-v430
-taṭit(taṭit) prabhā(prabhā) samullāsa(samullāsa) piṃjaraiḥ(piṃjaraiḥ) kāma(kāma) raśmibhiḥ(raśmibhiḥ)
+[taṭit-prabhā](taṭitprabhā) [samullāsa](samullāsapiṃjaraiḥ) [piṃjara](piṃjaraiḥ) [kāma-raśmi](kāmaraśmibhiḥ)
 
 ## mukta-m0-p18-v431
-anaṃga(anaṃga) śakti(śakti) saṃkṣobhāṃ(saṃkṣobhāṃ) nāḍībhyaḥ(nāḍībhyaḥ) galitaṃ(galitaṃ) navam(navam)
+[anaṃga-śakti](anaṃgaśakti) [saṃkṣobha](saṃkṣobhāṃ) [nāḍī](nāḍībhyogalitaṃ) [galita](galitaṃ) [nava](navam)
 
 ## mukta-m0-p18-v432
-śṛṃgāra(śṛṃgāra) vāhinī(vāhinī) pūra(pūra) pūrṇa(pūrṇa) rāgāṃ(rāgāṃ) kurāruṇam(kurāruṇam)
+[śṛṃgāra-vāhinī](śṛṃgāravāhinīpūra) [pūra](pūra) [pūrṇa-rāga](pūrṇarāgāṃ) [kurāruṇa](kurāruṇam)
 
 ## mukta-m0-p18-v433
-manmatha(manmatha) drava(drava) saṃdoha(saṃdoha) juṣṭam(juṣṭam) artha(artha) prabhedanaiḥ(prabhedanaiḥ)
+[manmatha-drava](manmathadrava) [saṃdoha](saṃdoha) [juṣṭa](juṣṭamarthaprabhedanaiḥ) [artha-prabheda](arthaprabhedanaiḥ)
 
 ## mukta-m0-p18-v434
-keyaṃ(keyaṃ) caṃdrakalā(caṃdrakalā) nāma(nāma) kutra(kutra) tiṣṭhati(tiṣṭhati) śaṃkara(śaṃkara)
+[ka](keyaṃ) [caṃdrakalā](caṃdrakalānāma) [nāma](nāma) [kutra](kutra) [tiṣṭhati](tiṣṭhati) [śaṃkara](śaṃkara)
 
 ## mukta-m0-p18-v435
-śṛṇu(śṛṇu) kāma(kāma) kalā(caṃdrakalā) nāma(nāma) nāḍī(nāḍī) bhoga(bhoga) ambu(ambu) vāhinī(vāhinī)
+[śṛṇu](śṛṇukāmakalānāma) [kāma-kalā](kāmakalānāma) [nāma](nāma) [nāḍī-bhoga](nāḍībhogāṃbuvāhinī) [ambu-vāhinī](ambuvāhinī)
 
 ## mukta-m0-p18-v436
-nāḍī(nāḍī) cakram(cakram) samastaṃ(samastaṃ) ca(ca) tayā(tayā) vyāptaṃ(vyāptaṃ) varānane(varānane)
+[nāḍī-cakra](nāḍīcakraṃ) [samasta](samastaṃ) [ca](ca) [tayā](tayā) [vyāpta](vyāptaṃ) [varānane](varānane)
 
 ## mukta-m0-p18-v437
-kāścit(kāścit) ānaṃda(ānaṃda) vāhinya(vāhinya) eka(eka) evam(evam) ala(ala) vāhinī(vāhinī)
+[kāścit](kāścidānaṃdavāhinya) [ānanda-vāhinī](ānaṃdavāhinya) [eka](ekaivamalavāhinī) [eva](eva) [amala-vāhinī](amalavāhinī)
 
 ## mukta-m0-p18-v438
-aṣṭau(aṣṭau) bhoga(bhoga) ambu(ambu) vāhinyaḥ(vāhinyaḥ) tāsu(tāsu) caṃdrakalā(caṃdrakalā) parā(parā)
+[aṣṭau](aṣṭaubhogāṃbuvāhinyaḥ) [bhoga-ambu-vāhinī](bhogāṃbuvāhinyaḥ) [tāsu](tāsu) [caṃdrakalā](caṃdrakalā) [parā](parā)
 
 ## mukta-m0-p18-v439
-caṃdrarekhā(caṃdrarekhā) caṃdravatī(caṃdravatī) tathā(tathā) caṃdramahodayā(caṃdramahodayā)
+[caṃdrarekhā](caṃdrarekhā) [caṃdravatī](caṃdravatī) [tathā](tathā) [caṃdra-mahodayā](caṃdramahodayā)
 
 ## mukta-m0-p18-v440
-etāḥ(etāḥ) bhoga(bhoga) ambu(ambu) vāhinyaḥ(vāhinyaḥ) svāṃśaiḥ(svāṃśaiḥ) caṃdrakalā(caṃdrakalā) āśritāḥ(āśritāḥ)
+[etā](etābhogāṃbuvāhinya) [bhoga-ambu-vāhinī](bhogāṃbuvāhinya) [sva-aṃśa](svāṃśaiścaṃdrakalāśritāḥ) [caṃdrakalā-āśrita](caṃdrakalāśritāḥ)
 
 ## mukta-m0-p18-v441
-pradhāna(pradhāna) bhūtā(bhūtā) vilasad(vilasad) vidyut(vidyut) dāma(dāma) sama(sama) prabhā(prabhā)
+[pradhāna-bhūta](pradhānabhūtā) [vilasat](vilasadvidyuddāma) [vidyut-dāma](vidyuddāma) [sama-prabhā](samaprabhā)
 
 ## mukta-m0-p18-v442
-sarva(sarva) nāḍī(nāḍī) mūla(mūla) bhūtaṃ(bhūtaṃ) nābhi(nābhi) cakram(cakram) samāśritā(samāśritā)
+[sarva-nāḍī-mūla](sarvanāḍīmūlabhūtaṃ) [nābhi-cakra](nābhicakraṃ) [samāśrita](samāśritā)
 
 ## mukta-m0-p18-v443
-tanmukha(tanmukha) udghāṭanaṃ(udghāṭanaṃ) loke(loke) durlabhaṃ(durlabhaṃ) parameśvari(parameśvari)
+[tan-mukha-udghāṭana](tanmukhotghāṭanaṃ) [loka](loke) [durlabha](durlabhaṃ) [parameśvarī](parameśvari)
 
 ## mukta-m0-p18-v444
-dvitrāṇām(dvitrāṇām) eva(eva) jāyeta(jāyeta) sahasreṣu(sahasreṣu) atha(atha) kauliṣu(kauliṣu)
+[dvi-tri](dvitrāṇāmeva) [eva](eva) [jāyeta](jāyeta) [sahasra](sahasreṣvathakauliṣu) [kauli](kauliṣu)
 
 ## mukta-m0-p18-v445
-yasya(yasya) liṃga(liṃga) īśvara(īśvara) seka(seka) sakṛt(sakṛt) vā(vā) api(api) iha(iha) janmani(janmani)
+[yasya](yasya) [liṃga-īśvara-āseka](liṃgesvarāseka) [sakṛt](sakṛdvāpīhajanmani) [vāpī](vāpī) [janman](janmani)
 
 ## mukta-m0-p18-v446
-anirvācyasya(anirvācyasya) nirvāṇa(nirvāṇa) padavī(padavī) nadaviyasī(nadaviyasī)
+[anirvācya](anirvācyasya) [nirvāṇa](nirvāṇa) [padavī](padavīnadaviyasī) [nadaviyasī](nadaviyasī)
 
 ## mukta-m0-p18-v447
-samayasya(samayasya) parijñānāt(parijñānāt) upacārasya(upacārasya) kalpanāt(kalpanāt)
+[samaya](samayasya) [parijñāna](parijñānādupacārasya) [upacāra](upacārasya) [kalpanā](kalpanāt)
 
 ## mukta-m0-p18-v448
-kadācit(kadācit) kvacid(kvacid) unmeṣaṃ(unmeṣaṃ) mukha(mukha) udghāṭana(udghāṭana) lakṣaṇam(lakṣaṇam)
+[kadācit](kadācit) [kvacid](kvacidunmeṣaṃ) [unmeṣa](unmeṣaṃ) [mukha-udghāṭana-lakṣaṇa](mukhodghāṭanalakṣaṇam)
 
 ## mukta-m0-p18-v449
-tadarthāni(tadarthāni) eva(eva) śāstrāṇi(śāstrāṇi) tadarthāḥ(tadarthāḥ) ca(ca) pravṛttayaḥ(pravṛttayaḥ)
+[tad-artha](tadarthānyevaśāstrāṇi) [śāstra](śāstrāṇi) [tad-artha](tadarthāśca) [pravṛtti](pravṛttayaḥ)
 
 ## mukta-m0-p18-v450
-tasmāt(tasmāt) caṃdrakalā(caṃdrakalā) nāḍyāṃ(nāḍyāṃ) bhoga(bhoga) amṛta(amṛta) mahodadhim(mahodadhim)
+[tasmāt](tasmāccaṃdrakalānāḍyāṃ) [caṃdrakalā-nāḍī](caṃdrakalānāḍyāṃ) [bhoga-amṛta-mahodadhi](bhogāmṛtamahodadhim)
