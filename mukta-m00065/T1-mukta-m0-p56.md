@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p56-v1376
-[in-winter](hemante) [knowledge-giving](jñānadam) [liṅga](liṅgam) [in-cool-season](śiśire) [all-beings-giving](sarvabhūtidam)
+hemante(in-winter) jñānadaṃ(knowledge-giving) liṅgaṃ(liṅga) śiśire(cool-season) sarvabhūtidam(all-beings-giving)
 
 ## mukta-m0-p56-v1377
-[for-ascetics](yatīnām) [at-all-times](sarvakāleṣu) [of-liṅga-installation](liṅgasyāropaṇam) [considered](matam)
+yatīnāṃ(of-ascetics) sarvakāleṣu(at-all-times) liṅgasyāropaṇaṃ(installation-of-liṅga) matam(opinion)
 
 ## mukta-m0-p56-v1378
-[in-southern-ayana](dakṣiṇāyane) [not-worshipful](apūjyam) [beyond-three-years](trivarṣordhvam) [fear-bringing](bhayāvaham)
+dakṣiṇe-ayane(in-southern-course) apūjyaṃ(not-worshipful) trivarṣa-ūrdhvaṃ(beyond-three-years) bhayāvaham(fear-bringing)
 
 ## mukta-m0-p56-v1379
-[for-decay](kṣayāya) [for-growth](bṛddhaye) [and-is](syācca) [in-southern](yāmye) [in-auspicious](saumye) [other](apare) [sun](ravau)
+kṣayāya(for-decay) bṛddhaye(for-growth) syāt(may-be) ca(and) yāmye(in-southern) saumye(in-northern) apare(other) ravau(sun)
 
 ## mukta-m0-p56-v1380
-[six-six-months-beyond](ṣaṭṣaṇmāsottarān) [three-years](tryabdān) [from-me](mayam) [opinion](matāt) [fruit](phalam) [in-order](kramāt)
+ṣaṭṣaṇmāsa-uttarān(after-six-six-months) tryabdān(three-years) mayamatāt(according-to-Maya) phalaṃ(result) kramāt(gradually)
 
 ## mukta-m0-p56-v1381
-[black-magic](abhicāraḥ) [becomes](bhavet) [there](tatra) [installed](sthāpite) [in-southern](dakṣiṇe) [ayana](ayane)
+abhicāraḥ(black-magic) bhavet(may-be) tatra(there) sthāpite(installed) dakṣiṇe-ayane(in-southern-course)
 
 ## mukta-m0-p56-v1382
-[boys](kumārāḥ) [are-oppressed](saṃprapīḍyante) [girl-loss](kanyānāśaḥ) [and](ca) [arises](jāyate)
+kumārāḥ(boys) saṃprapīḍyante(are-oppressed) kanyā-nāśaḥ(loss-of-girls) ca(and) jāyate(arises)
 
 ## mukta-m0-p56-v1383
-[of-doer](kartuḥ) [decay](kṣayaḥ) [constant-sorrow](sadāśokaḥ) [in-house](gṛhe) [becomes](bhavati) [terrible](dāruṇaḥ)
+kartuḥ(of-maker) kṣayaḥ(decay) sadāśokaḥ(constant-sorrow) gṛhe(in-house) bhavati(becomes) dāruṇaḥ(terrible)
 
 ## mukta-m0-p56-v1384
-[auspicious-seeker](śubhārthī) [not](na) [should-act](pravarteta) [of-goddess](devyāḥ) [mantra-etc-scripture](mantrādiśāstrataḥ)
+śubhārthī(seeker-of-auspicious) na(not) pravarteta(should-act) devyā(of-goddess) mantra-ādi-śāstrataḥ(by-mantra-etc-scripture)
 
 ## mukta-m0-p56-v1385
-[therefore](tasmāt) [place](sthānam) [guru](gurum) [having-obtained](prāpya) [for-protection](rakṣaye) [from-black-magic](dābhicārikam)
+tasmāt(therefore) sthānaṃ(place) guruṃ(teacher) prāpya(obtaining) rakṣaye(for-protection) dābhicārikam(from-black-magic)
 
 ## mukta-m0-p56-v1386
-[installation](sthāpanam) [but](tu) [should-be-done](prakartavyam) [from-cool-season](śiśirādau) [three-seasons](ṛtutraye)
+sthāpanaṃ(installation) tu(but) prakartavyaṃ(should-be-done) śiśira-ādi-ṛtu-traye(in-three-seasons-starting-cool)
 
 ## mukta-m0-p56-v1387
-[with-moon-star-yoga](sacandratārakāyoge) [with-good-lagna-karaṇa](sulagnakaraṇānvite)
+sa-candra-tāraka-yoge(with-moon-star-conjunction) su-lagna-karaṇa-anvite(with-good-ascendant-rite)
 
 ## mukta-m0-p56-v1388
-[on-non-dual](advaite) [and](ca) [indeed](eva) [on-krishna](kṛṣṇe) [also](api) [mantra-form](mantramūrti) [by-distinction](prabhedataḥ)
+advaite(on-non-dual) ca(and) eva(indeed) kṛsṇe(on-Krishna) api(also) mantramūrti(mantra-form) prabhedataḥ(by-distinction)
 
 ## mukta-m0-p56-v1389
-[pañcarātra](pāñcarātra) [arharet](arharet) [mixed](miśrā) [fifty-years](pañcāśadvarṣa) [duration](saṃsthitiḥ)
+pāñcarātra-ārha(Pañcarātra-worthy) miśrā(mixed) pañcāśad-varṣa-saṃsthitiḥ(fifty-year-establishment)
 
 ## mukta-m0-p56-v1390
-[hundred-years](śatābdam) [or](vā) [but](tu) [that](sā) [stands](tiṣṭhet) [bāṇa-liṅga](vāṇaliṅgam) [like-self-born](svayambhuvat)
+śātābdorvbaṃ(hundred-years?) tu(but) sā(that) tiṣṭhet(may-stand) vāṇaliṅgaṃ(Vaṇa-liṅga) svayambhubat(like-self-born)
 
 ## mukta-m0-p56-v1391
-[many-meanings](bahvarthatvāni) [of-falls](pātānām) [in-purification-etc](saṃskārādau) [installation](pratiṣṭhitiḥ)
+bahvarthatva-nipātānāṃ(of-many-meaning-particles) saṃskāra-ādau(in-purification-etc) pratiṣṭhitiḥ(establishment)
 
 ## mukta-m0-p56-v1392
-[purified](saṃskṛtā) [substance](dravya) [with-mantra-purification](mantrasaṃskṛtiḥ) [which](yā) [divine](surāgyā) [and](ca)
+saṃskṛtā(purified) dravya-san-mantra-saṃskṛtiḥ(purification-of-substance-and-mantra) yā(which) suragya(divine) ca(and)
 
 ## mukta-m0-p56-v1393
-[image](pratimām) [with-five-divisions](pañcabhedaiḥ) [but](tu) [installation](pratiṣṭhā) [fivefold](pañcadhā) [declared](uditā)
+pratimāṃ(image) pañca-bhedaiḥ(by-five-divisions) tu(but) pratiṣṭhā(installation) pañcadhā(fivefold) uditā(declared)
 
 ## mukta-m0-p56-v1394
-[second](dvitīyā) [life](āyu) [gives](dadyāt) [third](tṛtīyā) [son-wealth](putrasaṃpadaḥ)
+dvitīyā(second) āyu(life) mati(mind?) dadyāt(gives) tṛtīyā(third) putra-saṃpadaḥ(son-prosperity)
 
 ## mukta-m0-p56-v1395
-[tenth](daśamī) [land-gain](bhūmilābham) [and](ca) [good-fortune](saubhāgyam) [and](ca) [thirteenth](trayodaśī)
+daśamī(tenth) bhūmi-lābhaṃ(land-gain) ca(and) saubhāgyaṃ(good-fortune) ca(and) trayodaśī(thirteenth)
 
 ## mukta-m0-p56-v1396
-[one-doer](ekartu) [śaṅkara](śaṅkaraiḥ) [nandā](nandā) [bhadrā](bhadrā) [fortnight-ṛṣi-sun](pakṣarṣibhānubhiḥ)
+ekartu-śaṅkaraiḥ(by-one-maker-Śaṅkara?) nandā(Nandā) bhadrā(Bhadrā) pakṣa-ṛṣi-bhānubhiḥ(by-fortnight-sage-sun)
 
 ## mukta-m0-p56-v1397
-[bāṇa-direction-tithi](bāṇadiktithibhiḥ) [full](pūrṇā) [deficient-equal-harmful](hīnatulyāhitāḥ) [in-order](kramāt)
+bāṇa-dik-tithibhiḥ(by-arrow-direction-tithi) pūrṇā(full) hīna-tulya-ahitāḥ(deficient-equal-harmful) kramāt(gradually)
 
 ## mukta-m0-p56-v1398
-[Jupiter](vṛhaspatiḥ) [two-five-life](dvipañcāyuḥ) [budha](budyo) [victory-wealth](jayadhanāni) [and](ca)
+vṛhaspatiḥ(Jupiter) dvipañcāyuḥ(ten-year-life?) budyaḥ(Budha?) jaya-dhanāni(victory-wealth) ca(and)
 
 ## mukta-m0-p56-v1399
-[cancer](karka) [taurus](vṛṣa) [libra](tulā) [sagittarius](cāpa) [woman](strī) [lion](siṃha) [planet-pair](grāhayugmake)
+karka(Cancer) vṛṣa(Taurus) tulā(Libra) cāpa(Sagittarius) strī(woman?) siṃha(Lion) grāha(planet) yugmake(in-pair)
 
 ## mukta-m0-p56-v1400
-[six-eight-four-yāma](ṣaḍaṣṭacaturyāmāt) [four](catuḥ) [zodiac-order](rāśikrameṇa) [but](tu)
+ṣaḍ-aṣṭa-catur-yāmāt(six-eight-four-watches) catuḥ(four) rāśi-krameṇa(by-zodiac-order) tu(but)
