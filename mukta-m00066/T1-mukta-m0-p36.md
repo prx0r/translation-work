@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-[pada](na) [pada](kiṃcidapi) [pada](jānāmi) [pada](nāthabodhayabodhaya)
+[not](na) [anything](kiṃcidapi) [know](jānāmi) [lord-awaken](nāthabodhaya) [awaken](bodhaya)
 
 ## mukta-m0-p36-v877
-[pada](etat) [pada](saukhyanidānāya) [pada](svastiliṃgāya) [pada](śaṃbhave)
+[this](etat) [bliss-cause](saukhyanidānāya) [well-being-sign](svastiliṃgāya) [to-śambhu](śaṃbhave)
 
 ## mukta-m0-p36-v878
-[pada](śivārpaṇamidaṃ) [pada](bhūyāt) [pada](punarastu) [pada](śivārpaṇam)
+[to-śiva-offering](śivārpaṇamidaṃ) [may-be](bhūyāt) [again](punaḥ) [may-be](astu) [śiva-offering](śivārpaṇam)
 
 ## mukta-m0-p36-v879
-[pada](mlānā) [pada](padmamṛṇālī) [pada](va) [pada](mālikevāsya) [pada](vakṣasi)
+[withered](mlānā) [lotus-stalk](padmamṛṇālī) [like](iva) [garland](mālikevāsya) [on-chest](vakṣasi)
 
 ## mukta-m0-p36-v880
-[pada](līnalīnākṣaraṃ) [pada](paścānmaṃdamaṃdākṣaraṃ) [pada](punaḥ)
+[absorbed-absorbed](līnalīnākṣaraṃ) [afterward](paścānmaṃdamaṃdākṣaraṃ) [again](punaḥ)
 
 ## mukta-m0-p36-v881
-[pada](evamādiguṇādūtyāḥ) [pada](ṣaḍāhuti) [pada](mahotsave)
+[thus-etc](evamādiguṇādūtyāḥ) [sixth-offering](ṣaḍāhuti) [great-festival](mahotsave)
 
 ## mukta-m0-p36-v882
-[pada](ṣaṣṭhiṣaḍrasasaṃpanna) [pada](bahubhojanadāyinī)
+[sixth-six-taste-endowed](ṣaṣṭhiṣaḍrasasaṃpanna) [many-food-giving](bahubhojanadāyinī)
 
 ## mukta-m0-p36-v883
-[pada](ṣaḍaṃgadevatā) [pada](rūpā) [pada](sarvadākriyatāṃbudhaiḥ)
+[six-limb-deity-form](ṣaḍaṃgadevatārūpā) [by-all-ritual-doers](sarvadākriyatāṃbudhaiḥ)
 
 ## mukta-m0-p36-v884
-[pada](nāyikāyāśca) [pada](vidṛtyā) [pada](sukhaśrāṃtiḥ) [pada](pravartate)
+[of-heroine](nāyikāyāśca) [by-opening](vidṛtyā) [comfort-rest](sukhaśrāṃtiḥ) [arises](pravartate)
 
 ## mukta-m0-p36-v885
-[pada](śarkarāmṛtasaṃmiśraṃ) [pada](śuddhiyūṣasanādhitam)
+[sugar-nectar-mixed](śarkarāmṛtasaṃmiśraṃ) [purified-soup-seasoned](śuddhiyūṣasanādhitam)
 
 ## mukta-m0-p36-v886
-[pada](svayaṃtadavaśiṣṭaṃ) [pada](ca) [pada](pibed) [pada](bhakti) [pada](bharānataḥ)
+[self](svayaṃtadavaśiṣṭaṃ) [remaining](ca) [drink](pibed) [devotion](bhakti) [bowed](bharānataḥ)
 
 ## mukta-m0-p36-v887
-[pada](maṃtraṃ) [pada](cānaṃdadevasya) [pada](śataśovāsahasraśaḥ)
+[mantra](maṃtraṃ) [of-ānandadeva](cānaṃdadevasya) [hundreds-thousands](śataśovāsahasraśaḥ)
 
 ## mukta-m0-p36-v888
-[pada](ayuktayaṃtraḥ) [pada](prajaped) [pada](devatāśāpamāpnuyāt)
+[improper-yantra](ayuktayaṃtraḥ) [should-chant](prajaped) [deity-curse](devatāśāpamāpnuyāt)
 
 ## mukta-m0-p36-v889
-[pada](evaṃ) [pada](japte) [pada](parānaṃdarūpi) [pada](liṃgamaheśvaraḥ)
+[thus](evaṃ) [chanted](japte) [supreme-bliss-form](parānaṃdarūpi) [liṅga-great-lord](liṃgamaheśvaraḥ)
 
 ## mukta-m0-p36-v890
-[pada](yāvajjapati) [pada](vīroyaṃ) [pada](dūtiviśrāṃti) [pada](hetave)
+[as-long-as-chants](yāvajjapati) [hero](vīroyaṃ) [messenger-rest](dūtiviśrāṃti) [for-cause](hetave)
 
 ## mukta-m0-p36-v891
-[pada](iththaṃ) [pada](krameṇa) [pada](viśrāṃtiṃ) [pada](gatāyāṃ) [pada](dūtikātanau)
+[thus](iththaṃ) [by-steps](krameṇa) [rest](viśrāṃtiṃ) [gone](gatāyāṃ) [messenger-body](dūtikātanau)
 
 ## mukta-m0-p36-v892
-[pada](caṃdrarekhārthāṃ) [pada](gulinā) [pada](pronnatā) [pada](caṃdracaṃdrikā)
+[moon-streak](caṃdrarekhārthāṃ) [with-gula](gulinā) [raised](pronnatā) [moon-moonlight](caṃdracaṃdrikā)
 
 ## mukta-m0-p36-v893
-[pada](atasī) [pada](puṣpasaṃkāśā) [pada](trikoṇākāratāṃ) [pada](gatā)
+[flax](atasī) [flower-like](puṣpasaṃkāśā) [triangle-form](trikoṇākāratāṃ) [gone](gatā)
 
 ## mukta-m0-p36-v894
-[pada](ciradravāpi) [pada](nāthaika) [pada](kluptairaṃguṣṭha) [pada](cuṃbanaiḥ)
+[long-flowing](ciradravāpi) [lord-one](nāthaika) [arranged](kluptairaṃguṣṭha) [kisses](cuṃbanaiḥ)
 
 ## mukta-m0-p36-v895
-[pada](nābhaucapeṭa) [pada](patanairnitaṃbe) [pada](hastamardanaiḥ)
+[navel-palm](nābhaucapeṭa) [falls](patanairnitaṃbe) [buttock](hastamardanaiḥ)
 
 ## mukta-m0-p36-v896
-[pada](nijaṃrasaṃ) [pada](sravaṃtyeva) [pada](nāyikācaṃdracaṃdrikā)
+[own-essence](nijaṃrasaṃ) [flowing](sravaṃtyeva) [heroine-moon-moonlight](nāyikācaṃdracaṃdrikā)
 
 ## mukta-m0-p36-v897
-[pada](paiṣṭimadyasamāmodaṃ) [pada](bāṇapuṣpolbaṇadyuti)
+[flour-wine-joy](paiṣṭimadyasamāmodaṃ) [arrow-flower-abundant-splendor](bāṇapuṣpolbaṇadyuti)
 
 ## mukta-m0-p36-v898
-[pada](prāptisiddhiprajananaṃ) [pada](sarvaiśvaryākhyavāṅmayam)
+[attainment-success-procreation](prāptisiddhiprajananaṃ) [all-powers-speech](sarvaiśvaryākhyavāṅmayam)
 
 ## mukta-m0-p36-v899
-[pada](samastavyādhiśamanaṃ) [pada](laghuśītalanirmalam)
+[all-disease-pacifying](samastavyādhiśamanaṃ) [light-cool-pure](laghuśītalanirmalam)
 
 ## mukta-m0-p36-v900
-[pada](tadājapeditaṃ) [pada](maṃtraṃ) [pada](ca) [pada](palāṃbādhidaivatam)
+[then-chanted](tadājapeditaṃ) [mantra](maṃtraṃ) [ca](ca) [pālāmbā-deity](palāṃbādhidaivatam)

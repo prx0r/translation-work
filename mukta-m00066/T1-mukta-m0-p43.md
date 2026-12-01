@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[having-reached](prāpya) [there](tatra) [stronghold](balasthānaṃ) [in-jeweled-houses](dīptaratneṣu) [in-houses](veśmasu)
+having-reached there strength-place in-shining-gems houses
 
 ## mukta-m0-p43-v1052
-[from-that](tasmād) [this](idaṃ) [great-sacrifice](mahāyāgaṃ) [difficult](durllabhaṃ) [even-for-winds](marutāmapi)
+therefore-this great-sacrifice difficult even-for-winds
 
 ## mukta-m0-p43-v1053
-[otherwise-doing](anyathākaraṇād) [goddess](devī) [fall](vinipātaḥ) [arises](prajāyate)
+from-doing-otherwise goddess downfall arises
 
 ## mukta-m0-p43-v1054
-[on-this-authoritative](prāmāṇike'smin) [fair-hipped](suśroṇi) [path](mārge) [living](jīvati) [trusting](viśvasan)
+in-this-authoritative beautiful-hipped path living trusting
 
 ## mukta-m0-p43-v1055
-[in-mantra](maṃtre) [in-mantra](maṃtre) [to-be-done](tu) [karttavye] [in-medicine](bheṣaje) [in-deity](daivate) [in-guru](gurau)
+in-mantra in-mantra indeed to-be-done medicine deity guru
 
 ## mukta-m0-p43-v1056
-[elders](vṛdhā)
+growth
 
 ## mukta-m0-p43-v1057
-[see](paśya) [faith-greatness](viśvāsamāhātmyaṃ) [stone-wood-clay-etc](śilādārumṛdādikam)
+see faith-greatness stone-wood-clay-etc
 
 ## mukta-m0-p43-v1058
-[unconscious](acetanaṃ) [inert-substance](jaḍadravyaṃ) [by-whom](kena) [success](siddhiṃ) [gives](prayacchati)
+inanimate dull-substance by-whom success gives
 
 ## mukta-m0-p43-v1059
-[work-faith](karmaśraddhā) [tradition](saṃpradāyā) [both](vubhāvetau) [activators](pravarttakau)
+action-faith tradition both these activators
 
 ## mukta-m0-p43-v1060
-[always-pure](sadāmalīmasā) [fools](mūrkhāś) [caṇḍāla-etc](caṃḍālādyāś) [castes](ca) [jātayaḥ]
+always-pure-impure fools outcaste-etc and births
 
 ## mukta-m0-p43-v1061
-[no-conduct](nācāro) [nor](na) [ca](ca) [purity](vā) [śaucaṃ] [no-learning](na) [vaiduṣyaṃ] [no-intellect-qualities](na) [dhīguṇāḥ]
+no-conduct nor also purity no-learning no-intellect-virtues
 
 ## mukta-m0-p43-v1062
-[faith](viśvāso) [named-mind](nāmamanaso) [firmness](dṛḍhatā) [in-mantra-accomplishment](maṃtrasādhane)
+faith named mind's firmness mantra-accomplishment
 
 ## mukta-m0-p43-v1063
-[thus](evaṃ) [faith-attained](viśvāsamāpannaḥ) [fruit-desiring](phalārthi) [fruit-form](phalavigrahaḥ)
+thus faith-attained fruit-desiring fruit-form
 
 ## mukta-m0-p43-v1064
-[brahmin-kshatriya-vaishya](brāhmaṇakṣatriya) [viśā](viśā) [authority-here-instruction](madhikāro'traśāsanam)
+brahmin-kshatriya vaishya authority here-rule
 
 ## mukta-m0-p43-v1065
-[hero-service](vīraśuśrūṣaṇaṃ) [their](teṣām) [desired-fruit-success](abhiṣṭaphalasiddhayaḥ)
+hero-service their desired-fruit-accomplishments
 
 ## mukta-m0-p43-v1066
-[of-vaishya](vaiśyasya) [merchandise-profit-half](paṇyalābhārdhaṃ) [of-shudra-never](sudrādernakadācana)
+vaishya's merchandise-profit-half shudra's never
 
 ## mukta-m0-p43-v1067
-[one-caste](ekaivajātir) [woman](nārīti) [to-be-taken](grāhyā) [when-marks-present](lakṣaṇasaṃbhave)
+one-only-birth woman thus acceptable characteristic-occurrence
 
 ## mukta-m0-p43-v1068
-[worship-means](pūjāsādhanam) [these](etā) [hi](hi) [by-me-created](mayāsṛṣṭā) [deer-eyed](mṛgīdṛśaḥ)
+worship-means these indeed by-me-created deer-eyed
 
 ## mukta-m0-p43-v1069
-[cows](gāvastu) [back-pure](pṛṣṭhatomedhyā) [pure-mouthed](medhyāvaktreṇa) [speakers](vādinaḥ)
+cows indeed back-pure pure-mouthed speakers
 
 ## mukta-m0-p43-v1070
-[woman-mouth](strīmukhaṃ) [always](tu) [purity](sadā) [śuddhir) [no-leftover](nocciṣṭaṃ) [there](tatra) [exists](vidyate)
+woman's-mouth indeed always purity no-leftover there exists
 
 ## mukta-m0-p43-v1071
-[without-them](tābhirvinā) [no](na) [sacrifice](yajño'sti) [no](na) [austerity](tapo'sti) [na](na) [vā](vā) [vow](vratam)
+without-them no sacrifice exists no austerity exists nor vow
 
 ## mukta-m0-p43-v1072
-[eight-offerings](aṣṭāhutirmahāyāge) [principal](pradhānaṃ) [messengers](dūtikāḥ) [remembered](smṛtāḥ)
+eight-offerings great-sacrifice chief messengers remembered
 
 ## mukta-m0-p43-v1073
-[bringing-joining](ānīyaghaṭiyatyeṣā) [therefore](tasmād) [messenger](dūti) [called](prakīrtitā)
+brought-joined this therefore messenger proclaimed
 
 ## mukta-m0-p43-v1074
-[messenger](dūtī) [by-wise](tena) [budhaiḥ] [proclaimed](proktā) [thought](ciṃtā) [distress-removing](saṃtāparodhinī)
+messenger by-wise declared anxiety distress-preventing
 
 ## mukta-m0-p43-v1075
-[enjoyer](bhoginī) [enjoyment-glory](bhogalakṣmīśca) [her](tasyāḥ) [synonyms](paryāya) [well-spoken](sūktayaḥ)
+enjoyer-enjoyment-lakshmi and her synonyms hymns
