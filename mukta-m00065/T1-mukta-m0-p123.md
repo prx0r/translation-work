@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-[fragrance](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense+etc](dhūpādyaṃ) [with+rice](sākṣataṃ) [and](ca) [sacred-thread](pavitrakam)
+[gloss](gandhaṃ) [gloss](puṣpaṃ) [gloss](ca) [gloss](dhūpādyaṃ) [gloss](sākṣataṃ) [gloss](ca) [gloss](pavitrakam)
 
 ## mukta-m0-p123-v3052
-[Śiva](śivaṃ) [should-offer](nivedayet) [on+head](mūrdhni) [by+exhalation](recakena) [made+nectar](amṛtīkṛtam)
+[gloss](śivaṃ) [gloss](nivedayenmūrdhni) [gloss](recakenāmṛtīkṛtam)
 
 ## mukta-m0-p123-v3053
-[morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [cleansed](śuddhaḥ) [worship](pūjāṃ) [should-do](kuryāt) [according-to+wealth](svavittataḥ)
+[gloss](prātaḥ) [gloss](snātaḥ) [gloss](śuciḥ) [gloss](śuddhaḥ) [gloss](pūjāṃ) [gloss](kuryātsvavittataḥ)
 
 ## mukta-m0-p123-v3054
-[with+five](pañcabhiḥ) [sweet+things](madhuraiḥ) [bathing](snānaṃ) [with+other+waters](jalāntaraiḥ) [drying](virukṣaṇam)
+[gloss](pañcabhirmadhuraiḥ) [gloss](snānaṃ) [gloss](jalāntarairvirukṣaṇam)
 
 ## mukta-m0-p123-v3055
-[eight+limbed](aṣṭāṅgaḥ) [offering](arghaṃ) [having-given](pradāya) [then](atha) [having-anointed](samālabhya) [should-worship](prapūjayet)
+[gloss](aṣṭāṅgo'rghaṃ) [gloss](pradāyātha) [gloss](samālabhya) [gloss](prapūjayet)
 
 ## mukta-m0-p123-v3056
-[with+cloths](vastraiḥ) [covered](saṃchāditaṃ) [house](veśma) [pot](ghaṭa) [yak-tail](cāmara) [with+ornaments](bhūṣaṇaiḥ)
+[gloss](vastraiḥ) [gloss](saṃchāditaṃ) [gloss](veśma) [gloss](ghaṭācāmarabhūṣaṇaiḥ)
 
 ## mukta-m0-p123-v3057
-[banana](kadalī) [mango](cūta) [with+garlands](mālābhiḥ) [born](jāta) [seed](bīja) [with+ornaments](sarocakaiḥ)
+[gloss](kadalīcūtamālābhirjātabījasarocakaiḥ)
 
 ## mukta-m0-p123-v3058
-[dance](nṛtya) [with+songs](gītaiḥ) [with+arts](kalaiḥ) [with+instruments](vādyaiḥ) [should-spend](nayet) [night](rātriṃ) [with+great+festivals](mahotsavaiḥ)
+[gloss](nṛtyagītaiḥ) [gloss](kalairvādyairnayedrātriṃ) [gloss](mahotsavaiḥ)
 
 ## mukta-m0-p123-v3059
-[with+devotion](bhaktyā) [should-please](santoṣayet) [all](sarvān) [cloth](vastra) [giving](dāna) [etc](ādi) [with+foods](bhojanaiḥ)
+[gloss](bhakttyā) [gloss](santoṣayet) [gloss](sarvān) [gloss](vastradānādibhojanaiḥ)
 
 ## mukta-m0-p123-v3060
-[all](sarva) [sin](pāpa) [freed](vinirmuktaḥ) [Rudra](rudra) [in+world](loke) [is-honored](mahīyate)
+[gloss](sarvapāpavinirmukto) [gloss](rudraloke) [gloss](mahīyate)
 
 ## mukta-m0-p123-v3061
-[cot](khaṭvā) [sleeping](śayana) [false](mithyā) [speech](ukti) [woman](strī) [travel](yātrā) [pretext](miṣa) [avoiding](varjakaḥ)
+[gloss](khaṭvāśayanamithyokti) [gloss](strīyātrāmiṣavarjakaḥ)
 
 ## mukta-m0-p123-v3062
-[worship](pūjāṃ) [having-done](kṛtvā) [Śiva](śivaṃ) [having-bowed](natvā) [sacred-thread](pavitraṃ) [and](ca) [should-dismiss](visarjayet)
+[gloss](pūjāṃ) [gloss](kṛtvā) [gloss](śivaṃ) [gloss](natvā) [gloss](pavitraṃ) [gloss](ca) [gloss](visarjayet)
 
 ## mukta-m0-p123-v3063
-[having-done](kṛtvā) [should-throw](kṣipet) [sacred-threads](pavitrāṇi) [Śiva](śiva) [in+fire](agnau) [or](vā) [always](sadā) [in+water](ambhasi)
+[gloss](kṛtvā) [gloss](kṣipetpavitrāṇi) [gloss](śivāgnau) [gloss](vā) [gloss](sadāmbhasi)
 
 ## mukta-m0-p123-v3064
-[would-be](syāt) [penance](prāyaścitta) [going-down](adhogāmī) [done](kṛtaḥ) [Rudra](rudraḥ) [year](abda) [crores](koṭiśaḥ)
+[gloss](syātprāyaścityadhogāmī) [gloss](kṛto) [gloss](rudro'bda) [gloss](koṭiśaḥ)
 
 ## mukta-m0-p123-v3065
-[copper](tāmra) [liṅga](liṅga) [from+worship](arcanāt) [sun](arkaḥ) [piśāca](piśācaḥ) [bamboo](vaṃśa) [from+birth](sambhavāt)
+[gloss](tāmraliṅgārcanādarkaḥ) [gloss](piśāco) [gloss](vaṃśasambhavāt)
 
 ## mukta-m0-p123-v3066
-[lead](sīsa) [born](jā) [guhyakas](guhyakāḥ) [all](sarve) [iron](loha) [rakṣasa](rakṣaḥ) [asura](asura) [destroyers](antakāḥ)
+[gloss](sīsajā) [gloss](dguhyakāḥ) [gloss](sarve) [gloss](lohādrakṣo'surāntakāḥ)
 
 ## mukta-m0-p123-v3067
-[ruby](padmarāga) [fire](hutāśaḥ) [and](ca) [sapphire](indranīla) [from+worship](arcanāt) [Viṣṇu](hariḥ)
+[gloss](padmarāgāddhutāśaśca) [gloss](indranīlārcanāddhariḥ)
 
 ## mukta-m0-p123-v3068
-[coral](vaidruma) [of+this](asya) [from+worship](arcanāt) [serpents](nāgāḥ) [Venus](śukraḥ) [crystal](kārketana) [always](sadā)
+[gloss](vaidrumāsyārcanānnāgāḥ) [gloss](śukraḥ) [gloss](kārketanātsadā)
 
 ## mukta-m0-p123-v3069
-[Rāvaṇa](paulastya) [living](jīva) [birth](jāti) [eight](aṣṭai) [from+ṭṭi](ṭṭibhāt) [siddha](siddha) [kinnaras](kinnarāḥ)
+[gloss](paulastyo) [gloss](jīvajātibhyaṣṭai) [gloss](ṭṭibhātsiddhakinnarāḥ)
 
 ## mukta-m0-p123-v3070
-[Aśvins](aśvinau) [cooked](pakva) [clay](mṛd) [from+being](bhūtāt) [gandharvas](gandharvā) [wife](dāra) [from+birth](sambhavāt)
+[gloss](aśvinau) [gloss](pakvamṛdbhūtādgandharvā) [gloss](dārasambhavāt)
 
 ## mukta-m0-p123-v3071
-[tortoise](kūrma) [Kauśika](kauśi) [Kasa](kasa) [from+being](bhūtāt) [Vāsuki](vāsuki) [leader](nayināyakaḥ)
+[gloss](kūrmakauśi) [gloss](kasabhūtādvāsukinayināyakaḥ)
 
 ## mukta-m0-p123-v3072
-[liṅga](liṅga) [installation](saṃsthāpana) [from+worship](arcanāt)
+[gloss](liṅgasaṃsthāpanārcanāt)
 
 ## mukta-m0-p123-v3073
-[soma-drinkers](somapāḥ)
+[gloss](somapāḥ)
 
 ## mukta-m0-p123-v3074
-[various](nānā) [fruit](phala) [arising](uttha) [liṅgas](liṅgāni) [by+rule](vidhinā) [served](sevitāni) [and](ca)
+[gloss](nānāphalotthaliṅgāni) [gloss](vidhinā) [gloss](sevitāni) [gloss](ca)
 
 ## mukta-m0-p123-v3075
-[sand](saikata) [Viśvakarmā](viśvakarmā) [and](ca) [Indra](śacīśa) [salt](lavaṇa) [from+being](bhavāt)
+[gloss](saikatādviśvakarmā) [gloss](ca) [gloss](śacīśo) [gloss](lavaṇo) [gloss](dbhavāt)
