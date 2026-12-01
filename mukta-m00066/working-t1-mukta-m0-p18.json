@@ -37,7 +37,7 @@
 "tokens": [
 {
 "surface": "anaṃgamadanā",
-"quick_gloss": "ananga+madana"
+"quick_gloss": "ananga-madana"
 },
 {
 "surface": "naṃga",
@@ -45,7 +45,7 @@
 },
 {
 "surface": "madanāturayā",
-"quick_gloss": "with-madanatura"
+"quick_gloss": "madana+afflicted"
 },
 {
 "surface": "saha",
@@ -62,7 +62,7 @@
 "tokens": [
 {
 "surface": "anaṃgamālinī",
-"quick_gloss": "ananga+malini"
+"quick_gloss": "ananga+garlanded"
 },
 {
 "surface": "cāṣṭau",
@@ -116,15 +116,15 @@
 },
 {
 "surface": "samullāsa",
-"quick_gloss": "flashing"
+"quick_gloss": "fully-shining"
 },
 {
 "surface": "piṃjaraiḥ",
-"quick_gloss": "with-tawny"
+"quick_gloss": "tawny"
 },
 {
 "surface": "kāmaraśmibhiḥ",
-"quick_gloss": "with-desire+rays"
+"quick_gloss": "desire+rays"
 }
 ]
 },
@@ -148,8 +148,12 @@
 "quick_gloss": "from-nadis"
 },
 {
-"surface": "galitaṃ navam",
-"quick_gloss": "flowed+new"
+"surface": "galitaṃ",
+"quick_gloss": "flowed"
+},
+{
+"surface": "navam",
+"quick_gloss": "new"
 }
 ]
 },
@@ -162,19 +166,23 @@
 "tokens": [
 {
 "surface": "śṛṃgāra",
-"quick_gloss": "erotic-fluid"
+"quick_gloss": "erotic"
 },
 {
 "surface": "vāhinīpūra",
-"quick_gloss": "stream+flood"
+"quick_gloss": "carrying+flood"
 },
 {
-"surface": "pūrṇarāgāṃ",
-"quick_gloss": "full+passion"
+"surface": "pūrṇa",
+"quick_gloss": "full"
+},
+{
+"surface": "rāgāṃ",
+"quick_gloss": "passion"
 },
 {
 "surface": "kurāruṇam",
-"quick_gloss": "kura+red"
+"quick_gloss": "kura-flower+red"
 }
 ]
 },
@@ -191,7 +199,7 @@
 },
 {
 "surface": "saṃdoha",
-"quick_gloss": "mass"
+"quick_gloss": "abundance"
 },
 {
 "surface": "juṣṭam",
@@ -199,7 +207,7 @@
 },
 {
 "surface": "arthaprabhedanaiḥ",
-"quick_gloss": "by-meaning+distinctions"
+"quick_gloss": "object+manifestations"
 }
 ]
 },
@@ -211,16 +219,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ke",
-"quick_gloss": "who"
+"surface": "keyaṃ",
+"quick_gloss": "who+this"
 },
 {
-"surface": "yaṃ",
-"quick_gloss": "this"
+"surface": "caṃdrakalā",
+"quick_gloss": "moon+digit"
 },
 {
-"surface": "caṃdrakalānāma",
-"quick_gloss": "moon+digit+named"
+"surface": "nāma",
+"quick_gloss": "by-name"
 },
 {
 "surface": "kutra",
@@ -228,11 +236,11 @@
 },
 {
 "surface": "tiṣṭhati",
-"quick_gloss": "stands"
+"quick_gloss": "dwells"
 },
 {
 "surface": "śaṃkara",
-"quick_gloss": "O-shankara"
+"quick_gloss": "O-Shankara"
 }
 ]
 },
@@ -248,8 +256,12 @@
 "quick_gloss": "listen"
 },
 {
-"surface": "kāmakalānāma",
-"quick_gloss": "desire+digit+named"
+"surface": "kāmakalā",
+"quick_gloss": "desire+digit"
+},
+{
+"surface": "nāma",
+"quick_gloss": "by-name"
 },
 {
 "surface": "nāḍī",
@@ -257,7 +269,7 @@
 },
 {
 "surface": "bhogāṃbuvāhinī",
-"quick_gloss": "enjoyment+water+bearing"
+"quick_gloss": "enjoyment+water+carrying"
 }
 ]
 },
@@ -270,7 +282,7 @@
 "tokens": [
 {
 "surface": "nāḍīcakraṃ",
-"quick_gloss": "nadi+wheel"
+"quick_gloss": "nadi+circle"
 },
 {
 "surface": "samastaṃ",
@@ -307,15 +319,19 @@
 },
 {
 "surface": "ānaṃdavāhinya",
-"quick_gloss": "bliss+bearing"
+"quick_gloss": "bliss+carrying"
 },
 {
-"surface": "ekaiva",
-"quick_gloss": "one+alone"
+"surface": "eka",
+"quick_gloss": "one"
+},
+{
+"surface": "iva",
+"quick_gloss": "indeed"
 },
 {
 "surface": "malavāhinī",
-"quick_gloss": "impurity+bearing"
+"quick_gloss": "impurity+carrying"
 }
 ]
 },
@@ -332,7 +348,7 @@
 },
 {
 "surface": "bhogāṃbuvāhinyaḥ",
-"quick_gloss": "enjoyment+water+bearing"
+"quick_gloss": "enjoyment+water+carrying"
 },
 {
 "surface": "tāsu",
@@ -386,15 +402,19 @@
 },
 {
 "surface": "bhogāṃbuvāhinya",
-"quick_gloss": "enjoyment+water+bearing"
+"quick_gloss": "enjoyment+water+carrying"
 },
 {
-"surface": "svāṃśaiś",
-"quick_gloss": "by-own+parts"
+"surface": "svāṃ",
+"quick_gloss": "by-own"
+},
+{
+"surface": "śaiś",
+"quick_gloss": "parts"
 },
 {
 "surface": "caṃdrakalāśritāḥ",
-"quick_gloss": "moon+digit+dependent"
+"quick_gloss": "moon+digit+resorting-to"
 }
 ]
 },
@@ -406,8 +426,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pradhānabhūtā",
-"quick_gloss": "principal+become"
+"surface": "pradhāna",
+"quick_gloss": "principal"
+},
+{
+"surface": "bhūtā",
+"quick_gloss": "become"
 },
 {
 "surface": "vilasad",
@@ -431,12 +455,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sarvanāḍī",
-"quick_gloss": "all+nadi"
+"surface": "sarva",
+"quick_gloss": "all"
 },
 {
-"surface": "mūlabhūtaṃ",
-"quick_gloss": "root+become"
+"surface": "nāḍīmūla",
+"quick_gloss": "nadi+root"
+},
+{
+"surface": "bhūtaṃ",
+"quick_gloss": "become"
 },
 {
 "surface": "nābhicakraṃ",
@@ -444,7 +472,7 @@
 },
 {
 "surface": "samāśritā",
-"quick_gloss": "resorted-to"
+"quick_gloss": "well-resorted-to"
 }
 ]
 },
@@ -530,12 +558,16 @@
 "quick_gloss": "lord+sprinkling"
 },
 {
-"surface": "sakṛdvāpi",
-"quick_gloss": "once+even"
+"surface": "sakṛd",
+"quick_gloss": "once"
 },
 {
-"surface": "ihajanmani",
-"quick_gloss": "in-this+birth"
+"surface": "vāpī",
+"quick_gloss": "even"
+},
+{
+"surface": "hajanmani",
+"quick_gloss": "here+birth"
 }
 ]
 },
@@ -548,7 +580,7 @@
 "tokens": [
 {
 "surface": "anirvācyasya",
-"quick_gloss": "of-indescribable"
+"quick_gloss": "of-unspeakable"
 },
 {
 "surface": "nirvāṇa",
@@ -560,7 +592,7 @@
 },
 {
 "surface": "nadaviyasī",
-"quick_gloss": "not+farther"
+"quick_gloss": "not+distant"
 }
 ]
 },
@@ -609,8 +641,12 @@
 "quick_gloss": "manifestation"
 },
 {
-"surface": "mukhodghāṭanalakṣaṇam",
-"quick_gloss": "mouth+opening+characterized"
+"surface": "mukhodghāṭana",
+"quick_gloss": "mouth+opening"
+},
+{
+"surface": "lakṣaṇam",
+"quick_gloss": "characterized-by"
 }
 ]
 },
@@ -622,8 +658,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tadarthānyeva",
-"quick_gloss": "for-that+purpose+alone"
+"surface": "tadarthāny",
+"quick_gloss": "for-that+purpose"
+},
+{
+"surface": "eva",
+"quick_gloss": "indeed"
 },
 {
 "surface": "śāstrāṇi",
@@ -655,8 +695,12 @@
 "quick_gloss": "therefore"
 },
 {
-"surface": "caṃdrakalānāḍyāṃ",
-"quick_gloss": "in-moon+digit+nadi"
+"surface": "caṃdrakalā",
+"quick_gloss": "in-moon+digit"
+},
+{
+"surface": "nāḍyāṃ",
+"quick_gloss": "nadi"
 },
 {
 "surface": "bhogāmṛta",
