@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p56-v1376
-[gloss](hemante) [gloss](jñānadaṃ) [gloss](liṅgaṃ) [gloss](śiśire) [gloss](sarvabhūtidam)
+[in-winter](hemante) [knowledge-giving](jñānadaṃ) [liṅga](liṅgaṃ) [in-cool-season](śiśire) [all-beings-giving](sarvabhūtidam)
 
 ## mukta-m0-p56-v1377
-[gloss](yatīnāṃ) [gloss](sarvakāleṣu) [gloss](liṅgasyāropaṇaṃ) [gloss](matam)
+[for-ascetics](yatīnāṃ) [at-all-times](sarvakāleṣu) [of-liṅga-installation](liṅgasyāropaṇaṃ) [opinion](matam)
 
 ## mukta-m0-p56-v1378
-[gloss](dakṣiṇe-ayane) [gloss](apūjyaṃ) [gloss](trivarṣa-ūrdhvaṃ) [gloss](bhayāvaham)
+[in-southern-ayana](dakṣiṇāyane) [not-worshipful](apūjyaṃ) [beyond-three-years](trivarṣordhvaṃ) [fear-bringing](bhayāvaham)
 
 ## mukta-m0-p56-v1379
-[gloss](kṣayāya) [gloss](bṛddhaye) [gloss](syāt) [gloss](ca) [gloss](yāmye) [gloss](saumye) [gloss](apare) [gloss](ravau)
+[for-decay](kṣayāya) [for-growth](bṛddhaye) [and-becomes](syācca) [in-southern](yāmye) [in-auspicious](saumye) [other](apare) [sun](ravau)
 
 ## mukta-m0-p56-v1380
-[gloss](ṣaṭṣaṇmāsa-uttarān) [gloss](tryabdān) [gloss](mayamatāt) [gloss](phalaṃ) [gloss](kramāt)
+[six-six-months-beyond](ṣaṭṣaṇmāsottarān) [three-years](tryabdān) [by-me-opinion](mayamatāt) [result](phalaṃ) [in-order](kramāt)
 
 ## mukta-m0-p56-v1381
-[gloss](abhicāraḥ) [gloss](bhavet) [gloss](tatra) [gloss](sthāpite) [gloss](dakṣiṇe-ayane)
+[black-magic](abhicāro) [becomes](bhavet) [there](tatra) [installed](sthāpite) [in-southern](dakṣiṇe) [ayana](ayane)
 
 ## mukta-m0-p56-v1382
-[gloss](kumārāḥ) [gloss](saṃprapīḍyante) [gloss](kanyā-nāśaḥ) [gloss](ca) [gloss](jāyate)
+[boys](kumārāḥ) [are-oppressed](saṃprapīḍyante) [girls-loss](kanyānāśaḥ) [and](ca) [arises](jāyate)
 
 ## mukta-m0-p56-v1383
-[gloss](kartuḥ) [gloss](kṣayaḥ) [gloss](sadā-āśokaḥ) [gloss](gṛhe) [gloss](bhavati) [gloss](dāruṇaḥ)
+[of-doer](kartuḥ) [decay](kṣayaḥ) [constant-sorrow](sadāśokaḥ) [in-house](gṛhe) [becomes](bhavati) [terrible](dāruṇaḥ)
 
 ## mukta-m0-p56-v1384
-[gloss](śubha-arthī) [gloss](na) [gloss](pravarteta) [gloss](devyā) [gloss](mantra-ādi-śāstrataḥ)
+[auspicious-seeker](śubhārthī) [not](na) [should-act](pravarteta) [of-goddess](devyā) [mantra-etc-scripture](mantrādiśāstrataḥ)
 
 ## mukta-m0-p56-v1385
-[gloss](tasmāt) [gloss](sthānaṃ) [gloss](guruṃ) [gloss](prāpya) [gloss](rakṣaye) [gloss](dābhicārikam)
+[therefore-place](tasmātsthānaṃ) [guru](guruṃ) [obtaining](prāpya) [for-protection](rakṣaye) [from-black-magic](dābhicārikam)
 
 ## mukta-m0-p56-v1386
-[gloss](sthāpanaṃ) [gloss](tu) [gloss](prakartavyaṃ) [gloss](śiśira-ādi) [gloss](ṛtu-traye)
+[installation](sthāpanaṃ) [indeed](tu) [should-be-done](prakartavyaṃ) [from-cool-season](śiśirādau) [three-seasons](ṛtutraye)
 
 ## mukta-m0-p56-v1387
-[gloss](sa-candra-tāraka-yoge) [gloss](su-lagna-karaṇa-anvite)
+[with-moon-star-yoga](sacandratārakāyoge) [with-good-lagna-karaṇa](sulagnakaraṇānvite)
 
 ## mukta-m0-p56-v1388
-[gloss](advaite) [gloss](ca) [gloss](eva) [gloss](kṛsṇe) [gloss](api) [gloss](mantra-mūrti) [gloss](prabhedataḥ)
+[in-non-dual](advaite) [and-indeed](caiva) [in-dark](kṛsṇe) [also](api) [mantra-form](mantramūrti) [by-distinction](prabhedataḥ)
 
 ## mukta-m0-p56-v1389
-[gloss](pāñcarātra) [gloss](arharet) [gloss](miśrā) [gloss](pañcāśad-varṣa-saṃsthitiḥ)
+[pañcarātra-worthy](pāñcarātrārha) [mixed](miśrā) [fifty-years-duration](pañcāśadvarṣasaṃsthitiḥ)
 
 ## mukta-m0-p56-v1390
-[gloss](śātābdorvbaṃ) [gloss](tu) [gloss](sā) [gloss](tiṣṭhet) [gloss](vāṇa-liṅgaṃ) [gloss](svayambhu-vat)
+[hundred-years](śātābdorvbaṃ) [indeed](tu) [she-stands](sā tiṣṭhet) [bāṇa-liṅga](vāṇaliṅgaṃ) [like-self-born](svayambhubat)
 
 ## mukta-m0-p56-v1391
-[gloss](bahvarthatva) [gloss](nipātānāṃ) [gloss](saṃskāra-ādau) [gloss](pratiṣṭhitiḥ)
+[many-meanings](bahvarthatvāni) [of-falls](pātānāṃ) [in-purification-beginning](saṃskārādau) [installation](pratiṣṭhitiḥ)
 
 ## mukta-m0-p56-v1392
-[gloss](saṃskṛtā) [gloss](dravya-san-mantra-saṃskṛtiḥ) [gloss](yā) [gloss](suragya) [gloss](ca)
+[purified](saṃskṛtā) [substance](dravya) [with-mantra-purification](sanmantrasaṃskṛtiḥ) [which](yā) [divine](suragya) [and](ca)
 
 ## mukta-m0-p56-v1393
-[gloss](pratimāṃ) [gloss](pañca-bhedaiḥ) [gloss](tu) [gloss](pratiṣṭhā) [gloss](pañcadhā) [gloss](uditā)
+[image](pratimāṃ) [with-five-divisions](pañcabhedaiḥ) [indeed](tu) [installation](pratiṣṭhā) [fivefold](pañcadhā) [declared](uditā)
 
 ## mukta-m0-p56-v1394
-[gloss](dvitīyā) [gloss](āyu-mati) [gloss](dadyāt) [gloss](tṛtīyā) [gloss](putra-saṃpadaḥ)
+[second](dvitīyā) [life](āyu) [gives](dadyāt) [third](tṛtīyā) [son-prosperity](putrasaṃpadaḥ)
 
 ## mukta-m0-p56-v1395
-[gloss](daśamī) [gloss](bhūmi-lābhaṃ) [gloss](ca) [gloss](saubhāgyaṃ) [gloss](ca) [gloss](trayodaśī)
+[tenth](daśamī) [land-gain](bhūmilābhaṃ) [and](ca) [good-fortune](saubhāgyaṃ) [and](ca) [thirteenth](trayodaśī)
 
 ## mukta-m0-p56-v1396
-[gloss](ekartu-śaṅkaraiḥ) [gloss](nandā) [gloss](bhadrā) [gloss](pakṣa-ṛṣi-bhānubhiḥ)
+[one-doer](ekartu) [with-Śaṅkara](śaṅkaraiḥ) [Nandā](nandā) [Bhadrā](bhadrā) [with-fortnight-seers-sun](pakṣarṣibhānubhiḥ)
 
 ## mukta-m0-p56-v1397
-[gloss](bāṇa-dik-tithibhiḥ) [gloss](pūrṇā) [gloss](hīna-tulya-ahitāḥ) [gloss](kramāt)
+[bāṇa-direction-tithis](bāṇadiktithibhiḥ) [full](pūrṇā) [deficient-equal-harmful](hīnatulyāhitāḥ) [in-order](kramāt)
 
 ## mukta-m0-p56-v1398
-[gloss](vṛhaspatiḥ) [gloss](dvipañca-āyuḥ) [gloss](budyaḥ) [gloss](jaya-dhanāni) [gloss](ca)
+[Jupiter](vṛhaspatiḥ) [two-five-years](dvipañcāyuḥ) [Budha](budhaḥ) [victory-wealth](jayadhanāni) [and](ca)
 
 ## mukta-m0-p56-v1399
-[gloss](karka) [gloss](vṛṣa) [gloss](tulā) [gloss](cāpa) [gloss](strī) [gloss](siṃha) [gloss](grāha) [gloss](yugmake)
+[Cancer](karka) [Taurus-Libra-Sagittarius](vṛṣatulācāpa) [woman-Lion-planet-pair](strīsiṃhagrāhayugmake)
 
 ## mukta-m0-p56-v1400
-[gloss](ṣaḍ-aṣṭa-catuḥ-yāmāt) [gloss](catuḥ) [gloss](rāśi-krameṇa) [gloss](tu)
+[six-eight-four-yāmas](ṣaḍaṣṭacaturoyāmāt) [four](catuḥ) [zodiac-order](rāśikrameṇa) [indeed](tu)
