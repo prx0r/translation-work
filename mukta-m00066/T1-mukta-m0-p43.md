@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[having-reached](prāpya) [there](tatra) [power-place](balasthānaṃ) [in-shining-jewels](dīptaratneṣu) [in-houses](veśmasu)
+[having-obtained](prāpya) [there](tatra) [strength+abode](bala+sthānaṃ) [shining+jewels-in](dīpta+ratneṣu) [mansions-in](veśmasu)
+
 ## mukta-m0-p43-v1052
-[from-that](tasmād) [this](idaṃ) [great-sacrifice](mahāyāgaṃ) [difficult](durllabhaṃ) [of-winds](marutām) [even](api)
+[therefore](tasmād) [this](idaṃ) [great+sacrifice](mahā+yāgaṃ) [difficult-to-obtain](durllabhaṃ) [of-maruts](marutām) [even](api)
+
 ## mukta-m0-p43-v1053
-[otherwise-doing](anyathākaraṇād) [goddess](devī) [fall](vinipātaḥ) [arises](prajāyate)
+[otherwise+doing-from](anyathā+karaṇād) [O-goddess](devī) [downfall](vinipātaḥ) [arises](prajāyate)
+
 ## mukta-m0-p43-v1054
-[in-this-authoritative](prāmāṇike'smin) [fair-hipped](suśroṇi) [path-living](mārgejīvati) [trusting](viśvasan)
+[authoritative-in](prāmāṇike) [this]('smin) [O-fair-hipped-one](suśroṇi) [path-on](mārge) [living](jīvati) [trusting](viśvasan)
+
 ## mukta-m0-p43-v1055
-[in-mantra](maṃtre) [in-mantra](maṃtre) [but](tu) [to-be-done](karttavye) [in-medicine](bheṣaje) [in-deity](daivate) [in-guru](gurau)
+[mantra-in](maṃtre) [mantra-in](maṃtre) [indeed](tu) [to-be-performed](karttavye) [medicine-in](bheṣaje) [deity-in](daivate) [guru-in](gurau)
+
 ## mukta-m0-p43-v1056
-[aged](vṛdhā)
+[in-vain](vṛdhā)
+
 ## mukta-m0-p43-v1057
-[see-faith-glory](paśyaviśvāsamāhātmyaṃ) [stone-wood-clay-etc](śilādārumṛdādikam)
+[see](paśya) [faith+greatness](viśvāsa+māhātmyaṃ) [stone+wood+clay+beginning-with](śilā+dāru+mṛd+ādikam)
+
 ## mukta-m0-p43-v1058
-[unconscious](acetanaṃ) [inert-substance](jaḍadravyaṃ) [by-whom](kena) [success](siddhiṃ) [gives](prayacchati)
+[insentient](acetanaṃ) [inert+substance](jaḍa+dravyaṃ) [by-what](kena) [accomplishment](siddhiṃ) [bestows](prayacchati)
+
 ## mukta-m0-p43-v1059
-[action-faith](karmaśraddhā) [tradition](saṃpradāyā) [both-these](vubhāvetau) [promoters](pravarttakau)
+[action+faith](karma+śraddhā) [tradition](saṃpradāyā) [both+these](vubhāvetau) [two-impellers](pravarttakau)
+
 ## mukta-m0-p43-v1060
-[always-impure](sadāmalīmasā) [fools](mūrkhāś) [caṇḍāla-etc](caṃḍālādyāś) [and](ca) [castes](jātayaḥ)
+[always](sadā) [impure](malīmasā) [fools](mūrkhāś) [outcaste+beginning-with](caṃḍāla+ādyāś) [and](ca) [classes](jātayaḥ)
+
 ## mukta-m0-p43-v1061
-[no-conduct](nācāro) [not](na) [and](ca) [or](vā) [purity](śaucaṃ) [not](na) [learning](vaiduṣyaṃ) [not](na) [intellect-qualities](dhīguṇāḥ)
+[not+conduct](nācāro) [not](na) [and](ca) [or](vā) [purity](śaucaṃ) [not](na) [learning](vaiduṣyaṃ) [not](na) [intellect+qualities](dhī+guṇāḥ)
+
 ## mukta-m0-p43-v1062
-[faith](viśvāso) [named](nāma) [of-mind](manaso) [firmness](dṛḍhatā) [in-mantra-accomplishment](maṃtrasādhane)
+[faith](viśvāso) [indeed](nāma) [of-mind](manaso) [firmness](dṛḍhatā) [mantra+accomplishment-in](maṃtra+sādhane)
+
 ## mukta-m0-p43-v1063
-[thus](evaṃ) [faith-attained](viśvāsamāpannaḥ) [desiring-fruit](phalārthi) [fruit-form](phalavigrahaḥ)
+[thus](evaṃ) [faith+attained](viśvāsam+āpannaḥ) [fruit+seeker](phala+arthī) [fruit+embodiment](phala+vigrahaḥ)
+
 ## mukta-m0-p43-v1064
-[brahmin-kshatriya](brāhmaṇakṣatriya) [vaishya](viśā) [authority-here-rule](madhikāro'traśāsanam)
+[brahmin+kshatriya+vaishyas-of](brāhmaṇa+kṣatriya+viśām) [eligibility](adhikāro) [here]('tra) [teaching](śāsanam)
+
 ## mukta-m0-p43-v1065
-[hero-service](vīraśuśrūṣaṇaṃ) [of-them](teṣām) [desired-fruit-success](abhiṣṭaphalasiddhayaḥ)
+[hero+service](vīra+śuśrūṣaṇaṃ) [of-them](teṣām) [desired+fruit+accomplishments](abhiṣṭa+phala+siddhayaḥ)
+
 ## mukta-m0-p43-v1066
-[of-vaishya](vaiśyasya) [trade-profit-half](paṇyalābhārdhaṃ) [of-shudra](sudrāder) [never](nakadācana)
+[of-vaishya](vaiśyasya) [merchandise+gain+sake](paṇya+lābha+ardhaṃ) [shudra+beginning-with-of](sudrāder) [not](na) [ever](kadācana)
+
 ## mukta-m0-p43-v1067
-[one-only-caste-woman](ekaivajātirnārīti) [to-be-accepted](grāhyā) [when-marks-occur](lakṣaṇasaṃbhave)
+[one+alone](ekaiva) [class](jātir) [woman](nārī) [thus](iti) [to-be-accepted](grāhyā) [characteristic+presence-in](lakṣaṇa+saṃbhave)
+
 ## mukta-m0-p43-v1068
-[worship-means](pūjāsādhanam) [these](etā) [indeed](hi) [by-me-created](mayāsṛṣṭā) [deer-eyed](mṛgīdṛśaḥ)
+[worship+instrument](pūjā+sādhanam) [these](etā) [indeed](hi) [by-me](mayā) [created](sṛṣṭā) [doe+eyed-ones](mṛgī+dṛśaḥ)
+
 ## mukta-m0-p43-v1069
-[cows](gāvastu) [back-pure](pṛṣṭhatomedhyā) [pure-mouthed](medhyāvaktreṇa) [speakers](vādinaḥ)
+[cows](gāvas) [but](tu) [from-behind](pṛṣṭhato) [pure](medhyā) [pure](medhyā) [by-mouth](vaktreṇa) [speakers](vādinaḥ)
+
 ## mukta-m0-p43-v1070
-[woman-mouth](strīmukhaṃ) [but](tu) [always](sadā) [purity](śuddhir) [no-leftover](nocciṣṭaṃ) [there](tatra) [exists](vidyate)
+[woman+mouth](strī+mukhaṃ) [but](tu) [always](sadā) [pure](śuddhir) [not+impure-remnant](nocciṣṭaṃ) [there](tatra) [exists](vidyate)
+
 ## mukta-m0-p43-v1071
-[without-them](tābhirvinā) [no](na) [sacrifice](yajño'sti) [no](na) [austerity](tapo'sti) [no](na) [or](vā) [vow](vratam)
+[by-them](tābhir) [without](vinā) [not](na) [sacrifice](yajño) [is]('sti) [not](na) [austerity](tapo) [is]('sti) [not](na) [or](vā) [vow](vratam)
+
 ## mukta-m0-p43-v1072
-[eight-offerings](aṣṭāhutir) [great-sacrifice](mahāyāge) [chief](pradhānaṃ) [messengers](dūtikāḥ) [remembered](smṛtāḥ)
+[eight+oblation](aṣṭā+hutir) [great+sacrifice-in](mahā+yāge) [principal](pradhānaṃ) [female-messengers](dūtikāḥ) [declared](smṛtāḥ)
+
 ## mukta-m0-p43-v1073
-[brought-joined-this](ānīyaghaṭiyatyeṣā) [therefore](tasmād) [messenger](dūti) [proclaimed](prakīrtitā)
+[having-brought](ānīya) [joins](ghaṭayaty) [she](eṣā) [therefore](tasmād) [messenger](dūti) [proclaimed](prakīrtitā)
+
 ## mukta-m0-p43-v1074
-[messenger](dūtī) [by-that](tena) [wise](budhaiḥ) [said](proktā) [thought](ciṃtā) [grief-obstructing](saṃtāparodhinī)
+[messenger](dūtī) [therefore](tena) [by-wise](budhaiḥ) [declared](proktā) [anxiety+anguish+obstructing](ciṃtā+saṃtāpa+rodhinī)
+
 ## mukta-m0-p43-v1075
-[enjoyer-enjoyment-glory](bhoginībhogalakṣmīś) [and](ca) [of-her](tasyāḥ) [synonyms](paryāya) [good-sayings](sūktayaḥ)
+[enjoyer](bhoginī) [enjoyment+goddess](bhoga+lakṣmīś) [and](ca) [her](tasyāḥ) [synonym+utterances](paryāya+sūktayaḥ)
