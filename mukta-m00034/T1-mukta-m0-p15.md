@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p15-v351
-[from-movement](calanāt) [of-delusion-form](moharūpasya) [from-progression](kramaṇāt) [of-supreme-consciousness](parasaṃvidaḥ)
+from-movement (calanāt) of-delusion-form (moha-rūpasya) by-progression (kramaṇāt) of-supreme-consciousness (para-saṃvidaḥ)
 
 ## mukta-m0-p15-v352
-[transcendence-of-illumination](uddyotātikramaḥ) [and-also](cāpi) [by-duality](dvaividhyena) [established](vyavasthitaḥ)
+transcendence-of-illumination (uddyota-atikramaḥ) and-also (ca-api) by-duality (dvaividhyena) established (vyavasthitaḥ)
 
 ## mukta-m0-p15-v353
-[one](ekaḥ) [that-transcendence-self-other](tadvyukramātmānyaḥ) [established-in-supreme-space](parākāśapratiṣṭhitaḥ)
+one (ekaḥ) that-transcendence-self (tad-vyukrama-ātmā) other (anyaḥ) established-in-supreme-space (parākāśa-pratiṣṭhitaḥ)
 
 ## mukta-m0-p15-v354
-[from-desire-contact](kāmasaṃsargataḥ) [of-that](tasya) [by-return](pratyāvṛttyā) [all-around](samantataḥ)
+from-desire-contact (kāma-saṃsargataḥ) its (tasya) by-return (pratyāvṛttyā) self-all-around (ātma-samantataḥ)
 
 ## mukta-m0-p15-v355
-[even-in-nirvikalpa-knowing-enjoyment-objects](viṣayābhoganirjñātanirvikalpe'pi) [that](yat) [clear](sphuṭam)
+object-enjoyment-knowledge (viṣaya-abhoga-nirjñāta) in-nondual (nirvikalpe) even (api) that (yat) clear (sphuṭam)
 
 ## mukta-m0-p15-v356
-[in-inwardness](antarmukhatve) [but-from-illumination](tūddyotāt) [from-activity-of-reflecting-being](bhāvāmarśakriyātmakāt)
+inwardness (antarmukhatve) but (tu) from-illumination (uddyotāt) of-being-reflection-action-nature (bhāva-āmarśa-kriyā-ātmakāt)
 
 ## mukta-m0-p15-v357
-[thus](evaṃ) [at-occasion-of-absence-of-outwardness](bahirmukhābhāvāvasare) [indeed-rising-etc](hyudayādikam)
+thus (evaṃ) in-absence-of-outwardness (bahirmukha-abhāva-avasare) indeed (hi) rising-etc (udaya-ādikam)
 
 ## mukta-m0-p15-v358
-[that](tad) [resorting-to-external-universe](bahirviśvamāśritya) [then](tha) [of-activity-self](kriyātmanaḥ)
+that (tad) external-universe (bahir-viśvam) resorting (āśritya) action-self (kriyā-ātmanaḥ)
 
 ## mukta-m0-p15-v359
-[resorting-completely](samāśritya) [first](pūrvaṃ) [by-seat-progression-self](pīṭhakramātmanā)
+resorting (samāśritya) formerly (pūrvaṃ) seat-progression-self (pīṭha-krama-ātmanā)
 
 ## mukta-m0-p15-v360
-[then](tato) [of-universe](viśvasya) [establishment](saṃsthānam) [from-root](āmūlāt) [taught](pratipāditam)
+then (tato) of-universe (viśvasya) establishment (saṃsthānam) from-root (āmūlāt) explained (pratipāditam)
 
 ## mukta-m0-p15-v361
-[now](idānīṃ) [by-which](yena) [form](rūpeṇa) [all-form](sarvākāraṃ) [dissolves](vilīyate)
+now (idānīṃ) by-which (yena) form (rūpeṇa) all-forms (sarva-ākāraṃ) dissolves (vilīyate)
 
 ## mukta-m0-p15-v362
-[even-when-harmony-proceeds](sāmarasye pravṛtte'pi) [characterized-by-knowledge-melting](jñānamelāpalakṣaṇe)
+in-harmony (sāmarasye) arisen (pravṛtte) even (api) knowledge-union-marked (jñāna-melāpa-lakṣaṇe)
 
 ## mukta-m0-p15-v363
-[therefore](ataḥ) [without-activity](kriyāṃ vinā) [of-them](teṣāṃ) [indeed](hi) [removal](nirharaṇaṃ) [would-be](bhavet)
+therefore (ataḥ) action (kriyāṃ) without (vinā) their (teṣāṃ) indeed (hi) removal (nirharaṇaṃ) would-be (bhavet)
 
 ## mukta-m0-p15-v364
-[enough](alaṃ) [by-devouring-proceeding](grāsapravṛttena) [by-activity-immersion](kriyāveśena) [in-truth](tattvataḥ)
+enough (alaṃ) with-swallowing-progression (grāsa-pravṛttena) with-action-immersion (kriyā-āveśena) in-truth (tattvataḥ)
 
 ## mukta-m0-p15-v365
-[consisting-of-raudreśvarī](raudreśvarīmayaḥ) [expansion](sphāraḥ) [ground-of-supreme-grace](parānugrahabhūmikaḥ)
+Raudreshvari-made (raudreśvarī-mayaḥ) expansion (sphāraḥ) supreme-grace-ground (parānugraha-bhūmikaḥ)
 
 ## mukta-m0-p15-v366
-[self-of-desire-without-conditioning](nissaṃskāraprakāmātmā) [supreme-power](parāśaktiḥ) [proceeds](pravartate)
+without-impressions-desire-self (nissaṃskāra-prakāma-ātmā) supreme-power (parāśaktiḥ) operates (pravartate)
 
 ## mukta-m0-p15-v367
-[uncoveredness](nirāvaraṇatā) [because](yasmāt) [therefore](ataḥ) [arises](sañjāyate) [clearly](sphuṭam)
+unveiledness (nirāvaraṇatā) because (yasmāt) from-that (ataḥ) arises (sañjāyate) clearly (sphuṭam)
 
 ## mukta-m0-p15-v368
-[by-stair-progression-form](sopānakramarūpeṇa) [sixty-four](catuṣṣaṣṭiḥ) [determined](nirūpitāḥ)
+stair-progression-form (sopāna-krama-rūpeṇa) sixty-four (catuṣṣaṣṭiḥ) determined (nirūpitāḥ)
 
 ## mukta-m0-p15-v369
-[by-nature-of-consciousness-reflection](cidvimarśasvarūpeṇa) [by-forceful-cooking](haṭhapākena) [melting](gālanam)
+consciousness-reflection-nature (cid-vimarśa-svarūpeṇa) forceful-cooking (haṭha-pākena) melting (gālanam)
 
 ## mukta-m0-p15-v370
-[there](tatra) [raudreśvarī-form](raudreśvarīrūpaṃ) [first](prathamaṃ) [of-sixteen-self](ṣoḍaśātmanaḥ)
+there (tatra) Raudreshvari-form (raudreśvarī-rūpaṃ) first (prathamaṃ) sixteen-self (ṣoḍaśa-ātmanaḥ)
 
 ## mukta-m0-p15-v371
-[to-lead-to-uncoveredness](nirāvaraṇatāṃ netuṃ) [proceeded](pravṛttaṃ) [from-consciousness-reflection](cidvimarśataḥ)
+to-unveiledness (nirāvaraṇatāṃ) to-lead (netuṃ) arisen (pravṛttaṃ) from-consciousness-reflection (cid-vimarśataḥ)
 
 ## mukta-m0-p15-v372
-[by-ego](ahaṅkāreṇa) [accomplishment](siddhatvaṃ) [having-resorted](śritvā) [of-that-rays](tattanmarīcinām)
+by-ego (ahaṅkāreṇa) accomplishment (siddhatvaṃ) resorting (śritvā) that-ray (tad-tan-marīcinām)
 
 ## mukta-m0-p15-v373
-[entering](āviśya) [circle-of-object-conditioning](meyasaṃskāracakraṃ) [there](tatra) [dissolves](pralīyate)
+entering (āviśya) object-impression-wheel (meya-saṃskāra-cakraṃ) there (tatra) dissolves (pralīyate)
 
 ## mukta-m0-p15-v374
-[of-mind-conditioning-circle](mānasaṃskāracakrasya) [by-return-progression-self](pratyāvṛttikramātmanaḥ)
+mind-impression-wheel (māna-saṃskāra-cakrasya) return-progression-self (pratyāvṛtti-krama-ātmanaḥ)
 
 ## mukta-m0-p15-v375
-[by-meditation-protection-dharmas](mananatrāṇadharmābhyāṃ) [mantra-accomplishment-nature-selfhood](mantrasiddhamayātmatām)
+by-meditation-protection-dharmas (manana-trāṇa-dharmābhyāṃ) mantra-accomplishment-made-selfhood (mantra-siddha-maya-ātmatām)

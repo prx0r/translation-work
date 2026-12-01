@@ -12,19 +12,19 @@
 },
 {
 "surface": "virecya",
-"quick_gloss": "purifying"
+"quick_gloss": "purify"
 },
 {
 "surface": "cāstreṇa",
-"quick_gloss": "by+weapon"
+"quick_gloss": "by-weapon"
 },
 {
 "surface": "vighnanāśāya",
-"quick_gloss": "for+obstacle+destruction"
+"quick_gloss": "for-obstacle-destruction"
 },
 {
 "surface": "daiśikaḥ",
-"quick_gloss": "teacher"
+"quick_gloss": "guide"
 }
 ]
 },
@@ -37,11 +37,11 @@
 "tokens": [
 {
 "surface": "mantrarakṣāvidhi",
-"quick_gloss": "mantra+protection+rite"
+"quick_gloss": "mantra-protection-rite"
 },
 {
 "surface": "kṛtvā",
-"quick_gloss": "having+done"
+"quick_gloss": "doing"
 },
 {
 "surface": "saṃjapa",
@@ -49,7 +49,7 @@
 },
 {
 "surface": "niṣṭadevatām",
-"quick_gloss": "chosen+deity"
+"quick_gloss": "devoted-deity"
 }
 ]
 },
@@ -66,11 +66,11 @@
 },
 {
 "surface": "lakṣaṇasamuccaye",
-"quick_gloss": "characteristics+collection"
+"quick_gloss": "characteristic-collection"
 },
 {
 "surface": "liṅgadravyanirṇayavanapraveśo",
-"quick_gloss": "linga+substance+determination+forest+entry"
+"quick_gloss": "linga-substance-determination-forest-entry"
 },
 {
 "surface": "nāma",
@@ -78,7 +78,7 @@
 },
 {
 "surface": "prathamovidhiḥ",
-"quick_gloss": "first+rite"
+"quick_gloss": "first-rite"
 }
 ]
 },
@@ -91,11 +91,11 @@
 "tokens": [
 {
 "surface": "svarūpaṃ",
-"quick_gloss": "own+form"
+"quick_gloss": "own-form"
 },
 {
 "surface": "kathyate",
-"quick_gloss": "is+described"
+"quick_gloss": "is-told"
 },
 {
 "surface": "samyak",
@@ -103,7 +103,7 @@
 },
 {
 "surface": "iṣṭāniṣṭa",
-"quick_gloss": "favorable+unfavorable"
+"quick_gloss": "desired-undesired"
 },
 {
 "surface": "ca",
@@ -111,7 +111,7 @@
 },
 {
 "surface": "karmaṇi",
-"quick_gloss": "in+actions"
+"quick_gloss": "in-action"
 }
 ]
 },
@@ -124,11 +124,11 @@
 "tokens": [
 {
 "surface": "dhīraḥ",
-"quick_gloss": "steadfast"
+"quick_gloss": "steady"
 },
 {
 "surface": "śāstrārthakārī",
-"quick_gloss": "scripture+meaning+doer"
+"quick_gloss": "scripture-meaning-doer"
 },
 {
 "surface": "ca",
@@ -206,11 +206,11 @@
 },
 {
 "surface": "guravo",
-"quick_gloss": "teachers"
+"quick_gloss": "gurus"
 },
 {
-"surface": "anveṣyā",
-"quick_gloss": "to+be+sought"
+"surface": "anveṣyāḥ",
+"quick_gloss": "to-be-sought"
 },
 {
 "surface": "ye",
@@ -218,7 +218,7 @@
 },
 {
 "surface": "tacchāstreṣu",
-"quick_gloss": "in+those+scriptures"
+"quick_gloss": "in-those-scriptures"
 },
 {
 "surface": "bhāṣitāḥ",
@@ -235,11 +235,11 @@
 "tokens": [
 {
 "surface": "antarvedīpratiṣṭhānaśrāvastyā",
-"quick_gloss": "between+vedis+installation+Sravasti"
+"quick_gloss": "antarvedi-pratishthana-shravasti"
 },
 {
 "surface": "guravo",
-"quick_gloss": "teachers"
+"quick_gloss": "gurus"
 },
 {
 "surface": "varāḥ",
@@ -256,19 +256,19 @@
 "tokens": [
 {
 "surface": "āṅgā",
-"quick_gloss": "Anga-born"
+"quick_gloss": "anga"
 },
 {
 "surface": "jāṭodbhavāḥ",
-"quick_gloss": "Jata-born"
+"quick_gloss": "born-from-jata"
 },
 {
 "surface": "ceti",
-"quick_gloss": "and+thus"
+"quick_gloss": "and-thus"
 },
 {
 "surface": "saptaite",
-"quick_gloss": "seven+these"
+"quick_gloss": "seven-these"
 },
 {
 "surface": "madhyamāḥ",
@@ -289,23 +289,23 @@
 "tokens": [
 {
 "surface": "vīrajā",
-"quick_gloss": "Viraja"
+"quick_gloss": "viraja"
 },
 {
 "surface": "drāviḍāpauṇḍrāḥ",
-"quick_gloss": "Dravida+Paundra"
+"quick_gloss": "dravida-paundra"
 },
 {
 "surface": "aṣṭaite",
-"quick_gloss": "eight+these"
+"quick_gloss": "and-eight-these"
 },
 {
 "surface": "guravo",
-"quick_gloss": "teachers"
+"quick_gloss": "gurus"
 },
 {
 "surface": "adhamāḥ",
-"quick_gloss": "low"
+"quick_gloss": "lowest"
 }
 ]
 },
@@ -318,15 +318,19 @@
 "tokens": [
 {
 "surface": "vāṅgagāndhārapauliṅgā",
-"quick_gloss": "Vanga+Gandhara+Paulinga"
+"quick_gloss": "vanga-gandhara-paulinga"
 },
 {
 "surface": "ete",
 "quick_gloss": "these"
 },
 {
-"surface": "saptāntyajā",
-"quick_gloss": "seven+outcaste"
+"surface": "sapta",
+"quick_gloss": "seven"
+},
+{
+"surface": "antyajā",
+"quick_gloss": "outcaste"
 },
 {
 "surface": "matāḥ",
@@ -343,11 +347,11 @@
 "tokens": [
 {
 "surface": "saurāṣṭrā",
-"quick_gloss": "Saurashtra"
+"quick_gloss": "saurashtra"
 },
 {
 "surface": "devarāṣṭrāḥ",
-"quick_gloss": "Devarashtra"
+"quick_gloss": "devarashtra"
 },
 {
 "surface": "ca",
@@ -355,15 +359,15 @@
 },
 {
 "surface": "aṣṭaite",
-"quick_gloss": "eight+these"
+"quick_gloss": "eight-these"
 },
 {
 "surface": "ninditā",
-"quick_gloss": "blamed"
+"quick_gloss": "condemned"
 },
 {
 "surface": "bhṛśam",
-"quick_gloss": "greatly"
+"quick_gloss": "strongly"
 }
 ]
 },
@@ -376,19 +380,19 @@
 "tokens": [
 {
 "surface": "adhamādyāḥ",
-"quick_gloss": "low+etc"
+"quick_gloss": "lowest-etc"
 },
 {
 "surface": "śubhe",
-"quick_gloss": "in+auspicious"
+"quick_gloss": "in-auspicious"
 },
 {
 "surface": "neṣṭā",
-"quick_gloss": "not+desired"
+"quick_gloss": "not-desired"
 },
 {
 "surface": "āryāvarte",
-"quick_gloss": "in+Aryavarta"
+"quick_gloss": "in-aryavarta"
 },
 {
 "surface": "hi",
@@ -396,7 +400,7 @@
 },
 {
 "surface": "doṣadāḥ",
-"quick_gloss": "fault+giving"
+"quick_gloss": "fault-giving"
 }
 ]
 },
@@ -413,19 +417,19 @@
 },
 {
 "surface": "deśo",
-"quick_gloss": "region"
+"quick_gloss": "country"
 },
 {
 "surface": "madhyabhāgaḥ",
-"quick_gloss": "middle+part"
+"quick_gloss": "middle-part"
 },
 {
 "surface": "syāt",
-"quick_gloss": "would+be"
+"quick_gloss": "would-be"
 },
 {
 "surface": "āryāvartaḥ",
-"quick_gloss": "Aryavarta"
+"quick_gloss": "aryavarta"
 },
 {
 "surface": "sa",
@@ -433,7 +437,7 @@
 },
 {
 "surface": "kīrtitaḥ",
-"quick_gloss": "celebrated"
+"quick_gloss": "proclaimed"
 }
 ]
 },
@@ -446,11 +450,11 @@
 "tokens": [
 {
 "surface": "gotragocarasaṃyuktāḥ",
-"quick_gloss": "gotra+range+endowed"
+"quick_gloss": "gotra-range-endowed"
 },
 {
 "surface": "samayādyuktalakṣaṇāḥ",
-"quick_gloss": "convention+etc+endowed+marks"
+"quick_gloss": "convention-etc-endowed-characteristics"
 }
 ]
 },
@@ -463,7 +467,7 @@
 "tokens": [
 {
 "surface": "dīkṣāguṇenasaṃpūrṇāṃ",
-"quick_gloss": "initiation+quality+filled"
+"quick_gloss": "initiation-quality-endowed"
 },
 {
 "surface": "ye",
@@ -492,15 +496,15 @@
 "tokens": [
 {
 "surface": "bhāryāvartodbhavāḥ",
-"quick_gloss": "Bharyavarta-born"
+"quick_gloss": "bharyavarta-born"
 },
 {
 "surface": "śaivāḥ",
-"quick_gloss": "Shaivas"
+"quick_gloss": "shaivas"
 },
 {
 "surface": "sarvalakṣaṇalakṣitāḥ",
-"quick_gloss": "all+marks+marked"
+"quick_gloss": "all-characteristics-marked"
 }
 ]
 },
@@ -513,11 +517,11 @@
 "tokens": [
 {
 "surface": "pīṭhadhāmādikuṇḍajñāḥ",
-"quick_gloss": "pitha+abode+etc+kunda+knowers"
+"quick_gloss": "pitha-abode-etc-kunda-knowers"
 },
 {
 "surface": "pratiṣṭhāsthānavedakāḥ",
-"quick_gloss": "installation+place+knowers"
+"quick_gloss": "installation-place-knowers"
 }
 ]
 },
@@ -530,7 +534,7 @@
 "tokens": [
 {
 "surface": "lobhamohaparityaktāḥ",
-"quick_gloss": "greed+delusion+abandoned"
+"quick_gloss": "greed-delusion-abandoned"
 },
 {
 "surface": "śāntā",
@@ -538,11 +542,11 @@
 },
 {
 "surface": "dāntā",
-"quick_gloss": "self-controlled"
+"quick_gloss": "controlled"
 },
 {
 "surface": "vimatsarāḥ",
-"quick_gloss": "envy-free"
+"quick_gloss": "non-envious"
 }
 ]
 },
@@ -567,7 +571,7 @@
 },
 {
 "surface": "pañcaśrautārthavedakāḥ",
-"quick_gloss": "five+Vedic+meaning+knowers"
+"quick_gloss": "five-shrauta-meaning-knowers"
 }
 ]
 },
@@ -579,20 +583,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dṛḍhavratā",
-"quick_gloss": "firm+vow"
+"surface": "dṛḍhavratāḥ",
+"quick_gloss": "firm-vow"
 },
 {
-"surface": "janadrohi",
-"quick_gloss": "people+not+harming"
+"surface": "ajanadrohī",
+"quick_gloss": "not-harming"
 },
 {
-"surface": "satyavāg",
-"quick_gloss": "truth+speech"
+"surface": "satyavāk",
+"quick_gloss": "truthful-speech"
 },
 {
 "surface": "bhūtavatsalāḥ",
-"quick_gloss": "beings+affectionate"
+"quick_gloss": "being-loving"
 }
 ]
 },
@@ -609,11 +613,11 @@
 },
 {
 "surface": "śivaśāstre",
-"quick_gloss": "in+Shiva+scripture"
+"quick_gloss": "in-shiva-scripture"
 },
 {
 "surface": "smiṃ",
-"quick_gloss": "in+this"
+"quick_gloss": "in-this"
 },
 {
 "surface": "catvāro",
@@ -621,7 +625,7 @@
 },
 {
 "surface": "brāhmaṇādayaḥ",
-"quick_gloss": "Brahmana+etc"
+"quick_gloss": "brahmana-etc"
 }
 ]
 },
@@ -638,7 +642,7 @@
 },
 {
 "surface": "śivatattve",
-"quick_gloss": "in+Shiva+principle"
+"quick_gloss": "in-shiva-principle"
 },
 {
 "surface": "yaḥ",
@@ -646,7 +650,7 @@
 },
 {
 "surface": "śivarūpam",
-"quick_gloss": "Shiva+form"
+"quick_gloss": "shiva-form"
 },
 {
 "surface": "avāptavān",
@@ -663,15 +667,15 @@
 "tokens": [
 {
 "surface": "śūdrādīnāṃ",
-"quick_gloss": "of+Shudra+etc"
+"quick_gloss": "shudra-etc"
 },
 {
 "surface": "tathā",
-"quick_gloss": "thus"
+"quick_gloss": "likewise"
 },
 {
 "surface": "mantraiḥ",
-"quick_gloss": "by+mantras"
+"quick_gloss": "by-mantras"
 },
 {
 "surface": "yuktānāṃ",
@@ -683,7 +687,7 @@
 },
 {
 "surface": "bhavet",
-"quick_gloss": "becomes"
+"quick_gloss": "would-be"
 }
 ]
 },
@@ -700,19 +704,19 @@
 },
 {
 "surface": "mantrasaṃyogāt",
-"quick_gloss": "by+mantra+union"
+"quick_gloss": "by-mantra-union"
 },
 {
 "surface": "cāturvarṇaḥ",
-"quick_gloss": "four+varna"
+"quick_gloss": "four-varna"
 },
 {
 "surface": "śivī",
-"quick_gloss": "Shiva"
+"quick_gloss": "shiva"
 },
 {
 "surface": "bhavet",
-"quick_gloss": "becomes"
+"quick_gloss": "would-be"
 }
 ]
 }
