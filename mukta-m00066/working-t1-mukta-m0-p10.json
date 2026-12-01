@@ -12,7 +12,7 @@
 },
 {
 "surface": "japet",
-"quick_gloss": "should-chant"
+"quick_gloss": "recite"
 },
 {
 "surface": "mantraṃ",
@@ -23,7 +23,7 @@
 "quick_gloss": "then"
 },
 {
-"surface": "siddho",
+"surface": "siddhaḥ",
 "quick_gloss": "accomplished"
 },
 {
@@ -56,12 +56,12 @@
 "quick_gloss": "musk"
 },
 {
-"surface": "karpūrābhyāṃ",
-"quick_gloss": "with-camphor"
+"surface": "karpūra",
+"quick_gloss": "camphor"
 },
 {
 "surface": "suvāsitaiḥ",
-"quick_gloss": "well-perfumed"
+"quick_gloss": "with-fragrant"
 }
 ]
 },
@@ -78,7 +78,7 @@
 },
 {
 "surface": "mahādevi",
-"quick_gloss": "O-great-goddess"
+"quick_gloss": "great-goddess"
 },
 {
 "surface": "brāhmaṇān",
@@ -86,11 +86,11 @@
 },
 {
 "surface": "bhojayet",
-"quick_gloss": "should-feed"
+"quick_gloss": "feed"
 },
 {
 "surface": "priye",
-"quick_gloss": "dear-one"
+"quick_gloss": "beloved"
 }
 ]
 },
@@ -103,23 +103,35 @@
 "tokens": [
 {
 "surface": "hṛdyaiḥ",
-"quick_gloss": "delicious"
+"quick_gloss": "pleasing"
 },
 {
 "surface": "pāyasa",
 "quick_gloss": "rice-pudding"
 },
 {
-"surface": "pūpādyaiḥ",
-"quick_gloss": "cakes-etc"
+"surface": "pūpa",
+"quick_gloss": "cakes"
 },
 {
-"surface": "rasaiścaiva",
-"quick_gloss": "with-juices"
+"surface": "ādyaiḥ",
+"quick_gloss": "etc"
+},
+{
+"surface": "rasaiḥ",
+"quick_gloss": "juices"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "eva",
+"quick_gloss": "eva"
 },
 {
 "surface": "rasāyanaiḥ",
-"quick_gloss": "with-rejuvenatives"
+"quick_gloss": "elixirs"
 }
 ]
 },
@@ -131,20 +143,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "madyair",
-"quick_gloss": "with-wines"
+"surface": "madyaiḥ",
+"quick_gloss": "liquors"
 },
 {
-"surface": "māṃsaiśca",
-"quick_gloss": "with-meats"
+"surface": "māṃsaiḥ",
+"quick_gloss": "meats"
 },
 {
-"surface": "matsyaiśca",
-"quick_gloss": "with-fishes"
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "matsyaiḥ",
+"quick_gloss": "fishes"
+},
+{
+"surface": "ca",
+"quick_gloss": "ca"
 },
 {
 "surface": "nānāvastūpabṛṃhitaiḥ",
-"quick_gloss": "with-various-substances-increased"
+"quick_gloss": "various-things-increased"
 }
 ]
 },
@@ -156,8 +176,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "arcayed",
-"quick_gloss": "should-worship"
+"surface": "arcayet",
+"quick_gloss": "worship"
 },
 {
 "surface": "yoginī",
@@ -218,12 +238,12 @@
 "quick_gloss": "extreme-secrecy"
 },
 {
-"surface": "yā",
-"quick_gloss": "to-be-protected"
+"surface": "rakṣyā",
+"quick_gloss": "protected"
 },
 {
 "surface": "na-deyā",
-"quick_gloss": "not-to-be-given"
+"quick_gloss": "not-given"
 },
 {
 "surface": "yasyakasyacit",
@@ -248,7 +268,7 @@
 },
 {
 "surface": "tattvaniṣṭhāya",
-"quick_gloss": "established-in-truth"
+"quick_gloss": "truth-devoted"
 },
 {
 "surface": "dhīmate",
@@ -264,12 +284,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "eṣā-vidyā",
-"quick_gloss": "this-vidya"
+"surface": "eṣā",
+"quick_gloss": "this"
+},
+{
+"surface": "vidyā",
+"quick_gloss": "knowledge"
 },
 {
 "surface": "pradātavyā",
-"quick_gloss": "should-be-given"
+"quick_gloss": "to-be-given"
 },
 {
 "surface": "satyaṃ",
@@ -281,7 +305,7 @@
 },
 {
 "surface": "vadāmyaham",
-"quick_gloss": "I-speak"
+"quick_gloss": "I-say"
 }
 ]
 },
@@ -293,20 +317,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "etad-vidyāsamaṃ",
-"quick_gloss": "this-vidya-equal"
+"surface": "etad",
+"quick_gloss": "this"
+},
+{
+"surface": "vidyāsamaṃ",
+"quick_gloss": "knowledge-equal"
 },
 {
 "surface": "nāsti",
-"quick_gloss": "not-exists"
+"quick_gloss": "not"
 },
 {
-"surface": "na-bhūtaṃ",
-"quick_gloss": "not-was"
+"surface": "na",
+"quick_gloss": "not"
 },
 {
-"surface": "na-bhaviṣyati",
-"quick_gloss": "not-will-be"
+"surface": "bhūtaṃ",
+"quick_gloss": "was"
+},
+{
+"surface": "na",
+"quick_gloss": "not"
+},
+{
+"surface": "bhaviṣyati",
+"quick_gloss": "will-be"
 }
 ]
 },
@@ -318,11 +354,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "imāmabhyasyataḥ",
-"quick_gloss": "this-practicing"
+"surface": "imām",
+"quick_gloss": "this"
 },
 {
-"surface": "puṃso",
+"surface": "abhyasyataḥ",
+"quick_gloss": "practicing"
+},
+{
+"surface": "puṃsaḥ",
 "quick_gloss": "of-man"
 },
 {
@@ -343,8 +383,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ityānaṃdataṃtre",
-"quick_gloss": "thus-in-ananda-tantra"
+"surface": "ity",
+"quick_gloss": "thus"
+},
+{
+"surface": "ānaṃdataṃtre",
+"quick_gloss": "in-ananda-tantra"
 },
 {
 "surface": "paṃcamaḥ",
@@ -365,7 +409,7 @@
 "tokens": [
 {
 "surface": "yāgarājakramaḥ",
-"quick_gloss": "sacrificial-king-procedure"
+"quick_gloss": "sacrifice-king-sequence"
 },
 {
 "surface": "sarvapuruṣārthaṃ",
@@ -386,7 +430,7 @@
 "tokens": [
 {
 "surface": "varābhayayutaṃ",
-"quick_gloss": "with-boon-fearlessness"
+"quick_gloss": "boon-fearlessness-endowed"
 },
 {
 "surface": "śāṃtaṃ",
@@ -394,7 +438,7 @@
 },
 {
 "surface": "śaktyāśliṣṭaṃ",
-"quick_gloss": "united-with-shakti"
+"quick_gloss": "shakti-embraced"
 },
 {
 "surface": "manoharam",
@@ -410,12 +454,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "āplāvita-śarīraḥ",
-"quick_gloss": "body-bathed"
+"surface": "āplāvita",
+"quick_gloss": "bathed"
 },
 {
-"surface": "sannaṃtardhyāyen",
-"quick_gloss": "should-meditate"
+"surface": "śarīraḥ",
+"quick_gloss": "body"
+},
+{
+"surface": "san",
+"quick_gloss": "san"
+},
+{
+"surface": "aṃtardhyāyen",
+"quick_gloss": "within-meditate"
 },
 {
 "surface": "maheśvarīm",
@@ -431,12 +483,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "vibhinna-ṣaṭsarojanma",
-"quick_gloss": "piercing-six-lotuses"
+"surface": "vibhinna",
+"quick_gloss": "split"
+},
+{
+"surface": "ṣaṭsarojanma",
+"quick_gloss": "six-lotuses"
 },
 {
 "surface": "prakāśa",
-"quick_gloss": "manifesting"
+"quick_gloss": "manifest"
 },
 {
 "surface": "nijavigrahām",
@@ -469,12 +525,16 @@
 "quick_gloss": "going-out"
 },
 {
-"surface": "ca-bahirgrāmāt",
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "bahirgrāmāt",
 "quick_gloss": "outside-village"
 },
 {
 "surface": "muktamūtramalavyathaḥ",
-"quick_gloss": "free-from-urine-feces-pain"
+"quick_gloss": "freed-from-urine-feces-pain"
 }
 ]
 },
@@ -487,7 +547,7 @@
 "tokens": [
 {
 "surface": "sugaṃdhatailaliptasya",
-"quick_gloss": "well-scented-oil-anointed"
+"quick_gloss": "fragrant-oil-anointed"
 },
 {
 "surface": "piṣṭikodvarti",
@@ -523,8 +583,16 @@
 "quick_gloss": "from-delusion"
 },
 {
-"surface": "na-rūkṣasnānamācaret",
-"quick_gloss": "not-rough-bathing"
+"surface": "na",
+"quick_gloss": "not"
+},
+{
+"surface": "rūkṣasnānam",
+"quick_gloss": "dry-bathing"
+},
+{
+"surface": "ācaret",
+"quick_gloss": "perform"
 }
 ]
 },
@@ -536,20 +604,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "mūrdhnitvā",
-"quick_gloss": "head-anointed"
+"surface": "mūrdhni",
+"quick_gloss": "head"
+},
+{
+"surface": "tvā",
+"quick_gloss": "tvā"
 },
 {
 "surface": "mūlamaṃtra",
 "quick_gloss": "root-mantra"
 },
 {
-"surface": "jāpenāṃ",
-"quick_gloss": "with-chanting"
+"surface": "jāpena",
+"quick_gloss": "jāpena"
 },
 {
 "surface": "bhoṃjalitrayam",
-"quick_gloss": "three-waters"
+"quick_gloss": "water-three"
 }
 ]
 },
@@ -569,8 +641,12 @@
 "quick_gloss": "with-flowers"
 },
 {
+"surface": "ca",
+"quick_gloss": "ca"
+},
+{
 "surface": "sagaṃdhe",
-"quick_gloss": "with-scent"
+"quick_gloss": "with-fragrance"
 },
 {
 "surface": "tāmrabhājane",
@@ -586,16 +662,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tāmrarūpya-suvarṇaistu",
-"quick_gloss": "copper-silver-gold"
+"surface": "tāmrarūpya",
+"quick_gloss": "copper"
+},
+{
+"surface": "rūpya",
+"quick_gloss": "silver"
+},
+{
+"surface": "suvarṇaiḥ",
+"quick_gloss": "gold"
+},
+{
+"surface": "tu",
+"quick_gloss": "tu"
 },
 {
 "surface": "racitaṃ",
 "quick_gloss": "made"
 },
 {
-"surface": "tatpraśasyate",
-"quick_gloss": "that-praised"
+"surface": "tat",
+"quick_gloss": "that"
+},
+{
+"surface": "praśasyate",
+"quick_gloss": "praised"
 }
 ]
 },
@@ -607,20 +699,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "yathā-śakti",
+"surface": "yathāśakti",
 "quick_gloss": "according-to-ability"
 },
 {
 "surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "ca"
 },
 {
 "surface": "saṃtarpya",
 "quick_gloss": "satisfying"
 },
 {
-"surface": "praviśedyāgamaṃdiram",
-"quick_gloss": "should-enter"
+"surface": "praviśet",
+"quick_gloss": "enter"
+},
+{
+"surface": "yāgamaṃdiram",
+"quick_gloss": "sacrifice-temple"
 }
 ]
 }
