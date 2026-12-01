@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[vedāṃśapātanātkoṇa](vedāṃśapātanātkoṇa) [marṭāśairatha](marṭāśairatha) [kambalam](kambalam)
+vedāṃśa-pātanāt(vedāṃśapātanāt) koṇa(koṇa) marṭāśaiḥ(marṭāśairatha) kambalam(kambalam)
 
 ## mukta-m0-p43-v1052
-[tryaṃśapraveśanātkaṇṭhādekaikanirgamaṃ](tryaṃśapraveśanātkaṇṭhādekaikanirgamaṃ) [khuram](khuram)
+tryaṃśa-praveśanāt(tryaṃśapraveśanāt) kaṇṭhāt(kaṇṭhāt) ekaika-nirgamaṃ(ekaikanirgamaṃ) khuram(khuram)
 
 ## mukta-m0-p43-v1053
-[ghaṇṭāṃ](ghaṇṭāṃ) [ca](ca) [mekhalāṃ](mekhalāṃ) [caiva](caiva) [kuryāchṛṅgāṇi](kuryāchṛṅgāṇi) [koṇataḥ](koṇataḥ)
+ghaṇṭāṃ(ghaṇṭāṃ) ca(ca) mekhalāṃ(mekhalāṃ) ca(ca) eva(eva) kuryāt(kuryāt) śṛṅgāṇi(śṛṅgāṇi) koṇataḥ(koṇataḥ)
 
 ## mukta-m0-p43-v1054
-[prālambyāsakta](prālambyāsakta) [revantaśchatradhārādibhiryutaḥ](revantaśchatradhārādibhiryutaḥ)
+prālambya-āsakta(prālambyāsakta) revanta(revanta) chatra-dhāra-ādibhiḥ(chatradhārādibhiryutaḥ) yutaḥ(yutaḥ)
 
 ## mukta-m0-p43-v1055
-[nānāratnasuveśāḍhyāścaṇḍatejāḥ](nānāratnasuveśāḍhyāścaṇḍatejāḥ) [svabhāvajāḥ](svabhāvajāḥ)
+nānā-ratna-su-veśa-āḍhyāḥ(nānāratnasuveśāḍhyāḥ) caṇḍa-tejāḥ(caṇḍatejāḥ) svabhāva-jāḥ(svabhāvajāḥ)
 
 ## mukta-m0-p43-v1056
-[somaṃ](somaṃ) [saumyaṃ](saumyaṃ) [tathā](tathā) [śvetaṃ](śvetaṃ) [kuṇḍikājāpyamālinam](kuṇḍikājāpyamālinam)
+somaṃ(somaṃ) saumyaṃ(saumyaṃ) tathā(tathā) śvetaṃ(śvetaṃ) kuṇḍikā-jāpya-mālinam(kuṇḍikājāpyamālinam)
 
 ## mukta-m0-p43-v1057
-[budhaṃ](budhaṃ) [śyāmaṃ](śyāmaṃ) [yuvānaṃ](yuvānaṃ) [ca](ca) [rūpiṇaṃ](rūpiṇaṃ) [cāpapāṇinam](cāpapāṇinam)
+budhaṃ(budhaṃ) śyāmaṃ(śyāmaṃ) yuvānaṃ(yuvānaṃ) ca(ca) rūpiṇaṃ(rūpiṇaṃ) cāpa-pāṇinam(cāpapāṇinam)
 
 ## mukta-m0-p43-v1058
-[yāmyekākṣaṃ](yāmyekākṣaṃ) [sitaṃ](sitaṃ) [śukraṃ](śukraṃ) [kuṇḍikāmantramālikam](kuṇḍikāmantramālikam)
+yāmya-eka-akṣaṃ(yāmyekākṣaṃ) sitaṃ(sitaṃ) śukraṃ(śukraṃ) kuṇḍikā-mantra-mālikam(kuṇḍikāmantramālikam)
 
 ## mukta-m0-p43-v1059
-[vyāvṛttāsyaṃ](vyāvṛttāsyaṃ) [sahāsyaṃ](sahāsyaṃ) [ca](ca) [piṅgabhrūśmaśrulocanam](piṅgabhrūśmaśrulocanam)
+vyāvṛtta-āsyaṃ(vyāvṛttāsyaṃ) sa-hāsyaṃ(sahāsyaṃ) ca(ca) piṅga-bhrū-śmaśru-locanam(piṅgabhrūśmaśrulocanam)
 
 ## mukta-m0-p43-v1060
-[triphaṇaṃ](triphaṇaṃ) [dhūmravarṇābhaṃ](dhūmravarṇābhaṃ) [naranāgārdharūpiṇam](naranāgārdharūpiṇam)
+tri-phaṇaṃ(triphaṇaṃ) dhūmra-varṇa-ābhaṃ(dhūmravarṇābhaṃ) nara-nāga-ardha-rūpiṇam(naranāgārdharūpiṇam)
 
 ## mukta-m0-p43-v1061
-[etāṃstu](etāṃstu) [dvibhujānsarvānbhūṣaṇāmbarasaṃyutān](dvibhujānsarvānbhūṣaṇāmbarasaṃyutān)
+etān(etāṃstu) tu(tu) dvi-bhujān(dvibhujānsarvān) sarvān(sarvān) bhūṣaṇa-ambara-saṃyutān(bhūṣaṇāmbarasaṃyutān)
 
 ## mukta-m0-p43-v1062
-[śakaṭaṃ](śakaṭaṃ) [medhameteṣāmadho](medhameteṣāmadho) [yānaṃ](yānaṃ) [kramātsadā](kramātsadā)
+śakaṭaṃ(śakaṭaṃ) medham(medham) eteṣām(eteṣām) adhaḥ(adho) yānaṃ(yānaṃ) kramāt(kramātsadā) sadā(sadā)
 
 ## mukta-m0-p43-v1063
-[sitaḥ](sitaḥ) [sahasrabhogo](sahasrabhogo) [hīśvaraḥ](hīśvaraḥ) [kuvalayānvitaḥ](kuvalayānvitaḥ)
+sitaḥ(sitaḥ) sahasra-bhogaḥ(sahasrabhogo) hi(hī) īśvaraḥ(īśvaraḥ) kuvalaya-anvitaḥ(kuvalayānvitaḥ)
 
 ## mukta-m0-p43-v1064
-[kṛṣṇaḥ](kṛṣṇaḥ) [karkoṭakaḥ](karkoṭakaḥ) [kaṇṭhe](kaṇṭhe) [śulkarekhātrayānvitaḥ](śulkarekhātrayānvitaḥ)
+kṛṣṇaḥ(kṛṣṇaḥ) karkoṭakaḥ(karkoṭakaḥ) kaṇṭhe(kaṇṭhe) śulka-rekhā-traya-anvitaḥ(śulkarekhātrayānvitaḥ)
 
 ## mukta-m0-p43-v1065
-[śaṅkhavarṇo](śaṅkhavarṇo) [mahāpadmo](mahāpadmo) [mastake](mastake) [kṛṣṇaśūladhṛk](kṛṣṇaśūladhṛk)
+śaṅkha-varṇaḥ(śaṅkhavarṇo) mahāpadmaḥ(mahāpadmo) mastake(mastake) kṛṣṇa-śūla-dhṛk(kṛṣṇaśūladhṛk)
 
 ## mukta-m0-p43-v1066
-[kuliko](kuliko) [raktadehastu](raktadehastu) [candrārdha](candrārdha) [kṛtamastakaḥ](kṛtamastakaḥ)
+kulikaḥ(kuliko) rakta-dehaḥ(raktadehastu) tu(tu) candra-ardha(candrārdha) kṛta-mastakaḥ(kṛtamastakaḥ)
 
 ## mukta-m0-p43-v1067
-[akṣasūtradharāḥ](akṣasūtradharāḥ) [sarve](sarve) [kuṇḍikāpucchasaṃyutāḥ](kuṇḍikāpucchasaṃyutāḥ)
+akṣa-sūtra-dharāḥ(akṣasūtradharāḥ) sarve(sarve) kuṇḍikā-puccha-saṃyutāḥ(kuṇḍikāpucchasaṃyutāḥ)
 
 ## mukta-m0-p43-v1068
-[bhṛtyāścaikaphaṇāḥ](bhṛtyāścaikaphaṇāḥ) [kāryāstadrūpā](kāryāstadrūpā) [maṇivarjitāḥ](maṇivarjitāḥ)
+bhṛtyāḥ(bhṛtyāśca) ca(ca) eka-phaṇāḥ(ekaphaṇāḥ) kāryāḥ(kāryāstadrūpā) tad-rūpāḥ(tadrūpā) maṇi-varjitāḥ(maṇivarjitāḥ)
 
 ## mukta-m0-p43-v1069
-[hārakuṇḍalakeyūraiḥ](hārakuṇḍalakeyūraiḥ) [sadābharaṇabhūṣitā](sadābharaṇabhūṣitā)
+hāra-kuṇḍala-keyūraiḥ(hārakuṇḍalakeyūraiḥ) sadā-abharaṇa-bhūṣitā(sadābharaṇabhūṣitā)
 
 ## mukta-m0-p43-v1070
-[īdṛśī](īdṛśī) [manasā](manasā) [kāryā](kāryā) [śrīkaṇṭhamanasambhavā](śrīkaṇṭhamanasambhavā)
+īdṛśī(īdṛśī) manasā(manasa) kāryā(kāryā) śrī-kaṇṭha-manasambhavā(śrīkaṇṭhamanasambhavā)
 
 ## mukta-m0-p43-v1071
-[yogapaṭṭāvṛto'bjasthaḥ](yogapaṭṭāvṛto'bjasthaḥ) [kuṇḍikā](kuṇḍikā) [cākṣasūtrabhṛt](cākṣasūtrabhṛt)
+yoga-paṭṭa-āvṛtaḥ(yogapaṭṭāvṛto) abja-sthaḥ(abjasthaḥ) kuṇḍikā(kuṇḍikā) ca(ca) akṣa-sūtra-bhṛt(akṣasūtrabhṛt)
 
 ## mukta-m0-p43-v1072
-[nānālaṅkārasaṃyuktāvutpalamaṇi](nānālaṅkārasaṃyuktāvutpalamaṇi) [bhṛtkarau](bhṛtkarau)
+nānā-alaṅkāra-saṃyuktāv(nānālaṅkārasaṃyuktāv) utpala-maṇi-bhṛt-karau(utpalamaṇibhṛtkarau)
 
 ## mukta-m0-p43-v1073
-[sudṛṣṭā](sudṛṣṭā) [jalpamānā](jalpamānā) [ca](ca) [svotsaṅge](svotsaṅge) [putradhāriṇī](putradhāriṇī)
+su-dṛṣṭā(sudṛṣṭā) jalpa-mānā(jalpamānā) ca(ca) sva-utsaṅge(svotsaṅge) putra-dhāriṇī(putradhāriṇī)
 
 ## mukta-m0-p43-v1074
-[padmā](padmā) [nandanapadmastha](nandanapadmastha) [svāṅgādevī](svāṅgādevī) [prakīrtitā](prakīrtitā)
+padmā(padmā) nandana-padmastha(nandanapadmastha) svāṅga-devī(svāṅgādevī) prakīrtitā(prakīrtitā)
 
 ## mukta-m0-p43-v1075
-[basukokakapidvikṣa](basukokakapidvikṣa) [vyāghravyāghrāsyakaṃ](vyāghravyāghrāsyakaṃ) [kramāt](kramāt)
+basu-koka-kapi-dvi-kṣa(basukokakapidvikṣa) vyāghra-vyāghra-āsyakaṃ(vyāghravyāghrāsyakaṃ) kramāt(kramāt)
