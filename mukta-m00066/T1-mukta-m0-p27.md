@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-[striking](tāḍana) [foremost](pramukhaṃ) [action](karmataṃ) [cause](hetuṃ) [tell](kathaya) [lord](prabho)
+[tadana](tāḍana) [pramukham](pramukhaṃ) [karmatam](karmataṃ) [hetum](hetuṃ) [kathaya](kathaya) [prabho](prabho)
 
 ## mukta-m0-p27-v652
-[delusion](mohaṃ) [moment](kṣaṇe) [messenger-of-moment](kṣaṇedūtyā) [engage](bhajaṃte) [playful-acts](narmakarmaṇi)
+[moham](mohaṃ) [kshane](kṣaṇe) [kshane-dutya](kṣaṇedūtyā) [bhajante](bhajaṃte) [narma-karmani](narmakarmaṇi)
 
 ## mukta-m0-p27-v653
-[therefore](tasmāt) [laziness](alasatāṃ) [obtained](prāptā) [not](na) [run-indeed](dravaṃtyeva) [messengers](dūtikāḥ)
+[tasmad-alasatam](tasmādalasatāṃ) [prapta](prāptā) [na](na) [dravanty-eva](dravaṃtyeva) [dutikah](dūtikāḥ)
 
 ## mukta-m0-p27-v654
-[delays](vilaṃbate) [pleasure](ratiṃ) [to-give](dātuṃ) [from-that-delay](tadvilaṃbāt) [where-pleasure](sukhaṃkutaḥ)
+[vilambate](vilaṃbate) [ratim](ratiṃ) [datum](dātuṃ) [tad-vilambat](tadvilaṃbāt) [sukham-kutah](sukhaṃkutaḥ)
 
 ## mukta-m0-p27-v655
-[those](tāḥ) [awakened](prabuddhāḥ) [enthusiasm](samutsāha) [begin](mārabhaṃte) [rite-of-love](ratādhvare)
+[tah](tāḥ) [prabuddhah](prabuddhāḥ) [samutsaha](samutsāha) [marabhante](mārabhaṃte) [rata-adhvare](ratādhvare)
 
 ## mukta-m0-p27-v656
-[messenger](dūtyā) [runs](udravati) [much](bahuśaḥ) [butter](navanītam) [like](iva) [by-fire](agninā)
+[dutyodravati](dūtyodravati) [bahuso-navanitam-iva-agnina](bahuśonavanītamivāgninā)
 
 ## mukta-m0-p27-v657
-[dissolution](layam) [meaning-dissolution](arthalayaṃ) [and](cāpi) [then](tadā) [striking-dissolution](ghaṭṭalayaṃ) [dear](priye)
+[layam-artham-layam](layamarthalayaṃ) [ca-api](cāpi) [tada](tadā) [ghatta-layam](ghaṭṭalayaṃ) [priye](priye)
 
 ## mukta-m0-p27-v658
-[not-moving](acaran) [messenger](dūtikā) [body](gātram) [blissfulness](ānandamayatāṃ) [leads](nayet)
+[acaran-dutika-gatram-anandamayatam](acarandūtikāgātramānaṃdamayatāṃ) [nayet](nayet)
 
 ## mukta-m0-p27-v659
-[oneself](svayam) [extreme](atyaṃta) [steadfast-soul](dhīrātmā) [contemplating](bhāvayan) [linga-key](liṃgakuṃcikām)
+[svayam-atyanta](svayamatyaṃta) [dhira-atma](dhīrātmā) [bhavayan](bhāvayan) [linga-kuncikam](liṃgakuṃcikām)
 
 ## mukta-m0-p27-v660
-[eternally-blissful](nityānandamayaṃ) [principle](tatvaṃ) [pervading-world](jagadvyāptaṃ) [contemplate](viciṃtayat)
+[nitya-anandamayam](nityānaṃdamayaṃ) [tatvam](tatvaṃ) [jagad-vyaptam](jagadvyāptaṃ) [vicintayat](viciṃtayat)
 
 ## mukta-m0-p27-v661
-[this](ayam) [indeed](eva) [great-sacrifice](mahāyajñaḥ) [austerity](tapaḥ) [if](ced) [supreme](anuttamam)
+[ayam-eva](ayameva) [maha-yajnah](mahāyajñastapaścedamanuttamam)
 
 ## mukta-m0-p27-v662
-[this](idaṃ) [vow](vrataṃ) [great-merit](mahāpuṇyam) [giver-of-bliss-nonduality](ānandādvaitadāyakaṃ)
+[idam](idaṃ) [vratam](vrataṃ) [maha-punyam-ananda-advaita-dayakam](mahāpuṇyamānaṃdādvaitadāyakaṃ)
 
 ## mukta-m0-p27-v663
-[drop-emission](biṃduvikṣaraṇaṃ) [named](nāma) [sacrifice-ablution](yajñāvabhṛtha) [is-called](ucyate)
+[bindu-viksharanam](biṃduvikṣaraṇaṃ) [nama](nāma) [yajna-avabhrtha](yajñāvabhṛtha) [ucyate](ucyate)
 
 ## mukta-m0-p27-v664
-[as-as](yathā-yathā) [time-length](kāladairghyaṃ) [by-firmness-bond](dhairyabaṃdhena) [greatly](bhūyasā)
+[yatha-yatha](yathā yathā) [kala-dairghyam](kāladairghyaṃ) [dhairya-bandhena](dhairyabaṃdhena) [bhuyasa](bhūyasā)
 
 ## mukta-m0-p27-v665
-[fire](agniḥ) [in-mouth](mukhe) [like-mercury](pāradavat) [not](na) [steadiness](dhairyam) [follows](anudhāvati)
+[agnih-mukhe](agnirmukhe) [paradavat](pāradavat) [na](na) [dhairyam-anudhavati](dhairyamanudhāvati)
 
 ## mukta-m0-p27-v666
-[how](kathaṃ) [becomes](bhavati) [O-Candisha](caṇḍīśa) [fixed](prastabdhaṃ) [in-white-body-part](śuklamaṃgake)
+[katham](kathaṃ) [bhavati](bhavati) [candisa](caṇḍīśa) [prastabdham](prastabdhaṃ) [sukla-mangake](śuklamaṃgake)
 
 ## mukta-m0-p27-v667
-[extremely-wonder-causing](atyaṃtāścaryajanakaṃ) [if](yadi) [of-semen](śuklasya) [retention](dhāraṇā)
+[atyanta-ascarya-janakam](atyaṃtāścaryajanakaṃ) [yadi-suklasya](yadiśuklasya) [dharana](dhāraṇā)
 
 ## mukta-m0-p27-v668
-[not-even-by-small-effort](natukenāpi) [by-effort](yatnena) [arises](jāyate) [semen-retention](śukladhāraṇā)
+[na-tukena-api](natukenāpi) [yatnena](yatnena) [jayate](jāyate) [sukla-dharana](śukladhāraṇā)
 
 ## mukta-m0-p27-v669
-[in-Kama-tantras](kāmataṃtreṣu) [much](bahuśaḥ) [by-enjoyers](bhogibhiḥ) [what](yat) [practiced](anuṣṭhitam)
+[kama-tantreshu](kāmataṃtreṣu) [bahuso-bhogibhir-yad-anushtitam](bahuśobhogibhiryadanuṣṭhitam)
 
 ## mukta-m0-p27-v670
-[thus](tadvad) [I-say](āmi) [O-fortunate](mahābhāge) [stopping](staṃbhanaṃ) [of-rasa-excellences](rasasaṃpadām)
+[tadvadami](tadvadāmi) [maha-bhage](mahābhāge) [stambhanam](staṃbhanaṃ) [rasa-sampadam](rasasaṃpadām)
 
 ## mukta-m0-p27-v671
-[is-delighted](naṃdavyate) [somehow](kathamapi) [mature](prauḍham) [one](eka) [by-rasa-wise](rasobudhaiḥ)
+[nandavyate](naṃdavyate) [katham-api](kathamapi) [praudham-eka-rasa-udhaih](prauḍhamekorasobudhaiḥ)
 
 ## mukta-m0-p27-v672
-[all-too](sarvepi) [tissues](dhātavaḥ) [goddess](devī) [in-own-place](svasvasthāne) [made-refuge](kṛtāśrayāḥ)
+[sarve-pi](sarvepi) [dhatavo-devi](dhātavodevī) [sva-sva-sthane](svasvasthāne) [krita-asrayah](kṛtāśrayāḥ)
 
 ## mukta-m0-p27-v673
-[in-nadi-chakras](nāḍīcakreṣu) [all](sarveṣu) [though-dwelling](vasannapi) [lord-of-rasa](raseśvaraḥ)
+[nadi-cakreshu](nāḍīcakreṣu) [sarveshu](sarveṣu) [vasann-api](vasannapi) [rase-svarah](raseśvaraḥ)
 
 ## mukta-m0-p27-v674
-[some](kecid) [say](vadaṃti) [between-brows](bhrūmadhye) [some](kecid) [in-heart-jewel](hṛdiparemaṇau)
+[kecid-vadanti](kecidvadaṃti) [bhru-madhye](bhrūmadhye) [kecid-hridi-paremanau](keciddhṛdiparemaṇau)
 
 ## mukta-m0-p27-v675
-[some](decid) [on-thigh-surface](ūrvostale) [goddess](devi) [some](decij) [on-hip-crest](jaghanasīmani)
+[decid-urvostale-devi](decidūrvostaledevi) [decij-jaghana-simani](decijjaghanasīmani)

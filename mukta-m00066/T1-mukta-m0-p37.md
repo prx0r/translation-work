@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p37-v901
-[in-mind](citte) [thus](iti) [word](padaṃ) [having-spoken](procya) [semen](reto) [two-releases](muṃcadvayaṃ) [one-should-say](vadet)
+[citte](citte) [iti](iti) [pada](padaṃ) [procya](procya) [retas](reto) [muñcat](muṃcadvayaṃ) [vadet](vadet)
 
 ## mukta-m0-p37-v902
-[thus](evaṃ) [mantra](maṃtraṃ) [while-chanting](japanneva) [linga-dance](liṃgatāṃḍavam) [one-should-perform](ācaret)
+[evaṃ](evaṃ) [mantra](maṃtraṃ) [japan](japanneva) [liṅga-tāṇḍava](liṃgatāṃḍavam) [ācaret](ācaret)
 
 ## mukta-m0-p37-v903
-[flashing](sphurad) [hidden-hidden](gupigupit) [sound](kāraṃ) [releases](vimuṃcati) [supreme-nectar](parāmṛtam)
+[sphurad-gupi-gupit-kāra](sphuradgupigupitkāraṃ) [vimuñcati](vimuṃcati) [parāmṛta](parāmṛtam)
 
 ## mukta-m0-p37-v904
-[yamuna-waters](yamunāsalilair) [lords](īśāḥ) [sprinkling-fruit](saṃśekaphalam) [obtain](aśnute)
+[yamunā-salila](yamunāsalilairīśāḥ) [saṃśeka-phala](saṃśekaphalamaśnute)
 
 ## mukta-m0-p37-v905
-[gives](datte) [paśupati-hood](paśupatatvaṃ) [ca](ca) [sacrificer-state](yajamānamayīṃ) [position](sthitim)
+[datte](datte) [paśupati-tva](paśupatatvaṃ) [ca](ca) [yajamāna-mayī](yajamānamayīṃ) [sthiti](sthitim)
 
 ## mukta-m0-p37-v906
-[of-all](sarveṣām) [thus-mantras](evamaṃtrāṇāṃ) [by-itself](svayameva) [shines](prakāśatā)
+[sarveṣām](sarveṣāmevamaṃtrāṇāṃ) [svayam](svayameva) [prakāśatā](prakāśatā)
 
 ## mukta-m0-p37-v907
-[of-poetry](kavitvasya) [supreme-limit](parākāṣṭhā) [rasa-fortune-endowed](rasasaubhāgyaśālinī)
+[kavitva](kavitvasya) [parā-kāṣṭhā](parākāṣṭhā) [rasa-saubhāgya-śālinī](rasasaubhāgyaśālinī)
 
 ## mukta-m0-p37-v908
-[activity](pravṛttiṃ) [ca](ca) [cessation](nivṛttiṃ) [ca](ca) [of-beings](bhūtānām) [like](iva) [wholly](sarvaśaḥ)
+[pravṛtti](pravṛttiṃ) [ca](ca) [nivṛtti](nivṛttiṃ) [ca](ca) [bhūtānām](bhūtānāmiva) [sarvaśaḥ](sarvaśaḥ)
 
 ## mukta-m0-p37-v909
-[rasa-siddhi](rasasiddhiṃ) [of-footwear](pādukāyāḥ) [siddhi](siddhiṃ) [anointing](nidhyaṃjanaṃ) [tathā](tathā)
+[rasa-siddhi](rasasiddhiṃ) [pādukā](pādukāyāḥ) [siddhi](siddhiṃ) [nidhi-añjana](nidhyaṃjanaṃ) [tathā](tathā)
 
 ## mukta-m0-p37-v910
-[in-sky-going](ākāśagamane) [ca](ca) [eva](eva) [into-another-body](parakāya) [entering](praveśane)
+[ākāśa-gamana](ākāśagamane) [ca](ca) [eva](eva) [para-kāya-praveśana](parakāya+praveśane)
 
 ## mukta-m0-p37-v911
-[idol-moving](pratimācalane) [ca](ca) [eva](eva) [spirit-vetala](bhūtavetāla) [seeing](vīkṣaṇe)
+[pratimā-cālana](pratimācalane) [ca](ca) [eva](eva) [bhūta-vetāla-vīkṣaṇa](bhūtavetāla+vīkṣaṇe)
 
 ## mukta-m0-p37-v912
-[skill](pāṭavaṃ) [supreme](paramaṃ) [obtains](ghatte) [seventh-offering](saptamāhuti) [sadhaka](sādhakaḥ)
+[pāṭava](pāṭavaṃ) [paramaṃ-ghatte](paramaṃghatte) [saptama-āhuti](saptamāhuti) [sādhaka](sādhakaḥ)
 
 ## mukta-m0-p37-v913
-[great-linga](mahāliṃgama) [great-lord](heśāna) [with-own-rasas](svarasaiḥ) [moon-rays](cāṃdracaṃdrikaiḥ)
+[mahā-liṅga-maheśāna](mahāliṃgamaheśāna) [svarasa](svarasaiścāṃdracaṃdrikaiḥ)
 
 ## mukta-m0-p37-v914
-[seven-wells](saptakūpāra) [limit](paryaṃta) [pond-fame](vāpikīrti) [increasing](vivardhanī)
+[sapta-kūpa-āraparyanta](saptakūpāraparyaṃta) [vāpi-kīrti-vivardhanī](vāpikīrti+vivardhanī)
 
 ## mukta-m0-p37-v915
-[at-this-offering-time](etadāhuti) [velāyāṃ](velāyāṃ) [messenger](dūtikā) [va](va) [state](sthitiṃ) [I-say](bruve)
+[etad-āhuti-velā](etadāhuti+velāyāṃ) [dūtikā](dūtikā) [va](va) [sthiti](sthitiṃ) [bruve](bruve)
 
 ## mukta-m0-p37-v916
-[bliss](ānaṃda) [happiness-abundance](sukhasaṃbhārād) [ati](ati) [slowness](maṃtharatā) [in-body](tanau)
+[ānanda-sukha-saṃbhāra](ānaṃda+sukhasaṃbhārādati) [maṃthara-tā-tanau](maṃtharatātanau)
 
 ## mukta-m0-p37-v917
-[great-bliss-ocean](mahānaṃdapayorāśau) [immersion](majjanaṃ) [tu](tu) [moment](kṣaṇe) [moment](kṣaṇe)
+[mahā-ānanda-payorāśi](mahānaṃdapayorāśau) [majjana](majjanaṃ) [tu](tu) [kṣaṇe-kṣaṇe](kṣaṇe+kṣaṇe)
 
 ## mukta-m0-p37-v918
-[of-lover](ramaṇasya) [arm-embrace](bhujā+śleṣaṃ) [somewhat](kiṃcit) [loosening](ślathanatā) [tathā](tathā)
+[ramaṇasya-bhujā-śleṣa](ramaṇasyabhujā+śleṣaṃ) [kiṃcit](kiṃcit) [ślathana-tā](ślathanatā) [tathā](tathā)
 
 ## mukta-m0-p37-v919
-[hip-orb](nitaṃbabiṃbakaṃ) [afterwards](paścāt) [love-umbrella](kāmacchatrasya) [dancing](narttanam)
+[nitaṃba-biṃbaka](nitaṃbabiṃbakaṃ) [paścāt](paścāt) [kāma-chatra](kāmacchatrasya) [narttana](narttanam)
 
 ## mukta-m0-p37-v920
-[speech-broken](vacovicchinna) [broken](vicchinnapunaruktaṃ) [ca](ca) [again](bhūyasā)
+[vaco-vicchinna](vacovicchinna) [vicchinna-punarukta](vicchinnapunaruktaṃ) [ca](ca) [bhūyasā](bhūyasā)
 
 ## mukta-m0-p37-v921
-[unconnected-meaning](asaṃbaṃdhārthanaṃ) [somewhat](kiṃcit) [somewhat-dry](kiṃcicchuṣkaṃ) [ca](ca) [weeping](rodanam)
+[asaṃbaṃdha-artha](asaṃbaṃdhārthanaṃ) [kiṃcit](kiṃcit) [kiṃcit-śuṣka](kiṃcicchuṣkaṃ) [ca](ca) [rodana](rodanam)
 
 ## mukta-m0-p37-v922
-[enough](alaṃ) [lord](nātha) [salutation-to-you](namastubhyaṃ) [again](punar) [thus-jointed-palms](teracitoṃjaliḥ)
+[alaṃ](alaṃ) [nātha](nātha) [namas-tubhyaṃ](namastubhyaṃ) [punar-teracita-uṃjali](punasteracitoṃjaliḥ)
 
 ## mukta-m0-p37-v923
-[not](na) [I-endure](sahe) [your](bhavato) [speed](vegaṃ) [not](na) [I-endure](sahe) [your](bhavato) [delight](ratim)
+[na](na) [sahe](sahebhavato) [vega](vegaṃ) [na](na) [sahe](sahebhavatoratim) [rati](ratim)
 
 ## mukta-m0-p37-v924
-[why](kimarthaṃ) [me](māṃ) [rasa-vat](rasadroṇyāṃ) [you-immerse](majjayasya) [eva](eva) [cruel](nirghṛṇā)
+[kim-arthaṃ](kimarthaṃ) [māṃ](māṃ) [rasa-droṇyāṃ](rasadroṇyāṃ) [majjayasi](majjayasyevanirghṛṇā) [eva](eva) [nirghṛṇā](nirghṛṇā)
 
 ## mukta-m0-p37-v925
-[I-eat](khādāmi) [what](kiṃ) [your](te) [all-limbs](sarvāṃgaṃ) [release-me](muṃcamāṃ) [release-beloved](muṃcavallabha)
+[khādāmi](khādāmi) [kiṃ](kiṃte) [te](te) [sarvāṃgaṃ](sarvāṃgaṃ) [muñca](muṃcamāṃ) [māṃ](māṃ) [muñca](muṃcavallabha) [vallabha](vallabha)
