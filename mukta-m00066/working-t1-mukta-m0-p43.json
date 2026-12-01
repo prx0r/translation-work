@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "prāpya",
-"quick_gloss": "having-reached"
+"quick_gloss": "obtaining"
 },
 {
 "surface": "tatra",
@@ -16,11 +16,11 @@
 },
 {
 "surface": "balasthānaṃ",
-"quick_gloss": "strength-place"
+"quick_gloss": "power-place"
 },
 {
 "surface": "dīptaratneṣu",
-"quick_gloss": "in-shining-jewel-houses"
+"quick_gloss": "in-shining-jewels"
 },
 {
 "surface": "veśmasu",
@@ -37,7 +37,7 @@
 "tokens": [
 {
 "surface": "tasmād",
-"quick_gloss": "from-that"
+"quick_gloss": "therefore"
 },
 {
 "surface": "idaṃ",
@@ -103,7 +103,7 @@
 },
 {
 "surface": "mārge",
-"quick_gloss": "on-path"
+"quick_gloss": "path"
 },
 {
 "surface": "jīvati",
@@ -131,11 +131,7 @@
 "quick_gloss": "in-mantra"
 },
 {
-"surface": "tu",
-"quick_gloss": "indeed"
-},
-{
-"surface": "karttavye",
+"surface": "tu karttavye",
 "quick_gloss": "to-be-done"
 },
 {
@@ -148,7 +144,7 @@
 },
 {
 "surface": "gurau",
-"quick_gloss": "in-teacher"
+"quick_gloss": "in-guru"
 }
 ]
 },
@@ -161,7 +157,7 @@
 "tokens": [
 {
 "surface": "vṛdhā",
-"quick_gloss": "old-woman"
+"quick_gloss": "old"
 }
 ]
 },
@@ -273,24 +269,28 @@
 "quick_gloss": "no-conduct"
 },
 {
+"surface": "na ca",
+"quick_gloss": "nor"
+},
+{
+"surface": "vā śaucaṃ",
+"quick_gloss": "purity"
+},
+{
 "surface": "na",
 "quick_gloss": "nor"
 },
 {
-"surface": "ca",
-"quick_gloss": "indeed"
+"surface": "vaiduṣyaṃ",
+"quick_gloss": "learning"
 },
 {
-"surface": "vā+śaucaṃ",
-"quick_gloss": "purity"
+"surface": "na",
+"quick_gloss": "nor"
 },
 {
-"surface": "na+viduṣyaṃ",
-"quick_gloss": "no-learning"
-},
-{
-"surface": "na+dhīguṇāḥ",
-"quick_gloss": "no-intellect-qualities"
+"surface": "dhīguṇāḥ",
+"quick_gloss": "intellect-qualities"
 }
 ]
 },
@@ -306,12 +306,8 @@
 "quick_gloss": "faith"
 },
 {
-"surface": "nāma",
-"quick_gloss": "named"
-},
-{
-"surface": "manaso",
-"quick_gloss": "of-mind"
+"surface": "nāmamanaso",
+"quick_gloss": "named-mind"
 },
 {
 "surface": "dṛḍhatāmaṃtrasādhane",
@@ -332,7 +328,7 @@
 },
 {
 "surface": "viśvāsamāpannaḥ",
-"quick_gloss": "faith-attained"
+"quick_gloss": "faith-obtained"
 },
 {
 "surface": "phalārthi",
@@ -352,12 +348,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "brāhmaṇakṣatriya+viśā",
+"surface": "brāhmaṇakṣatriya viśā",
 "quick_gloss": "brahmin-kshatriya-vaishya"
 },
 {
 "surface": "madhikāro'traśāsanam",
-"quick_gloss": "authority-here-instruction"
+"quick_gloss": "authority-here-rule"
 }
 ]
 },
@@ -374,7 +370,7 @@
 },
 {
 "surface": "teṣām",
-"quick_gloss": "of-them"
+"quick_gloss": "their"
 },
 {
 "surface": "abhiṣṭaphalasiddhayaḥ",
@@ -412,7 +408,7 @@
 "tokens": [
 {
 "surface": "ekaivajātirnārīti",
-"quick_gloss": "one-only-caste"
+"quick_gloss": "one-caste-woman"
 },
 {
 "surface": "grāhyā",
@@ -434,10 +430,6 @@
 {
 "surface": "pūjāsādhanametā",
 "quick_gloss": "worship-means"
-},
-{
-"surface": "hi",
-"quick_gloss": "indeed"
 },
 {
 "surface": "mayāsṛṣṭā",
@@ -483,19 +475,19 @@
 "tokens": [
 {
 "surface": "strīmukhaṃ",
-"quick_gloss": "women-mouth"
+"quick_gloss": "woman-face"
 },
 {
-"surface": "tu",
-"quick_gloss": "indeed"
-},
-{
-"surface": "sadā",
+"surface": "tu sadā",
 "quick_gloss": "always"
 },
 {
-"surface": "śuddhirnocciṣṭaṃ",
+"surface": "śuddhir",
 "quick_gloss": "purity"
+},
+{
+"surface": "nocciṣṭaṃ",
+"quick_gloss": "no-leftover"
 },
 {
 "surface": "tatra",
@@ -503,7 +495,7 @@
 },
 {
 "surface": "vidyate",
-"quick_gloss": "is-known"
+"quick_gloss": "is"
 }
 ]
 },
@@ -516,7 +508,7 @@
 "tokens": [
 {
 "surface": "tābhirvinā",
-"quick_gloss": "by-them-without"
+"quick_gloss": "without-them"
 },
 {
 "surface": "na",
@@ -539,7 +531,7 @@
 "quick_gloss": "no"
 },
 {
-"surface": "vā+vratam",
+"surface": "vā vratam",
 "quick_gloss": "vow"
 }
 ]
@@ -578,7 +570,7 @@
 "tokens": [
 {
 "surface": "ānīyaghaṭiyatyeṣā",
-"quick_gloss": "bringing-ghati-this"
+"quick_gloss": "bringing-joining"
 },
 {
 "surface": "tasmād",
@@ -590,7 +582,7 @@
 },
 {
 "surface": "prakīrtitā",
-"quick_gloss": "proclaimed"
+"quick_gloss": "called"
 }
 ]
 },
@@ -606,7 +598,7 @@
 "quick_gloss": "messenger"
 },
 {
-"surface": "tena+budhaiḥ",
+"surface": "tena budhaiḥ",
 "quick_gloss": "by-wise"
 },
 {
@@ -640,7 +632,7 @@
 },
 {
 "surface": "tasyāḥ",
-"quick_gloss": "of-her"
+"quick_gloss": "her"
 },
 {
 "surface": "paryāya",
