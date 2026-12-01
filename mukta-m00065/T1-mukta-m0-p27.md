@@ -2,52 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-[gloss](sasaptadaśabhiścāṃśaiḥ) [gloss](paridhiḥ) [gloss](syātsamāṃśake)
+[with-seventeen-parts](sasaptadaśabhiścāṃśaiḥ) [circumference](paridhiḥ) [would-be](syāt) [equal-parts](samāṃśake)
+
 ## mukta-m0-p27-v652
-[gloss](sārdhadvitribhujairviṣṇuḥ) [gloss](sāṅghryekatribhujairharaḥ)
+[with-two-and-half-triangles](sārdhadvitribhujair) [viṣṇu](viṣṇuḥ) [with-one-triangle-foot](sāṅghryekatribhujair) [hara](haraḥ)
+
 ## mukta-m0-p27-v653
-[gloss](yavagarbhe) [gloss](bhavetpuṣṭiḥ) [gloss](pānānnaṃ) [gloss](jaṭharonnate)
+[in-grain-cavity](yavagarbhe) [would-be](bhavet) [nourishment](puṣṭiḥ) [drink-food](pānānnaṃ) [belly-raised](jaṭharonnate)
+
 ## mukta-m0-p27-v654
-[gloss](samakukṣau) [gloss](bhayaṃ) [gloss](hanyāt) [gloss](sthūlamūle) [gloss](tvarogatā)
+[equal-belly](samakukṣau) [fear](bhayaṃ) [would-destroy](hanyāt) [thick-root](sthūlamūle) [disease-free](tvarogatā)
+
 ## mukta-m0-p27-v655
-[gloss](nimne) [gloss](ca) [gloss](luñcite) [gloss](kuryāddhanadhānyavināśanam)
+[in-depression](nimne) [and](ca) [plucked](luñcite) [would-do](kuryāt) [wealth-grain-destruction](dhanadhānyavināśanam)
+
 ## mukta-m0-p27-v656
-[gloss](chidrānvitaṃ) [gloss](ca) [gloss](sadbhāyā) [gloss](lalāṭe) [gloss](nimnaka) [gloss](sutam)
+[with-holes](chidrānvitaṃ) [and](ca) [good-wife](sadbhāyā) [forehead](lalāṭe) [depressed](nimnaka) [son](sutam)
+
 ## mukta-m0-p27-v657
-[gloss](madhye) [gloss](kṛśaṃ) [gloss](ca) [gloss](śokāya) [gloss](dubhikṣadamadhaḥ) [gloss](kṛśam)
+[middle](madhye) [thin](kṛśaṃ) [and](ca) [for-grief](śokāya) [famine](dubhikṣam) [below](adhaḥ) [thin](kṛśam)
+
 ## mukta-m0-p27-v658
-[gloss](vraṇitāmayavṛddhiśca) [gloss](durbhikṣaṃ) [gloss](cātikoṭare)
+[wound-disease-increase](vraṇitāmayavṛddhiśca) [famine](durbhikṣaṃ) [and](ca) [in-deep-cavity](ātikoṭare)
+
 ## mukta-m0-p27-v659
-[gloss](dhanaghnaṃ) [gloss](pṛṣṭhanimnaṃ) [gloss](syādrogaṃ) [gloss](pārśve) [gloss](tathodare)
+[wealth-destroying](dhanaghnaṃ) [back-depressed](pṛṣṭhanimnaṃ) [would-be](syāt) [disease](rogaṃ) [side](pārśve) [and](tathā) [belly](udare)
+
 ## mukta-m0-p27-v660
-[gloss](samyak) [gloss](sunirvraṇaṃ) [gloss](dhautaṃ) [gloss](tadā) [gloss](cinhāni) [gloss](lakṣayet)
+[properly](samyak) [well-unwounded](sunirvraṇaṃ) [washed](dhautaṃ) [then](tadā) [marks](cinhāni) [observe](lakṣayet)
+
 ## mukta-m0-p27-v661
-[gloss](makarādarśacāpobhisrakkamaṇḍalutoraṇāḥ)
+[crocodile-mirror-bow](makarādarśacāpobhiḥ) [garland-circle-gateway](srakkamaṇḍalutoraṇāḥ)
+
 ## mukta-m0-p27-v662
-[gloss](śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
+[śrīvatsa-nandī-āvarta-chariot-garland-elephant-ornaments](śrīvatsanandikāvartarathahārebhabhūṣaṇaiḥ)
+
 ## mukta-m0-p27-v663
-[gloss](mayūravājivāsobhistaruvajrapavitrakāḥ)
+[peacock-feather-garments](mayūravājivāsobhiḥ) [tree-vajra-purifier](taruvajrapavitrakāḥ)
+
 ## mukta-m0-p27-v664
-[gloss](liṅgāṅge) [gloss](yatra) [gloss](tatra) [gloss](syānnṛparāṣṭravivṛddhidāḥ)
+[linga-limb](liṅgāṅge) [where](yatra) [there](tatra) [would-be](syāt) [king-realm-growth-giving](nṛparāṣṭravivṛddhidāḥ)
+
 ## mukta-m0-p27-v665
-[gloss](karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
+[skull-vulture-garuda-snake-hawk-crow-donkey-mouse](karaṅkakaṅkagṛdhrāhiśyenakākakharākhubhiḥ)
+
 ## mukta-m0-p27-v666
-[gloss](yajamānaprajārājñāṃ) [gloss](liṅgaṃ) [gloss](bhīśa) [gloss](kadāyakam)
+[sacrificer-people-king](yajamānaprajārājñāṃ) [sign](liṅgaṃ) [fear-giving](bhīśa) [kadāyakam](kadāyakam)
+
 ## mukta-m0-p27-v667
-[gloss](ete) [gloss](ca) [gloss](pārthivā) [gloss](varṇā) [gloss](liṅgacinhāni) [gloss](bhūtaye)
+[these](ete) [and](ca) [earthly](pārthivā) [colors](varṇā) [linga-marks](liṅgacinhāni) [for-prosperity](bhūtaye)
+
 ## mukta-m0-p27-v668
-[gloss](ete) [gloss](ca) [gloss](vāruṇā) [gloss](varṇā) [gloss](prajāyurdhanalābhadāḥ)
+[these](ete) [and](ca) [watery](vāruṇā) [colors](varṇā) [people-life-wealth-gain-giving](prajāyurdhanalābhadāḥ)
+
 ## mukta-m0-p27-v669
-[gloss](āgneyā) [gloss](agnisantrāsadurbhikṣavyādhivardhanāḥ)
+[fiery](āgneyā) [fire-terror-famine-disease-increase](agnisantrāsadurbhikṣavyādhivardhanāḥ)
+
 ## mukta-m0-p27-v670
-[gloss](vāyavyā) [gloss](vāyusantrāsakalahādvegakārakāḥ)
+[airy](vāyavyā) [wind-terror-strife-speed-causing](vāyusantrāsakalahādvegakārakāḥ)
+
 ## mukta-m0-p27-v671
-[gloss](sādhane) [gloss](cāstriliṅgaṃ) [gloss](ca) [gloss](digliṅgaṃ) [gloss](caiva) [gloss](vakṣyate)
+[in-rite](sādhane) [and](ca) [three-linga](astriliṅgaṃ) [and](ca) [direction-linga](digliṅgaṃ) [also](caiva) [will-be-said](vakṣyate)
+
 ## mukta-m0-p27-v672
-[gloss](tryasraṃ) [gloss](cāśeṣasiddhyarthaṃ) [gloss](vedāsraṃ) [gloss](cepsitapradam)
+[triangular](tryasraṃ) [and](ca) [for-complete-success](aśeṣasiddhyarthaṃ) [vedic-triangular](vedāsraṃ) [and](ca) [desired-giving](epsitapradam)
+
 ## mukta-m0-p27-v673
-[gloss](saptāsraṃ) [gloss](dveṣakṛtkhyātamaṣṭāsraṃ) [gloss](kīrtivardhanam)
+[seven-cornered](saptāsraṃ) [hatred-causing](dveṣakṛt) [known](khyātam) [eight-cornered](aṣṭāsraṃ) [fame-increasing](kīrtivardhanam)
+
 ## mukta-m0-p27-v674
-[gloss](rudrāsraṃ) [gloss](rogavṛddhyarthaṃ) [gloss](bhayaghnaṃ) [gloss](dvādaśāsrakam)
+[rudra-cornered](rudrāsraṃ) [disease-increase-purpose](rogavṛddhyarthaṃ) [fear-destroying](bhayaghnaṃ) [twelve-cornered](dvādaśāsrakam)
+
 ## mukta-m0-p27-v675
-[gloss](tithyasraṃ) [gloss](puṇyakṛlliṅgaṃ) [gloss](vikārāsraṃ) [gloss](sukhapradam)
+[tithi-cornered](tithyasraṃ) [merit-causing](puṇyakṛt) [linga](liṅgaṃ) [change-cornered](vikārāsraṃ) [happiness-giving](sukhapradam)
