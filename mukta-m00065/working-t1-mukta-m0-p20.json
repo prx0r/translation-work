@@ -19,10 +19,6 @@
 "quick_gloss": "images"
 },
 {
-"surface": "kathitāni",
-"quick_gloss": "told"
-},
-{
 "surface": "atra",
 "quick_gloss": "here"
 },
@@ -94,7 +90,7 @@
 },
 {
 "surface": "kārako",
-"quick_gloss": "maker"
+"quick_gloss": "doer"
 },
 {
 "surface": "mriyate",
@@ -115,7 +111,7 @@
 "tokens": [
 {
 "surface": "raktacitre",
-"quick_gloss": "red-pictured"
+"quick_gloss": "on-red-painted"
 },
 {
 "surface": "ca",
@@ -127,7 +123,7 @@
 },
 {
 "surface": "syāt",
-"quick_gloss": "be"
+"quick_gloss": "would-be"
 },
 {
 "surface": "tayā",
@@ -152,7 +148,7 @@
 "tokens": [
 {
 "surface": "kṛṣṇacitre",
-"quick_gloss": "black-pictured"
+"quick_gloss": "on-black-painted"
 },
 {
 "surface": "ca",
@@ -163,7 +159,7 @@
 "quick_gloss": "cow-loss"
 },
 {
-"surface": "saḥ",
+"surface": "so",
 "quick_gloss": "he"
 },
 {
@@ -193,7 +189,7 @@
 },
 {
 "surface": "citrāṇi",
-"quick_gloss": "pictures"
+"quick_gloss": "paintings"
 },
 {
 "surface": "jñeyāni",
@@ -239,7 +235,7 @@
 "tokens": [
 {
 "surface": "saurāṣṭrī",
-"quick_gloss": "saurāṣṭrī"
+"quick_gloss": "saurashtrian"
 },
 {
 "surface": "tālasaṃyuktaṃ",
@@ -247,7 +243,7 @@
 },
 {
 "surface": "sauvīreṇa",
-"quick_gloss": "with-sauvīra"
+"quick_gloss": "with-sauvira"
 },
 {
 "surface": "ca",
@@ -268,7 +264,7 @@
 "tokens": [
 {
 "surface": "bhṛṅgāhī",
-"quick_gloss": "bhṛṅgāhī"
+"quick_gloss": "bee-snake"
 },
 {
 "surface": "kṛṣṇamatsyaṃ",
@@ -288,7 +284,7 @@
 },
 {
 "surface": "doṣadāḥ",
-"quick_gloss": "harmful"
+"quick_gloss": "fault-giving"
 },
 {
 "surface": "tyajet",
@@ -342,11 +338,11 @@
 },
 {
 "surface": "kartuḥ",
-"quick_gloss": "maker's"
+"quick_gloss": "of-doer"
 },
 {
 "surface": "bhavenmṛtyuḥ",
-"quick_gloss": "death"
+"quick_gloss": "becomes-death"
 },
 {
 "surface": "tasmāt",
@@ -354,7 +350,7 @@
 },
 {
 "surface": "tāṃ",
-"quick_gloss": "that"
+"quick_gloss": "her"
 },
 {
 "surface": "salile",
@@ -387,7 +383,7 @@
 },
 {
 "surface": "ūrmānvitaṃ",
-"quick_gloss": "with-turtle"
+"quick_gloss": "with-turtle-marked"
 },
 {
 "surface": "ca",
@@ -395,7 +391,7 @@
 },
 {
 "surface": "yat",
-"quick_gloss": "that"
+"quick_gloss": "which"
 }
 ]
 },
@@ -416,7 +412,7 @@
 },
 {
 "surface": "avikṣīraiḥ",
-"quick_gloss": "with-sheep-milk"
+"quick_gloss": "with-goat-milk"
 },
 {
 "surface": "prapeṣya",
@@ -441,7 +437,7 @@
 },
 {
 "surface": "dvirūpakaṃ",
-"quick_gloss": "double-form"
+"quick_gloss": "double-formed"
 },
 {
 "surface": "garbhe",
@@ -457,7 +453,7 @@
 },
 {
 "surface": "doṣadān",
-"quick_gloss": "harmful"
+"quick_gloss": "fault-giving"
 },
 {
 "surface": "tyajet",
@@ -474,22 +470,18 @@
 "tokens": [
 {
 "surface": "kartuḥ",
-"quick_gloss": "of-maker"
+"quick_gloss": "of-doer"
 },
 {
-"surface": "tat",
-"quick_gloss": "that"
-},
-{
-"surface": "kulahṛt",
-"quick_gloss": "family-heart"
+"surface": "tatkulahṛt",
+"quick_gloss": "that-family-heart"
 },
 {
 "surface": "nūnaṃ",
 "quick_gloss": "certainly"
 },
 {
-"surface": "guroḥ",
+"surface": "guror",
 "quick_gloss": "to-teacher"
 },
 {
@@ -515,7 +507,7 @@
 },
 {
 "surface": "bhidākārī",
-"quick_gloss": "splitting-form"
+"quick_gloss": "split-formed"
 },
 {
 "surface": "sandhiḥ",
@@ -523,7 +515,7 @@
 },
 {
 "surface": "kartṛvināśakaḥ",
-"quick_gloss": "maker-destroying"
+"quick_gloss": "doer-destroying"
 }
 ]
 },
@@ -547,8 +539,12 @@
 "quick_gloss": "know"
 },
 {
-"surface": "śastraghātāntadāyakam",
-"quick_gloss": "weapon-blow-end-giving"
+"surface": "śastraghātāt",
+"quick_gloss": "by-weapon-blow"
+},
+{
+"surface": "antadāyakam",
+"quick_gloss": "end-giving"
 }
 ]
 },
@@ -564,24 +560,20 @@
 "quick_gloss": "sky-shaped"
 },
 {
-"surface": "bhaved",
-"quick_gloss": "become"
+"surface": "bhavedvyomaḥ",
+"quick_gloss": "becomes-sky"
 },
 {
-"surface": "vyomaḥ",
-"quick_gloss": "sky"
-},
-{
-"surface": "saḥ",
+"surface": "so",
 "quick_gloss": "so"
 },
 {
 "surface": "acirāt",
-"quick_gloss": "soon"
+"quick_gloss": "quickly"
 },
 {
 "surface": "kartṛnāśakaḥ",
-"quick_gloss": "maker-destroying"
+"quick_gloss": "doer-destroying"
 }
 ]
 },
@@ -598,11 +590,15 @@
 },
 {
 "surface": "kartṛprajānāśaḥ",
-"quick_gloss": "maker-progeny-destruction"
+"quick_gloss": "doer-progeny-destruction"
 },
 {
-"surface": "śīghrameva",
+"surface": "śīghram",
 "quick_gloss": "quickly"
+},
+{
+"surface": "eva",
+"quick_gloss": "indeed"
 },
 {
 "surface": "na",
@@ -626,8 +622,12 @@
 "quick_gloss": "therefore"
 },
 {
-"surface": "kuryānna",
-"quick_gloss": "do-not-make"
+"surface": "kuryāt",
+"quick_gloss": "make"
+},
+{
+"surface": "na",
+"quick_gloss": "not"
 },
 {
 "surface": "liṅgāni",
@@ -635,7 +635,7 @@
 },
 {
 "surface": "kṛte",
-"quick_gloss": "made"
+"quick_gloss": "done"
 },
 {
 "surface": "ca",
@@ -705,11 +705,11 @@
 },
 {
 "surface": "mahādoṣāḥ",
-"quick_gloss": "great-harmful"
+"quick_gloss": "great-faults"
 },
 {
 "surface": "bhedabhinnaḥ",
-"quick_gloss": "difference-distinct"
+"quick_gloss": "difference-separated"
 },
 {
 "surface": "iti",
@@ -730,7 +730,7 @@
 "tokens": [
 {
 "surface": "brahmopendravibhāgasthān",
-"quick_gloss": "brahma-upendra-division-standing"
+"quick_gloss": "brahma-upendra-division-placed"
 },
 {
 "surface": "tridhā",
@@ -742,7 +742,7 @@
 },
 {
 "surface": "doṣadān",
-"quick_gloss": "harmful"
+"quick_gloss": "fault-giving"
 }
 ]
 },
@@ -759,7 +759,7 @@
 },
 {
 "surface": "granthituṣāraiḥ",
-"quick_gloss": "with-knots-and-grains"
+"quick_gloss": "with-knots-and-hail"
 },
 {
 "surface": "ca",

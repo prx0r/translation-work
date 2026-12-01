@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-[fragrance](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense-etc](dhūpādyaṃ) [with-rice](sākṣataṃ) [and](ca) [sacred-thread](pavitrakam)
+scent flower and incense-etc with-rice and purifier
 
 ## mukta-m0-p123-v3052
-[Shiva](śivaṃ) [offer](nivedayen) [on-head](mūrdhni) [by-exhalation](recakena) [made-nectar](amṛtīkṛtam)
+shiva offer on-head by-exhalation made-nectar
 
 ## mukta-m0-p123-v3053
-[morning](prātaḥ) [bathed](snātaḥ) [pure](śuciḥ) [clean](śuddhaḥ) [worship](pūjāṃ) [do](kuryāt) [according-to-wealth](svavittataḥ)
+morning bathed pure clean worship do according-to-wealth
 
 ## mukta-m0-p123-v3054
-[with-five](pañcabhiḥ) [sweet-baths](madhuraiḥ) [bath](snānaṃ) [water-intervals](jalāntaraiḥ) [drying](virukṣaṇam)
+with-five-sweets bathing with-water-intervals drying
 
 ## mukta-m0-p123-v3055
-[eight-limbed](aṣṭāṅgaḥ) [argha](arghaṃ) [offering](pradāya) [then](atha) [anointing](samālabhya) [worship](prapūjayet)
+eight-limbed argha giving then anointing worship
 
 ## mukta-m0-p123-v3056
-[with-cloths](vastraiḥ) [covered](saṃchāditaṃ) [house](veśma) [pot-flywhisk-ornaments](ghaṭācāmarabhūṣaṇaiḥ)
+with-cloths covered house with-pots-fans-ornaments
 
 ## mukta-m0-p123-v3057
-[banana-mango-garlands](kadalīcūtamālābhiḥ) [with-born-seed-ornaments](jātabījasarocakaiḥ)
+with-banana-mango-garlands with-born-seed-ornaments
 
 ## mukta-m0-p123-v3058
-[dance-song](nṛtyagītaiḥ) [sweet-instruments](kalairvādyaiḥ) [spend-night](nayedrātriṃ) [great-festivals](mahotsavaiḥ)
+with-dance-songs arts instruments spend-night with-great-festivals
 
 ## mukta-m0-p123-v3059
-[with-devotion](bhakttyā) [satisfy](santoṣayet) [all](sarvān) [cloth-gift-etc-food](vastradānādibhojanaiḥ)
+with-devotion satisfy all with-cloth-gifts-etc-foods
 
 ## mukta-m0-p123-v3060
-[all-sin-freed](sarvapāpavinirmuktaḥ) [Rudra-world](rudraloke) [exalted](mahīyate)
+all-sin-freed rudra-world exalted
 
 ## mukta-m0-p123-v3061
-[bed-sleeping](khaṭvāśayana) [false-speech](mithyokti) [women-travel](strīyātrā) [meat-avoider](miṣavarjakaḥ)
+bed-sleeping-false-speech woman-travel-meat-avoider
 
 ## mukta-m0-p123-v3062
-[worship](pūjāṃ) [doing](kṛtvā) [Shiva](śivaṃ) [bowing](natvā) [sacred-thread](pavitraṃ) [and](ca) [release](visarjayet)
+worship doing shiva bowing purifier and release
 
 ## mukta-m0-p123-v3063
-[doing](kṛtvā) [throw](kṣipet) [sacred-threads](pavitrāṇi) [Shiva-fire](śivāgnau) [or](vā) [always-water](sadāmbhasi)
+doing throw purifiers in-shiva-fire or in-eternal-water
 
 ## mukta-m0-p123-v3064
-[becomes](syāt) [penance-descender](prāyaścityadhogāmī) [done](kṛtaḥ) [Rudra](rudraḥ) [year](abda) [crores](koṭiśaḥ)
+becomes expiation-descending done rudra-year crores
 
 ## mukta-m0-p123-v3065
-[copper-linga-worship](tāmraliṅgārcanāt) [sun](arkaḥ) [demon](piśācaḥ) [bamboo-born](vaṃśasambhavāt)
+copper-linga-worship-sun pisaca bamboo-born
 
 ## mukta-m0-p123-v3066
-[lead-born](sīsajāḥ) [yakshas](dguhyakāḥ) [all](sarve) [iron](lohāt) [demon](rakṣaḥ) [asura-ender](asurāntakāḥ)
+lead-born yakshas all iron-rakshasa-asura-destroyers
 
 ## mukta-m0-p123-v3067
-[ruby](padmarāgāt) [fire](hutāśaḥ) [and](ca) [sapphire-worship](indranīlārcanāt) [Hari](hariḥ)
+ruby-from fire-god-and indigo-worship-from vishnu
 
 ## mukta-m0-p123-v3068
-[coral-mouth-worship](vaidrumāsyārcanāt) [nagas](nāgāḥ) [Venus](śukraḥ) [carnelian](kārketana) [always](sadā)
+coral-mouth-worship-from nagas venus from-karketana always
 
 ## mukta-m0-p123-v3069
-[Paulastya](paulastyaḥ) [Jupiter-born](jīvajātibhyaḥ) [eight](aṣṭaiḥ) [siddha-kinnaras](siddhakinnarāḥ)
+paulastya jiva-born-from-eight siddha-kinnaras
 
 ## mukta-m0-p123-v3070
-[Ashvins](aśvinau) [baked-clay-born](pakvamṛdbhūtāt) [gandharvas](gandharvāḥ) [wife-born](dārasambhavāt)
+ashvins baked-clay-born gandharvas wife-born
 
 ## mukta-m0-p123-v3071
-[tortoise](kūrmaka) [Vasuki-leader](vāsukinayināyakaḥ)
+turtle-koushi ka-born vasuki-nayaka
 
 ## mukta-m0-p123-v3072
-[linga-establishment-worship](liṅgasaṃsthāpanārcanāt)
+linga-installation-worship
 
 ## mukta-m0-p123-v3073
-[soma-drinkers](somapāḥ)
+soma-drinkers
 
 ## mukta-m0-p123-v3074
-[various-fruit-born-lingas](nānāphalotthaliṅgāni) [by-rite](vidhinā) [served](sevitāni) [and](ca)
+various-fruit-born-lingas by-rite served and
 
 ## mukta-m0-p123-v3075
-[sand-born](saikatāt) [Vishvakarma](viśvakarmā) [and](ca) [Indra](śacīśaḥ) [salt-born](lavaṇodbhavāt)
+sand-from vishvakarma and shachi-lord salt born
