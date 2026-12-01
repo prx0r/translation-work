@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p20-v476
-[gloss](ityaṣṭādaśa) [gloss](bimbāni) [gloss](kathitāni) [gloss](atra) [gloss](saṃkhyayā)
+[thus](iti)+[eighteen](aṣṭādaśa) [images](bimbāni) [told](kathitāni) [here](atra) [by-number](saṃkhyayā)
 
 ## mukta-m0-p20-v477
-[gloss](bhaveyuḥ) [gloss](kṛmayaḥ) [gloss](garbhe) [gloss](nāśaḥ) [gloss](dehārthayoḥ) [gloss](tataḥ)
+[would-be](bhaveyuḥ) [worms](kṛmayaḥ) [in-womb](garbhe) [destruction](nāśaḥ) [of-body-and-purpose](dehārthayoḥ)+[from-that](tataḥ)
 
 ## mukta-m0-p20-v478
-[gloss](tena) [gloss](rājā) [gloss](ca) [gloss](mantrī) [gloss](ca) [gloss](kārakaḥ) [gloss](mriyate) [gloss](kramāt)
+[by-that](tena) [king](rājā) [and](ca) [minister](mantrī) [and](ca) [maker](kārakaḥ) [dies](mriyate) [in-order](kramāt)
 
 ## mukta-m0-p20-v479
-[gloss](raktacitre) [gloss](ca) [gloss](śṛṅgī) [gloss](syāt) [gloss](tayā) [gloss](śokabhayaṃ) [gloss](muhuḥ)
+[on-red-painting](raktacitre) [and](ca) [horned](śṛṅgī) [would-be](syāt)+[by-that](tayā) [grief-fear](śokabhayaṃ) [repeatedly](muhuḥ)
 
 ## mukta-m0-p20-v480
-[gloss](kṛṣṇacitre) [gloss](ca) [gloss](gonāśaḥ) [gloss](saḥ) [gloss](anekavyādhikāraka)
+[on-black-painting](kṛṣṇacitre) [and](ca) [cow-destruction](gonāśaḥ) [he](saḥ)+[many-diseases](anekavyādhi)+[causing](kārakaḥ)
 
 ## mukta-m0-p20-v481
-[gloss](sapta) [gloss](etāni) [gloss](tu) [gloss](citrāṇi) [gloss](jñeyāni) [gloss](bāhyalakṣaṇaiḥ)
+[seven](sapta)+[these](etāni) [indeed](tu) [paintings](citrāṇi) [to-be-known](jñeyāni) [by-external-marks](bāhyalakṣaṇaiḥ)
 
 ## mukta-m0-p20-v482
-[gloss](caturvikārabhedena) [gloss](garbhaṃ) [gloss](vidyāt) [gloss](pralepataḥ)
+[by-four-variations](caturvikāra)+[division](bhedena) [womb](garbhaṃ) [know](vidyāt)+[by-smearing](pralepataḥ)
 
 ## mukta-m0-p20-v483
-[gloss](saurāṣṭrī) [gloss](tālasaṃyuktaṃ) [gloss](sauvīreṇa) [gloss](ca) [gloss](peṣayet)
+[saurāṣṭrī](saurāṣṭrī) [with-palm](tālasaṃyuktā) [with-sauvīra](sauvīreṇa) [and](ca) [grind](peṣayet)
 
 ## mukta-m0-p20-v484
-[gloss](bhṛṅgāhī) [gloss](kṛṣṇamatsyaṃ) [gloss](vā) [gloss](jñātvā) [gloss](tāḥ) [gloss](doṣadāḥ) [gloss](tyajet)
+[bhṛṅga](bhṛṅgā)+[snake](ahi) [black-fish](kṛṣṇamatsyaṃ) [or](vā) [knowing](jñātvā) [those](tāḥ) [fault-giving](doṣadāḥ)+[abandon](tyajet)
 
 ## mukta-m0-p20-v485
-[gloss](piṣṭavaivaṃ) [gloss](samabhāgaṃ) [gloss](tu) [gloss](nārī) [gloss](kṣīreṇa) [gloss](lepayet)
+[ground-thus](piṣṭvā)+[equal-part](samabhāgaṃ) [indeed](tu) [woman](nārī) [with-milk](kṣīreṇa) [smear](lepayet)
 
 ## mukta-m0-p20-v486
-[gloss](tena) [gloss](kartuḥ) [gloss](bhavenmṛtyuḥ) [gloss](tasmāt) [gloss](tāṃ) [gloss](salile) [gloss](kṣipet)
+[by-that](tena) [of-maker](kartuḥ)+[death](bhavenmṛtyuḥ)+[therefore](tasmāt)+[that](tāṃ) [in-water](salile) [throw](kṣipet)
 
 ## mukta-m0-p20-v487
-[gloss](ahorātroṣite) [gloss](raktaṃ) [gloss](tyājyam) [gloss](ūrmānvitaṃ) [gloss](ca) [gloss](yat)
+[day-night-stayed](ahorātroṣite) [blood](raktaṃ) [abandon](tyājyam)+[with-turtle](ūrmānvitaṃ) [and](ca) [which](yat)
 
 ## mukta-m0-p20-v488
-[gloss](tīkṣṇaṃ) [gloss](rudrajaṭāyuktam) [gloss](avikṣīraiḥ) [gloss](prapeṣya) [gloss](ca)
+[sharp](tīkṣṇaṃ) [with-rudrajaṭā](rudrajaṭāyuktam)+[with-ewe-milk](avikṣīraiḥ) [grind](prapeṣya) [and](ca)
 
 ## mukta-m0-p20-v489
-[gloss](dvayoḥ) [gloss](dvirūpakaṃ) [gloss](garbhe) [gloss](jñātvā) [gloss](prāgdoṣadān) [gloss](tyajet)
+[of-two](dvayoḥ)+[double-formed](dvirūpakaṃ) [in-womb](garbhe) [knowing](jñātvā) [before](prāk)+[fault-giving](doṣadān)+[abandon](tyajet)
 
 ## mukta-m0-p20-v490
-[gloss](kartuḥ) [gloss](tatkulahṛt) [gloss](nūnaṃ) [gloss](guroḥ) [gloss](dadyāt) [gloss](kṣayāmayam)
+[of-maker](kartuḥ)+[that](tat)+[family-destroyer](kulahṛt)+[certainly](nūnaṃ) [to-teacher](guroḥ)+[give](dadyāt)+[decay-disease](kṣayāmayam)
 
 ## mukta-m0-p20-v491
-[gloss](ṭaṅkāghātāt) [gloss](bhidākārī) [gloss](sandhiḥ) [gloss](kartṛvināśakaḥ)
+[by-hammer-blow](ṭaṅkāghātāt)+[splitting-formed](bhidākārī) [joint](sandhiḥ) [maker-destroying](kartṛvināśakaḥ)
 
 ## mukta-m0-p20-v492
-[gloss](sphoṭaṃ) [gloss](sphuṭitakaṃ) [gloss](vidyāt) [gloss](śastraghātāntadāyakam)
+[bubble](sphoṭaṃ) [cracked](sphuṭitakaṃ) [know](vidyāt)+[weapon-blow](śastraghāta)+[end-giving](antadāyakam)
 
 ## mukta-m0-p20-v493
-[gloss](vyomākāraḥ) [gloss](bhavet) [gloss](vyomaḥ) [gloss](saḥ) [gloss](acirāt) [gloss](kartṛnāśakaḥ)
+[sky-shaped](vyomākāraḥ) [would-be](bhaved)+[sky](vyomaḥ) [so](saḥ)+[soon](acirāt)+[maker-destroying](kartṛnāśakaḥ)
 
 ## mukta-m0-p20-v494
-[gloss](tayā) [gloss](kartṛprajānāśaḥ) [gloss](śīghram) [gloss](eva) [gloss](na) [gloss](saṃśayaḥ)
+[by-that](tayā) [maker-progeny-destruction](kartṛprajānāśaḥ) [quickly](śīghram)+[indeed](eva) [no](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p20-v495
-[gloss](tena) [gloss](kuryāt) [gloss](na) [gloss](liṅgāni) [gloss](kṛte) [gloss](ca) [gloss](dvau) [gloss](vinaśyataḥ)
+[by-that](tena) [make](kuryāt)+[no](na) [marks](liṅgāni) [made](kṛte) [and](ca) [two](dvau) [perish](vinaśyataḥ)
 
 ## mukta-m0-p20-v496
-[gloss](pītaṃ) [gloss](sitaṃ) [gloss](tathā) [gloss](kṛṣṇaṃ) [gloss](raktaṃ) [gloss](nīlaṃ) [gloss](ca) [gloss](miśrakam)
+[yellow](pītaṃ) [white](sitaṃ) [and](tathā) [black](kṛṣṇaṃ) [red](raktaṃ) [blue](nīlaṃ) [and](ca) [mixed](miśrakam)
 
 ## mukta-m0-p20-v497
-[gloss](navatyardhaṃ) [gloss](mahādoṣāḥ) [gloss](bhedabhinnaḥ) [gloss](iti) [gloss](smṛtāḥ)
+[nine-and-half](navatyardhaṃ) [great-faults](mahādoṣāḥ) [division-different](bhedabhinnaḥ) [thus](iti) [remembered](smṛtāḥ)
 
 ## mukta-m0-p20-v498
-[gloss](brahmopendravibhāgasthān) [gloss](tridhā) [gloss](liṅgeṣu) [gloss](doṣadān)
+[brahma-upendra-division-standing](brahmopendravibhāgasthān)+[threefold](tridhā) [in-marks](liṅgeṣu)+[fault-giving](doṣadān)
 
 ## mukta-m0-p20-v499
-[gloss](śirā) [gloss](granthituṣāraiḥ) [gloss](ca) [gloss](vimalaṃ) [gloss](dadu) [gloss](bindubhiḥ)
+[vein](śirā) [with-knots](granthi)+[with-dust](tuṣāraiḥ)+[and](ca) [pure](vimalaṃ) [give](dadu) [with-drops](bindubhiḥ)
 
 ## mukta-m0-p20-v500
-[gloss](viḍālāśvoṣṭragomāyukākapādāṅkitān) [gloss](tyajet)
+[cat-etc](viḍālāśvoṣṭragomāyukākapādāṅkitān)+[abandon](tyajet)
