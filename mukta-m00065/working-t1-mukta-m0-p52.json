@@ -12,11 +12,11 @@
 },
 {
 "surface": "ardhasūtreṇa",
-"quick_gloss": "half+thread+by"
+"quick_gloss": "by-half+thread"
 },
 {
 "surface": "matsyān",
-"quick_gloss": "fish-shapes"
+"quick_gloss": "fish-figures"
 },
 {
 "surface": "koṇeṣu",
@@ -65,12 +65,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "madhyāt",
+"surface": "madhyān",
 "quick_gloss": "from-middle"
 },
 {
 "surface": "madhyagataṃ",
-"quick_gloss": "middle+gone"
+"quick_gloss": "middle+going"
 },
 {
 "surface": "sūtraṃ",
@@ -85,12 +85,8 @@
 "quick_gloss": "having-encircled"
 },
 {
-"surface": "ca",
-"quick_gloss": "and"
-},
-{
-"surface": "aparam",
-"quick_gloss": "another"
+"surface": "cāparam",
+"quick_gloss": "and+another"
 }
 ]
 },
@@ -103,7 +99,7 @@
 "tokens": [
 {
 "surface": "tatsūtradvayasaṃyogāt",
-"quick_gloss": "that+thread+two+junction+from"
+"quick_gloss": "that+thread+two+junction"
 },
 {
 "surface": "sādhayet",
@@ -156,20 +152,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "rakṣo'gnisaumyakāṣṭhāsu",
-"quick_gloss": "rakṣas+fire+soma+directions+in"
+"surface": "rakṣo'gnisaumya",
+"quick_gloss": "rakṣas+fire+soma"
+},
+{
+"surface": "kāṣṭhāsu",
+"quick_gloss": "directions"
 },
 {
 "surface": "ta",
-"quick_gloss": "that"
+"quick_gloss": "there"
 },
 {
-"surface": "trisūtrya",
-"quick_gloss": "three+thread+by"
-},
-{
-"surface": "trikoṇikām",
-"quick_gloss": "triangle"
+"surface": "trisūtryatrikoṇikām",
+"quick_gloss": "three+thread+triangular"
 }
 ]
 },
@@ -182,7 +178,7 @@
 "tokens": [
 {
 "surface": "madhyādhasūtrasaṃbhrāntaiḥ",
-"quick_gloss": "middle+lower+thread+rotated+by"
+"quick_gloss": "middle+lower+thread+rotated"
 },
 {
 "surface": "piṇḍikā",
@@ -206,12 +202,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "turyāsravṛttayormadhye",
-"quick_gloss": "square+circle+of-two+middle+in"
+"surface": "turyāsravṛttayor",
+"quick_gloss": "square+circle"
+},
+{
+"surface": "madhye",
+"quick_gloss": "in-middle"
 },
 {
 "surface": "yamandvoḥ",
-"quick_gloss": "yama+moon+of-two"
+"quick_gloss": "of-yama-and-moon"
 },
 {
 "surface": "sūtrapātanam",
@@ -236,7 +236,7 @@
 },
 {
 "surface": "śeṣarekhāvithopanāt",
-"quick_gloss": "remaining+line+removal+from"
+"quick_gloss": "remaining+line+removal"
 }
 ]
 },
@@ -253,7 +253,7 @@
 },
 {
 "surface": "sabṛttādabjā",
-"quick_gloss": "with-circle+from+lotus"
+"quick_gloss": "with-circle+lotus"
 },
 {
 "surface": "syāt",
@@ -261,7 +261,7 @@
 },
 {
 "surface": "pūrvacoditā",
-"quick_gloss": "previously+stated"
+"quick_gloss": "previously+taught"
 }
 ]
 },
@@ -307,7 +307,7 @@
 },
 {
 "surface": "sūtraparicchinnaiḥ",
-"quick_gloss": "thread+delimited+by"
+"quick_gloss": "thread+delimited"
 },
 {
 "surface": "kuryāt",
@@ -335,12 +335,8 @@
 "quick_gloss": "having-cut"
 },
 {
-"surface": "asrīṃś",
-"quick_gloss": "corners"
-},
-{
-"surface": "ca",
-"quick_gloss": "and"
+"surface": "asrīṃśca",
+"quick_gloss": "corners+and"
 },
 {
 "surface": "saṃchidya",
@@ -372,8 +368,12 @@
 "quick_gloss": "to-be-made"
 },
 {
-"surface": "ṣoḍakāṃśaistu",
-"quick_gloss": "sixteen+parts+by"
+"surface": "ṣoḍakāṃśais",
+"quick_gloss": "sixteen+parts"
+},
+{
+"surface": "tu",
+"quick_gloss": "but"
 },
 {
 "surface": "piṇḍikā",
@@ -381,7 +381,7 @@
 },
 {
 "surface": "keśavāśrayā",
-"quick_gloss": "Keśava+resorting"
+"quick_gloss": "keśava+sheltered"
 }
 ]
 },
@@ -393,15 +393,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pūrvavat",
-"quick_gloss": "as-before"
+"surface": "pūrvavatyoḍaśaṃśais",
+"quick_gloss": "as-before+sixteen+parts"
 },
 {
-"surface": "yoḍaśaṃśaistu",
-"quick_gloss": "sixteen+parts+by"
+"surface": "tu",
+"quick_gloss": "but"
 },
 {
-"surface": "kuryāt",
+"surface": "kuryād",
 "quick_gloss": "one-should-make"
 },
 {
@@ -419,15 +419,19 @@
 "tokens": [
 {
 "surface": "āgneyī",
-"quick_gloss": "south-eastern"
+"quick_gloss": "fire-directional"
 },
 {
 "surface": "bodhipatrābhā",
 "quick_gloss": "bodhi+leaf+resembling"
 },
 {
-"surface": "pintarogāgnidāhakṛt",
-"quick_gloss": "pitta+disease+fire+burning+making"
+"surface": "pintaroga",
+"quick_gloss": "pitta+disease"
+},
+{
+"surface": "āgnidāhakṛt",
+"quick_gloss": "fire+burning+causing"
 }
 ]
 },
@@ -444,19 +448,15 @@
 },
 {
 "surface": "rākṣasājāṃ",
-"quick_gloss": "rākṣasa+born"
+"quick_gloss": "rakṣasa+born"
 },
 {
 "surface": "tu",
 "quick_gloss": "but"
 },
 {
-"surface": "deśo",
-"quick_gloss": "place"
-},
-{
-"surface": "cchadakarī",
-"quick_gloss": "uprooting+making"
+"surface": "deśocchadakarī",
+"quick_gloss": "place+covering"
 },
 {
 "surface": "sadā",
@@ -473,7 +473,7 @@
 "tokens": [
 {
 "surface": "vāyavyā",
-"quick_gloss": "north-western"
+"quick_gloss": "wind-directional"
 },
 {
 "surface": "ca",
@@ -498,11 +498,11 @@
 "tokens": [
 {
 "surface": "raudrī",
-"quick_gloss": "Raudra"
+"quick_gloss": "raudra"
 },
 {
 "surface": "tvaṣṭāsrikā",
-"quick_gloss": "eight+cornered"
+"quick_gloss": "but+eight+cornered"
 },
 {
 "surface": "jñeyā",
@@ -531,11 +531,15 @@
 },
 {
 "surface": "vāhnī",
-"quick_gloss": "fiery"
+"quick_gloss": "fire-related"
 },
 {
-"surface": "svargākhyāphaladāyinī",
-"quick_gloss": "heaven+named+fruit+giving"
+"surface": "svargākhyāphala",
+"quick_gloss": "heaven+named+fruit"
+},
+{
+"surface": "dāyinī",
+"quick_gloss": "giving"
 }
 ]
 },
@@ -556,10 +560,10 @@
 },
 {
 "surface": "śeṣaḥ",
-"quick_gloss": "remainder"
+"quick_gloss": "remaining"
 },
 {
-"surface": "kodaṇḍavat",
+"surface": "kodaṇḍavad",
 "quick_gloss": "bow+like"
 },
 {
@@ -577,10 +581,10 @@
 "tokens": [
 {
 "surface": "piṇḍīmāmastakādīnāṃ",
-"quick_gloss": "pedestal+head+etc+of"
+"quick_gloss": "pedestal+head+etc"
 },
 {
-"surface": "karoti",
+"surface": "karoty",
 "quick_gloss": "makes"
 },
 {
@@ -606,7 +610,7 @@
 "tokens": [
 {
 "surface": "bhagaliṅgāṅkita",
-"quick_gloss": "yoni+liṅga+marked"
+"quick_gloss": "vulva+liṅga+marked"
 },
 {
 "surface": "sarvaṃ",
@@ -614,11 +618,11 @@
 },
 {
 "surface": "trailokyaṃ",
-"quick_gloss": "three+world"
+"quick_gloss": "three+worlds"
 },
 {
 "surface": "sacarācaram",
-"quick_gloss": "with+moving+immoving"
+"quick_gloss": "with-moving+immoving"
 }
 ]
 },
@@ -631,7 +635,7 @@
 "tokens": [
 {
 "surface": "śivaliṅgaṃ",
-"quick_gloss": "Śiva+liṅga"
+"quick_gloss": "śiva+liṅga"
 },
 {
 "surface": "paraṃ",
@@ -642,8 +646,8 @@
 "quick_gloss": "and+that"
 },
 {
-"surface": "tayoryogāt",
-"quick_gloss": "of-those-two+union+from"
+"surface": "tayoryogān",
+"quick_gloss": "of-those-two+union"
 },
 {
 "surface": "mahatphalam",
@@ -660,7 +664,7 @@
 "tokens": [
 {
 "surface": "dalāṅghrigartikā",
-"quick_gloss": "petal+foot+cavity"
+"quick_gloss": "petal+foot+pit"
 },
 {
 "surface": "kūrmoṃ",
@@ -672,7 +676,7 @@
 },
 {
 "surface": "valiṅgartinī",
-"quick_gloss": "vali+liṅga+abiding"
+"quick_gloss": "enclosure+liṅga+abiding"
 }
 ]
 }
