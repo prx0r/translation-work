@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p08-v176
-[that-accomplished](etatsiddhaṃ) [always](sadā) [Shiva-form](śaivaṃ) [guru-form-unborn](gururūpamajanmakam)
+this-accomplished(siddhaṃ) always(sadā) shaiva(śaivaṃ) guru-form-unborn(gururūpamajanmakam)
 
 ## mukta-m0-p08-v177
-[Shiva-ending-named](śivāntanāmakāḥ) [all](sarve) [ash-smeared](bhasmāṅgā) [brahmacharins](brahmacāriṇaḥ)
+shiva-end-named(śivāntanāmakāḥ) all(sarve) ash-limbed(bhasmāṅgā) brahmacharins(brahmacāriṇaḥ)
 
 ## mukta-m0-p08-v178
-[let-distinguish](viśeṣayātu) [common](sāmānyā) [guru-also-thus](gururapyevameva) [thus](tu)
+distinguish(viśeṣayātu) common(sāmānyā) guru-also-thus-thus(gururapyevameva) but(tu)
 
 ## mukta-m0-p08-v179
-[lotus](ambhojaṃ) [mud-born](paṅkajaṃ) [as](yadvat) [thus](tadvat) [Shiva-not-other](śaivā+na+cetare)
+lotus(ambhojaṃ) mud-born(paṅkajaṃ) as-so(yadvattadvac) shaivas(chaivā) not-others(na cetare)
 
 ## mukta-m0-p08-v180
-[thus-also](tathaiva) [of-Shiva-lingas](śivaliṅgānāṃ) [Shaivas](śaivāḥ) [Pashupatas-etc](pāśupatādayaḥ)
+so-also(tathaiva) shiva-lingas'(śivaliṅgānāṃ) shaivas(śaivāḥ) pashupatas-etc(pāśupatādayaḥ)
 
 ## mukta-m0-p08-v181
-[linga-difference-fruits](liṅgabhedaphalairyukto) [goes](yātyasau) [to-Raurava](rauravaṃ) [certainly](dhruvam)
+linga-difference-fruits-united(liṅgabhedaphalairyukto) goes-that(yātyasau) raurava(rauravaṃ) certainly(dhruvam)
 
 ## mukta-m0-p08-v182
-[otherwise](anyathā) [sinner](pāpakārī) [would-be](syādityājñā) [supreme-lordly](pārameśvarī)
+otherwise(anyathā) sin-doer(pāpakārī) would-be(syād) thus-command(ityājñā) supreme-lord's(pārameśvarī)
 
 ## mukta-m0-p08-v183
-[brahmachari-householder-distinction](brahmacārīgṛhasthatvabhedabhinnaṃ) [twofold](dvidhā) [established](sthitam)
+brahmachari-householder-ness-difference-divided(brahmacārīgṛhasthatvabhedabhinnaṃ) twofold(dvidhā) situated(sthitam)
 
 ## mukta-m0-p08-v184
-[desire-desired-action](kāmyakāmikriyāṃ) [I-speak](vacmi) [now](sāmprataṃ) [distinctly](saṃprabhedataḥ)
+desired-desire-action(kāmyakāmikriyāṃ) I-speak(vacmi) now(sāmprataṃ) distinctly(saṃprabhedataḥ)
 
 ## mukta-m0-p08-v185
-[enjoyment-liberation-desiring](bhuktimuktīcchukaḥ) [desirer](kāmī) [should-do](kuryāddīkṣādimājñayā)
+enjoyment-liberation-desirous(bhuktimuktīcchukaḥ) desirer(kāmī) should-do(kuryād) initiation-etc-by-command(dīkṣādimājñayā)
 
 ## mukta-m0-p08-v186
-[consecration-etc-actions](pratiṣṭhādikriyāśeṣā) [by-him-done](tatkṛtā) [praised](saṃpraśasyate)
+consecration-etc-actions-all(pratiṣṭhādikriyāśeṣā) that-done(tatkṛtā) praised(saṃpraśasyate)
 
 ## mukta-m0-p08-v187
-[Shiva-authority-conduct](śivādhikāravṛttiryaḥ) [he](sa) [Santanka-called](sāntānika+ucyate)
+shiva-authority-conduct(śivādhikāravṛttir) who(yaḥ) he(sa) sāntānika(sāntānikaḥ) called(ucyate)
 
 ## mukta-m0-p08-v188
-[afterwards](paścātkuryādvivāhaṃ) [and](ca) [householder](gṛhasthaḥ) [he](sa) [Vatarpaka](vatārpakaḥ)
+afterwards(paścāt) should-do(kuryād) marriage(vivāhaṃ) and(ca) householder(gṛhasthaḥ) he(sa) vatārpakaḥ(vatārpakaḥ)
 
 ## mukta-m0-p08-v189
-[alms-eating](bhaikṣyāśī) [controlled-self](saṃyatātmā) [and](ca) [vowed](vratī) [he](sa) [declared](parikīrtitaḥ)
+alms-eating(bhaikṣyāśī) restrained-self(saṃyatātmā) and(ca) vow-holder(vratī) he(sa) proclaimed(parikīrtitaḥ)
 
 ## mukta-m0-p08-v190
-[flower-falling-named](puṣpapātābhidhānaṃ) [then](tu) [monastery](maṭhī) [with-mudras](mudrābhiriṣyate)
+flower-falling-named(puṣpapātābhidhānaṃ) but(tu) maṭhī(maṭhī) seals(mudrābhiḥ) desired(iṣyate)
 
 ## mukta-m0-p08-v191
-[good-cloth-ointment](sadvastramañjanaṃ) [oil](tailaṃ) [carries](nayate) [delights](ramate) [indeed](hi) [him](tam)
+good-cloth(sadvastraṃ) unguent(mañjanaṃ) oil(tailaṃ) leads(nayate) delights(ramate) indeed(hi) him(tam)
 
 ## mukta-m0-p08-v192
-[for-honey](mākṣāya) [vowed-one](vratinaṃ) [and](ca+eva) [should-choose](varayenmatimānnaraḥ)
+for-honey(mākṣāya) vow-holder(vratinaṃ) and(ca) indeed(eva) should-choose(varayet) wise-man(matimānnaraḥ)
 
 ## mukta-m0-p08-v193
-[worldly](laukiko) [substance-sharer](dravyabhāgī) [syādvidyābhāk](vidyābhāk) [transcendent](pāralaukikaḥ)
+worldly(laukiko) wealth-sharer(dravyabhāgī) would-be(syād) knowledge-sharer(vidyābhāk) otherworldly(pāralaukikaḥ)
 
 ## mukta-m0-p08-v194
-[of-brothers](bhrātṛṇaṃ) [in-guru-absence](gurvabhāve) [syādgṛhasthānāṃ](gṛhasthānāṃ) [own-son](svaputrakam)
+brother(bhrātṛṇaṃ) guru-absence(gurvabhāve) would-be(syād) householder's(gṛhasthānāṃ) own-son(svaputrakam)
 
 ## mukta-m0-p08-v195
-[unfit](ayogyāḥ) [for-Shiva-works](śivakāryeṣu) [bell-connected](ghaṇṭāsambandhino) [should-take](haret)
+unfit(ayogyāḥ) shiva-works(śivakāryeṣu) bell-connected(ghaṇṭāsambandhino) should-remove(haret)
 
 ## mukta-m0-p08-v196
-[in-debt](ṛṇe) [in-substance](dravye) [and](ca) [in-lump](piṇḍe) [he](sa) [alone](evaikaḥ) [praised](praśasyate)
+debt(ṛṇe) wealth(dravye) and(ca) lump(piṇḍe) and(ca) he(sa) alone(evaikaḥ) praised(praśasyate)
 
 ## mukta-m0-p08-v197
-[among-four-cows](caturgocaramadhye) [and](ca) [Shaiva](śaivo) [becomes-senior](jyeṣṭhāyate) [supreme](param)
+four-cow-range(caturgocaram) middle(madhye) and(ca) shaiva(śaivo) eldest-supreme(jyeṣṭhāyate param)
 
 ## mukta-m0-p08-v198
-[Shaiva-acharya](śaivācāryastataḥ) [best](śreṣṭhaḥ) [should-establish](sthāpayetsarvadevatāḥ) [all-deities](sarvadevatāḥ)
+shaiva-teacher(śaivācāryaḥ) then(tataḥ) best(śreṣṭhaḥ) should-establish(sthāpayet) all-deities(sarvadevatāḥ)
 
 ## mukta-m0-p08-v199
-[enjoyment-liberation-giver](bhuktimuktipradātā) [and](ca) [no-other](nānyo) [indeed](vai) [world-maker-guru](viśvakṛdguruḥ)
+enjoyment-liberation-giver(bhuktimuktīpradātā) and(ca) not-other(nānyaḥ) indeed(vai) world-maker-guru(viśvakṛdguruḥ)
 
 ## mukta-m0-p08-v200
-[in-his-absence](tadabhāve) [then](tu) [should-be-done](kartavyāḥ) [own-deity-vow-performers](svadevavratacāriṇaḥ)
+that-absence(tadabhāve) but(tu) should-do(kartavyāḥ) own-deity-vow-observers(svadevavratacāriṇaḥ)
