@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[gandharva+but](gāṃdharvastu) [great+veda](mahān+vedaḥ) [by-bharata+and-others](bharata+ādyaiḥ) [expanded](pravistṛtaḥ)
+[gandharva-veda](gāṃdharvaḥ) [tu](tu) [great](mahān) [veda](vedaḥ) [by-bharata-and-others](bharatādyaiḥ) [expanded](pravistṛtaḥ)
 
 ## mukta-m0-p05-v102
-[who+indeed](yastu) [by-both+methods](ubhaya+prakāreṇa) [satisfies](saṃtoṣayati) [from-good-people](sajjanāt)
+[who](yas) [tu](tu) [by-both-modes](ubhayaprakāreṇa) [pleases](saṃtoṣayati) [good-people](sajjanāt)
 
 ## mukta-m0-p05-v103
-[mostly](prāyaḥ) [music+essences](saṃgīta+sārāṇi) [sound-based](nādakāni) [they-declare](pracakṣate)
+[generally](prāyaḥ) [essence-of-music](saṃgītasārāṇi) [sounds](nādakāni) [are-called](pracakṣate)
 
 ## mukta-m0-p05-v104
-[due-to-abundance](bāhulyāt) [to-be-presented](pratipādya) [should-be](syāt) [erotic+rasa](śṛṃgāraḥ+rasaḥ) [brilliant](ujvalaḥ)
+[by-abundance](bāhulyāt) [to-be-established](pratipādya) [may-be](syāt) [shringara-rasa](śṛṃgārorasaḥ) [bright](ujvalaḥ)
 
 ## mukta-m0-p05-v105
-[by-that+being-colored+or](tena+uparañjitatvāt+vā) [of-them](teṣāṃ) [rasa](rasaḥ) [thus](iti) [tradition](smṛtiḥ)
+[by-that-coloring](tenoparaṃjitatvāt) [vā](vā) [their](teṣāṃ) [rasa](rasaḥ) [thus](iti) [remembered](smṛtiḥ)
 
 ## mukta-m0-p05-v106
-[with+favorable+giving](sa+cānukūla+dā) [of-the-two](catyoḥ) [seeing+touching+nature](darśana+sparśana+ātmakaḥ)
+[with-favorable-giving](sacānukūladā) [of-two](catyor) [sight-touch-nature](darśanasparśanātmakaḥ)
 
 ## mukta-m0-p05-v107
-[and+that](tat+ca) [twofold](dvidhā) [polity+science](nīti+śāstram) [of-bṛhaspati](bārhaspatyam) [and](ca) [of-bhṛgu](bhārgavam)
+[that](tad) [ca](ca) [two-fold](dvividhā) [niti-shastra](nītiśāstraṃ) [barhaspatya](bārhaspatyaṃ) [ca](ca) [bhargava](bhārgavam)
 
 ## mukta-m0-p05-v108
-[with-six+qualities](ṣaḍbhiḥ+guṇaiḥ) [with-powers+and](śaktibhiḥ+ca) [with-three+and+also](tisṛbhiḥ+ca+api) [with-accomplishments](siddhibhiḥ)
+[by-six-qualities](ṣaḍbhirguṇaiḥ) [by-powers](śaktibhiḥ) [three](tisṛbhiḥ) [ca](ca) [api](api) [by-accomplishments](siddhibhiḥ)
 
 ## mukta-m0-p05-v109
-[polity+science+this](nīti+śāstram+idam) [all](sarvaṃ) [wealth+prosperity+abundance+giving](vitta+saṃpat+samṛddhi+dam)
+[niti-shastra](nītiśāstram) [this](idaṃ) [all](sarvaṃ) [wealth-prosperity-increasing](vittasaṃpatsamṛddhidam)
 
 ## mukta-m0-p05-v110
-[third+human-goal+this](tṛtīya+puruṣa+arthaḥ+ayam) [own+and+bliss+nature](sva+ca+ānaṃda+svarūpakaḥ)
+[third-purushartha](tṛtīyapuruṣārthaḥ) [this](ayaṃ) [self-bliss](svacānanda) [own-form](svarūpakaḥ)
 
 ## mukta-m0-p05-v111
-[thus](iti) [of-eighteen+sciences](aṣṭādaśa+vidyānām) [purport](tātparyam) [properly+declared](samyak+īritam)
+[thus](iti) [eighteen-vidyas](aṣṭādaśavidyānāṃ) [purpose](tātparyaṃ) [well-spoken](samyagīritam)
 
 ## mukta-m0-p05-v112
-[everywhere](sarvatra) [in-scripture+liberation+is](śāstre+mokṣaḥ+asti) [its+form](tasya+rūpam) [separately](pṛthak) [separately](pṛthak)
+[everywhere](sarvatra) [in-shastras](śāstre) [moksha](mokṣaḥ) [asti](asti) [its](tasya) [form](rūpaṃ) [separate](pṛthak) [separate](pṛthak)
 
 ## mukta-m0-p05-v113
-[not+if](na+cet) [engagement](pravṛttiḥ) [by-what+would-be](kena+syāt) [of-each+doctrine+abiders](tat+tat+siddhāṃta+vartinām)
+[if-not](nocet) [activity](pravṛttiḥ) [by-whom](kena) [syāt](syāt) [that-that-siddhanta](tattatsiddhāṃta) [following](vartinām)
 
 ## mukta-m0-p05-v114
-[not+bliss+nature+because-of](an+ānaṃda+svarūpatvāt) [stone+state](śilā+avasthām) [mimicking](viḍaṃbhayan)
+[non-bliss](anānanda) [own-form](svarūpatvāt) [stone-state](śilāvasthān) [mocking](viḍaṃbhayan)
 
 ## mukta-m0-p05-v115
-[that+fault+from](tat+doṣāt) [own+wife+even](nija+yoṣā+api) [stone+nature](dṛṣat+bhāvam) [indeed+went](kila+agamat)
+[that](tad) [fault](doṣāt) [own-wife](nijayoṣā) [api](api) [stone-state](dṛṣadbhāvaṃ) [indeed](kila) [attained](āgamat)
 
 ## mukta-m0-p05-v116
-[that](saḥ) [indeed](eva) [liberation+not+other+is](mokṣaḥ+na+anyaḥ+asti) [suffering+form+devoid](duḥkha+ākāra+vivarjitaḥ)
+[he](saḥ) [eva](eva) [moksha](mokṣaḥ) [no-other](nānyaḥ) [asti](asti) [sorrow-form](duḥkhākāra) [devoid](vivarjitaḥ)
 
 ## mukta-m0-p05-v117
-[bliss+lord](ānaṃda+nātha) [linga+abiding](liṅga+stham) [having-taken-as-subject](adhikṛtya) [proceeds](pravartate)
+[bliss-lord](ānaṃdanātha) [linga-stham](liṃgastham) [adhikritya](adhikṛtya) [pravartate](pravartate)
 
 ## mukta-m0-p05-v118
-[thus](iti) [in-ananda+tantra](ānaṃda+tantre) [third](tṛtīyaḥ) [chapter](paṭalaḥ)
+[thus](iti) [ananda-tantra](ānaṃdataṃtre) [third](tṛtīyaḥ) [chapter](paṭalaḥ)
 
 ## mukta-m0-p05-v119
-[linga+bliss+consisting](liṅga+ānaṃda+mayaḥ) [who+this](yaḥ+ayam) [lord](īśvaraḥ) [taught](pratipāditaḥ)
+[linga-bliss-full](liṃgānaṃdamayaḥ) [yo](yo) [ayam](ayam) [ishvara](īśvaraḥ) [established](pratipāditaḥ)
 
 ## mukta-m0-p05-v120
-[some](kecit) [them](tān) [worship+indeed](pūjayanti+eva) [enjoyment+only+averse](bhoga+mātra+parāṅmukhān)
+[some](kecit) [them](tān) [worship](pūjayaṃti) [eva](eva) [bhoga-only](bhogamātra) [averse](parāṅmukhān)
 
 ## mukta-m0-p05-v121
-[others+also](anyān+api) [pleasure+attached](sukha+āsaktān) [excessively](ati) [place](saṃdadhate) [in-welfare](hite)
+[other](anyān) [api](api) [pleasure-attached](sukhāsaktān) [ati](ati) [saṃdadhate](saṃdadhate) [hite](hite)
 
 ## mukta-m0-p05-v122
-[foolish+conducts](mūrkha+pravṛttayaḥ) [some](kecit) [benefit+harm+averse](hita+ahita+parāṅmukhāḥ)
+[foolish](mūrkha) [activities](pravṛttayaḥ) [some](kecit) [benefit-harm](hitāhita) [averse](parāṅmukhāḥ)
 
 ## mukta-m0-p05-v123
-[destruction+indeed](vināśam+eva) [they-go](gacchaṃti) [reviling](niṃdantaḥ) [linga+lord](laiṅgam+īśvaram)
+[destruction](vināśam) [eva](eva) [go](gacchaṃti) [niṃdatolaiṃgam](niṃdatolaiṃgam) [ishvara](īśvaram)
 
 ## mukta-m0-p05-v124
-[not+by-stone+made](na+aśmanā+nirmitaṃ) [goddess](devī) [not+by-iron+not](na+ayasā+na) [and](ca) [by-wood](dārubhiḥ)
+[not-stone-made](nāśmanānirmitaṃ) [devi](devī) [not-iron](nāyasāna) [ca](ca) [not-wood](dārubhiḥ)
 
 ## mukta-m0-p05-v125
-[of-elements](dhātūnām) [and](ca) [own-form](sva+rūpam) [that](tat) [transformation](pariṇāmaḥ) [indeed](hi) [of-semen](retasaḥ)
+[of-elements](dhātūnāṃ) [ca](ca) [own-form](svarūpaṃ) [tat](tat) [transformation](pariṇāmaḥ) [hi](hi) [retasaḥ](retasaḥ)
