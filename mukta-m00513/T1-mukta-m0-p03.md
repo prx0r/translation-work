@@ -1,4 +1,14 @@
 # mukta-m00513 mukta-m0-p03
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
-Please provide the verse text for mukta-m00513 mukta-m0-p03 (labeled verses) so I can draft the T1 pada-glosses in the requested format.
+## mukta-m0-p03-v1
+[missing](verse-text-not-provided)
+
+## mukta-m0-p03-v2
+[missing](verse-text-not-provided)
+
+## mukta-m0-p03-v3
+[missing](verse-text-not-provided)
+
+## mukta-m0-p03-v4
+[missing](verse-text-not-provided)
