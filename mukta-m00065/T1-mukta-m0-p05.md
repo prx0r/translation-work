@@ -2,76 +2,52 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[gloss](ityeteṣāmabhāve) [gloss](tu) [gloss](rasendraṃ) [gloss](vajrasaṃyutam)
-
+iti+eteṣām+abhāve tu rasendram vajra+saṃyutam
 ## mukta-m0-p05-v102
-[gloss](gavyasarjayutaiścaiva) [gloss](lepyaṃ) [gloss](varṇakapuṣṭaye)
-
+gavya+sarja+yutaiḥ ca eva lepyam varṇaka+puṣṭaye
 ## mukta-m0-p05-v103
-[gloss](sadvārarkṣartuyuktenhi) [gloss](cārulagnasamanvite)
-
+sat+vāra+ṛkṣa+ṛtu+yuktena hi cāru+lagna+samanvite
 ## mukta-m0-p05-v104
-[gloss](divyāntarikṣabhaumāni) [gloss](śubhāśubhaphalāptaye)
-
+divya+antarikṣa+bhaumāni śubha+aśubha+phala+āptaye
 ## mukta-m0-p05-v105
-[gloss](ityādi) [gloss](śubhakṛddivyamato'śubhakaraṃ) [gloss](tvidam)
-
+ityādi śubha+kṛt+divyam atas aśubha+karam tu idam
 ## mukta-m0-p05-v106
-[gloss](digdāhastīvravātaśca) [gloss](candrasūryopamardanam)
-
+dig+dāhaḥ tīvra+vātaḥ ca candra+sūrya+upamardanam
 ## mukta-m0-p05-v107
-[gloss](vāsavṛkṣāgrasaṃsthāyi) [gloss](balibhuṅmadhurārutiḥ)
-
+vāsa+vṛkṣa+agra+saṃsthāyi bali+bhuk+madhura+ārutiḥ
 ## mukta-m0-p05-v108
-[gloss](pāṃśvasṛgvarṣaṇaṃ) [gloss](ghoramāntarikṣamaśobhanam)
-
+pāṃśu+asṛk+varṣaṇam ghoram āntarikṣam aśobhanam
 ## mukta-m0-p05-v109
-[gloss](dadhyakṣatayavā) [gloss](dūrvā) [gloss](dīpo) [gloss](gorocanā) [gloss](dhvajaḥ)
-
+dadhi+akṣata+yavāḥ dūrvā dīpaḥ gorocanā dhvajaḥ
 ## mukta-m0-p05-v110
-[gloss](govṛṣaśca) [gloss](kharo) [gloss](vājī) [gloss](bhasmākṣo) [gloss](bhūpatirdvipaḥ)
-
+go+vṛṣaḥ ca kharaḥ vājī bhasma+akṣaḥ bhūpatiḥ dvipaḥ
 ## mukta-m0-p05-v111
-[gloss](śivaḥ) [gloss](śivodakuṃbhasthaḥ) [gloss](kauśiko) [gloss](vāmataḥ) [gloss](śubhaḥ)
-
+śivaḥ śiva+uda+kuṃbha+sthaḥ kauśikaḥ vāmataḥ śubhaḥ
 ## mukta-m0-p05-v112
-[gloss](muktakeśaḥ) [gloss](parākṣepaḥ) [gloss](kṣāro'ṅgāraśca) [gloss](dāru) [gloss](ca)
-
+mukta+keśaḥ parākṣepaḥ kṣāraḥ aṅgāraḥ ca dāru ca
 ## mukta-m0-p05-v113
-[gloss](chinnāṅgo'locano) [gloss](rogī) [gloss](kapālī) [gloss](bhūprakampanaḥ)
-
+chinna+aṅgaḥ alocanaḥ rogī kapālī bhū+prakampanaḥ
 ## mukta-m0-p05-v114
-[gloss](kṣutkṣāmonmattakau) [gloss](tantuścauṣadhīṣaṇasañcayaḥ)
-
+kṣut+kṣāma+unmattakau tantuḥ ca auṣadhī+īṣaṇa+sañcayaḥ
 ## mukta-m0-p05-v115
-[gloss](pakṣārdhārdhaṃ) [gloss](tu) [gloss](saṃtyajya) [gloss](prasthānaṃ) [gloss](kriyate) [gloss](śubhe)
-
+pakṣa+ardha+ardham tu saṃtyajya prasthānam kriyate śubhe
 ## mukta-m0-p05-v116
-[gloss](vedase) [gloss](syādvite) [gloss](yātā) [gloss](tvagnidaṇḍānatikramāt)
-
+vedase syāt vite yātā tu agni+daṇḍa+anatikramāt
 ## mukta-m0-p05-v117
-[gloss](iṣṭādau) [gloss](śaṅkaraṃ) [gloss](śastaṃ) [gloss](prāgīśenduvanaṃ) [gloss](vrajet)
-
+iṣṭa+ādau śaṅkaram śastam prāg+īśa+indu+vanam vrajet
 ## mukta-m0-p05-v118
-[gloss](budhārkendusite) [gloss](jīve) [gloss](vārkṣe) [gloss](prāguttarasthite)
-
+budha+arka+indu+site jīve vārkṣe prāg+uttara+sthite
 ## mukta-m0-p05-v119
-[gloss](ekāntarāsu) [gloss](tārāsu) [gloss](śeṣe) [gloss](cāniṣṭakarmaṇi)
-
+eka+antarāsu tārāsu śeṣe ca aniṣṭa+karmaṇi
 ## mukta-m0-p05-v120
-[gloss](niṣadho) [gloss](nīlagandhākhyaḥ) [gloss](śaṅgīketurnagādhipāḥ)
-
+niṣadhaḥ nīla+gandha+ākhyaḥ śaṅgī ketuḥ naga+adhipāḥ
 ## mukta-m0-p05-v121
-[gloss](nandākhyo) [gloss](malayo) [gloss](vindhya) [gloss](ujjayanto'tha) [gloss](ṛkṣakaḥ)
-
+nanda+ākhyaḥ malayaḥ vindhyaḥ ujjayantaḥ atha ṛkṣakaḥ
 ## mukta-m0-p05-v122
-[gloss](yojanāni) [gloss](daśaiteṣāṃ) [gloss](girīṇāṃ) [gloss](nikaṭe) [gloss](vanam)
-
+yojanāni daśa eteṣām girīṇām nikaṭe vanam
 ## mukta-m0-p05-v123
-[gloss](etatkṣetrotthitā) [gloss](ye) [gloss](tu) [gloss](pāṣāṇāstaravaḥ) [gloss](śubhāḥ)
-
+etat+kṣetra+utthitāḥ ye tu pāṣāṇāḥ taravaḥ śubhāḥ
 ## mukta-m0-p05-v124
-[gloss](sācāryaḥ) [gloss](sādhakaḥ) [gloss](śilpijanaiḥ) [gloss](parivataḥ) [gloss](śubhaiḥ)
-
+sa+ācāryaḥ sādhakaḥ śilpi+janaiḥ parivataḥ śubhaiḥ
 ## mukta-m0-p05-v125
-[gloss](dhyātvādhaḥ) [gloss](prākṛtaṃ) [gloss](tattvaṃ) [gloss](śivatattvamayīṃ) [gloss](mahīm)
+dhyātvā adhaḥ prākṛtam tattvam śiva+tattva+mayīm mahīm
