@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p18-v426
-[anaṃga+śakti](anaṃgaśaktayaḥ) [aṣṭau](aṣṭau) [tu](tu) [pūjanīyā](pūjanīyā) [manīṣibhiḥ](manīṣibhiḥ)
+[ananga+powers](anaṃgaśaktayo) [eight](ṣṭau) [indeed](tu) [to-be-worshipped](pūjanīyā) [by-the-wise](manīṣibhiḥ)
 
 ## mukta-m0-p18-v427
-[anaṃga+madana+anaṃga](anaṃgamadanānaṃga) [madana+āturayā](madanāturayā) [saha](saha)
+[ananga+madana](anaṃgamadanā) [ananga](naṃga) [with-madanatura](madanāturayā) [with](saha)
 
 ## mukta-m0-p18-v428
-[anaṃga+mālinī](anaṃgamālinī) [ca](ca) [aṣṭau](aṣṭau) [pūjanīyā](pūjanīyā) [vidhānataḥ](vidhānataḥ)
+[ananga+malini](anaṃgamālinī) [and+eight](cāṣṭau) [to-be-worshipped](pūjanīyā) [according-to-rule](vidhānataḥ)
 
 ## mukta-m0-p18-v429
-[ānaṃda+cakra](ānaṃdacakram) [ānaṃda](ānaṃda) [kolāhala+vivarddhana](kolāhalavivarddhanam)
+[bliss+wheel](ānaṃdacakram) [bliss](ānaṃda) [uproar](kolāhala) [increasing](vivarddhanam)
 
 ## mukta-m0-p18-v430
-[taṭit+prabhā](taṭitprabhā) [samullāsa+piṃjara](samullāsapiṃjaraiḥ) [kāma+raśmi](kāmaraśmibhiḥ)
+[lightning+splendor](taṭitprabhā) [flashing](samullāsa) [with-tawny](piṃjaraiḥ) [with-desire+rays](kāmaraśmibhiḥ)
 
 ## mukta-m0-p18-v431
-[anaṃga+śakti](anaṃgaśakti) [saṃkṣobha](saṃkṣobhāṃ) [nāḍībhyaḥ+galita](nāḍībhyogalitaṃ) [nava](navam)
+[ananga+power](anaṃgaśakti) [agitation](saṃkṣobhāṃ) [from-nadis](nāḍībhyo) [flowed+new](galitaṃ navam)
 
 ## mukta-m0-p18-v432
-[śṛṃgāra+vāhinī+pūra](śṛṃgāravāhinīpūra) [pūrṇa+rāgā](pūrṇarāgāṃ) [kura+aruṇa](kurāruṇam)
+[erotic-fluid](śṛṃgāra) [stream+flood](vāhinīpūra) [full+passion](pūrṇarāgāṃ) [kura+red](kurāruṇam)
 
 ## mukta-m0-p18-v433
-[manmatha+drava+saṃdoha](manmathadrava saṃdoha) [juṣṭa](juṣṭam) [artha+prabhedana](arthaprabhedanaiḥ)
+[love-god+fluid](manmathadrava) [mass](saṃdoha) [endowed-with](juṣṭam) [by-meaning+distinctions](arthaprabhedanaiḥ)
 
 ## mukta-m0-p18-v434
-[ka](keyaṃ) [caṃdra+kalā](caṃdrakalā) [nāma](nāma) [kutra](kutra) [tiṣṭhati](tiṣṭhati) [śaṃkara](śaṃkara)
+[who](ke) [this](yaṃ) [moon+digit+named](caṃdrakalānāma) [where](kutra) [stands](tiṣṭhati) [O-shankara](śaṃkara)
 
 ## mukta-m0-p18-v435
-[śṛṇu](śṛṇu) [kāma+kalā](kāmakalā) [nāma](nāma) [nāḍī+bhoga+ambu+vāhinī](nāḍībhogāṃbuvāhinī)
+[listen](śṛṇu) [desire+digit+named](kāmakalānāma) [nadi](nāḍī) [enjoyment+water+bearing](bhogāṃbuvāhinī)
 
 ## mukta-m0-p18-v436
-[nāḍī+cakra](nāḍīcakraṃ) [samasta](samastaṃ) [ca](ca) [tayā](tayā) [vyāpta](vyāptaṃ) [varānane](varānane)
+[nadi+wheel](nāḍīcakraṃ) [entire](samastaṃ) [and](ca) [by-that](tayā) [pervaded](vyāptaṃ) [O-fair-faced-one](varānane)
 
 ## mukta-m0-p18-v437
-[kāścit](kāścid) [ānaṃda+vāhinī](ānaṃdavāhinya) [eka](eka) [eva](eva) [amala+vāhinī](amalavāhinī)
+[some](kāścid) [bliss+bearing](ānaṃdavāhinya) [one+alone](ekaiva) [impurity+bearing](malavāhinī)
 
 ## mukta-m0-p18-v438
-[aṣṭau](aṣṭau) [bhoga+ambu+vāhinī](bhogāṃbuvāhinyaḥ) [tāsu](tāsu) [caṃdra+kalā](caṃdrakalā) [parā](parā)
+[eight](aṣṭau) [enjoyment+water+bearing](bhogāṃbuvāhinyaḥ) [among-them](tāsu) [moon+digit](caṃdrakalā) [supreme](parā)
 
 ## mukta-m0-p18-v439
-[caṃdra+rekhā](caṃdrarekhā) [caṃdra+vatī](caṃdravatī) [tathā](tathā) [caṃdra+mahodayā](caṃdramahodayā)
+[moon+line](caṃdrarekhā) [moon+possessing](caṃdravatī) [likewise](tathā) [moon+great+rising](caṃdramahodayā)
 
 ## mukta-m0-p18-v440
-[etāḥ](etābhogāṃbuvāhinya) [bhoga+ambu+vāhinī](bhogāṃbuvāhinya) [sva+aṃśaiḥ](svāṃśaiḥ) [caṃdra+kalā+āśritāḥ](caṃdrakalāśritāḥ)
+[these](etā) [enjoyment+water+bearing](bhogāṃbuvāhinya) [by-own+parts](svāṃśaiś) [moon+digit+dependent](caṃdrakalāśritāḥ)
 
 ## mukta-m0-p18-v441
-[pradhāna+bhūtā](pradhānabhūtā) [vilasat](vilasad) [vidyut+dāma](vidyuddāma) [sama+prabhā](samaprabhā)
+[principal+become](pradhānabhūtā) [shining](vilasad) [lightning+garland](vidyuddāma) [equal+splendor](samaprabhā)
 
 ## mukta-m0-p18-v442
-[sarva+nāḍī+mūla+bhūta](sarvanāḍīmūlabhūtaṃ) [nābhi+cakra](nābhicakraṃ) [samāśritā](samāśritā)
+[all+nadi](sarvanāḍī) [root+become](mūlabhūtaṃ) [navel+wheel](nābhicakraṃ) [resorted-to](samāśritā)
 
 ## mukta-m0-p18-v443
-[tat](tanmukhot) [mukha+udghāṭana](mukhot ghāṭanaṃ) [loke](loke) [durlabha](durlabhaṃ) [parameśvari](parameśvari)
+[its+mouth](tanmukhot) [opening](ghāṭanaṃ) [in-world](loke) [hard-to-obtain](durlabhaṃ) [O-supreme-goddess](parameśvari)
 
 ## mukta-m0-p18-v444
-[dvi+trāṇām](dvitrāṇāmeva) [eva](eva) [jāyeta](jāyeta) [sahasreṣu](sahasreṣvathakauliṣu) [atha](atha) [kauliṣu](kauliṣu)
+[of-two-or-three](dvitrāṇām) [alone](eva) [may-arise](jāyeta) [among-thousands](sahasreṣv) [then](atha) [among-kaulas](kauliṣu)
 
 ## mukta-m0-p18-v445
-[yasya](yasya) [liṃga+īśvara+āseka](liṃgesvarāseka) [sakṛt](sakṛdvāpīhajanmani) [vā](vā) [api](api) [iha](iha) [janmani](janmani)
+[of-whom](yasya) [in-linga](liṃge) [lord+sprinkling](svarāseka) [once+even](sakṛdvāpi) [in-this+birth](ihajanmani)
 
 ## mukta-m0-p18-v446
-[anirvācyasya](anirvācyasya) [nirvāṇa](nirvāṇa) [padavī](padavīnadaviyasī) [nadaviyasī](nadaviyasī)
+[of-indescribable](anirvācyasya) [liberation](nirvāṇa) [path](padavī) [not+farther](nadaviyasī)
 
 ## mukta-m0-p18-v447
-[samaya](samayasya) [parijñānāt](parijñānāt) [upacāra](upacārasya) [kalpanāt](kalpanāt)
+[of-convention](samayasya) [from-full-knowledge](parijñānād) [of-ritual](upacārasya) [from-fashioning](kalpanāt)
 
 ## mukta-m0-p18-v448
-[kadācit](kadācit) [kvacid](kvacid) [unmeṣa](unmeṣaṃ) [mukha+udghāṭana+lakṣaṇa](mukhodghāṭanalakṣaṇam)
+[sometimes](kadācit) [somewhere](kvacid) [manifestation](unmeṣaṃ) [mouth+opening+characterized](mukhodghāṭanalakṣaṇam)
 
 ## mukta-m0-p18-v449
-[tat+artha](tadarthānyevaśāstrāṇi) [eva](eva) [śāstrāṇi](śāstrāṇi) [tat+artha](tadarthāśca) [ca](ca) [pravṛttayaḥ](pravṛttayaḥ)
+[for-that+purpose+alone](tadarthānyeva) [scriptures](śāstrāṇi) [for-that+purpose](tadarthāś) [and](ca) [activities](pravṛttayaḥ)
 
 ## mukta-m0-p18-v450
-[tasmāt](tasmāccaṃdrakalānāḍyāṃ) [caṃdra+kalā+nāḍī](caṃdrakalānāḍyāṃ) [bhoga+amṛta+mahodadhi](bhogāmṛtamahodadhim)
+[therefore](tasmāc) [in-moon+digit+nadi](caṃdrakalānāḍyāṃ) [enjoyment+nectar](bhogāmṛta) [great+ocean](mahodadhim)
