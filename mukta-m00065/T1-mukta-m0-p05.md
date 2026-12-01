@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[thus-of-these](ityeteṣāmabhāve) [but](tu) [mercury](rasendraṃ) [diamond-joined](vajrasaṃyutam)
+[gloss](ityeteṣāmabhāve) [gloss](tu) [gloss](rasendraṃ) [gloss](vajrasaṃyutam)
 
 ## mukta-m0-p05-v102
-[cow-resin-joined](gavyasarjayutaiḥ) [ca](ca) [eva](eva) [plaster](lepyaṃ) [color-nourishment](varṇakapuṣṭaye)
+[gloss](gavyasarjayutaiścaiva) [gloss](lepyaṃ) [gloss](varṇakapuṣṭaye)
 
 ## mukta-m0-p05-v103
-[good-door-constellation-season-joined](sadvārarkṣartuyuktena) [hi](hi) [beautiful-adhering-endowed](cārulagnasamanvite)
+[gloss](sadvārarkṣartuyuktenhi) [gloss](cārulagnasamanvite)
 
 ## mukta-m0-p05-v104
-[divine-sky-earthly](divyāntarikṣabhaumāni) [auspicious-inauspicious-fruit-obtaining](śubhāśubhaphalāptaye)
+[gloss](divyāntarikṣabhaumāni) [gloss](śubhāśubhaphalāptaye)
 
 ## mukta-m0-p05-v105
-[etc](ityādi) [auspicious-doing-divine](śubhakṛddivyam) [thus](ataḥ) [inauspicious-doing](aśubhakaraṃ) [but-this](tvidam)
+[gloss](ityādi) [gloss](śubhakṛddivyamato'śubhakaraṃ) [gloss](tvidam)
 
 ## mukta-m0-p05-v106
-[direction-burning](digdāhaḥ) [fierce-wind](tīvravātaḥ) [ca](ca) [moon-sun-eclipse](candrasūryopamardanam)
+[gloss](digdāhastīvravātaśca) [gloss](candrasūryopamardanam)
 
 ## mukta-m0-p05-v107
-[indra-tree-top-standing](vāsavṛkṣāgrasaṃsthāyi) [offering-eater-sweet-cry](balibhuṅmadhurārutiḥ)
+[gloss](vāsavṛkṣāgrasaṃsthāyi) [gloss](balibhuṅmadhurārutiḥ)
 
 ## mukta-m0-p05-v108
-[dust-blood-raining](pāṃśvasṛgvarṣaṇaṃ) [terrible](ghoram) [sky-unbeautiful](āntarikṣamaśobhanam)
+[gloss](pāṃśvasṛgvarṣaṇaṃ) [gloss](ghoramāntarikṣamaśobhanam)
 
 ## mukta-m0-p05-v109
-[curd-akṣata-barley](dadhyakṣatayavāḥ) [dūrvā](dūrvā) [lamp](dīpaḥ) [cow-bile](gorocanā) [banner](dhvajaḥ)
+[gloss](dadhyakṣatayavā) [gloss](dūrvā) [gloss](dīpo) [gloss](gorocanā) [gloss](dhvajaḥ)
 
 ## mukta-m0-p05-v110
-[cow-bull](govṛṣaḥ) [ca](ca) [donkey](kharaḥ) [horse](vājī) [ash-eyed](bhasmākṣaḥ) [king](bhūpatiḥ) [elephant](dvipaḥ)
+[gloss](govṛṣaśca) [gloss](kharo) [gloss](vājī) [gloss](bhasmākṣo) [gloss](bhūpatirdvipaḥ)
 
 ## mukta-m0-p05-v111
-[śiva](śivaḥ) [śiva-water-pot-seated](śivodakuṃbhasthaḥ) [kuśika](kauśikaḥ) [left](vāmataḥ) [auspicious](śubhaḥ)
+[gloss](śivaḥ) [gloss](śivodakuṃbhasthaḥ) [gloss](kauśiko) [gloss](vāmataḥ) [gloss](śubhaḥ)
 
 ## mukta-m0-p05-v112
-[loose-haired](muktakeśaḥ) [throwing](parākṣepaḥ) [alkali](kṣāraḥ) [charcoal](aṅgāraḥ) [ca](ca) [wood](dāru) [ca](ca)
+[gloss](muktakeśaḥ) [gloss](parākṣepaḥ) [gloss](kṣāro'ṅgāraśca) [gloss](dāru) [gloss](ca)
 
 ## mukta-m0-p05-v113
-[cut-limbed](chinnāṅgaḥ) [eyeless](alocanaḥ) [diseased](rogī) [skull-bearer](kapālī) [earth-trembling](bhūprakampanaḥ)
+[gloss](chinnāṅgo'locano) [gloss](rogī) [gloss](kapālī) [gloss](bhūprakampanaḥ)
 
 ## mukta-m0-p05-v114
-[hunger-thirst-mad](kṣutkṣāmonmattakau) [thread](tantuḥ) [ca](ca) [herb-collection](oṣadhīṣaṇasañcayaḥ)
+[gloss](kṣutkṣāmonmattakau) [gloss](tantuścauṣadhīṣaṇasañcayaḥ)
 
 ## mukta-m0-p05-v115
-[half-fortnight](pakṣārdhārdham) [tu](tu) [abandoning](saṃtyajya) [departure](prasthānaṃ) [is-done](kriyate) [auspicious](śubhe)
+[gloss](pakṣārdhārdhaṃ) [gloss](tu) [gloss](saṃtyajya) [gloss](prasthānaṃ) [gloss](kriyate) [gloss](śubhe)
 
 ## mukta-m0-p05-v116
-[veda](vedase) [syāt](syāt) [vite](vite) [yātā](yātā) [tu](tu) [fire-staff-transgression](agnidaṇḍānatikramāt)
+[gloss](vedase) [gloss](syādvite) [gloss](yātā) [gloss](tvagnidaṇḍānatikramāt)
 
 ## mukta-m0-p05-v117
-[desired-beginning](iṣṭādau) [śaṅkara](śaṅkaraṃ) [auspicious](śastaṃ) [east-indu-forest](prāgīśenduvanaṃ) [would-go](vrajet)
+[gloss](iṣṭādau) [gloss](śaṅkaraṃ) [gloss](śastaṃ) [gloss](prāgīśenduvanaṃ) [gloss](vrajet)
 
 ## mukta-m0-p05-v118
-[mercury-sun-moon-venus](budhārkendusite) [jupiter](jīve) [tree](vārkṣe) [east-north-standing](prāguttarasthite)
+[gloss](budhārkendusite) [gloss](jīve) [gloss](vārkṣe) [gloss](prāguttarasthite)
 
 ## mukta-m0-p05-v119
-[one-interval](ekāntarāsu) [stars](tārāsu) [remainder](śeṣe) [ca](ca) [inauspicious-action](aniṣṭakarmaṇi)
+[gloss](ekāntarāsu) [gloss](tārāsu) [gloss](śeṣe) [gloss](cāniṣṭakarmaṇi)
 
 ## mukta-m0-p05-v120
-[niṣadha](niṣadhaḥ) [blue-sandal-named](nīlagandhākhyaḥ) [śaṅgī](śaṅgī) [ketu](ketuḥ) [mountain-lords](nagādhipāḥ)
+[gloss](niṣadho) [gloss](nīlagandhākhyaḥ) [gloss](śaṅgīketurnagādhipāḥ)
 
 ## mukta-m0-p05-v121
-[nanda-named](nandākhyaḥ) [malaya](malayaḥ) [vindhya](vindhyaḥ) [ujjayanta](ujjayantaḥ) [atha](atha) [ṛkṣaka](ṛkṣakaḥ)
+[gloss](nandākhyo) [gloss](malayo) [gloss](vindhya) [gloss](ujjayanto'tha) [gloss](ṛkṣakaḥ)
 
 ## mukta-m0-p05-v122
-[yojanas](yojanāni) [ten](daśa) [of-these](eteṣāṃ) [mountains](girīṇāṃ) [near](nikaṭe) [forest](vanam)
+[gloss](yojanāni) [gloss](daśaiteṣāṃ) [gloss](girīṇāṃ) [gloss](nikaṭe) [gloss](vanam)
 
 ## mukta-m0-p05-v123
-[this-field-born](etatkṣetrotthitāḥ) [ye](ye) [tu](tu) [stones-trees](pāṣāṇāstaravaḥ) [auspicious](śubhāḥ)
+[gloss](etatkṣetrotthitā) [gloss](ye) [gloss](tu) [gloss](pāṣāṇāstaravaḥ) [gloss](śubhāḥ)
 
 ## mukta-m0-p05-v124
-[with-teacher](sācāryaḥ) [accomplisher](sādhakaḥ) [artisan-people](śilpijanaiḥ) [surrounded](parivataḥ) [auspicious](śubhaiḥ)
+[gloss](sācāryaḥ) [gloss](sādhakaḥ) [gloss](śilpijanaiḥ) [gloss](parivataḥ) [gloss](śubhaiḥ)
 
 ## mukta-m0-p05-v125
-[meditating-below](dhyātvādhaḥ) [natural](prākṛtaṃ) [principle](tattvaṃ) [śiva-principle-filled](śivatattvamayīṃ) [earth](mahīm)
+[gloss](dhyātvādhaḥ) [gloss](prākṛtaṃ) [gloss](tattvaṃ) [gloss](śivatattvamayīṃ) [gloss](mahīm)
