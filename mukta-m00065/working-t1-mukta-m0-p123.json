@@ -32,7 +32,7 @@
 },
 {
 "surface": "pavitrakam",
-"quick_gloss": "purificatory-substance"
+"quick_gloss": "sacred-thread"
 }
 ]
 },
@@ -48,7 +48,7 @@
 "quick_gloss": "śiva"
 },
 {
-"surface": "nivedayet",
+"surface": "nivedayen",
 "quick_gloss": "should-offer"
 },
 {
@@ -74,7 +74,7 @@
 "tokens": [
 {
 "surface": "prātaḥ",
-"quick_gloss": "in-morning"
+"quick_gloss": "morning"
 },
 {
 "surface": "snātaḥ",
@@ -115,7 +115,7 @@
 },
 {
 "surface": "madhuraiḥ",
-"quick_gloss": "sweet-substances"
+"quick_gloss": "sweet-things"
 },
 {
 "surface": "snānaṃ",
@@ -181,7 +181,7 @@
 },
 {
 "surface": "veśma",
-"quick_gloss": "dwelling"
+"quick_gloss": "house"
 },
 {
 "surface": "ghaṭācāmarabhūṣaṇaiḥ",
@@ -201,8 +201,12 @@
 "quick_gloss": "with-banana-mango-garlands"
 },
 {
-"surface": "jātabījasarocakaiḥ",
-"quick_gloss": "born-seed-fragrant"
+"surface": "jātabīja",
+"quick_gloss": "born-seed"
+},
+{
+"surface": "sarocakaiḥ",
+"quick_gloss": "with-savor"
 }
 ]
 },
@@ -219,7 +223,7 @@
 },
 {
 "surface": "kalaiḥ",
-"quick_gloss": "sweet"
+"quick_gloss": "gentle"
 },
 {
 "surface": "vādyaiḥ",
@@ -227,14 +231,10 @@
 },
 {
 "surface": "nayed",
-"quick_gloss": "should-lead"
+"quick_gloss": "should-spend-night"
 },
 {
 "surface": "rātriṃ",
-"quick_gloss": "night"
-},
-{
-"surface": "mahotsavaiḥ",
 "quick_gloss": "with-great-festivals"
 }
 ]
@@ -297,8 +297,12 @@
 "quick_gloss": "false-speech-on-bed"
 },
 {
-"surface": "strīyātrāmiṣavarjakaḥ",
-"quick_gloss": "women-travel-meat-avoider"
+"surface": "strīyātrā",
+"quick_gloss": "woman-travel"
+},
+{
+"surface": "miṣavarjakaḥ",
+"quick_gloss": "meat-avoider"
 }
 ]
 },
@@ -327,14 +331,10 @@
 },
 {
 "surface": "pavitraṃ",
-"quick_gloss": "purificatory-thread"
+"quick_gloss": "sacred-thread"
 },
 {
 "surface": "ca",
-"quick_gloss": "and"
-},
-{
-"surface": "visarjayet",
 "quick_gloss": "should-release"
 }
 ]
@@ -352,11 +352,11 @@
 },
 {
 "surface": "kṣipet",
-"quick_gloss": "should-cast"
+"quick_gloss": "should-throw"
 },
 {
 "surface": "pavitrāṇi",
-"quick_gloss": "purificatory-threads"
+"quick_gloss": "sacred-threads"
 },
 {
 "surface": "śivāgnau",
@@ -384,7 +384,7 @@
 "quick_gloss": "becomes"
 },
 {
-"surface": "prāyaścityadhogāmī",
+"surface": "prāyaścittyadhogāmī",
 "quick_gloss": "expiation-descending"
 },
 {
@@ -397,7 +397,7 @@
 },
 {
 "surface": "koṭiśaḥ",
-"quick_gloss": "million-fold"
+"quick_gloss": "ten-million"
 }
 ]
 },
@@ -410,11 +410,11 @@
 "tokens": [
 {
 "surface": "tāmraliṅgārcanādarkaḥ",
-"quick_gloss": "copper-linga-worship-darkness"
+"quick_gloss": "copper-liṅga-worship-sun"
 },
 {
 "surface": "piśācaḥ",
-"quick_gloss": "demon"
+"quick_gloss": "goblin"
 },
 {
 "surface": "vaṃśasambhavāt",
@@ -435,7 +435,7 @@
 },
 {
 "surface": "dguhyakāḥ",
-"quick_gloss": "goblins"
+"quick_gloss": "yakṣas"
 },
 {
 "surface": "sarve",
@@ -468,19 +468,15 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "ca"
 },
 {
 "surface": "indranīlāt",
 "quick_gloss": "from-sapphire"
 },
 {
-"surface": "arcana",
-"quick_gloss": "worship"
-},
-{
 "surface": "hariḥ",
-"quick_gloss": "hari"
+"quick_gloss": "viṣṇu"
 }
 ]
 },
@@ -496,20 +492,16 @@
 "quick_gloss": "from-coral"
 },
 {
-"surface": "arcana",
-"quick_gloss": "worship"
-},
-{
 "surface": "nāgāḥ",
 "quick_gloss": "serpents"
 },
 {
 "surface": "śukraḥ",
-"quick_gloss": "śukra"
+"quick_gloss": "mercury"
 },
 {
 "surface": "kārketanāt",
-"quick_gloss": "from-cat's-eye"
+"quick_gloss": "from-crystal"
 },
 {
 "surface": "sadā",
@@ -525,15 +517,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "paulastyaḥ",
+"surface": "paulastyo",
 "quick_gloss": "paulastya"
 },
 {
 "surface": "jīvajātibhyaḥ",
-"quick_gloss": "from-jīva-class"
+"quick_gloss": "from-jīva-species"
 },
 {
-"surface": "aṣṭai",
+"surface": "aṣṭaiḥ",
 "quick_gloss": "eight"
 },
 {
@@ -583,16 +575,12 @@
 "quick_gloss": "kūrma-kuśi"
 },
 {
-"surface": "kasi",
+"surface": "kasabhūtāt",
 "quick_gloss": "from-kasi"
 },
 {
-"surface": "kasabhūtāt",
-"quick_gloss": "from-kasa-birth"
-},
-{
 "surface": "vāsukinayināyakaḥ",
-"quick_gloss": "vāsuki-nayināyaka"
+"quick_gloss": "vāsuki-nāyaka"
 }
 ]
 },
@@ -605,7 +593,7 @@
 "tokens": [
 {
 "surface": "liṅgasaṃsthāpanārcanāt",
-"quick_gloss": "from-linga-establishment-worship"
+"quick_gloss": "from-liṅga-installation-worship"
 }
 ]
 },
@@ -631,7 +619,7 @@
 "tokens": [
 {
 "surface": "nānāphalotthaliṅgāni",
-"quick_gloss": "various-fruit-born-lingas"
+"quick_gloss": "various-fruit-born-liṅgas"
 },
 {
 "surface": "vidhinā",
@@ -643,7 +631,7 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "ca"
 }
 ]
 },
@@ -664,14 +652,14 @@
 },
 {
 "surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "ca"
 },
 {
-"surface": "śacīśaḥ",
+"surface": "śacīśo",
 "quick_gloss": "śacī-lord"
 },
 {
-"surface": "lavaṇaḥ",
+"surface": "lavaṇo",
 "quick_gloss": "from-salt"
 },
 {
