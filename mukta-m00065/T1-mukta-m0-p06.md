@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p06-v126
-diśaḥ[directions] virecya[purifying] ca[and] astreṇa[by+weapon] vighna-nāśāya[for+obstacle-destruction] daiśikaḥ[guide]
+[directions](diśo) [purifying](virecya) [by-weapon](cāstreṇa) [for-obstacle-destruction](vighnanāśāya) [teacher](daiśikaḥ)
 
 ## mukta-m0-p06-v127
-mantrarakṣāvidhi[mantra-protection-rite] kṛtvā[doing] saṃjapa[recite] niṣṭadevatām[devoted-deity]
+[mantra-protection-rite](mantrarakṣāvidhi) [having-done](kṛtvā) [chant](saṃjapa) [chosen-deity](niṣṭadevatām)
 
 ## mukta-m0-p06-v128
-iti[thus] lakṣaṇasamuccaye[in+characteristic+collection] liṅgadravyanirṇayavanapraveśaḥ[linga+substance+determination+forest+entry] nāma[named] prathamo+vidhiḥ[first+rite]
+[thus](iti) [in-mark-compendium](lakṣaṇasamuccaye) [liṅga-substance-determination-forest-entry](liṅgadravyanirṇayavanapraveśo) [named](nāma) [first-rite](prathamovidhiḥ)
 
 ## mukta-m0-p06-v129
-svarūpam[true-form] kathyate[is-told] samyak[properly] iṣṭa+aniṣṭa[desirable+undesirable] ca[and] karmaṇi[in+actions]
+[true-nature](svarūpaṃ) [is-described](kathyate) [properly](samyak) [desired](iṣṭa) [and](ca) [undesired](aniṣṭa) [in-action](karmaṇi)
 
 ## mukta-m0-p06-v130
-dhīraḥ[steadfast] śāstrārtha-kārī[scripture-meaning-doer] ca[and] kartā[agent] yaḥ[who] sātvikaḥ[sattvic] varaḥ[best]
+[steadfast](dhīraḥ) [scripture-meaning-doer](śāstrārthakārī) [and](ca) [agent](kartā) [who](yaḥ) [sattvic](sātvikaḥ) [best](varaḥ)
 
 ## mukta-m0-p06-v131
-nāstikaḥ[atheist] tārkikaḥ[logician] krūraḥ[cruel] kartā[agent] yaḥ[who] tāmasaḥ[tamasic] adhamaḥ[lowest]
+[atheist](nāstikaḥ) [logician](tārkikaḥ) [cruel](krūraḥ) [agent](kartā) [who](yaḥ) [tamasic](tāmasaḥ) [worst](adhamaḥ)
 
 ## mukta-m0-p06-v132
-tasmāt[therefore] te[those] guravaḥ[gurus] anveṣyāḥ[to-be-sought] ye[who] tacchāstreṣu[in+those+scriptures] bhāṣitāḥ[spoken]
+[therefore](tasmāt) [those](te) [teachers](guravaḥ) [to-be-sought](anveṣyāḥ) [who](ye) [in-those-scriptures](tacchāstreṣu) [spoken](bhāṣitāḥ)
 
 ## mukta-m0-p06-v133
-antarvedīpratiṣṭhānaśrāvastyāḥ[antarvedi+installation+sravasti] guravaḥ[gurus] varāḥ[best]
+[of-antarvedi-pratishthana-shravasti](antarvedīpratiṣṭhānaśrāvastyā) [teachers](guravo) [best](varāḥ)
 
 ## mukta-m0-p06-v134
-āṅgāḥ[anga-born] jāṭodbhavāḥ[jata-born] ca[and] iti[thus] sapta[seven] ete[these] madhyamāḥ[middle] smṛtāḥ[remembered]
+[angas](āṅgā) [born-in-jata](jāṭodbhavāḥ) [and-so-on](ceti) [these-seven](saptaite) [middle](madhyamāḥ) [remembered](smṛtāḥ)
 
 ## mukta-m0-p06-v135
-vīrajāḥ[viraja] drāviḍāḥ[dravida] pauṇḍrāḥ[paundra] aṣṭa[eight] ete[these] guravaḥ[gurus] adhamāḥ[low]
+[virajas](vīrajā) [dravidas-and-paundras](drāviḍāpauṇḍrāḥ) [these-eight](tvaṣṭaite) [teachers](guravo) [worst](adhamāḥ)
 
 ## mukta-m0-p06-v136
-vāṅgāḥ[vanga] gāndhārāḥ[gandhara] pauliṅgāḥ[paulinga] ete[these] saptāntyajāḥ[seven+antyaja] matāḥ[considered]
+[vangas-gandharas-paulingas](vāṅgagāndhārapauliṅgā) [these](ete) [seven-outcastes](saptāntyajā) [considered](matāḥ)
 
 ## mukta-m0-p06-v137
-saurāṣṭrāḥ[saurashtra] devarāṣṭrāḥ[devarashtra] ca[and] aṣṭa[eight] ete[these] ninditāḥ[condemned] bhṛśam[greatly]
+[saurashtras](saurāṣṭrā) [devarashtras](devarāṣṭrāḥ) [and](ca) [these-eight](aṣṭaite) [condemned](ninditā) [strongly](bhṛśam)
 
 ## mukta-m0-p06-v138
-adhamādyāḥ[low-etc] śubhe[in+auspicious] neṣṭāḥ[not-desired] āryāvarte[in+aryavarta] hi[indeed] doṣadāḥ[fault-giving]
+[worst-etc](adhamādyāḥ) [in-auspicious](śubhe) [not-desired](neṣṭā) [in-aryavarta](āryāvarte) [indeed](hi) [fault-giving](doṣadāḥ)
 
 ## mukta-m0-p06-v139
-yaḥ[which] deśaḥ[region] madhyabhāgaḥ[middle-part] syāt[is] āryāvartaḥ[aryavarta] sa[that] kīrtitaḥ[praised]
+[which](yo) [region](deśo) [middle-part](madhyabhāgaḥ) [may-be](syāt) [aryavarta](āryāvartaḥ) [that](sa) [celebrated](kīrtitaḥ)
 
 ## mukta-m0-p06-v140
-gotra-gocara-saṃyuktāḥ[gotra+range+endowed] samaya-ādi-yukta-lakṣaṇāḥ[convention+etc+endowed+marks]
+[joined-with-gotra-and-pasture](gotragocarasaṃyuktāḥ) [marked-by-covenant-etc](samayādyuktalakṣaṇāḥ)
 
 ## mukta-m0-p06-v141
-dīkṣā-guṇena-saṃpūrṇām[initiation+quality+filled] ye[who] jānanti[know] atha[then] saṃhitām[collection]
+[complete-with-initiation-qualities](dīkṣāguṇenasaṃpūrṇāṃ) [who](ye) [know](jānanti) [then](atha) [collection](saṃhitām)
 
 ## mukta-m0-p06-v142
-bhāryāvartodbhavāḥ[bharyavarta-born] śaivāḥ[shaivas] sarva-lakṣaṇa-lakṣitāḥ[all+marks+marked]
+[born-in-bharyavarta](bhāryāvartodbhavāḥ) [shaivas](śaivāḥ) [marked-by-all-marks](sarvalakṣaṇalakṣitāḥ)
 
 ## mukta-m0-p06-v143
-pīṭha-dhāma-ādi-kuṇḍa-jñāḥ[seat+abode+etc+kunda+knowers] pratiṣṭhā-sthāna-vedakāḥ[installation+place+knowers]
+[knowers-of-pitha-abode-etc-kunda](pīṭhadhāmādikuṇḍajñāḥ) [knowers-of-installation-place](pratiṣṭhāsthānavedakāḥ)
 
 ## mukta-m0-p06-v144
-lobha-moha-parityaktāḥ[greed+delusion+abandoned] śāntāḥ[peaceful] dāntāḥ[controlled] vimatsarāḥ[non-envious]
+[abandoned-greed-and-delusion](lobhamohaparityaktāḥ) [peaceful](śāntā) [self-controlled](dāntā) [free-from-envy](vimatsarāḥ)
 
 ## mukta-m0-p06-v145
-sātvikāḥ[sattvic] nipuṇāḥ[skillful] dakṣāḥ[capable] pañca-śrauta-artha-vedakāḥ[five+shrauta+meaning+knowers]
+[sattvic](sātvikā) [skillful](nipuṇā) [capable](dakṣāḥ) [knowers-of-five-shruti-meanings](pañcaśrautārthavedakāḥ)
 
 ## mukta-m0-p06-v146
-dṛḍha-vratāḥ[firm+vow] a-jana-drohī[non-harming] satya-vāk[truth-speaking] bhūta-vatsalāḥ[beings-loving]
+[firm-vowed-truthful-speech-devoted-to-beings](dṛḍhavratājanadrohisatyavāgbhūtavatsalāḥ)
 
 ## mukta-m0-p06-v147
-dīkṣitāḥ[initiated] śiva-śāstre[in+shiva+scripture] asmin[in+this] catvāraḥ[four] brāhmaṇa-ādayaḥ[brahmana+etc]
+[initiated](dīkṣitāḥ) [in-shaiva-scripture](śivaśāstre) [herein](smiṃś) [four](catvāro) [brahmins-etc](brāhmaṇādayaḥ)
 
 ## mukta-m0-p06-v148
-yojitaḥ[joined] śiva-tattve[in+shiva+principle] yaḥ[who] śiva-rūpam[shiva-form] avāptavān[obtained]
+[joined](yojitaḥ) [in-shiva-principle](śivatattve) [who](yaḥ) [shiva-form](śivarūpam) [obtained](avāptavān)
 
 ## mukta-m0-p06-v149
-śūdra-ādīnām[of+shudra+etc] tathā[likewise] mantraiḥ[by+mantras] yuktānām[joined] śreṣṭhatā[superiority] bhavet[becomes]
+[of-shudras-etc](śūdrādīnāṃ) [thus](tathā) [by-mantras](mantraiḥ) [joined](yuktānāṃ) [superiority](śreṣṭhatā) [may-be](bhavet)
 
 ## mukta-m0-p06-v150
-tathaiva[likewise] mantra-saṃyogāt[by+mantra+union] cāturvarṇaḥ[four-varna] śivī[shiva] bhavet[becomes]
+[likewise](tathaiva) [by-mantra-union](mantrasaṃyogāt) [four-varnas](cāturvarṇaḥ) [shaiva](śivī) [may-be](bhavet)
