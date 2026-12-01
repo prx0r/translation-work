@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-[with+seventeen+parts](sasaptadaśabhiścāṃśaiḥ) [circumference](paridhiḥ) [should-be](syāt) [in-equal-divisions](samāṃśake)
+[with-seventeen](sasaptadaśabhiḥ) [and-parts](cāṃśaiḥ) [circumference](paridhiḥ) [should-be](syāt) [equal-parts](samāṃśake)
 
 ## mukta-m0-p27-v652
-[with-half+two+three+cubits](sārdhadvitribhujair) [Viṣṇu](viṣṇuḥ) [with-foot+one+three+cubits](sāṅghryekatribhujair) [Hara](haraḥ)
+[with-half-three-arms](sārdhadvitribhujaiḥ) [viṣṇu](viṣṇuḥ) [with-foot-one-arm](sāṅghryekatribhujaiḥ) [hara](haraḥ)
 
 ## mukta-m0-p27-v653
-[barley+womb](yavagarbhe) [should-be](bhavet) [prosperity](puṣṭiḥ) [drink+food](pānānnaṃ) [belly+elevated](jaṭharonnate)
+[yava-womb](yavagarbhe) [becomes-nourishment](bhavetpuṣṭiḥ) [drink-food](pānānnaṃ) [belly-raised](jaṭharonnate)
 
 ## mukta-m0-p27-v654
-[even+belly](samakukṣau) [fear](bhayaṃ) [destroys](hanyāt) [thick+base](sthūlamūle) [but+disease-free-state](tvarogatā)
+[equal-belly](samakukṣau) [fear](bhayaṃ) [destroys](hanyāt) [thick-root](sthūlamūle) [then-health](tvarogatā)
 
 ## mukta-m0-p27-v655
-[depressed](nimne) [and](ca) [broken](luñcite) [causes](kuryād) [+wealth+grain+destruction](dhanadhānyavināśanam)
+[low](nimne) [and](ca) [plucked](luñcite) [makes](kuryāt) [wealth-grain-destruction](dhanadhānyavināśanam)
 
 ## mukta-m0-p27-v656
-[hole+endowed](chidrānvitaṃ) [and](ca) [good+wife](sadbhāyā) [on-forehead](lalāṭe) [depressed](nimnaka) [son](sutam)
+[perforated](chidrānvitaṃ) [and](ca) [good-wife](sadbhāyā) [forehead](lalāṭe) [depressed](nimnaka) [son](sutam)
 
 ## mukta-m0-p27-v657
-[in-middle](madhye) [thin](kṛśaṃ) [and](ca) [for-sorrow](śokāya) [famine+giving](dubhikṣadam) [+below+thin](adhaḥkṛśam)
+[middle](madhye) [thin](kṛśaṃ) [and](ca) [for-grief](śokāya) [famine](dubhikṣa) [below](madhaḥ) [thin](kṛśam)
 
 ## mukta-m0-p27-v658
-[wound+disease+increase](vraṇitāmayavṛddhiś) [+and](ca) [famine](durbhikṣaṃ) [and+very+hollow](cātikoṭare)
+[wounded-disease-increase](vraṇitāmayavṛddhiḥ) [and](ca) [famine](durbhikṣaṃ) [and](ca) [extreme-cavity](ātikoṭare)
 
 ## mukta-m0-p27-v659
-[wealth+destroying](dhanaghnaṃ) [back+depressed](pṛṣṭhanimnaṃ) [should-be+disease](syādrogaṃ) [in-side](pārśve) [likewise+in-belly](tathodare)
+[wealth-destroying](dhanaghnaṃ) [back-depressed](pṛṣṭhanimnaṃ) [should-be](syāt) [disease](rogaṃ) [side](pārśve) [and-belly](tathodare)
 
 ## mukta-m0-p27-v660
-[properly](samyak) [well+without-wound](sunirvraṇaṃ) [washed](dhautaṃ) [then](tadā) [marks](cinhāni) [should-observe](lakṣayet)
+[properly](samyak) [well-healed](sunirvraṇaṃ) [washed](dhautaṃ) [then](tadā) [marks](cinhāni) [observe](lakṣayet)
 
 ## mukta-m0-p27-v661
-[crocodile](makarā) [+mirror](darśa) [+bow](cāpo) [+garland](bhisrak) [+water-pot](kamaṇḍalu) [+arches](toraṇāḥ)
+[crocodile](makara) [mirror](ādarśa) [bow](cāpa) [garland](srak) [circle](maṇḍala) [gateway](toraṇa) [with](bhiḥ)
 
 ## mukta-m0-p27-v662
-[śrīvatsa](śrīvatsa) [+nandikāvarta](nandikāvarta) [+chariot](ratha) [+garland](hāre) [+elephant](bha) [+ornaments](bhūṣaṇaiḥ)
+[śrīvatsa](śrīvatsa) [nandī](nandikā) [whirl](āvarta) [chariot](ratha) [necklace](hāra) [elephant](ebha) [ornament](bhūṣaṇa) [with](aiḥ)
 
 ## mukta-m0-p27-v663
-[peacock](mayūra) [+horse](vāji) [+garments](vāsobhis) [+tree](taru) [+thunderbolt](vajra) [+purifiers](pavitrakāḥ)
+[peacock](mayūra) [horse](vāji) [garment](vāsa) [tree](taru) [thunderbolt](vajra) [purifier](pavitra) [with](bhiḥ)
 
 ## mukta-m0-p27-v664
-[liṅga+limb](liṅgāṅge) [where](yatra) [there](tatra) [should-be](syān) [+king+kingdom+growth+giving](nṛparāṣṭravivṛddhidāḥ)
+[linga-limb](liṅgāṅge) [where](yatra) [there](tatra) [should-be](syāt) [king-realm-growth-giver](nṛparāṣṭravivṛddhidāḥ)
 
 ## mukta-m0-p27-v665
-[skeleton](karaṅka) [+heron](kaṅka) [+vulture](gṛdhrā) [+snake](hi) [+hawk](śyena) [+crow](kāka) [+donkey](kharā) [+mice](khubhiḥ)
+[skull](karaṅka) [heron](kaṅka) [vulture](gṛdhra) [snake](ahi) [hawk](śyena) [crow](kāka) [donkey](khara) [rat](ākhu) [with](bhiḥ)
 
 ## mukta-m0-p27-v666
-[sacrificer+subjects+kings](yajamānaprajārājñāṃ) [liṅga](liṅgaṃ) [fear](bhīśa) [causing](kadāyakam)
+[sacrificer](yajamāna) [subjects](prajā) [kings](rājñāṃ) [linga](liṅgaṃ) [fear](bhī) [giver](kadāyakam)
 
 ## mukta-m0-p27-v667
-[these](ete) [and](ca) [earthly](pārthivā) [colors](varṇā) [liṅga+marks](liṅgacinhāni) [for-prosperity](bhūtaye)
+[these](ete) [and](ca) [earthly](pārthivā) [colors](varṇā) [linga-marks](liṅgacinhāni) [for-prosperity](bhūtaye)
 
 ## mukta-m0-p27-v668
-[these](ete) [and](ca) [watery](vāruṇā) [colors](varṇā) [offspring+life+wealth+gain+giving](prajāyurdhanalābhadāḥ)
+[these](ete) [and](ca) [varuṇa](vāruṇā) [colors](varṇā) [progeny-life-wealth-gain-giver](prajāyurdhanalābhadāḥ)
 
 ## mukta-m0-p27-v669
-[fiery](āgneyā) [fire](agni) [+terror](santrāsa) [+famine](durbhikṣa) [+disease](vyādhi) [+increasing](vardhanāḥ)
+[āgneya](āgneyā) [fire-terror](agnisantrāsa) [famine](durbhikṣa) [disease](vyādhi) [increase](vardhana)
 
 ## mukta-m0-p27-v670
-[airy](vāyavyā) [wind](vāyu) [+terror](santrāsa) [+quarrel](kalahā) [+agitation](dvega) [+causing](kārakāḥ)
+[vāyavya](vāyavyā) [wind-terror](vāyusantrāsa) [quarrel](kalaha) [speed](vega) [causing](kāraka)
 
 ## mukta-m0-p27-v671
-[in-establishment](sādhane) [and](cā) [+weapon+liṅga](striliṅgaṃ) [and](ca) [direction+liṅga](digliṅgaṃ) [and+indeed](caiva) [will-be-explained](vakṣyate)
+[means](sādhane) [and](ca) [three-linga](astriliṅgaṃ) [and](ca) [direction-linga](digliṅgaṃ) [and](ca) [will-be-spoken](vakṣyate)
 
 ## mukta-m0-p27-v672
-[three-cornered](tryasraṃ) [and+complete](cāśeṣa) [+accomplishment+for](siddhyarthaṃ) [four-cornered](vedāsraṃ) [and+desired+giving](cepsitapradam)
+[three-cornered](tryasraṃ) [and](ca) [for-complete-success](aśeṣasiddhyarthaṃ) [four-cornered](vedāsraṃ) [and](ca) [desired-giving](cepsitapradam)
 
 ## mukta-m0-p27-v673
-[seven-cornered](saptāsraṃ) [hatred+making](dveṣakṛt) [+known](khyātam) [+eight-cornered](aṣṭāsraṃ) [fame+increasing](kīrtivardhanam)
+[seven-cornered](saptāsraṃ) [hatred-making](dveṣakṛt) [known](khyātam) [eight-cornered](aṣṭāsraṃ) [fame-increasing](kīrtivardhanam)
 
 ## mukta-m0-p27-v674
-[eleven-cornered](rudrāsraṃ) [disease+increase+for](rogavṛddhyarthaṃ) [fear+destroying](bhayaghnaṃ) [twelve-cornered](dvādaśāsrakam)
+[rudra-cornered](rudrāsraṃ) [for-disease-increase](rogavṛddhyarthaṃ) [fear-destroying](bhayaghnaṃ) [twelve-cornered](dvādaśāsrakam)
 
 ## mukta-m0-p27-v675
-[fifteen-cornered](tithyasraṃ) [merit+making](puṇyakṛl) [+liṅga](liṅgaṃ) [sixteen-cornered](vikārāsraṃ) [happiness+giving](sukhapradam)
+[tithi-cornered](tithyasraṃ) [merit-making](puṇyakṛt) [linga](liṅgaṃ) [change-cornered](vikārāsraṃ) [happiness-giving](sukhapradam)
