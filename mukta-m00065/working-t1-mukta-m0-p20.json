@@ -16,11 +16,15 @@
 },
 {
 "surface": "bimbāni",
-"quick_gloss": "images"
+"quick_gloss": "reflections"
 },
 {
-"surface": "kathitānyatra",
-"quick_gloss": "declared+here"
+"surface": "kathitāni",
+"quick_gloss": "declared"
+},
+{
+"surface": "atra",
+"quick_gloss": "here"
 },
 {
 "surface": "saṃkhyayā",
@@ -52,8 +56,12 @@
 "quick_gloss": "destruction"
 },
 {
-"surface": "dehārthayostataḥ",
-"quick_gloss": "of-body+and-wealth+from-that"
+"surface": "dehārthayos",
+"quick_gloss": "of-body+and-wealth"
+},
+{
+"surface": "tataḥ",
+"quick_gloss": "from-that"
 }
 ]
 },
@@ -107,7 +115,7 @@
 "tokens": [
 {
 "surface": "raktacitre",
-"quick_gloss": "in-red+variegation"
+"quick_gloss": "in-red+variegated"
 },
 {
 "surface": "ca",
@@ -144,7 +152,7 @@
 "tokens": [
 {
 "surface": "kṛṣṇacitre",
-"quick_gloss": "in-black+variegation"
+"quick_gloss": "in-black+variegated"
 },
 {
 "surface": "ca",
@@ -155,8 +163,12 @@
 "quick_gloss": "cow+destruction"
 },
 {
-"surface": "so'nekavyādhikāraka",
-"quick_gloss": "it+many+disease+causing"
+"surface": "so'",
+"quick_gloss": "that"
+},
+{
+"surface": "anekavyādhikāraka",
+"quick_gloss": "many+disease+causing"
 }
 ]
 },
@@ -168,16 +180,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "saptaitāni",
-"quick_gloss": "seven+these"
+"surface": "sapta",
+"quick_gloss": "seven"
+},
+{
+"surface": "etāni",
+"quick_gloss": "these"
 },
 {
 "surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "indeed"
 },
 {
 "surface": "citrāṇi",
-"quick_gloss": "variegations"
+"quick_gloss": "variegated-marks"
 },
 {
 "surface": "jñeyāni",
@@ -185,7 +201,7 @@
 },
 {
 "surface": "bāhyalakṣaṇaiḥ",
-"quick_gloss": "by-external+marks"
+"quick_gloss": "by-external+signs"
 }
 ]
 },
@@ -202,7 +218,7 @@
 },
 {
 "surface": "garbhaṃ",
-"quick_gloss": "womb"
+"quick_gloss": "womb-flaw"
 },
 {
 "surface": "vidyāt",
@@ -210,7 +226,7 @@
 },
 {
 "surface": "pralepataḥ",
-"quick_gloss": "from-smearing"
+"quick_gloss": "from-coating"
 }
 ]
 },
@@ -223,11 +239,11 @@
 "tokens": [
 {
 "surface": "saurāṣṭrī",
-"quick_gloss": "saurāṣṭrī-alum"
+"quick_gloss": "saurāṣṭrī-earth"
 },
 {
 "surface": "tālasaṃyuktaṃ",
-"quick_gloss": "with-orpiment+joined"
+"quick_gloss": "mixed-with-orpiment"
 },
 {
 "surface": "sauvīreṇa",
@@ -252,7 +268,7 @@
 "tokens": [
 {
 "surface": "bhṛṅgāhī",
-"quick_gloss": "bhṛṅgāhī-fish"
+"quick_gloss": "bhṛṅgāhī"
 },
 {
 "surface": "kṛṣṇamatsyaṃ",
@@ -271,8 +287,12 @@
 "quick_gloss": "those"
 },
 {
-"surface": "doṣadāstyajet",
-"quick_gloss": "fault+giving+one-should-abandon"
+"surface": "doṣadās",
+"quick_gloss": "fault+giving"
+},
+{
+"surface": "tyajet",
+"quick_gloss": "one-should-discard"
 }
 ]
 },
@@ -284,7 +304,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "piṣṭvaivaṃ",
+"surface": "piṣṭavaivaṃ",
 "quick_gloss": "having-ground+thus"
 },
 {
@@ -293,7 +313,7 @@
 },
 {
 "surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "indeed"
 },
 {
 "surface": "nārī",
@@ -305,7 +325,7 @@
 },
 {
 "surface": "lepayet",
-"quick_gloss": "one-should-smear"
+"quick_gloss": "one-should-coat"
 }
 ]
 },
@@ -325,12 +345,20 @@
 "quick_gloss": "of-maker"
 },
 {
-"surface": "bhavenmṛtyus",
-"quick_gloss": "may-be+death"
+"surface": "bhaven",
+"quick_gloss": "may-be"
 },
 {
-"surface": "tasmāttāṃ",
-"quick_gloss": "therefore+that"
+"surface": "mṛtyus",
+"quick_gloss": "death"
+},
+{
+"surface": "tasmāt",
+"quick_gloss": "therefore"
+},
+{
+"surface": "tāṃ",
+"quick_gloss": "that"
 },
 {
 "surface": "salile",
@@ -338,7 +366,7 @@
 },
 {
 "surface": "kṣipet",
-"quick_gloss": "one-should-throw"
+"quick_gloss": "one-should-cast"
 }
 ]
 },
@@ -351,7 +379,7 @@
 "tokens": [
 {
 "surface": "ahorātroṣite",
-"quick_gloss": "day+night+dwelled"
+"quick_gloss": "day+night+dwelt"
 },
 {
 "surface": "raktaṃ",
@@ -359,7 +387,7 @@
 },
 {
 "surface": "tyājyam",
-"quick_gloss": "to-be-abandoned"
+"quick_gloss": "to-be-rejected"
 },
 {
 "surface": "ūrmānvitaṃ",
@@ -388,11 +416,11 @@
 },
 {
 "surface": "rudrajaṭāyuktam",
-"quick_gloss": "rudrajaṭā+joined"
+"quick_gloss": "joined-with-rudrajaṭā"
 },
 {
 "surface": "avikṣīraiḥ",
-"quick_gloss": "with-sheep+milk"
+"quick_gloss": "with-ewe+milk"
 },
 {
 "surface": "prapeṣya",
@@ -417,7 +445,7 @@
 },
 {
 "surface": "dvirūpakaṃ",
-"quick_gloss": "two+rūpaka"
+"quick_gloss": "two+forms"
 },
 {
 "surface": "garbhe",
@@ -428,8 +456,12 @@
 "quick_gloss": "having-known"
 },
 {
-"surface": "prāgdoṣadāṃstyajet",
-"quick_gloss": "previous+fault+giving+one-should-abandon"
+"surface": "prāgdoṣadāṃs",
+"quick_gloss": "previously+fault+giving"
+},
+{
+"surface": "tyajet",
+"quick_gloss": "one-should-discard"
 }
 ]
 },
@@ -441,8 +473,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kartustatkulahṛn",
-"quick_gloss": "of-maker+that+family+heart"
+"surface": "kartus",
+"quick_gloss": "of-maker"
+},
+{
+"surface": "tatkulahṛn",
+"quick_gloss": "that+family+heart"
 },
 {
 "surface": "nūnaṃ",
@@ -458,7 +494,7 @@
 },
 {
 "surface": "kṣayāmayam",
-"quick_gloss": "consumption+disease"
+"quick_gloss": "wasting+disease"
 }
 ]
 },
@@ -475,7 +511,7 @@
 },
 {
 "surface": "bhidākārī",
-"quick_gloss": "fissure+shaped"
+"quick_gloss": "cleft+shaped"
 },
 {
 "surface": "sandhiḥ",
@@ -500,7 +536,7 @@
 },
 {
 "surface": "sphuṭitakaṃ",
-"quick_gloss": "crack"
+"quick_gloss": "burst"
 },
 {
 "surface": "vidyāc",
@@ -524,12 +560,20 @@
 "quick_gloss": "sky+shaped"
 },
 {
-"surface": "bhavedvyoma",
-"quick_gloss": "may-be+void"
+"surface": "bhaved",
+"quick_gloss": "may-be"
 },
 {
-"surface": "so'cirāt",
-"quick_gloss": "it+not-long+from"
+"surface": "vyoma",
+"quick_gloss": "void"
+},
+{
+"surface": "so'",
+"quick_gloss": "that"
+},
+{
+"surface": "cirāt",
+"quick_gloss": "not-long+from"
 },
 {
 "surface": "kartṛnāśakaḥ",
@@ -553,12 +597,16 @@
 "quick_gloss": "maker+progeny+destruction"
 },
 {
-"surface": "śīghrameva",
-"quick_gloss": "quickly+indeed"
+"surface": "śīghram",
+"quick_gloss": "quickly"
+},
+{
+"surface": "eva",
+"quick_gloss": "indeed"
 },
 {
 "surface": "na",
-"quick_gloss": "not"
+"quick_gloss": "no"
 },
 {
 "surface": "saṃśayaḥ",
@@ -578,8 +626,12 @@
 "quick_gloss": "by-that"
 },
 {
-"surface": "kuryānna",
-"quick_gloss": "one-should-make+not"
+"surface": "kuryān",
+"quick_gloss": "one-should-make"
+},
+{
+"surface": "na",
+"quick_gloss": "not"
 },
 {
 "surface": "liṅgāni",
@@ -661,7 +713,7 @@
 },
 {
 "surface": "bhedabhinno",
-"quick_gloss": "by-distinction+divided"
+"quick_gloss": "distinction+divided"
 },
 {
 "surface": "iti",
@@ -689,8 +741,12 @@
 "quick_gloss": "threefold"
 },
 {
-"surface": "liṅgeṣvadoṣadān",
-"quick_gloss": "in-liṅgas+not-fault+giving"
+"surface": "liṅgeṣv",
+"quick_gloss": "in-liṅgas"
+},
+{
+"surface": "adoṣadān",
+"quick_gloss": "not+fault+giving"
 }
 ]
 },
@@ -703,11 +759,15 @@
 "tokens": [
 {
 "surface": "śirā",
-"quick_gloss": "with-veins"
+"quick_gloss": "vein"
 },
 {
-"surface": "granthituṣāraiśca",
-"quick_gloss": "with-knots+frosts+and"
+"surface": "granthituṣāraiś",
+"quick_gloss": "with-knots+frosts"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "vimalaṃ",
@@ -715,11 +775,11 @@
 },
 {
 "surface": "dadu",
-"quick_gloss": "dadu-stone"
+"quick_gloss": "dadu"
 },
 {
 "surface": "bindubhiḥ",
-"quick_gloss": "with-dots"
+"quick_gloss": "with-drops"
 }
 ]
 },
@@ -731,8 +791,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "viḍālāśvoṣṭragomāyukākapādāṅkitāṃstyajet",
-"quick_gloss": "cat+horse+camel+jackal+crow+foot+marked+one-should-abandon"
+"surface": "viḍālāśvoṣṭragomāyukākapādāṅkitāṃs",
+"quick_gloss": "marked-with-cat+horse+camel+jackal+crow+feet"
+},
+{
+"surface": "tyajet",
+"quick_gloss": "one-should-discard"
 }
 ]
 }
