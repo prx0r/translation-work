@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p08-v176
-[this+established](etat+siddhaṃ) [always](sadā) [śaiva](śaivaṃ) [guru+form](guru+rūpam) [unborn](ajanmakam)
+[this+established](etatsiddhaṃ) [always](sadā) [śaiva](śaivaṃ) [guru+form](gururūpam) [unborn](ajanmakam)
 
 ## mukta-m0-p08-v177
-[śiva+ending+named](śiva+anta+nāmakāḥ) [all](sarve) [ash+limbed](bhasma+aṅgā) [celibate-students](brahma+cāriṇaḥ)
+[śiva+ending+named](śivāntanāmakāḥ) [all](sarve) [ash+limbed](bhasmāṅgā) [celibate-students](brahmacāriṇaḥ)
 
 ## mukta-m0-p08-v178
-[should-distinguish](viśeṣayātu) [common](sāmānyā) [guru+also](gurur+api) [thus+indeed](evam+eva) [indeed](tu)
+[should-distinguish](viśeṣayātu) [general](sāmānyā) [guru+also+thus+indeed](gururapyevameva) [but](tu)
 
 ## mukta-m0-p08-v179
-[water-born](ambho+jaṃ) [mud-born](paṅka+jaṃ) [as](yadvat) [so](tadvat) [śaivas](śaivā) [not](na) [and+others](ca+itare)
+[water+born](ambhojaṃ) [mud+born](paṅkajaṃ) [as+so](yadvattadvac) [śaivas](chaivā) [not](na) [others](cetare)
 
 ## mukta-m0-p08-v180
-[thus+indeed](tathā+eva) [śiva+liṅgas+of](śiva+liṅgānāṃ) [śaivas](śaivāḥ) [pāśupata+and-others](pāśupata+ādayaḥ)
+[so+indeed](tathaiva) [śiva+liṅgas+of](śivaliṅgānāṃ) [śaivas](śaivāḥ) [pāśupata+and-others](pāśupatādayaḥ)
 
 ## mukta-m0-p08-v181
-[liṅga+difference+fruits+endowed-with](liṅga+bheda+phalair+yukto) [goes](yāti) [he](asau) [to-raurava](rauravaṃ) [certainly](dhruvam)
+[liṅga+difference+results+with+joined](liṅgabhedaphalairyukto) [goes](yāty) [he](asau) [to-raurava](rauravaṃ) [certainly](dhruvam)
 
 ## mukta-m0-p08-v182
-[otherwise](anyathā) [sin+doer](pāpa+kārī) [would-be](syād) [thus+command](iti+ājñā) [supreme-lord's](pārama+īśvarī)
+[otherwise](anyathā) [sin+doer](pāpakārī) [would-be+thus](syādity) [command](ājñā) [supreme-lord's](pārameśvarī)
 
 ## mukta-m0-p08-v183
-[celibate-student+householder+state+difference+divided](brahma+cārī+gṛhastha+tva+bheda+bhinnaṃ) [twofold](dvidhā) [situated](sthitam)
+[celibate-student+householder+state](brahmacārīgṛhasthatva) [difference+divided](bhedabhinnaṃ) [twofold](dvidhā) [situated](sthitam)
 
 ## mukta-m0-p08-v184
-[optional+obligatory+rite](kāmya+kāmi+kriyāṃ) [I-say](vacmi) [now](sāmprataṃ) [proper+distinction+from](saṃpra+bhedataḥ)
+[kāmya+kāmi+ritual](kāmyakāmikriyāṃ) [I-say](vacmi) [now](sāmprataṃ) [proper+distinction+from](saṃprabhedataḥ)
 
 ## mukta-m0-p08-v185
-[enjoyment+liberation+desiring](bhukti+mukti+īcchukaḥ) [desirous-one](kāmī) [should-perform](kuryād) [initiation+and-so-on](dīkṣā+ādim) [by-command](ājñayā)
+[enjoyment+liberation+desiring](bhuktimuktīcchukaḥ) [desirous](kāmī) [should-perform](kuryād) [initiation+etc+by-command](dīkṣādimājñayā)
 
 ## mukta-m0-p08-v186
-[consecration+and-other+rites+all](pratiṣṭhā+ādi+kriyā+śeṣā) [by-him+done](tat+kṛtā) [well+praised](saṃpra+śasyate)
+[consecration+etc+rituals](pratiṣṭhādikriyā) [all](śeṣā) [by-him+done](tatkṛtā) [is-highly-praised](saṃpraśasyate)
 
 ## mukta-m0-p08-v187
-[śiva+authority+abiding+who](śiva+adhikāra+vṛttir+yaḥ) [he](sa) [sāntānika](sāntānika) [is-called](ucyate)
+[śiva+authority+conduct](śivādhikāravṛttir) [who](yaḥ) [he](sa) [sāntānika](sāntānika) [is-called](ucyate)
 
 ## mukta-m0-p08-v188
-[afterwards](paścāt) [should-perform](kuryād) [marriage](vivāhaṃ) [and](ca) [householder](gṛha+sthaḥ) [he](sa) [vow+dedicated](vata+arpakaḥ)
+[afterwards](paścāt) [should-perform](kuryād) [marriage](vivāhaṃ) [and](ca) [householder](gṛhasthaḥ) [he](sa) [vow+dedicated](vatārpakaḥ)
 
 ## mukta-m0-p08-v189
-[alms+eating](bhaikṣya+āśī) [restrained+self](saṃyata+ātmā) [and](ca) [vow-observer](vratī) [he](sa) [is-proclaimed](parikīrtitaḥ)
+[alms+eating](bhaikṣyāśī) [restrained+self](saṃyatātmā) [and](ca) [vow-holder](vratī) [he](sa) [is-declared](parikīrtitaḥ)
 
 ## mukta-m0-p08-v190
-[flower+fall+named](puṣpa+pāta+abhidhānaṃ) [indeed](tu) [monastery-dweller](maṭhī) [by-seals](mudrābhiḥ) [is-desired](iṣyate)
+[flower+falling+named](puṣpapātābhidhānaṃ) [but](tu) [maṭhī](maṭhī) [by-mudrās](mudrābhir) [is-desired](iṣyate)
 
 ## mukta-m0-p08-v191
-[good+garment+ointment](sad+vastram+añjanaṃ) [oil](tailaṃ) [brings](nayate) [delights](ramate) [indeed](hi) [him](tam)
+[good+garment+ointment](sadvastramañjanaṃ) [oil](tailaṃ) [leads](nayate) [delights](ramate) [indeed](hi) [him](tam)
 
 ## mukta-m0-p08-v192
-[not+for-destruction](mā+kṣāya) [vow-observer](vratinaṃ) [and+indeed](ca+eva) [should-choose](varayet) [wise+man](matimān+naraḥ)
+[for-mākṣā](mākṣāya) [vow-holder](vratinaṃ) [and+indeed](caiva) [should-choose](varayen) [wise+man](matimānnaraḥ)
 
 ## mukta-m0-p08-v193
-[worldly](laukiko) [wealth+sharer](dravya+bhāgī) [should-be](syād) [knowledge+sharer](vidyā+bhāk) [otherworldly](pāra+laukikaḥ)
+[worldly](laukiko) [wealth+sharer](dravyabhāgī) [should-be](syād) [knowledge+sharer](vidyābhāk) [otherworldly](pāralaukikaḥ)
 
 ## mukta-m0-p08-v194
-[brothers+of](bhrātṛṇaṃ) [guru+absence+in](guru+abhāve) [should-be](syād) [householders+of](gṛhasthānāṃ) [own+son](sva+putrakam)
+[of-brothers](bhrātṛṇaṃ) [guru+absence+in](gurvabhāve) [should-be](syād) [of-householders](gṛhasthānāṃ) [own+son](svaputrakam)
 
 ## mukta-m0-p08-v195
-[unfit-ones](ayogyāḥ) [śiva+works+in](śiva+kāryeṣu) [bell+connected-ones](ghaṇṭā+sambandhino) [should-remove](haret)
+[unfit](ayogyāḥ) [śiva+rites+in](śivakāryeṣu) [bell+connected](ghaṇṭāsambandhino) [should-remove](haret)
 
 ## mukta-m0-p08-v196
-[in-debt](ṛṇe) [in-wealth](dravye) [and](ca) [in-offering](piṇḍe) [and](ca) [he](sa) [alone+one](eva+ekaḥ) [is-praised](praśasyate)
+[in-debt](ṛṇe) [in-wealth](dravye) [and](ca) [in-offering](piṇḍe) [and](ca) [he](sa) [alone+one](evaikaḥ) [is-praised](praśasyate)
 
 ## mukta-m0-p08-v197
-[four+domain+middle+in](catur+gocara+madhye) [and](ca) [śaiva](śaivo) [is-eldest](jyeṣṭhāyate) [supremely](param)
+[four+domain+middle+in](caturgocaramadhye) [and](ca) [śaiva](śaivo) [is-eldest](jyeṣṭhāyate) [supremely](param)
 
 ## mukta-m0-p08-v198
-[śaiva+teacher](śaiva+ācāryas) [therefore](tataḥ) [best](śreṣṭhaḥ) [should-install](sthāpayet) [all+deities](sarva+devatāḥ)
+[śaiva+teacher](śaivācāryas) [therefore](tataḥ) [best](śreṣṭhaḥ) [should-install](sthāpayet) [all+deities](sarvadevatāḥ)
 
 ## mukta-m0-p08-v199
-[enjoyment+liberation+giver](bhukti+mukti+pra+dātā) [and](ca) [not+other](na+anyo) [indeed](vai) [world+making+guru](viśva+kṛd+guruḥ)
+[enjoyment+liberation+giver](bhuktimuktipradātā) [and](ca) [not+other](nānyo) [indeed](vai) [world+making+guru](viśvakṛdguruḥ)
 
 ## mukta-m0-p08-v200
-[that+absence+in](tad+abhāve) [indeed](tu) [to-be-appointed](kartavyāḥ) [own+deity+vow+practitioners](sva+deva+vrata+cāriṇaḥ)
+[that+absence+in](tadabhāve) [but](tu) [to-be-appointed](kartavyāḥ) [own+deity+vow+practitioners](svadevavratacāriṇaḥ)
