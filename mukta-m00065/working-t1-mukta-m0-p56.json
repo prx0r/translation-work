@@ -11,8 +11,8 @@
 "quick_gloss": "in-winter"
 },
 {
-"surface": "jñāna+daṃ",
-"quick_gloss": "knowledge-giving"
+"surface": "jñānadaṃ",
+"quick_gloss": "knowledge+giving"
 },
 {
 "surface": "liṅgaṃ",
@@ -23,8 +23,8 @@
 "quick_gloss": "in-cool-season"
 },
 {
-"surface": "sarva+bhūti+dam",
-"quick_gloss": "all-prosperity-giving"
+"surface": "sarvabhūtidam",
+"quick_gloss": "all+prosperity+giving"
 }
 ]
 },
@@ -40,8 +40,8 @@
 "quick_gloss": "of-ascetics"
 },
 {
-"surface": "sarva+kāleṣu",
-"quick_gloss": "in-all-times"
+"surface": "sarvakāleṣu",
+"quick_gloss": "in-all+times"
 },
 {
 "surface": "liṅgasya",
@@ -53,7 +53,7 @@
 },
 {
 "surface": "matam",
-"quick_gloss": "considered"
+"quick_gloss": "approved"
 }
 ]
 },
@@ -65,20 +65,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dakṣiṇe+tvayane",
-"quick_gloss": "in-southern+solstice"
+"surface": "dakṣiṇe",
+"quick_gloss": "in-southern"
+},
+{
+"surface": "tv",
+"quick_gloss": "but"
+},
+{
+"surface": "ayane[mū, a, g: dakṣiṇāśāyane]",
+"quick_gloss": "in-solstice"
 },
 {
 "surface": "'pūjyaṃ",
 "quick_gloss": "not-to-be-worshipped"
 },
 {
-"surface": "tri+varṣa+ūrdhvaṃ",
-"quick_gloss": "beyond-three-years"
+"surface": "trivarṣordhvaṃ",
+"quick_gloss": "three+years+after"
 },
 {
-"surface": "bhaya+āvaham",
-"quick_gloss": "fear-bringing"
+"surface": "bhayāvaham",
+"quick_gloss": "fear+bringing"
 }
 ]
 },
@@ -98,7 +106,7 @@
 "quick_gloss": "for-increase"
 },
 {
-"surface": "syāt",
+"surface": "syāc",
 "quick_gloss": "it-may-be"
 },
 {
@@ -131,16 +139,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ṣaṭ+ṣaṇmāsa+uttarān+stryabdān",
-"quick_gloss": "six+six-months+more+three-years"
+"surface": "ṣaṭ",
+"quick_gloss": "six"
 },
 {
-"surface": "maya+matāt",
-"quick_gloss": "from-maya-doctrine"
+"surface": "ṣaṇmāsottarāṃs",
+"quick_gloss": "six+months+later"
+},
+{
+"surface": "tryabdān",
+"quick_gloss": "three+years"
+},
+{
+"surface": "mayamatāt",
+"quick_gloss": "from-Maya+opinion"
 },
 {
 "surface": "phalaṃ",
-"quick_gloss": "fruit"
+"quick_gloss": "result"
 },
 {
 "surface": "kramāt",
@@ -194,11 +210,11 @@
 },
 {
 "surface": "saṃprapīḍyante",
-"quick_gloss": "are-tormented"
+"quick_gloss": "are-afflicted"
 },
 {
-"surface": "kanyā+nāśaḥ",
-"quick_gloss": "destruction-of-daughters"
+"surface": "kanyānāśaś",
+"quick_gloss": "daughter+destruction"
 },
 {
 "surface": "ca",
@@ -226,8 +242,8 @@
 "quick_gloss": "decline"
 },
 {
-"surface": "sadā+śoko",
-"quick_gloss": "constant-grief"
+"surface": "sadāśoko",
+"quick_gloss": "constant+sorrow"
 },
 {
 "surface": "gṛhe",
@@ -251,8 +267,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śubha+arthī",
-"quick_gloss": "desiring-auspiciousness"
+"surface": "śubhārthī",
+"quick_gloss": "auspicious+desiring"
 },
 {
 "surface": "na",
@@ -267,8 +283,8 @@
 "quick_gloss": "of-goddess"
 },
 {
-"surface": "mantra+ādi+śāstrataḥ",
-"quick_gloss": "from-mantra-etc-scriptures"
+"surface": "mantrādiśāstrataḥ [k, kh: matādi]",
+"quick_gloss": "mantra+etc+from-scripture"
 }
 ]
 },
@@ -288,20 +304,16 @@
 "quick_gloss": "place"
 },
 {
-"surface": "guruṃ",
+"surface": "guruṃ [mū: sthānagurū]",
 "quick_gloss": "teacher"
 },
 {
 "surface": "prāpya",
-"quick_gloss": "having-reached"
+"quick_gloss": "having-obtained"
 },
 {
-"surface": "rakṣaye",
-"quick_gloss": "should-protect"
-},
-{
-"surface": "dābhicārikam",
-"quick_gloss": "black-magic"
+"surface": "rakṣaye [kh: rakṣārthaṃ]dābhicārikam",
+"quick_gloss": "should-protect+from-black-magic"
 }
 ]
 },
@@ -325,12 +337,12 @@
 "quick_gloss": "should-be-done"
 },
 {
-"surface": "śiśira+ādau",
-"quick_gloss": "beginning-with-cool-season"
+"surface": "śiśirādāv",
+"quick_gloss": "cool-season+beginning-with"
 },
 {
-"surface": "ṛtu+traye",
-"quick_gloss": "in-three-seasons"
+"surface": "ṛtutraye",
+"quick_gloss": "season+in-three"
 }
 ]
 },
@@ -342,16 +354,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sa+candra+tārakā+yoge",
-"quick_gloss": "with-moon-star-conjunction"
+"surface": "sacandratārakāyoge [mū: vyacandratārakāyoge; k: candratārakayoge tu]",
+"quick_gloss": "with+moon+star+conjunction"
 },
 {
-"surface": "su+lagna",
-"quick_gloss": "with-good-ascendant"
+"surface": "sulagna",
+"quick_gloss": "good+ascendant"
 },
 {
-"surface": "karaṇa+anvitāte",
-"quick_gloss": "endowed-with-karaṇa"
+"surface": "karaṇānvitate",
+"quick_gloss": "karaṇa+endowed"
 }
 ]
 },
@@ -376,19 +388,19 @@
 },
 {
 "surface": "kṛṣṇe",
-"quick_gloss": "in-dark"
+"quick_gloss": "in-dark-fortnight"
 },
 {
 "surface": "'pi",
 "quick_gloss": "also"
 },
 {
-"surface": "mantra+mūrti",
-"quick_gloss": "mantra-form"
+"surface": "mantramūrti",
+"quick_gloss": "mantra+form"
 },
 {
 "surface": "prabhedataḥ",
-"quick_gloss": "by-distinction"
+"quick_gloss": "due-to-difference"
 }
 ]
 },
@@ -400,16 +412,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pāñcarātra+arhā+ret",
-"quick_gloss": "pāñcarātra-worthy"
+"surface": "pāñcarātrārharet",
+"quick_gloss": "Pāñcarātra+worthy"
 },
 {
-"surface": "miśrā",
+"surface": "miśrā [mū: pañcārātrīharermiśrā]",
 "quick_gloss": "mixed"
 },
 {
-"surface": "pañcāśad+varṣa+saṃsthitiḥ",
-"quick_gloss": "fifty-year-duration"
+"surface": "pañcāśadvarṣa",
+"quick_gloss": "fifty+year"
+},
+{
+"surface": "saṃsthitiḥ",
+"quick_gloss": "duration"
 }
 ]
 },
@@ -421,8 +437,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śātābda+ūrvbaṃ",
-"quick_gloss": "beyond-hundred-years"
+"surface": "śātābdorvbaṃ",
+"quick_gloss": "hundred+year+above"
 },
 {
 "surface": "tu",
@@ -437,12 +453,12 @@
 "quick_gloss": "may-last"
 },
 {
-"surface": "vāṇa+liṅgaṃ",
-"quick_gloss": "vāṇa-liṅga"
+"surface": "vāṇaliṅgaṃ",
+"quick_gloss": "bāṇa+liṅga"
 },
 {
-"surface": "svayambhu+bat",
-"quick_gloss": "like-self-born"
+"surface": "svayambhubat [mū: liṅgāśrayaṃ bhavet]",
+"quick_gloss": "self-born+like"
 }
 ]
 },
@@ -454,19 +470,19 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "bahu+arthatvāt",
-"quick_gloss": "because-of-multiple-meanings"
+"surface": "bahvarthatvān",
+"quick_gloss": "many+meaning+because-of"
 },
 {
 "surface": "nipātānāṃ",
 "quick_gloss": "of-particles"
 },
 {
-"surface": "saṃskāra+ādau",
-"quick_gloss": "in-consecration-etc"
+"surface": "saṃskārādau",
+"quick_gloss": "consecration+etc"
 },
 {
-"surface": "pratiṣṭhitiḥ",
+"surface": "pratiṣṭhitiḥ [gh: pratiḥ sthitaḥ]",
 "quick_gloss": "establishment"
 }
 ]
@@ -483,8 +499,8 @@
 "quick_gloss": "consecrated"
 },
 {
-"surface": "dravya+san+mantra+saṃskṛtiḥ",
-"quick_gloss": "substance-true-mantra-consecration"
+"surface": "dravyasanmantrasaṃskṛtir",
+"quick_gloss": "material+good+mantra+consecration"
 },
 {
 "surface": "yā",
@@ -492,7 +508,7 @@
 },
 {
 "surface": "suragya",
-"quick_gloss": "of-gods"
+"quick_gloss": "god+foremost"
 },
 {
 "surface": "ca",
@@ -512,8 +528,8 @@
 "quick_gloss": "image"
 },
 {
-"surface": "pañca+bhedaiḥ",
-"quick_gloss": "by-five-types"
+"surface": "pañcabhedais",
+"quick_gloss": "by-five+types"
 },
 {
 "surface": "tu",
@@ -524,12 +540,8 @@
 "quick_gloss": "installation"
 },
 {
-"surface": "pañcadhā",
-"quick_gloss": "fivefold"
-},
-{
-"surface": "uditā",
-"quick_gloss": "declared"
+"surface": "pañcadhoditā [kh, gh: coditā]",
+"quick_gloss": "fivefold+declared"
 }
 ]
 },
@@ -541,24 +553,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dvitīyā",
-"quick_gloss": "second"
-},
-{
-"surface": "āyumati",
-"quick_gloss": "long-life"
+"surface": "dvitīyāyumati [gh: maviḥ]",
+"quick_gloss": "second+life"
 },
 {
 "surface": "dadyāt",
-"quick_gloss": "should-give"
+"quick_gloss": "would-give"
 },
 {
 "surface": "tṛtīyā",
 "quick_gloss": "third"
 },
 {
-"surface": "putra+saṃpadaḥ",
-"quick_gloss": "son-prosperity"
+"surface": "putrasaṃpadaḥ",
+"quick_gloss": "son+prosperity"
 }
 ]
 },
@@ -574,8 +582,8 @@
 "quick_gloss": "tenth"
 },
 {
-"surface": "bhūmi+lābhaṃ",
-"quick_gloss": "land-gain"
+"surface": "bhūmilābhaṃ [k, kh: bhūmivṛdviṃ]",
+"quick_gloss": "land+gain"
 },
 {
 "surface": "ca",
@@ -603,20 +611,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "eka+ṛtu+śaṅkaraiḥ",
-"quick_gloss": "by-one-six-eleven"
+"surface": "eka",
+"quick_gloss": "by-one"
+},
+{
+"surface": "rtuśaṅkarair",
+"quick_gloss": "by-season+Śaṅkara"
 },
 {
 "surface": "nandā",
-"quick_gloss": "nandā"
+"quick_gloss": "Nandā"
 },
 {
 "surface": "bhadrā",
-"quick_gloss": "bhadrā"
+"quick_gloss": "Bhadrā"
 },
 {
-"surface": "pakṣa+ṛṣi+bhānubhiḥ",
-"quick_gloss": "by-two-seven-twelve"
+"surface": "pakṣarṣibhānubhiḥ",
+"quick_gloss": "by-fortnight+sage+sun"
 }
 ]
 },
@@ -628,16 +640,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "bāṇa+dik+tithibhiḥ",
-"quick_gloss": "by-five-ten-tithis"
+"surface": "bāṇadiktithibhiḥ",
+"quick_gloss": "by-arrow+direction+tithis"
 },
 {
 "surface": "pūrṇā",
-"quick_gloss": "pūrṇā"
+"quick_gloss": "Pūrṇā"
 },
 {
-"surface": "hīna+tulya+āhitāḥ",
-"quick_gloss": "deficient-equal-beneficial"
+"surface": "hīnatulyāhitāḥ",
+"quick_gloss": "deficient+equal+harmful"
 },
 {
 "surface": "kramāt",
@@ -653,20 +665,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "vṛhaspatiḥ",
+"surface": "vṛhaspatir",
 "quick_gloss": "Jupiter"
 },
 {
-"surface": "dvi+pañca+āyuḥ",
-"quick_gloss": "two-five-life"
+"surface": "dvipañcāyur",
+"quick_gloss": "two+five+life"
 },
 {
 "surface": "budyo",
 "quick_gloss": "Mercury"
 },
 {
-"surface": "jaya+dhanāni",
-"quick_gloss": "victory-wealth"
+"surface": "jayadhanāni",
+"quick_gloss": "victory+wealth"
 },
 {
 "surface": "ca",
@@ -682,36 +694,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "karka",
+"surface": "karka [gh: karki]",
 "quick_gloss": "Cancer"
 },
 {
-"surface": "vṛṣa",
-"quick_gloss": "Taurus"
+"surface": "vṛṣatulācāpas",
+"quick_gloss": "in-Taurus+Libra+Sagittarius"
 },
 {
-"surface": "tulā",
-"quick_gloss": "Libra"
-},
-{
-"surface": "cāpa",
-"quick_gloss": "Sagittarius"
-},
-{
-"surface": "strī",
-"quick_gloss": "Virgo"
-},
-{
-"surface": "siṃha",
-"quick_gloss": "Leo"
-},
-{
-"surface": "grāha",
-"quick_gloss": "Capricorn"
-},
-{
-"surface": "yugmake",
-"quick_gloss": "Gemini"
+"surface": "trīsiṃhagrāhayugmake",
+"quick_gloss": "in-Virgo+Leo+Crocodile+Pair"
 }
 ]
 },
@@ -723,24 +715,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ṣaḍ+aṣṭa+caturo",
-"quick_gloss": "six-eight-four"
+"surface": "ṣaḍaṣṭacaturo",
+"quick_gloss": "six+eight+four"
 },
 {
 "surface": "yāmāc",
-"quick_gloss": "from-yāma"
+"quick_gloss": "watches"
 },
 {
 "surface": "catū",
 "quick_gloss": "four"
 },
 {
-"surface": "rāśi+krameṇa",
-"quick_gloss": "in-sign-order"
+"surface": "rāśikrameṇa",
+"quick_gloss": "sign+in-order"
 },
 {
 "surface": "tu",
-"quick_gloss": "and"
+"quick_gloss": "but"
 }
 ]
 }
