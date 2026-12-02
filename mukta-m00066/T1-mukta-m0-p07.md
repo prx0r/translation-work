@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-[pāpiṣṭha-ānām](pāpiṣṭhānām) [iha](iha) [ācāraḥ](ācāro) [yathā](yathā) [sarva-jugupsitam](sarvajugupsitam)
+[of-most-sinful](pāpiṣṭhānām)[here+conduct](ihācāro) [as](yathā) [all+detestable](sarvajugupsitam)
 
 ## mukta-m0-p07-v152
-[karoti](karoti) [tadvat](tadvat) [pretya-api](pretyāpi) [para-ānanda-sukham](parānaṃdasukhaṃ) [bhavet](bhavet)
+[does](karoti) [likewise](tadvat)[having-departed+also](pretyāpi) [supreme+bliss+happiness](parānaṃdasukhaṃ) [may-be](bhavet)
 
 ## mukta-m0-p07-v153
-[sukhasya](sukhasya) [saṃbhavaḥ](saṃbhavo) [na-anya](nānya) [vartmanā](vartmanā) [padma-locane](padmalocane)
+[of-happiness](sukhasya) [arising](saṃbhavo)[not+other](nānya) [by-path](vartmanā) [lotus-eyed-one](padmalocane)
 
 ## mukta-m0-p07-v154
-[saḥ](sa) [eva](eva) [mārgaḥ](mārgo) [udumārgaḥ](udumārgo) [aparaḥ](aparaḥ) [parikīrtitaḥ](parikīrtitaḥ)
+[that](sa) [indeed](eva) [path](mārgo)[bad-path](dumārgo) [other](aparaḥ) [is-declared](parikīrtitaḥ)
 
 ## mukta-m0-p07-v155
-[teṣu](teṣu) [sarvatra](sarvatra) [sāmyena](sāmyena) [liṃga-ānandaḥ](liṃgānaṃdaḥ) [pravartate](pravartate)
+[in-them](teṣu) [everywhere](sarvatra) [by-equality](sāmyena) [linga+bliss](liṃgānaṃdaḥ) [proceeds](pravartate)
 
 ## mukta-m0-p07-v156
-[na](na) [vai](vai) [jātim](jātiṃ) [vinā](vinā) [duṣṭām](duṣṭām) [anya-jātiṣu](anyajātiṣu) [vidyate](vidyate)
+[not](na) [indeed](vai) [caste](jātiṃ) [without](vinā)[corrupted](duṣṭām)[in-other+castes](anyajātiṣu) [is-found](vidyate)
 
 ## mukta-m0-p07-v157
-[mithyā-abhimāna-darpa-andhā](mithyābhimānadarpāndhā) [mithyā-doṣa-ati-śaṃkinī](mithyādoṣātiśaṃkinī)
+[false+pride+arrogance+blinded](mithyābhimānadarpāndhā)[false+fault+excessively+suspicious](mithyādoṣāti) [suspicious-one](śaṃkinī)
 
 ## mukta-m0-p07-v158
-[paśu-pakṣi-mṛga-ādyeṣu](paśupakṣimṛgādyeṣu) [na](na) [etat-dṛk-krama](etādṛkkrama) [saṃbhavaḥ](saṃbhavaḥ)
+[in-beasts+birds+animals+and-others](paśupakṣimṛgādyeṣu) [not](na)[such](etādṛk)[course+arising](krama) [arising](saṃbhavaḥ)
 
 ## mukta-m0-p07-v159
-[na](na) [ravarjā](ravarjā) [sarva-jātiḥ](sarvajātir) [varta-mānā-avalaṃbinī](vartamānāvalaṃbinī)
+[not](na) [sound+devoid](ravarjā) [all+class](sarvajāti)[existing+depending-on](rvartamānāvalaṃbinī)
 
 ## mukta-m0-p07-v160
-[na](na) [vācya-vācaka-ākāra](vācyavācakākāra) [śāstra-carcā](śāstracarcā) [piśācikā](piśācikā)
+[not](na) [word+meaning+form](vācyavācakākāra) [scripture+discussion](śāstracarcā) [demoness](piśācikā)
 
 ## mukta-m0-p07-v161
-[na](na) [kauṭilyaṃ](kauṭilyaṃ) [ca](ca) [manasaḥ](manaso) [na](na) [drohaḥ](droho) [na-abhimānatā](nābhimānatā)
+[not](na) [crookedness](kauṭilyaṃ) [and](ca) [of-mind](manaso) [not](na) [malice](droho) [not](nā)[arrogance](bhimānatā)
 
 ## mukta-m0-p07-v162
-[suṣupsāyāṃ](suṣupsāyāṃ) [paraṃ](paraṃ) [nidrā](nidrā) [na-anyaḥ](nānyaḥ) [kaḥ-api](ko'pi) [mano-jvaraḥ](manojvaraḥ)
+[in-deep-sleep](suṣupsāyāṃ) [supreme](paraṃ) [sleep](nidrā) [not](nā)[other](nyaḥ) [any](ko')[even](pi) [mind+fever](manojvaraḥ)
 
 ## mukta-m0-p07-v163
-[nānā-mārga-kṛta-ārohaḥ](nānāmārgakṛtārohaḥ) [kutrāpi](kutrāpya) [dṛḍha-laṃbanaḥ](dṛdalaṃbanaḥ)
+[various+paths+made+ascent](nānāmārgakṛtārohaḥ) [anywhere](kutrā)[even](py) [not+firm+support](adṛdalaṃbanaḥ)
 
 ## mukta-m0-p07-v164
-[ataḥ](ataḥ) [sarvāsu](sarvāsu) [jātiṣu-api](jātiṣvapy) [akhaṃḍita](akhaṃḍita) [parākramam](parākramam)
+[therefore](ataḥ) [in-all](sarvāsu) [in-classes](jātiṣv)[even](apy)[unbroken+prowess](akhaṃḍita) [prowess](parākramam)
 
 ## mukta-m0-p07-v165
-[ānanda-nātham](ānaṃdanātham) [īśānam](īśānaṃ) [na](na) [viṃdanti](viṃdaṃti) [durāśayāḥ](durāśayāḥ)
+[bliss+lord](ānaṃdanātham)[ruler](īśānaṃ) [not](na) [know](viṃdaṃti)[evil-minded-ones](durāśayāḥ)
 
 ## mukta-m0-p07-v166
-[ityānaṃda-tantre](ityānaṃdatantre) [caturthaḥ](caturthaḥ) [paṭalaḥ](paṭalaḥ)
+[thus](ity)[in-bliss+tantra](ānaṃdatantre) [fourth](caturthaḥ) [chapter](paṭalaḥ)
 
 ## mukta-m0-p07-v167
-[maṃtra-mānaṃda](maṃtramānaṃda) [devyāḥ-ca](devyāśca) [śruṇu](śruṇu) [vīra-niṣevite](vīraniṣevite)
+[mantra](maṃtram)[of-bliss+goddess](ānaṃda) [and](devyāśca) [hear](śruṇu)[hero+attended-by](vīraniṣevite)
 
 ## mukta-m0-p07-v168
-[samasta-siddhi-janaka](samastasiddhijanaka) [sāṃdrā-ānanda](sāṃdrānaṃda) [mahodayaḥ](mahodayaḥ)
+[all+siddhi+producing](samastasiddhijanaka)[dense+bliss+great+arising](sāṃdrānaṃda) [great-arising](mahodayaḥ)
 
 ## mukta-m0-p07-v169
-[nāthāya-iti](nāthāyeti) [padaṃ](padaṃ) [paścāt](paścāt) [procyabrūyāṃ](procyabrūyāṃ) [nava-ātmikām](navātmikām)
+[to-lord](nāthāy)[thus](eti) [word](padaṃ) [afterward](paścāt) [having-uttered](procy)[should-say](abrūyāṃ) [ninefold-one](navātmikām)
 
 ## mukta-m0-p07-v170
-[praṇava-ādiḥ](praṇavādirmahāmaṃtraḥ) [mahā-maṃtraḥ](mahāmaṃtraḥ) [prokto](prokto) [viṃśati](viṃśati) [varṇavān](varṇavān)
+[om+beginning](praṇavādir)[great+mantra](mahāmaṃtraḥ) [declared](prokto) [twenty](viṃśati) [letter+possessing](varṇavān)
 
 ## mukta-m0-p07-v171
-[nava-ātma-mithunākhyā](navātmamithunākhyā) [ca](ca) [mahā-ānanda-kalā-ātmikā](mahānaṃdakalātmikā)
+[nine-self+pair+named](navātmamithunākhyā) [and](ca) [great+bliss+part+consisting-of](mahānaṃdakalātmikā)
 
 ## mukta-m0-p07-v172
-[anayā-sadṛśo](anayāsadṛśo) [maṃtraḥ](maṃtrastvanayāsadṛśaṃ) [tapaḥ](tapaḥ)
+[to-her+similar](anayāsadṛśo) [mantra](maṃtras)[but](tva)[to-her+similar](nayāsadṛśaṃ) [austerity](tapaḥ)
 
 ## mukta-m0-p07-v173
-[liṃga-yoni](liṃgayoni) [sadā-saṃgā](sadāsaṃgā) [kāreṇa-satataṃ](kāreṇasatataṃ) [mayā](mayā)
+[linga+yoni](liṃgayoni) [eternal+union](sadāsaṃgā) [by-form](kāreṇa)[continually](satataṃ) [by-me](mayā)
 
 ## mukta-m0-p07-v174
-[māṃ](māṃ) [vinā-na-eva](vinānaivajānaṃti) [jānaṃti](jānaṃti) [vidyām](vidyāmetāṃ) [etāṃ](etāṃ) [mahodayām](mahodayām)
+[me](māṃ) [without](vinā)[not](na)[indeed](iva)[know](jānaṃti) [knowledge](vidyām)[this](etāṃ) [great+arising](mahodayām)
 
 ## mukta-m0-p07-v175
-[upadiṣṭaṃ](upadiṣṭaṃ) [mayā](mayā) [pūrvam](pūrvameṣā) [eṣā](eṣā) [sā](sā) [ca](ca) [muradviṣe](muradviṣe)
+[taught](upadiṣṭaṃ) [by-me](mayā) [formerly](pūrvam)[this](eṣā) [she](sā) [and](ca) [to-Mura+enemy](muradviṣe)
