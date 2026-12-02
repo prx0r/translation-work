@@ -12,23 +12,15 @@
 },
 {
 "surface": "kiṃcidapi",
-"quick_gloss": "anything-even"
+"quick_gloss": "anything+even"
 },
 {
 "surface": "jānāmi",
 "quick_gloss": "I-know"
 },
 {
-"surface": "nātha",
-"quick_gloss": "O-lord"
-},
-{
-"surface": "bodhaya",
-"quick_gloss": "awaken"
-},
-{
-"surface": "bodhaya",
-"quick_gloss": "awaken"
+"surface": "nāthabodhayabodhaya",
+"quick_gloss": "lord+awaken+awaken"
 }
 ]
 },
@@ -49,11 +41,11 @@
 },
 {
 "surface": "svastiliṃgāya",
-"quick_gloss": "well-being+liṅga-for"
+"quick_gloss": "auspicious+liṅga-for"
 },
 {
 "surface": "śaṃbhave",
-"quick_gloss": "to-Śambhu"
+"quick_gloss": "Śambhu-for"
 }
 ]
 },
@@ -66,7 +58,7 @@
 "tokens": [
 {
 "surface": "śivārpaṇam",
-"quick_gloss": "to-Śiva+offering"
+"quick_gloss": "Śiva+offering"
 },
 {
 "surface": "idaṃ",
@@ -82,7 +74,7 @@
 },
 {
 "surface": "śivārpaṇam",
-"quick_gloss": "to-Śiva+offering"
+"quick_gloss": "Śiva+offering"
 }
 ]
 },
@@ -107,7 +99,7 @@
 },
 {
 "surface": "mālikevāsya",
-"quick_gloss": "garland+like+his"
+"quick_gloss": "garland+like+of-him"
 },
 {
 "surface": "vakṣasi",
@@ -148,7 +140,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "evamādiguṇā",
+"surface": "evamādiguṇa",
 "quick_gloss": "thus+beginning+quality"
 },
 {
@@ -181,12 +173,12 @@
 "quick_gloss": "six+taste+endowed"
 },
 {
-"surface": "bahu",
-"quick_gloss": "much"
+"surface": "bahubhojana",
+"quick_gloss": "much+food"
 },
 {
-"surface": "bhojanadāyinī",
-"quick_gloss": "food+giving"
+"surface": "dāyinī",
+"quick_gloss": "giving"
 }
 ]
 },
@@ -206,12 +198,8 @@
 "quick_gloss": "form"
 },
 {
-"surface": "sarvadā",
-"quick_gloss": "always"
-},
-{
-"surface": "kriyatāṃ",
-"quick_gloss": "should-be-performed"
+"surface": "sarvadākriyatāṃ",
+"quick_gloss": "always+should-be-done"
 },
 {
 "surface": "budhaiḥ",
@@ -236,11 +224,11 @@
 },
 {
 "surface": "sukhaśrāṃtiḥ",
-"quick_gloss": "pleasure+rest"
+"quick_gloss": "happiness+rest"
 },
 {
 "surface": "pravartate",
-"quick_gloss": "arises"
+"quick_gloss": "proceeds"
 }
 ]
 },
@@ -278,7 +266,7 @@
 "tokens": [
 {
 "surface": "svayaṃtadavaśiṣṭaṃ",
-"quick_gloss": "by-oneself+that+remaining"
+"quick_gloss": "by-oneself+that+leftover"
 },
 {
 "surface": "ca",
@@ -289,12 +277,8 @@
 "quick_gloss": "should-drink"
 },
 {
-"surface": "bhakti",
-"quick_gloss": "devotion"
-},
-{
-"surface": "bharānataḥ",
-"quick_gloss": "weight+bent"
+"surface": "bhaktibharānataḥ",
+"quick_gloss": "devotion+weight+bent"
 }
 ]
 },
@@ -310,20 +294,20 @@
 "quick_gloss": "mantra"
 },
 {
-"surface": "cānaṃdadevasya",
-"quick_gloss": "and+of-Ānanda-deva"
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
-"surface": "śataśo",
-"quick_gloss": "by-hundreds"
+"surface": "ānaṃdadevasya",
+"quick_gloss": "Ānandadeva-of"
 },
 {
-"surface": "vā",
-"quick_gloss": "or"
+"surface": "śataśovā",
+"quick_gloss": "hundreds+or"
 },
 {
 "surface": "sahasraśaḥ",
-"quick_gloss": "by-thousands"
+"quick_gloss": "thousands"
 }
 ]
 },
@@ -336,7 +320,7 @@
 "tokens": [
 {
 "surface": "ayuktayaṃtraḥ",
-"quick_gloss": "unprepared+means"
+"quick_gloss": "improper+device"
 },
 {
 "surface": "prajaped",
@@ -373,7 +357,7 @@
 },
 {
 "surface": "liṃgamaheśvaraḥ",
-"quick_gloss": "liṅga+great-lord"
+"quick_gloss": "liṅga+Maheshvara"
 }
 ]
 },
@@ -398,7 +382,7 @@
 },
 {
 "surface": "hetave",
-"quick_gloss": "for-purpose"
+"quick_gloss": "for-cause"
 }
 ]
 },
@@ -423,7 +407,7 @@
 },
 {
 "surface": "gatāyāṃ",
-"quick_gloss": "gone+being"
+"quick_gloss": "gone-to"
 },
 {
 "surface": "dūtikātanau",
@@ -477,7 +461,7 @@
 },
 {
 "surface": "gatā",
-"quick_gloss": "gone"
+"quick_gloss": "gone-to"
 }
 ]
 },
@@ -539,16 +523,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nijaṃ",
-"quick_gloss": "own"
+"surface": "nijaṃrasaṃ",
+"quick_gloss": "own+juice"
 },
 {
-"surface": "rasaṃ",
-"quick_gloss": "juice"
+"surface": "sravaṃty",
+"quick_gloss": "flowing"
 },
 {
-"surface": "sravaṃtyeva",
-"quick_gloss": "flowing+indeed"
+"surface": "eva",
+"quick_gloss": "indeed"
 },
 {
 "surface": "nāyikācaṃdracaṃdrikā",
@@ -573,7 +557,7 @@
 },
 {
 "surface": "bāṇapuṣpa",
-"quick_gloss": "bāṇa+flower"
+"quick_gloss": "Bāṇa+flower"
 },
 {
 "surface": "ulbaṇadyuti",
@@ -627,7 +611,7 @@
 },
 {
 "surface": "nirmalam",
-"quick_gloss": "pure"
+"quick_gloss": "spotless"
 }
 ]
 },
