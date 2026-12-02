@@ -8,14 +8,14 @@
 "tokens": [
 {
 "surface": "lokānāṃ",
-"quick_gloss": "of-the-worlds"
+"quick_gloss": "of-worlds"
 },
 {
-"surface": "śubha+vṛddhi+dāyakam",
+"surface": "śubhavṛddhidāyakam",
 "quick_gloss": "auspicious+growth+giving"
 },
 {
-"surface": "idam",
+"surface": "idaṃ",
 "quick_gloss": "this"
 },
 {
@@ -44,8 +44,8 @@
 "quick_gloss": "may-it-protect"
 },
 {
-"surface": "pañca+makāra+tattva+sahitaṃ",
-"quick_gloss": "five-m+principle+endowed"
+"surface": "pañcamakāratattvasahitaṃ",
+"quick_gloss": "five-m+essence+endowed-with"
 },
 {
 "surface": "pātraṃ",
@@ -69,12 +69,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tat+pātrañ+ca",
-"quick_gloss": "that+vessel+and"
+"surface": "tatpātrañ",
+"quick_gloss": "that+vessel"
 },
 {
-"surface": "samasta+puṇya+sukha+daṃ",
-"quick_gloss": "all+merit+bliss+giving"
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "samastapuṇyasukhadaṃ",
+"quick_gloss": "all+merit+happiness+giving"
 },
 {
 "surface": "pātraṃ",
@@ -98,12 +102,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pīta+brahma+rasaṃ",
+"surface": "pītabrahmarasaṃ",
 "quick_gloss": "drunk+brahman+essence"
 },
 {
-"surface": "sadā+udyata+karaṃ",
-"quick_gloss": "always+uplifted+doing"
+"surface": "sadodyatakaraṃ",
+"quick_gloss": "always+engaged+making"
 },
 {
 "surface": "pātraṃ",
@@ -131,16 +135,24 @@
 "quick_gloss": "glorious"
 },
 {
-"surface": "sundarī+tarpaṇaṃ",
-"quick_gloss": "beautiful-goddess+satisfaction"
+"surface": "sundarī",
+"quick_gloss": "beautiful-goddess"
 },
 {
-"surface": "drava+rasaṃ",
+"surface": "tarpaṇaṃ",
+"quick_gloss": "satisfaction"
+},
+{
+"surface": "dravarasaṃ",
 "quick_gloss": "liquid+essence"
 },
 {
-"surface": "pātrañ+ca",
-"quick_gloss": "vessel+and"
+"surface": "pātrañ",
+"quick_gloss": "vessel"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "ṣaṣṭhaṃ",
@@ -164,12 +176,16 @@
 "quick_gloss": "vessel"
 },
 {
-"surface": "saptama+pūraṇe",
-"quick_gloss": "in-seventh+filling"
+"surface": "saptamapūraṇe",
+"quick_gloss": "seventh+filling"
 },
 {
-"surface": "bhava+bhaya+ānando+'dhikaḥ",
-"quick_gloss": "worldly-fear+bliss+surpassing"
+"surface": "bhavabhayānando",
+"quick_gloss": "worldly-existence+fear+bliss"
+},
+{
+"surface": "'dhikaḥ",
+"quick_gloss": "exceeding"
 },
 {
 "surface": "pātu",
@@ -189,11 +205,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pātrañ+ca+aṣṭamam",
-"quick_gloss": "vessel+and+eighth"
+"surface": "pātrañ",
+"quick_gloss": "vessel"
 },
 {
-"surface": "aṣṭa+siddhi+karaṇaṃ",
+"surface": "cāṣṭamam",
+"quick_gloss": "and+eighth"
+},
+{
+"surface": "aṣṭasiddhikaraṇaṃ",
 "quick_gloss": "eight+siddhi+causing"
 },
 {
@@ -202,7 +222,7 @@
 },
 {
 "surface": "prasannaṃ",
-"quick_gloss": "clear"
+"quick_gloss": "gracious"
 },
 {
 "surface": "sadā",
@@ -222,11 +242,15 @@
 "quick_gloss": "vessel"
 },
 {
-"surface": "yan+nava+nātha+śakti+sahitaṃ",
-"quick_gloss": "which+nine+nātha+śakti+endowed"
+"surface": "yan",
+"quick_gloss": "which"
 },
 {
-"surface": "sarva+artha+siddhi+pradam",
+"surface": "navanāthaśaktisahitaṃ",
+"quick_gloss": "nine+nātha+power+endowed-with"
+},
+{
+"surface": "sarvārthasiddhipradam",
 "quick_gloss": "all+purpose+accomplishment+giving"
 }
 ]
@@ -243,16 +267,16 @@
 "quick_gloss": "thus"
 },
 {
-"surface": "śrī",
-"quick_gloss": "śrī"
+"surface": "śrīsarvānandanāthaviracite",
+"quick_gloss": "śrī+sarvānandanātha+composed-in"
 },
 {
-"surface": "sarvānanda+nātha+viracite",
-"quick_gloss": "sarvānanda+nātha+composed"
+"surface": "sarvvollāse",
+"quick_gloss": "sarva+ullāsa"
 },
 {
-"surface": "sarvvollāse+pañcatriṃśad+ullāsaḥ",
-"quick_gloss": "in-sarvollāsa+thirty-fifth+chapter"
+"surface": "pañcatriṃśadullāsaḥ",
+"quick_gloss": "thirty-five+chapter"
 }
 ]
 },
@@ -268,12 +292,12 @@
 "quick_gloss": "doubt"
 },
 {
-"surface": "na+atra",
+"surface": "nātra",
 "quick_gloss": "not+here"
 },
 {
 "surface": "kartavyaḥ",
-"quick_gloss": "to-be-done"
+"quick_gloss": "to-be-made"
 },
 {
 "surface": "kṛte",
@@ -305,7 +329,7 @@
 "quick_gloss": "being-given"
 },
 {
-"surface": "mahā+mantraṃ",
+"surface": "mahāmantraṃ",
 "quick_gloss": "great+mantra"
 },
 {
@@ -318,7 +342,7 @@
 },
 {
 "surface": "priye",
-"quick_gloss": "beloved"
+"quick_gloss": "O-beloved"
 }
 ]
 },
@@ -367,20 +391,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sva+pātre",
-"quick_gloss": "in-own+vessel"
+"surface": "svapātre",
+"quick_gloss": "own+vessel"
 },
 {
 "surface": "kāraṇe",
-"quick_gloss": "in-cause"
+"quick_gloss": "in-substance"
 },
 {
 "surface": "miśraṃ",
 "quick_gloss": "mixed"
 },
 {
-"surface": "pived+ānanda+hetave",
-"quick_gloss": "one-should-drink+bliss+for-the-sake-of"
+"surface": "pived",
+"quick_gloss": "one-should-drink"
+},
+{
+"surface": "ānandahetave",
+"quick_gloss": "bliss+for-sake-of"
 }
 ]
 },
@@ -392,20 +420,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śakti+rūpā",
+"surface": "śaktirūpā",
 "quick_gloss": "śakti+form"
 },
 {
-"surface": "mahā+devī",
-"quick_gloss": "great+goddess"
+"surface": "mahā",
+"quick_gloss": "great"
 },
 {
-"surface": "kevala+ānanda",
-"quick_gloss": "pure+bliss"
+"surface": "devī",
+"quick_gloss": "goddess"
 },
 {
-"surface": "varddhinī",
-"quick_gloss": "increasing"
+"surface": "kevalānandavarddhinī",
+"quick_gloss": "pure+bliss+increasing"
 }
 ]
 },
@@ -418,19 +446,19 @@
 "tokens": [
 {
 "surface": "sādhakasya",
-"quick_gloss": "of-the-practitioner"
+"quick_gloss": "of-practitioner"
 },
 {
-"surface": "kriyā+nande",
+"surface": "kriyānande",
 "quick_gloss": "in-action+bliss"
 },
 {
 "surface": "tejīyo",
-"quick_gloss": "vigor"
+"quick_gloss": "luminous"
 },
 {
-"surface": "rūpa+dhāriṇī",
-"quick_gloss": "form+holding"
+"surface": "rūpadhāriṇī",
+"quick_gloss": "form+bearing"
 }
 ]
 },
@@ -443,18 +471,18 @@
 "tokens": [
 {
 "surface": "tathā",
-"quick_gloss": "thus"
+"quick_gloss": "likewise"
 },
 {
 "surface": "nārī",
 "quick_gloss": "woman"
 },
 {
-"surface": "narasya+api",
+"surface": "narasyāpi",
 "quick_gloss": "of-man+also"
 },
 {
-"surface": "sarva+kārya+prakāśikā",
+"surface": "sarvakāryaprakāśikā",
 "quick_gloss": "all+action+illuminating"
 }
 ]
@@ -472,7 +500,7 @@
 },
 {
 "surface": "kāraṇaṃ",
-"quick_gloss": "the-cause"
+"quick_gloss": "substance"
 },
 {
 "surface": "devi",
@@ -501,7 +529,7 @@
 "tokens": [
 {
 "surface": "prāṇāyāmaṃ",
-"quick_gloss": "breath-control"
+"quick_gloss": "breath+control"
 },
 {
 "surface": "gṛtīye",
@@ -516,8 +544,12 @@
 "quick_gloss": "in-fourth"
 },
 {
-"surface": "japam+āharet",
-"quick_gloss": "japa+one-should-perform"
+"surface": "japam",
+"quick_gloss": "japa"
+},
+{
+"surface": "āharet",
+"quick_gloss": "one-should-perform"
 }
 ]
 },
@@ -533,12 +565,12 @@
 "quick_gloss": "fifth"
 },
 {
-"surface": "pātra+sahitaṃ",
+"surface": "pātrasahitaṃ",
 "quick_gloss": "vessel+accompanied"
 },
 {
 "surface": "cakrasya",
-"quick_gloss": "of-the-circle"
+"quick_gloss": "of-circle"
 },
 {
 "surface": "lakṣaṇaṃ",
@@ -546,7 +578,7 @@
 },
 {
 "surface": "śive",
-"quick_gloss": "O-Śiva"
+"quick_gloss": "O-auspicious-one"
 }
 ]
 },
@@ -559,19 +591,19 @@
 "tokens": [
 {
 "surface": "maithunaṃ",
-"quick_gloss": "union"
+"quick_gloss": "sexual-union"
 },
 {
-"surface": "parama+īśāni",
+"surface": "parameśāni",
 "quick_gloss": "O-supreme-goddess"
 },
 {
-"surface": "daśama",
-"quick_gloss": "tenth"
+"surface": "daśamānandam",
+"quick_gloss": "tenth+bliss"
 },
 {
-"surface": "ānandam+ācaret",
-"quick_gloss": "bliss+one-should-practice"
+"surface": "ācaret",
+"quick_gloss": "one-should-practice"
 }
 ]
 },
@@ -583,7 +615,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nāda+bindu+mayaṃ",
+"surface": "nādabindumayaṃ",
 "quick_gloss": "nāda+bindu+consisting-of"
 },
 {
@@ -591,7 +623,7 @@
 "quick_gloss": "seat"
 },
 {
-"surface": "haṃsa+yugmaṃ",
+"surface": "haṃsayugmaṃ",
 "quick_gloss": "haṃsa+pair"
 },
 {
@@ -612,16 +644,20 @@
 "quick_gloss": "in-heart"
 },
 {
-"surface": "cintayed+devaṃ",
-"quick_gloss": "one-should-meditate+god"
+"surface": "cintayed",
+"quick_gloss": "one-should-meditate"
 },
 {
-"surface": "dvi+bhujaṃ",
+"surface": "devaṃ",
+"quick_gloss": "god"
+},
+{
+"surface": "dvibhujaṃ",
 "quick_gloss": "two+armed"
 },
 {
-"surface": "śakti+saṃyutam",
-"quick_gloss": "śakti+united"
+"surface": "śaktisaṃyutam",
+"quick_gloss": "śakti+united-with"
 }
 ]
 },
@@ -633,16 +669,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sat+cit",
+"surface": "saccit",
 "quick_gloss": "being+consciousness"
 },
 {
-"surface": "sukha",
-"quick_gloss": "bliss"
+"surface": "sukhābhīṣṭa",
+"quick_gloss": "happiness+desired"
 },
 {
-"surface": "abhīṣṭa+vara",
-"quick_gloss": "desired+boon"
+"surface": "varā",
+"quick_gloss": "boon"
 },
 {
 "surface": "pradānam",
@@ -658,7 +694,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "manda+smitaṃ",
+"surface": "mandasmitaṃ",
 "quick_gloss": "gentle+smile"
 },
 {
@@ -683,12 +719,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śrīd+guruṃ",
-"quick_gloss": "śrī+guru"
+"surface": "śrīdguruṃ",
+"quick_gloss": "glorious+guru"
 },
 {
 "surface": "nityam",
-"quick_gloss": "eternally"
+"quick_gloss": "always"
 },
 {
 "surface": "ahaṃ",
@@ -696,7 +732,7 @@
 },
 {
 "surface": "namāmi",
-"quick_gloss": "bow"
+"quick_gloss": "I-bow"
 }
 ]
 }
