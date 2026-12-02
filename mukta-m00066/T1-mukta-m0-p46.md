@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-[by-the-hero](vīreṇa) [in-them](tāsu) [should-be-made](karttavyo) [cause+for-delight+reasons](heturaṃjanahetavaḥ)
+[by-hero](vīreṇa) [in-them](tāsu) [to-be-done](karttavyo) [cause+delighting+reasons](heturaṃjanahetavaḥ)
 
 ## mukta-m0-p46-v1127
-[being-instructed](ācāryamāṇair) [of-women](yastrīṇāṃ) [without-other+refuge](ananya+śaraṇaṃ) [mind](manaḥ)
+[being-instructed](ācāryamāṇair) [whose+of-women](yas+trīṇāṃ) [not+other+refuge](ananya+śaraṇaṃ) [mind](manaḥ)
 
 ## mukta-m0-p46-v1128
-[in-stumbles](skhalaneṣu) [forbearance](titikṣā) [and](ca) [of-fault](doṣasya) [reconsideration](punarīkṣaṇam)
+[in-stumbles](skhalaneṣu) [forbearance](titikṣā) [and](ca) [of-fault](doṣasya) [re-examination](punarīkṣaṇam)
 
 ## mukta-m0-p46-v1129
-[punishment+policy+not](daṇḍanītirnna) [but](tu) [toward-women](strīṣu) [to-cause-to-fall](prapātayitu) [is-fit](marhati)
+[punishment+policy](daṇḍanītir) [not](nna) [but](tu) [toward-women](strīṣu) [to-cause-to-fall](prapātayitu) [is-fit](marhati)
 
 ## mukta-m0-p46-v1130
-[behold](paśya) [boldness](sāhasam) [of-these-women](etāsāṃ) [having-gone-to-heaven](svargate) [own+husband](nija+bharttari)
+[see](paśya) [boldness](sāhasam) [of-these](etāsāṃ) [gone-to-heaven](svargate) [own+husband](nija+bharttari)
 
 ## mukta-m0-p46-v1131
-[by-grief+beating+harshness](khedatāḍanapāruṣyair) [they-abandon](muṃcanty) [indeed](eva) [own+life](sva+jīvitam)
+[by-grief+beating+harshness](khedatāḍanapāruṣyair) [they-abandon+indeed](muṃcantyeva) [own+life](svajīvitam)
 
 ## mukta-m0-p46-v1132
-[therefore](ataś) [and](ca) [gentleness](mārdavaṃ) [in-them](tāsu) [first](prathamaṃ) [mind+delighting](citta+raṃjanam)
+[therefore+and](ataśca) [gentleness](mārdavaṃ) [in-them](tāsu) [first](prathamaṃ) [mind+delighting](cittaraṃjanam)
 
 ## mukta-m0-p46-v1133
-[extremely](atyaṃtam) [growth](abhivṛddhiṃ) [and](ca) [should-lead](nayac) [mind](cet) [in-them+practitioner](tāsusādhakaḥ)
+[exceedingly](atyaṃtam) [increase](abhivṛddhiṃ) [and](ca) [should-lead+mind+in-them+practitioner](nayaccettāsusādhakaḥ)
 
 ## mukta-m0-p46-v1134
-[by-middle](madhyamena) [method](prakāreṇa) [sight](darśanaṃ) [should-indicate+wise-one](pradiśidbudhaḥ)
+[by-middle](madhyamena) [method](prakāreṇa) [showing](darśanaṃ) [should-indicate](pradiśid) [wise-one](budhaḥ)
 
 ## mukta-m0-p46-v1135
-[attached](raktaḥ) [to-another+state](parebhavaṃ) [goes](yāti) [disrespected](paribhūtaḥ) [how](kathaṃ) [beloved](priye)
+[attached](raktaḥ) [to-defeat](parebhavaṃ) [goes](yāti) [disrespected](paribhūtaḥ) [how](kathaṃ) [beloved](priye)
 
 ## mukta-m0-p46-v1136
-[among-lustful-women](vṛṣasyaṃtīṣu) [in-those](tāsvaṃba) [not](na) [indeed](vai) [principal](mukhyaṃ) [and](ca) [should-practice](cārayet)
+[in-lustful-women](vṛṣasyaṃtīṣu) [in-those+O-mother](tāsvaṃba) [not](na) [indeed](vai) [chief-thing](mukhyaṃ) [and](ca) [should-practice](cārayet)
 
 ## mukta-m0-p46-v1137
-[morsels](grāsān) [even](api) [and](ca) [garments](vāsāṃsi) [according-to](yathā) [ability](śakti) [should-offer](nivedayet)
+[morsels](grāsān) [also](api) [and](ca) [garments](vāsāṃsi) [according-to](yathā) [ability](śakti) [should-offer](nivedayet)
 
 ## mukta-m0-p46-v1138
-[therefore](tasmād) [hero+person+dependent](vīra+jana+ādhīnā) [female-messenger](dūtikā) [by-nature](prakṛti) [O-Śiva](śive)
+[therefore](tasmād) [hero+people+dependent](vīrajanādhīnā) [female-messenger](dūtikā) [by-nature](prakṛti) [O-Śivā](śive)
 
 ## mukta-m0-p46-v1139
-[of-couple](daṃpatyor) [union](ghaṭanaṃ) [should-speak](brūyat) [human-goal+sole+cause](puruṣārtha+eka+kāraṇam)
+[of-couple+union](daṃpatyorghaṭanaṃ) [should-speak](brūyat) [human-goal+sole+cause](puruṣārthaikakāraṇam)
 
 ## mukta-m0-p46-v1140
-[mutual](anyonyam) [by-affection](anurāgeṇa) [great+happiness](mahat+saukhyaṃ) [is-produced](prajāyate)
+[mutual+by-affection](anyonyamanurāgeṇa) [great+happiness](mahatsaukhyaṃ) [is-born](prajāyate)
 
 ## mukta-m0-p46-v1141
-[therefore](tasmāt) [for-their-favor](tadānukūlyāya) [own+favor](svānukūlyaṃ) [should-reveal](prakāśayet)
+[therefore](tasmāt) [for-that+favorableness](tadānukūlyāya) [own+favorableness](svānukūlyaṃ) [should-reveal](prakāśayet)
 
 ## mukta-m0-p46-v1142
-[by-embrace+pretext](āliṃgana+chalena) [indeed](eva) [pleasant](sukhaṃ) [massage](saṃvāhanaṃ) [should-perform](caret)
+[by-embrace+pretext+indeed](āliṃganacchalenaiva) [pleasant](sukhaṃ) [massage](saṃvāhanaṃ) [should-perform](caret)
 
 ## mukta-m0-p46-v1143
-[having-taken](ādāya) [should-anoint](limpec) [on-feet](caraṇe) [of-messenger](dūtyāḥ) [she](sā) [not+going-to-another](na+anya+gā) [would-be](bhavet)
+[having-taken+should-anoint](ādāyalimpec) [on-feet](caraṇe) [of-messenger](dūtyāḥ) [she](sā) [not+going-to-another+should-be](nānyagābhavet)
 
 ## mukta-m0-p46-v1144
-[disgusted](jugupsamāno) [not](na) [should-be](bhaved) [aversion](vairāgyaṃ) [by-that](tena) [arises](jāyate)
+[feeling-disgust](jugupsamāno) [not](na) [should-be](bhaved) [aversion](vairāgyaṃ) [by-that](tena) [arises](jāyate)
 
 ## mukta-m0-p46-v1145
-[in-good+worlds](sati+lokeṣu) [wandering](saṃcāram) [festival](utsavaṃ) [and](ca) [at-step](pade) [at-step](pade)
+[in-being+worlds](satilokeṣu) [wandering+festival](saṃcāramutsavaṃ) [and](ca) [at-step+at-step](pade+pade)
 
 ## mukta-m0-p46-v1146
 [with-various](vividaiḥ) [juicy](sarasaiḥ) [ripe](pakvaiḥ) [with-fruits](phalaiḥ) [with-flowers](puṣpaiḥ) [fragrant](sugaṃdhibhiḥ)
 
 ## mukta-m0-p46-v1147
-[with-unguents](udvarttanaiś) [and](ca) [with-betel](tāṃbūlair) [with-ointments](aṃjanair) [with-mouth-perfumes](mukha+vāsitaiḥ)
+[with-unguents+and](udvarttanaiśca) [with-betel](tāṃbūlair) [with-delights](aṃjanair) [with-mouth+perfumes](mukhavāsitaiḥ)
 
 ## mukta-m0-p46-v1148
-[should-delight](raṃjayed) [beloved-woman](ramaṇīṃ) [wise-one](dhīmān) [with-enjoyments](bhogair) [and](ca) [with-brilliant](dīptaiś) [O-Pārvatī](pārvati)
+[should-delight](raṃjayed) [beloved-woman](ramaṇīṃ) [wise-one](dhīmān) [with-enjoyments](bhogair) [with-splendid+and](dīptaiśca) [O-Pārvatī](pārvati)
 
 ## mukta-m0-p46-v1149
-[so-long](tāvad) [delighting](dhiramanā) [indeed](eva) [enjoyment+varieties](bhoga+bhedā) [but](tu) [should-practice](pācaret)
+[so-long](tāvad) [delighting](dhiramanā) [indeed](eva) [enjoyment+varieties](bhogabhedā) [but](tu) [should-practice](pācaret)
 
 ## mukta-m0-p46-v1150
-[by-praise](ślāghayā) [arises](jāyate) [that](tac) [and](ca) [with-pride+fruitless+women](sadarpā+viphalā+striyaḥ)
+[by-praise](ślāghayā) [arises+and+that](jāyatetacca) [with-pride+fruitless+women](sadarpāviphalāstriyaḥ)
