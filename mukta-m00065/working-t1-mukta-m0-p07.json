@@ -8,19 +8,19 @@
 "tokens": [
 {
 "surface": "dīkṣāyogāt",
-"quick_gloss": "by-initiation+union"
+"quick_gloss": "initiation+union-from"
 },
 {
 "surface": "tatheśasya",
-"quick_gloss": "likewise+of-the-lord"
+"quick_gloss": "likewise+of-lord"
 },
 {
 "surface": "śūdrādiḥ",
-"quick_gloss": "śūdra+and-others"
+"quick_gloss": "śūdra+etc"
 },
 {
 "surface": "śivatāṃ",
-"quick_gloss": "śiva-hood"
+"quick_gloss": "śiva-ness"
 },
 {
 "surface": "vrajet",
@@ -49,7 +49,7 @@
 },
 {
 "surface": "bhramate",
-"quick_gloss": "spins"
+"quick_gloss": "revolves"
 },
 {
 "surface": "ghaṭaḥ",
@@ -82,7 +82,7 @@
 },
 {
 "surface": "mantratejasā",
-"quick_gloss": "mantra+power"
+"quick_gloss": "mantra+power-by"
 }
 ]
 },
@@ -94,12 +94,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "syātkatakaphalairyogāt",
-"quick_gloss": "may-be+clearing-nut+fruits+by-connection"
+"surface": "syāt",
+"quick_gloss": "may-be"
 },
 {
-"surface": "tadvanmantraistu",
-"quick_gloss": "likewise+by-mantras+indeed"
+"surface": "katakaphalairyogāt",
+"quick_gloss": "clearing-nut+fruits-by+contact-from"
+},
+{
+"surface": "tadvan",
+"quick_gloss": "so"
+},
+{
+"surface": "mantraistu",
+"quick_gloss": "mantras-by+indeed"
 },
 {
 "surface": "mānavaḥ",
@@ -120,7 +128,7 @@
 },
 {
 "surface": "mantrasāmarthyān",
-"quick_gloss": "mantra+power"
+"quick_gloss": "mantra+power-from"
 },
 {
 "surface": "malaṃ",
@@ -149,19 +157,19 @@
 "tokens": [
 {
 "surface": "tatheśamantrasaṃparkā",
-"quick_gloss": "likewise+lord+mantra+contact"
+"quick_gloss": "likewise+lord+mantra+contact-from"
 },
 {
 "surface": "cchivatvaṃ",
-"quick_gloss": "śiva-hood"
+"quick_gloss": "śiva-ness"
 },
 {
 "surface": "jāyate",
-"quick_gloss": "arises"
+"quick_gloss": "is-born"
 },
 {
 "surface": "paśoḥ",
-"quick_gloss": "of-the-bound-soul"
+"quick_gloss": "of-bound-soul"
 }
 ]
 },
@@ -182,7 +190,7 @@
 },
 {
 "surface": "śivatvaṃ",
-"quick_gloss": "śiva-hood"
+"quick_gloss": "śiva-ness"
 },
 {
 "surface": "sa",
@@ -211,7 +219,7 @@
 },
 {
 "surface": "śivatvaṃ",
-"quick_gloss": "śiva-hood"
+"quick_gloss": "śiva-ness"
 },
 {
 "surface": "yāti",
@@ -240,7 +248,7 @@
 },
 {
 "surface": "mantraiśca",
-"quick_gloss": "by-mantras+and"
+"quick_gloss": "mantras-by+and"
 },
 {
 "surface": "devācāryatapasvinaḥ",
@@ -257,7 +265,7 @@
 "tokens": [
 {
 "surface": "yathāpūjyaveda",
-"quick_gloss": "just-as+worshipable+veda"
+"quick_gloss": "just-as+unworshippable+veda"
 },
 {
 "surface": "jñastathā",
@@ -265,7 +273,7 @@
 },
 {
 "surface": "śudro'pi",
-"quick_gloss": "śūdra+also"
+"quick_gloss": "śūdra+even"
 },
 {
 "surface": "daiśikaḥ",
@@ -293,12 +301,8 @@
 "quick_gloss": "himself+indeed"
 },
 {
-"surface": "syān",
-"quick_gloss": "may-be"
-},
-{
-"surface": "nānyarūpaḥ",
-"quick_gloss": "not+other+form"
+"surface": "syānnānyarūpaḥ",
+"quick_gloss": "may-be+not+other+form"
 },
 {
 "surface": "kadācana",
@@ -315,7 +319,7 @@
 "tokens": [
 {
 "surface": "mantrayogād",
-"quick_gloss": "by-mantra+union"
+"quick_gloss": "mantra+union-from"
 },
 {
 "surface": "vibudhyante",
@@ -327,7 +331,7 @@
 },
 {
 "surface": "tathā",
-"quick_gloss": "likewise"
+"quick_gloss": "thus"
 },
 {
 "surface": "śive",
@@ -352,15 +356,11 @@
 },
 {
 "surface": "sthānaṃ",
-"quick_gloss": "place"
+"quick_gloss": "abode"
 },
 {
-"surface": "tadvattā",
-"quick_gloss": "likewise"
-},
-{
-"surface": "nmantranaukayā",
-"quick_gloss": "by-mantra+boat"
+"surface": "tadvattānmantranaukayā",
+"quick_gloss": "likewise+by-mantra+boat"
 }
 ]
 },
@@ -393,7 +393,7 @@
 },
 {
 "surface": "śatakramāt",
-"quick_gloss": "by-hundred+order"
+"quick_gloss": "hundred+order-from"
 }
 ]
 },
@@ -406,15 +406,15 @@
 "tokens": [
 {
 "surface": "pitāmahaśataṃ",
-"quick_gloss": "grandfather+hundred"
+"quick_gloss": "Brahmā+hundred"
 },
 {
-"surface": "yāvadviṣṇor",
-"quick_gloss": "as-far-as+of-viṣṇu"
+"surface": "yāvad",
+"quick_gloss": "as-long-as"
 },
 {
-"surface": "mānaṃ",
-"quick_gloss": "measure"
+"surface": "viṣṇormānaṃ",
+"quick_gloss": "of-Viṣṇu+measure"
 },
 {
 "surface": "vidhīyate",
@@ -435,7 +435,7 @@
 },
 {
 "surface": "tathopendrā",
-"quick_gloss": "likewise+upendras"
+"quick_gloss": "likewise+Upendras"
 },
 {
 "surface": "asaṃkhyātāḥ",
@@ -443,7 +443,7 @@
 },
 {
 "surface": "pitāmahāḥ",
-"quick_gloss": "grandfathers"
+"quick_gloss": "Brahmās"
 }
 ]
 },
@@ -456,7 +456,7 @@
 "tokens": [
 {
 "surface": "sādākhyanimiṣeṇeśo",
-"quick_gloss": "by-sādākhya+twinkling+lord"
+"quick_gloss": "Sādākhya+twinkling-by+lord"
 },
 {
 "surface": "layaṃ",
@@ -485,7 +485,7 @@
 "tokens": [
 {
 "surface": "śivātparataraṃ",
-"quick_gloss": "than-śiva+higher"
+"quick_gloss": "than-śiva+higher+more"
 },
 {
 "surface": "nāsti",
@@ -514,7 +514,7 @@
 "tokens": [
 {
 "surface": "tasmācchivadito",
-"quick_gloss": "therefore+śiva+given"
+"quick_gloss": "therefore+from-śiva+given"
 },
 {
 "surface": "mantraḥ",
@@ -522,7 +522,7 @@
 },
 {
 "surface": "siddhimuktiphalapradaḥ",
-"quick_gloss": "siddhi+liberation+fruit+giving"
+"quick_gloss": "accomplishment+liberation+fruit+giving"
 }
 ]
 },
@@ -576,7 +576,7 @@
 },
 {
 "surface": "pāpahānaṃ",
-"quick_gloss": "sin+destruction"
+"quick_gloss": "sin+removal"
 },
 {
 "surface": "ca",
@@ -584,7 +584,7 @@
 },
 {
 "surface": "prākṛtāstu",
-"quick_gloss": "material+but"
+"quick_gloss": "for-natural-ones+indeed"
 },
 {
 "surface": "prajāyate",
@@ -605,11 +605,11 @@
 },
 {
 "surface": "viprādikācārān",
-"quick_gloss": "brahmin+etc+conduct"
+"quick_gloss": "brahmin+etc+conduct-from"
 },
 {
 "surface": "nārakīṇo",
-"quick_gloss": "hellish"
+"quick_gloss": "hell-leading"
 },
 {
 "surface": "na",
@@ -634,7 +634,7 @@
 },
 {
 "surface": "bhaveyustadā",
-"quick_gloss": "they-would-be+then"
+"quick_gloss": "would-be+then"
 },
 {
 "surface": "nūnaṃ",
@@ -659,7 +659,7 @@
 "tokens": [
 {
 "surface": "viṣabhūtagrahādyāśca",
-"quick_gloss": "poison+spirit+seizer+and-others+and"
+"quick_gloss": "poison+spirit+seizer+etc+and"
 },
 {
 "surface": "nigṛhyante",
@@ -692,11 +692,11 @@
 },
 {
 "surface": "śivatvaṃ",
-"quick_gloss": "śiva-hood"
+"quick_gloss": "śiva-ness"
 },
 {
 "surface": "tatkṣaṇāddhruvam",
-"quick_gloss": "that+moment+certainly"
+"quick_gloss": "that+moment-from+certainly"
 }
 ]
 }
