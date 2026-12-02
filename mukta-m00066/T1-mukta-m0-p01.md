@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p01-v1
-[bliss+deity+abode](ānaṃda+devatā+sthānam) [in-this](asmin) [in-liṅga](liṃge) [o-great-goddess](maheśvari)
+[bliss+deity+abode](ānaṃdadevatāsthānam) [in-this](asmin) [liṅga](liṃge) [O-great-goddess](maheśvari)
 
 ## mukta-m0-p01-v2
-[when](yadā) [by-own+power+descent](sva+śakti+pātena) [awakened](prabuddhaḥ) [he](sa) [endowed-with-reflective-awareness](vimarśavān)
+[when](yadā) [own+power+descent](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [endowed-with-awareness](vimarśavān)
 
 ## mukta-m0-p01-v3
-[then](tadā) [that](sa) [teacher](deśikaḥ) [by-śaiva](śaivyā) [by-gaze](dṛṣṭyā) [of-that](tasya) [of-ninefold+self](nava+ātmanaḥ)
+[then](tadā) [he](sa) [teacher](deśikaḥ) [by-Śaiva](śaivyā) [by-gaze](dṛṣṭyā) [of-that](tasya) [of-ninefold-self](navātmanaḥ)
 
 ## mukta-m0-p01-v4
-[other+indeed](anyad+eva) [again+may-become](punar+bhūyāt) [of-kaula-practitioner](kaulikasya) [of-great+souled](mahā+ātmanaḥ)
+[other+indeed](anyadeva) [again+may-be](punarbhūyāt) [of-Kaulika](kaulikasya) [of-great-soul](mahātmanaḥ)
 
 ## mukta-m0-p01-v5
-[family](kulaṃ) [birth+and](jātiś+ca) [conduct](śīlaṃ) [and+also+eight](cāpy+aṣṭau) [bonds](pāśāḥ) [are-declared](prakīrtitāḥ)
+[family](kulaṃ) [birth+and](jātiśca) [conduct](śīlaṃ) [and+also+eight](cāpyaṣṭau) [bonds](pāśāḥ) [are-declared](prakīrtitāḥ)
 
 ## mukta-m0-p01-v6
-[of-that](tasya) [of-devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good+field+is-called](su+kṣetram+ucyate)
+[of-that](tasya) [devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good+field+is-called](sukṣetramucyate)
 
 ## mukta-m0-p01-v7
-[śākta-initiation](śāktiḥ) [by-power+unfolding](śakty+unmīlanena) [māntra-initiation](māṃtrī) [by-mantra+instruction](maṃtra+upadeśataḥ)
+[Śākta-initiation](śāktiḥ) [by-power+unfolding](śaktyunmīlanena) [Māntra-initiation](māṃtrī) [from-mantra+instruction](maṃtropadeśataḥ)
 
 ## mukta-m0-p01-v8
-[by-these](etābhiḥ) [by-three+and+indeed](tisṛbhiś+caiva) [by-initiations+initiated](dīkṣābhir+dīkṣito) [man](naraḥ)
+[by-these](etābhiḥ) [by-three+and+indeed](tisṛbhiścaiva) [by-initiations](dīkṣābhir) [initiated](dīkṣito) [man](naraḥ)
 
 ## mukta-m0-p01-v9
-[awakening+liṅga+own+form+this-one](bodha+liṅga+sva+rūpo+'sau) [is-born](jāyate) [from-latent-impression+destruction](vāsanā+kṣayāt)
+[awakening+liṅga+nature](bodhaliṃgasvarūpo') [this](sau) [becomes](jāyate) [from-latent-impression+destruction](vāsanākṣayāt)
 
 ## mukta-m0-p01-v10
-[woman+hated](stri+dviṣṭaṃ) [world+hated](loka+vidviṣṭam) [sloth](ālasyaṃ) [and+indeed](caiva) [fickleness](cāpalam)
+[women+hated](stridviṣṭaṃ) [world+hated](lokavidviṣṭam) [laziness](ālasyaṃ) [and+indeed](caiva) [fickleness](cāpalam)
 
 ## mukta-m0-p01-v11
-[other+wife+touching](para+dārā+vamarśaṃ) [and](ca) [of-other+harm](para+drohasya) [thinking](ciṃtanam)
+[other+wife+touching](paradārāvamarśaṃ) [and](ca) [of-other+harm](paradrohasya) [contemplation](ciṃtanam)
 
 ## mukta-m0-p01-v12
-[excessive+harsh](ati+niṣṭura) [character-ness](śīlatvam) [excessive+wretchedness](ati+dainyam) [excessive+obstinacy](ati+grahaḥ)
+[excessive+harsh](atiniṣṭura) [nature](śīlatvam) [excessive+meanness](atidainyam) [excessive+grasping](atigrahaḥ)
 
 ## mukta-m0-p01-v13
-[thus+beginning-with](ity+ādayo) [great+faults](mahā+doṣāḥ) [of-teacher+indeed](deśikasya+eva) [from-gaze](vīkṣaṇāt)
+[thus+beginning](ityādayo) [great+faults](mahādoṣāḥ) [of-teacher+indeed](deśikasyaiva) [from-gaze](vīkṣaṇāt)
 
 ## mukta-m0-p01-v14
-[kalā](kalā) [vidyā](vidyā) [and](ca) [rāga+and](rāgaś+ca) [niyati](niyatiḥ) [kāla](kāla) [indeed](eva) [and](ca)
+[kalā](kalā) [vidyā](vidyā) [and](ca) [rāga+and](rāgaśca) [niyati](niyatiḥ) [time](kāla) [indeed](eva) [and](ca)
 
 ## mukta-m0-p01-v15
-[by-these+indeed](etābhir+eva) [by-fierce](tīvrābhiḥ) [by-powers](śaktibhiḥ) [by-sheath-formed](kañcukāṭamabhiḥ)
+[by-these+indeed](etābhireva) [by-fierce](tīvrābhiḥ) [by-powers](śaktibhiḥ) [by-sheath+eight](kañcukāṭamabhiḥ)
 
 ## mukta-m0-p01-v16
-[by-those](tābhir) [living-state+attained](jjivatvam+āpannaḥ) [transmigrator+like](saṃsārī+va) [moves](viceṣṭate)
+[by-them](tābhir) [individuality+attained](jjivatvamāpannaḥ) [like-worldly-being](saṃsārīva) [moves](viceṣṭate)
 
 ## mukta-m0-p01-v17
-[here+there](itas+tato) [carried](hṛtaṃ) [soul](jīvaḥ) [self+indeed](svayam+eva) [self+perceiving](svam+āmṛśan)
+[here+and-there](itastato) [carried](hṛtaṃ) [soul](jīvaḥ) [by-self+indeed](svayameva) [self+perceiving](svamāmṛśan)
 
 ## mukta-m0-p01-v18
-[reflection](pratibimba) [not](na) [by-capacity](sāmarthyān) [in-dirty](maline) [in-mirror](darpaṇe) [as](yathā)
+[reflection](pratibimba) [not](na) [from-capacity](sāmarthyān) [in-tarnished](maline) [in-mirror](darpaṇe) [as](yathā)
 
 ## mukta-m0-p01-v19
-[therefore](tasmān) [by-impurity+destruction](mala+praṇāśena) [śiva-hood+attainment](śivatā+patti) [cause](kāraṇā)
+[therefore](tasmān) [by-impurity+destruction](malapraṇāśena) [Śiva-hood+attainment](śivatāpatti) [cause](kāraṇā)
 
 ## mukta-m0-p01-v20
-[by-beginningless+ignorance+force](anādy+avidyā+vaśato) [impurity+heap](mala+rāśir) [great](mahān) [if](yadi)
+[from-beginningless+ignorance+power](anādyavidyāvaśato) [impurity+heap](malarāśir) [great](mahān) [if](yadi)
 
 ## mukta-m0-p01-v21
-[like-time+fire+crore+blazing](kālāgni+koṭi+vad+dīptāṃ) [burning](dahaṃtīṃ) [bond](pāśam) [bright](ujvalām)
+[like-time+fire+crore](kālāgnikoṭivad) [blazing](dīptāṃ) [burning](dahaṃtīṃ) [bond](pāśam) [bright](ujvalām)
 
 ## mukta-m0-p01-v22
-[own](nijāṃ) [power+subtle](śaktim+anuṃ) [should-meditate](dhyāyed) [by-guru+gaze+purified](guru+vīkṣaṇa+nirmalām)
+[own](nijāṃ) [power+mantra](śaktimanuṃ) [one-should-meditate](dhyāyed) [by-guru+gaze+purified](guruvīkṣaṇanirmalām)
 
 ## mukta-m0-p01-v23
-[so-long](tāvad) [meditation+this](dhyānam+idaṃ) [to-be-done](kāryaṃ) [all+bad+impurity+cutting](sarva+dur+mala+kartanam)
+[so-long](tāvad) [meditation+this](dhyānamidaṃ) [to-be-done](kāryaṃ) [all+bad+impurity+cutting](sarvadurmalakartanam)
 
 ## mukta-m0-p01-v24
-[self+indeed](svayam+eva) [would-shine-forth](prakāśeta) [own+self](svā+tmā) [good-fortune+receptacle](saubhāgya+bhājanam)
+[by-self+indeed](svayameva) [may-shine-forth](prakāśeta) [own-self](svātmā) [good-fortune+receptacle](saubhāgyabhājanam)
 
 ## mukta-m0-p01-v25
 [shines-forth](bhāsate)
