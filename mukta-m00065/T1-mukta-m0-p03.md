@@ -5,31 +5,31 @@
 [great+gem](mahāratnaṃ) [great+value](mahāmūlyaṃ) [quality+endowed](guṇayuktaṃ) [one-should-worship](yajet) [always](sadā)
 
 ## mukta-m0-p03-v52
-[great-splendor](supratāpo) [fame+and+life](yaśaścāyur) [may-be](bhaveyur) [of-king](nṛpateś) [for-long](ciram)
+[great+splendor](supratāpo) [fame+and+life](yaśaścāyur) [may-they-be](bhaveyur) [of-the-king](nṛpateś) [for-long](ciram)
 
 ## mukta-m0-p03-v53
-[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [and+also](cāpi) [auspicious](śastaṃ) [gem+made](ratnamanirmitam)
+[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [and+also](cāpi) [commended](śastaṃ) [gem+made](ratnamanirmitam)
 
 ## mukta-m0-p03-v54
-[conch+crystal](śaṅkhasphaṭika) [resembling](saṃkāśaṃ) [china-rose+plantain+petal](javārambhādala) [luster](dyuti)
+[conch+crystal+resembling](śaṅkhasphaṭikasaṃkāśaṃ) [china-rose](javā) [plantain](rambhā) [petal+splendor](daladyuti)
 
 ## mukta-m0-p03-v55
-[washed+face+resembling](dhautāsyābho) [of-twice-born](dvijātīnāṃ) [for-kings+suitable](nṛpārhau) [yellow+red-two](pītaraktakau)
+[washed+face+resembling](dhautāsyābho) [for-twice-born](dvijātīnāṃ) [for-kings+suitable](nṛpārhau) [yellow+red](pītaraktakau)
 
 ## mukta-m0-p03-v56
-[that+linga](talliṅgam) [of-life](āyuṣo) [for-increase](vṛddhayai) [all+disease+destroying](sarvarogavināśakam)
+[that+linga](talliṅgam) [of-life](āyuṣo) [for-increase](vṛddhayai) [all](sarva) [disease+destroying](rogavināśakam)
 
 ## mukta-m0-p03-v57
-[śakra+agni](śakrāgni) [casa+mitra+rise](casamitroye) [fourfold](caturdhā) [that+somewhere+considered](tatkvacinmatam)
+[Indra+Agni](śakrāgni(gnī)) [and+Mitra+related](casamitroye) [fourfold](caturdhā) [that](tat) [somewhere+considered](kvacinmatam)
 
 ## mukta-m0-p03-v58
 [autumn+water+resembling](śaradambunibhaṃ) [clear](svacchaṃ) [smooth](snigdhaṃ) [and](ca) [crystal](sphāṭikaṃ) [beneficial](hitam)
 
 ## mukta-m0-p03-v59
-[with-inclusion](sagarbha) [wave+endowed](mūrmisaṃyuktaṃ) [light+pearl+dense](jyotirmuktaghanaṃ) [one-should-reject](tyajet)
+[having-inclusion](sagarbha) [wave+endowed](mūrmisaṃyuktaṃ) [light+devoid](jyotirmukta) [dense](ghanaṃ) [one-should-reject](tyajet)
 
 ## mukta-m0-p03-v60
-[thick](sthūlaṃ) [long](dīrgha) [bad](kuśaṃ) [short](hrasvaṃ) [in-middle+beginning+ends](madhyādyanteṣu) [or](vā) [thin](kṛśam)
+[thick](sthūlaṃ) [long](dīrgha) [bad](kuśaṃ) [short](hrasvaṃ) [in-middle+and+ends](madhyādyanteṣu) [or](vā) [thin](kṛśam)
 
 ## mukta-m0-p03-v61
 [other+kind+attached](anyajātivilagnaṃ) [and](ca) [pierced](viddhaṃ) [fear-causing](bhītikaraṃ) [one-should-reject](tyajet)
@@ -38,7 +38,7 @@
 [crystal](sphāṭikaṃ) [linga](liṅgam) [desired+object](iṣṭārthaṃ) [death+conquering](mṛtyujit) [desire+giving](kāmadaṃ) [one-should-worship](yajet)
 
 ## mukta-m0-p03-v63
-[linga](liṅgaṃ) [always+agnihotra+resembling](sadāgnihotrābhaṃ) [to-be-worshipped](pūjya) [not](no) [fault+making+of-men](doṣakṛnnṛṇām)
+[linga](liṅgaṃ) [always+Agnihotra+resembling](sadāgnihotrābhaṃ) [to-be-worshipped](pūjya) [not](no) [fault+causing](doṣakṛn) [of-men](nṛṇām)
 
 ## mukta-m0-p03-v64
 [always](sadā) [by-low](nimnena) [success](siddhiḥ) [may-be](syād) [in-high](ucce) [but+high](tūccā) [in-equal](same) [equal](samā)
@@ -53,25 +53,25 @@
 [small+gem+arisen](kṣudraratnottham) [also+thus](apyevaṃ) [own+measure](svamānā) [door+gem+born](dvararatnajam)
 
 ## mukta-m0-p03-v68
-[of-vaiśyas](vaiśyānāṃ) [manmatha+limit](manmathāntaṃ) [may-be](syāc) [of-śūdras](chūdrāṇāṃ) [twelve+limit](dvādaśāvadhiḥ)
+[of-Vaishyas](vaiśyānāṃ) [Manmatha+ending](manmathāntaṃ) [may-be](syāc) [of-Shudras](chūdrāṇāṃ) [twelve+limit](dvādaśāvadhiḥ)
 
 ## mukta-m0-p03-v69
-[movable](calaṃ) [that+above](tadūrdhvaṃ) [of-gods](devānāṃ) [twenty-three+finger-measure](trayoviṃśatikāṅgulam)
+[movable](calaṃ) [that+above](tadūrdhvaṃ) [of-gods](devānāṃ) [twenty-three+finger](trayoviṃśatikāṅgulam)
 
 ## mukta-m0-p03-v70
-[immovable](acalaṃ) [sky+tree+star+abiding](khadrūbhasthāyi) [from-hand+to-nine](karādanava) [equal](sāmakam)
+[immovable](acalaṃ) [sky+tree+dwelling](khadrūbhasthāyi) [from-hand](karād) [nine+equal](anavasāmakam)
 
 ## mukta-m0-p03-v71
-[six+struck](saḍḍhataṃ) [mixed](miśrakaṃ) [linga](liṅgaṃ) [not+above](nordhvaṃ) [and](ca) [fixed+is-desired](sthiramiṣyate)
+[six+cubits](saḍḍhataṃ) [mixed](miśrakaṃ) [linga](liṅgaṃ) [not+above](nordhvaṃ) [and](ca) [fixed](sthiram) [is-desired](iṣyate)
 
 ## mukta-m0-p03-v72
-[from-six+cubits+not+more](ṣaḍḍhastānnādhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [like-stone+always](śailavatsadā)
+[from-six+cubits](ṣaḍḍhastān) [not+higher](nādhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [like-stone+always](śailavatsadā)
 
 ## mukta-m0-p03-v73
-[yakṣa](yakṣa) [rakṣas+asura+serpent](rakṣo'suravyāla) [gandharva+apsaras+of](gandharvāpsarasāṃ) [sometimes](kvacit)
+[Yaksha](yakṣa) [Raksha+Asura+Vyala](rakṣo'suravyāla) [Gandharva+Apsaras](gandharvāpsarasāṃ) [sometimes](kvacit)
 
 ## mukta-m0-p03-v74
 [by-circumference+height](pariṇāhocchrayābhyāṃ) [and](ca) [of-gods](devānām) [twenty-one](ekaviṃśatiḥ)
 
 ## mukta-m0-p03-v75
-[five+finger+but](pañcāṅgulaṃtu) [made-of-flour+beginning](paiṣṭyādyaṃ) [fruit-born](phalajaṃ) [by-own+measure](svapramāṇataḥ)
+[five+finger+but](pañcāṅgulaṃtu) [made-of-flour+etc](paiṣṭyādyaṃ) [fruit-born](phalajaṃ) [by-own+measure](svapramāṇataḥ)
