@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p78-v1926
-[in-kingdom](rāṣṭre) [abundance+health](subhikṣamārogyaṃ) [should-effect](kuryāc) [thief+and-others](caurādi) [destruction](nāśanan)
+[in-kingdom](rāṣṭre) [abundance+health](subhikṣam+ārogyaṃ) [should-cause](kuryāc) [thief+etc-destruction](caurā+ādi+nāśanam)
 
 ## mukta-m0-p78-v1927
-[of-installer](sthāpakasya) [always](sadā) [prosperity](vṛddhir) [and](ca) [those-who](ye) [there+dependents](tatropajīvinaḥ)
+[of-installer](sthāpakasya) [always](sadā) [prosperity](vṛddhiḥ) [who](ye) [and](ca) [there+dependents](tatra+upajīvinaḥ)
 
 ## mukta-m0-p78-v1928
-[artisans](śilpinaḥ) [work+doers](karmakartāraḥ) [all](sarve) [go](yānti) [to-Śiva+abode](śivālayam)
+[artisans](śilpinaḥ) [work+doers](karma+kartāraḥ) [all](sarve) [go](yānti) [to-Śiva+abode](śiva+ālayam)
 
 ## mukta-m0-p78-v1929
-[enjoyment+liberation+giving](bhuktimuktipradaṃ) [should-be-known](jñeyam) [otherwise](anyathā) [but](tu) [opposite-result](viparyayaḥ)
+[enjoyment+liberation+giving](bhukti+mukti+pradaṃ) [should-be-known](jñeyam) [otherwise](anyathā) [but](tu) [opposite](viparyayaḥ)
 
 ## mukta-m0-p78-v1930
-[then](tataś) [Caṇḍeśvara](caṇḍeśvaraṃ) [god](devaṃ) [should-install](sthāpayed) [by-rule](vidhinā) [teacher](guruḥ)
+[then](tataḥ) [Caṇḍeśvara](caṇḍeśvaraṃ) [god](devaṃ) [should-install](sthāpayet) [by-rule](vidhinā) [teacher](guruḥ)
 
 ## mukta-m0-p78-v1931
-[with-yellow-pigment](rocanayā) [eye+disease+destroying](kṣirogaghnaḥ) [phalijyā](phalijyāṃ) [and](ca) [pleasure+making](priyaṅkaraḥ)
+[by-rocanā+eye+disease+destroying](rocanayā+akṣi+roga+ghnaḥ) [phalijyā](phalijyāṃ) [and](ca) [pleasure-causing](priyaṅkaraḥ)
 
 ## mukta-m0-p78-v1932
-[nāga+flower](nāgapuṣpaṃ) [for-abundance](subhikṣāya) [seven+days](saptāhaṃ) [and](ca) [fruit](phalaṃ) [in-order](kramāt)
+[nāga+flower](nāga+puṣpaṃ) [for-abundance](subhikṣāya) [seven+days](sapta+ahaṃ) [and](ca) [fruit](phalaṃ) [in-order](kramāt)
 
 ## mukta-m0-p78-v1933
-[sandal+agarwood](candanāguru) [camphor+saffron](kapūrakuṅkumā) [and-others+and](dyaiśca) [anointing](lepanam)
+[sandal+agarwood](candana+aguru) [camphor+saffron+etc](kapūra+kuṅkuma+ādyaiḥ) [and](ca) [anointing](lepanam)
 
 ## mukta-m0-p78-v1934
-[with-goat](ajena) [yellow-pigment](rocanāṃ) [and+indeed](caiva) [mirror](darpaṇaṃ) [with-puruṣa-mantra](puruṣeṇa) [but](tu)
+[with-goat](ajena) [rocanā](rocanāṃ) [and+indeed](ca+eva) [mirror](darpaṇaṃ) [with-puruṣa-mantra](puruṣeṇa) [but](tu)
 
 ## mukta-m0-p78-v1935
-[bracelet](kaṭakaṃ) [waist+cord](kaṭisūtraṃ) [and](ca) [forehead+band](paṭṭabandhaṃ) [and](ca) [whatever+may-be](yadbhavet)
+[bracelet](kaṭakaṃ) [waist+cord](kaṭi+sūtraṃ) [and](ca) [band+tie](paṭṭa+bandhaṃ) [and](ca) [whatever+may-be](yad+bhavet)
 
 ## mukta-m0-p78-v1936
-[somewhere](kvacit) [by-that+indeed](tenaiva) [or+by-secret-mantras](guhyairvā) [all](sarvāṇy) [these](etāni) [one-should-give](dāyayet)
+[somewhere](kvacit) [by-that+alone](tena+eva) [or-by-secret-mantras](guhyaiḥ+vā) [all](sarvāṇi) [these](etāni) [one-should-cause-to-give](dāyayet)
 
 ## mukta-m0-p78-v1937
-[having-bowed](praṇamya) [like-staff+on-ground](daṇḍavadbhamau) [slowly](śanair) [should-go](gacchet) [circumambulation](pradakṣiṇam)
+[having-bowed](praṇamya) [stick+like](daṇḍa+vat) [on-ground](bhamau) [slowly](śanaiḥ) [one-should-go](gacchet) [circumambulation](pradakṣiṇam)
 
 ## mukta-m0-p78-v1938
-[good-deed](sukṛtaṃ) [evil-deed](duṣkṛtaṃ) [or+also](vāpi) [from-ignorance+from-knowledge](ajñānājjñānataḥ) [done](kṛtam)
+[good+deed](su+kṛtaṃ) [bad+deed](duṣ+kṛtaṃ) [or+even](vā+api) [from-ignorance](ajñānāt) [from-knowledge](jñānataḥ) [done](kṛtam)
 
 ## mukta-m0-p78-v1939
-[at-that+time](tasminkāle) [should-be-given](pradātavyā) [fee](dakṣiṇā) [to-Śiva+yogin](śivayogine)
+[at-that+time](tasmin+kāle) [should-be-given](pradātavyā) [fee](dakṣiṇā) [to-Śiva+yogin](śiva+yogine)
 
 ## mukta-m0-p78-v1940
-[son+body+half+from](putrakāyārdhato) [should-be-given](deyā) [to-initiates+and](samayibhyaśca) [quarter-share](pādikā)
+[son+body+half-from](putra+kāya+ardhataḥ) [should-be-given](deyā) [to-initiates](samayibhyaḥ) [and](ca) [quarter-share](pādikā)
 
 ## mukta-m0-p78-v1941
-[according-to-power](yathāśakti) [to-twice-born](dvijātibhyo) [should-give+gift](dadyāddānaṃ) [according-to-rule](yathāvidhi)
+[according-to+ability](yathā+śakti) [to-twice-born](dvijātibhyo) [one-should-give](dadyād) [gift](dānaṃ) [according-to+rule](yathā+vidhi)
 
 ## mukta-m0-p78-v1942
-[musicians](tauryikān) [singers](gāyakān) [dancers](nartṛn) [by-music](nādyena) [but](tu) [should-please](toṣayet)
+[musicians](tauryikān) [singers](gāyakān) [dancers](nartṝn) [with-music](nādyena) [but](tu) [one-should-please](toṣayet)
 
 ## mukta-m0-p78-v1943
-[one+night](ekarātraṃ) [three+nights](trirātraṃ) [or](vā) [seven+nights](saptarātram) [or+also](athāpi) [or](vā)
+[one+night](eka+rātraṃ) [three+nights](tri+rātraṃ) [or](vā) [seven+nights](sapta+rātram) [or+also](atha+api) [or](vā)
 
 ## mukta-m0-p78-v1944
-[from-pum-and-others](pumādibhyo) [day+purity](divāśuddhiṃ) [vidyā+and-others](vidyādi) [that+hundred+covered](tacchatāvṛtam)
+[for-pum+etc](pum+ādibhyo) [day+purification](divā+śuddhiṃ) [vidyā+etc](vidyā+ādi) [by-that+hundred+covered](tac+chata+āvṛtam)
 
 ## mukta-m0-p78-v1945
-[root-text](mū:) [stable](sthirā) [root-text](mū:) [stable](sthirā)
+[in-root-text](mū) [firm](sthirā) [in-root-text](mū) [firm](sthirā)
 
 ## mukta-m0-p78-v1946
-[yuga+parts](yugabhāgāś) [in-four+directions](caturdikṣu) [having-divided+one+by-one](luptvaikaikaṃ) [but](tu) [from-corner](koṇataḥ)
+[yuga+parts](yuga+bhāgāḥ) [in-four+directions](catur+dikṣu) [having-removed](luptvā) [one+one](eka+ekaṃ) [but](tu) [from-corner](koṇataḥ)
 
 ## mukta-m0-p78-v1947
-[to-be-installed](sthāpyāni) [in-them](teṣu) [liṅgas](liṅgāni) [by-their+number](tatsaṅgayābhir) [according-to-rule](vidhānataḥ)
+[should-be-installed](sthāpyāni) [in-them](teṣu) [liṅgas](liṅgāni) [by-their+numbers](tat+saṅkhyābhiḥ) [according-to-rule](vidhānataḥ)
 
 ## mukta-m0-p78-v1948
-[of-inferior](hīnānāṃ) [but](tu) [rule+and+this](vidhiśvāyaṃ) [of-superior](jyeṣṭhānāṃ) [stability+preceded](sthitipūrvakam)
+[of-inferior](hīnānāṃ) [but](tu) [rule](vidhiḥ) [this](ca+ayaṃ) [of-superior](jyeṣṭhānāṃ) [stability+preceded](sthiti+pūrvakam)
 
 ## mukta-m0-p78-v1949
-[there+should-bring](tatrānayen) [great+liṅga](mahāliṅgaṃ) [by-machine+application](yantrayogena) [wise-one](buddhimān)
+[there](tatra) [should-bring](ānayet) [great+liṅga](mahā+liṅgaṃ) [by-machine+application](yantra+yogena) [wise-one](buddhimān)
 
 ## mukta-m0-p78-v1950
-[in-middle](madhye) [and+eight+spoked+endowed](cāṣṭārasaṃyuktaṃ) [with-firm+wood](dṛḍhakāṣṭhena) [adorned](maṇḍitam)
+[in-middle](madhye) [and](ca) [eight+spokes+endowed](aṣṭa+āra+saṃyuktaṃ) [with-firm+wood](dṛḍha+kāṣṭhena) [adorned](maṇḍitam)
