@@ -5,73 +5,73 @@
 [that](tat) [light](prakāśaṃ) [without](vinā) [would-be-accomplished+not](sidhyenna) [in-any-way](kathañcana) [for-anyone](kasyacit)
 
 ## mukta-m0-p12-v277
-[of-the-supreme](parasya) [lower+establishedness+because-of](apara+niṣṭhatvāt) [not+indeed](na+tu) [unity](aikyaṃ) [consciousness+inert+natures+of-the-two](cit+jaḍa+ātmanoḥ)
+[of-the-supreme+lower-groundedness-because-of](parasyāparaniṣṭhatvāt) [not+indeed+unity](natvaikyaṃ) [consciousness+inert](cijjaḍa) [self-of-the-two](ātmanoḥ)
 
 ## mukta-m0-p12-v278
-[own+trace+line+configuration](sva+ullekha+rekhā+saṃsthānaṃ) [that](tat) [self-dependent](svatantraṃ) [consciousness+natured](cid+ātmakam)
+[own+outline+line+configuration](svollekharekhāsaṃsthānaṃ) [that](tat) [self-dependent](svatantraṃ) [consciousness+natured](cidātmakam)
 
 ## mukta-m0-p12-v279
-[sense+door+through](indriya+dvārataḥ) [afterwards](paścād) [object+appearance](bhāva+ābhāsaḥ) [arises](pravartate)
+[sense+door-from](indriyadvārataḥ) [afterwards](paścād) [object+appearance](bhāvābhāsaḥ) [proceeds](pravartate)
 
 ## mukta-m0-p12-v280
-[that+here](tat+atra) [as-long-as](yāvat) [by-the-guru](guruṇā) [of-the-universe+arising+abiding](viśvasya+udaya+saṃsthitiḥ)
+[therefore+here](tadatra) [as-far-as](yāvad) [by-the-guru](guruṇā) [of-the-universe+arising+abiding](viśvasyodayasaṃsthitiḥ)
 
 ## mukta-m0-p12-v281
-[therefore](ataḥ) [everywhere](sarvatra) [of-the-cakras](cakrāṇāṃ) [own+nature+explanation](sva+rūpa+pratipādanam)
+[therefore](ataḥ) [everywhere](sarvatra) [of-the-cakras](cakrāṇāṃ) [own-nature+explanation](svarūpapratipādanam)
 
 ## mukta-m0-p12-v282
-[water-wheel+pot+machine](āra+ghaṭṭa+ghaṭī+yantra) [by-the-principle](nyāyena) [to-this-extent](etāvataḥ) [always](sadā)
+[water-wheel+pot-machine](āraghaṭṭaghaṭīyantra) [method-by+to-this-extent](nyāyenaitāvataḥ) [always](sadā) [thus](iti)
 
 ## mukta-m0-p12-v283
-[manifold+sequence+by-connection+even](ane(ka)+krama+yogena+api) [projected](ākṣipte) [lacuna](*) [lacuna](*) [within-range](gocaram)
+[many+sequence](ane(ka)krama) [yoga-by+even](yogenāpy) [thrown](ākṣipte) [within-range](gocaram) [unclear]((ane) [unclear](* - -te) [unclear](* *)
 
 ## mukta-m0-p12-v284
-[from-emptiness+beginning](śūnyāt+ārabhya) [body+end](deha+antaṃ) [contraction+natured](saṅkoca+ātmā) [indeed](hi) [which+in-front](yaḥ+agrataḥ)
+[emptiness-from+beginning](śūnyādārabhya) [body-up-to](dehāntaṃ) [contraction+natured](saṅkocātmā) [indeed](hi) [which+in-front](yo'grataḥ)
 
 ## mukta-m0-p12-v285
-[that+here](tat+atra) [as-long-as](yāvat) [transmigration](saṃsāraḥ) [that+that+form+by](tat+tat+rūpatayā) [abiding](sthitaḥ)
+[therefore+here](tadatra) [as-far-as](yāvad) [transmigration](saṃsāras) [that+that+form-by](tattadrūpatayā) [situated](sthitaḥ)
 
 ## mukta-m0-p12-v286
-[not](na) [state+from-abandonment](bhāva+tyāgataḥ) [liberation](muktiḥ) [not+also](na+api) [state+from-enjoyment](bhāva+upabhogataḥ)
+[not](na) [state+abandonment-from](bhāvatyāgato) [liberation](muktir) [not+also](nāpi) [state+experience-from](bhāvopabhogataḥ)
 
 ## mukta-m0-p12-v287
-[from-non-grasping](an+āgrahāt) [from-grasping+or](āgrahāt+vā) [for-anyone+not+also](kasyacit+na+api) [real](tāttvikī)
+[non-grasping-from](anāgrahād) [grasping-from+or](āgrahādvā) [of-anyone+not+also](kasyacinnāpi) [real](tāttvikī)
 
 ## mukta-m0-p12-v288
-[which+dependence+by-force-of](yat+apekṣā+vaśāt) [all](sarvāḥ) [transmigration+other(?)](saṃsāra+unyā(?)) [liberations](vimuktayaḥ)
+[which+dependence+power-from](yadapekṣāvaśāt) [all](sarvāḥ) [transmigration+other(?)](saṃsāronyā(?)) [liberations](vimuktayaḥ)
 
 ## mukta-m0-p12-v289
-[contraction+splitting](saṅkoca+dalana) [from-practice](abhyāsāt) [latent-impression+dissolution](vāsanā+laya) [ground+gone-to](bhūmi+gam)
+[contraction+splitting](saṅkocadalana) [practice-from](abhyāsād) [latent-impression+dissolution](vāsanālaya) [ground-going](bhūmigam)
 
 ## mukta-m0-p12-v290
-[group+sequence+of](vṛnda+kramasya) [configuration](saṃsthānaṃ) [is-told](kathyate) [guru+grace+from](guru+anugrahāt)
+[group+sequence-of](vṛndakramasya) [configuration](saṃsthānaṃ) [is-told](kathyate) [guru+grace-from](gurvanugrahāt)
 
 ## mukta-m0-p12-v291
-[of-the-universe](viśvasya) [being](bhāvaḥ) [suddenly](sahasā) [own+own+nature+in](sva+sva+rūpe) [is-discerned](vicīyate)
+[of-the-universe](viśvasya) [being](bhāvaḥ) [suddenly](sahasā) [own+own-nature-in](svasvarūpe) [is-discerned](vicīyate)
 
 ## mukta-m0-p12-v292
-[similar](sa+dṛśāḥ) [are-established](pratipādyante) [Cārvāka+non-dual](cārvāka+advaya) [proponents+by](vādibhiḥ)
+[similar](sadṛśāḥ) [are-taught](pratipādyante) [Cārvāka+non-dual](cārvākādvaya) [proponents-by](vādibhiḥ)
 
 ## mukta-m0-p12-v293
-[by-them](taiḥ) [inert-ones](jaḍāḥ) [are-deceived](vipralamyante) [similar+by-speakers](sa+dṛśaiḥ+abhidhāyakaiḥ)
+[by-them](tair) [inert-ones](jaḍā) [are-deceived](vipralamyante) [similar](sadṛśair) [designators-by](abhidhāyakaiḥ) [variant]((-sāyataiḥ))
 
 ## mukta-m0-p12-v294
-[great+path](mahā+naya) [by-instruction](upadeśena) [are-made-to-fall](pātyete) [own+other+limit](sva+para+avadhaḥ)
+[great+path](mahānaya) [instruction-by](upadeśena) [are-made-to-fall](pātyete) [own+other+limit](svaparāvadhaḥ)
 
 ## mukta-m0-p12-v295
-[abiding](sthitaḥ) [contraction+impression](saṅkoca+saṃskāraḥ) [what](kā) [talk](kathā) [in-other+beings](anyeṣu+jantuṣu)
+[remaining](sthitaḥ) [contraction+impression](saṅkocasaṃskāraḥ) [what](kā) [talk+others-in](kathānyeṣu) [beings-in](jantuṣu)
 
 ## mukta-m0-p12-v296
-[all+grasping+seizing](sarva+āgraha+grāha) [by-force-of](vaśāt) [living+liberation](jīvat+muktiḥ) [shines-forth](prakāśate)
+[all+grasping+seizing](sarvāgrahagrāha) [power-from](vaśāj) [living+liberation](jīvanmuktiḥ) [shines-forth](prakāśate)
 
 ## mukta-m0-p12-v297
-[non-conceptual+conceptual](a+vikalpa+vikalpa) [nature+firmness](ātma+sthairya) [form+by](rūpatayā) [again](punaḥ)
+[non-conceptual+conceptual](avikalpavikalpa) [nature+firmness](ātmasthairya) [form-by](rūpatayā) [again](punaḥ)
 
 ## mukta-m0-p12-v298
-[various+kinds](nānā+vidha) [grasping+knot](āgraha+granthi) [latent-impression+piercing](vāsanā+vedha) [nourished](bṛṃhitaḥ)
+[various+kinds+grasping+knot](nānāvidhāgrahagranthi) [latent-impression+piercing](vāsanāvedha) [nourished](bṛṃhitaḥ) [variant]((-jahitaḥ))
 
 ## mukta-m0-p12-v299
-[therefore](ataḥ) [dissolution+formed+this](saṃhāra+rūpaḥ+ayaṃ) [lacuna](*) [lacuna](*) [lacuna](*) [lacuna](*) [without](vinā) [how](katham)
+[therefore](ataḥ) [withdrawal+form+this](saṃhārarūpo'yaṃ) [unclear](* * * *) [without](vinā) [how](katham)
 
 ## mukta-m0-p12-v300
-[therefore](tasmāt) [own+nature](sva+rūpa) [by-firmness](dārḍhyena) [all+covering+piercing+by](sarva+āvaraṇa+bhedinā)
+[therefore](tasmāt) [own-nature+firmness-by](svarūpadārḍhyena) [all+covering](sarvāvaraṇa) [breaking-by](bhedinā)
