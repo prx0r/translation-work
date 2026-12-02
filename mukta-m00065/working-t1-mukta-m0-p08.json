@@ -37,7 +37,7 @@
 "tokens": [
 {
 "surface": "śivāntanāmakāḥ",
-"quick_gloss": "śiva+ending+named"
+"quick_gloss": "śiva+end+named"
 },
 {
 "surface": "sarve",
@@ -66,15 +66,11 @@
 },
 {
 "surface": "sāmānyā",
-"quick_gloss": "common"
+"quick_gloss": "general"
 },
 {
-"surface": "gururapy",
-"quick_gloss": "guru+also"
-},
-{
-"surface": "evameva",
-"quick_gloss": "thus+indeed"
+"surface": "gururapyevameva",
+"quick_gloss": "guru+also+thus+indeed"
 },
 {
 "surface": "tu",
@@ -91,19 +87,15 @@
 "tokens": [
 {
 "surface": "ambhojaṃ",
-"quick_gloss": "water-born"
+"quick_gloss": "water+born"
 },
 {
 "surface": "paṅkajaṃ",
-"quick_gloss": "mud-born"
+"quick_gloss": "mud+born"
 },
 {
-"surface": "yadvattadvac",
-"quick_gloss": "as+so"
-},
-{
-"surface": "chaivā",
-"quick_gloss": "śaivas"
+"surface": "yadvattadvacchaivā",
+"quick_gloss": "as+so+śaivas"
 },
 {
 "surface": "na",
@@ -198,12 +190,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "brahmacārīgṛhasthatva",
-"quick_gloss": "celibate-student+householder+state"
+"surface": "brahmacārīgṛhasthatvabheda",
+"quick_gloss": "celibate-student+householder+state+difference"
 },
 {
-"surface": "bhedabhinnaṃ",
-"quick_gloss": "difference+divided"
+"surface": "bhinnaṃ",
+"quick_gloss": "divided"
 },
 {
 "surface": "dvidhā",
@@ -224,7 +216,7 @@
 "tokens": [
 {
 "surface": "kāmyakāmikriyāṃ",
-"quick_gloss": "desire-based+desireless+rite"
+"quick_gloss": "desired+desiring+ritual"
 },
 {
 "surface": "vacmi",
@@ -236,7 +228,7 @@
 },
 {
 "surface": "saṃprabhedataḥ",
-"quick_gloss": "proper+distinction+from"
+"quick_gloss": "by-proper+distinction"
 }
 ]
 },
@@ -253,15 +245,11 @@
 },
 {
 "surface": "kāmī",
-"quick_gloss": "desirous"
+"quick_gloss": "desirous-one"
 },
 {
-"surface": "kuryād",
-"quick_gloss": "should-perform"
-},
-{
-"surface": "dīkṣādim",
-"quick_gloss": "initiation+etc"
+"surface": "kuryāddīkṣādim",
+"quick_gloss": "should-perform+initiation+etc"
 },
 {
 "surface": "ājñayā",
@@ -277,12 +265,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pratiṣṭhādi",
-"quick_gloss": "installation+etc"
+"surface": "pratiṣṭhādikriyā",
+"quick_gloss": "installation+etc+ritual"
 },
 {
-"surface": "kriyāśeṣā",
-"quick_gloss": "rites+all"
+"surface": "śeṣā",
+"quick_gloss": "all"
 },
 {
 "surface": "tatkṛtā",
@@ -303,7 +291,7 @@
 "tokens": [
 {
 "surface": "śivādhikāravṛttiryaḥ",
-"quick_gloss": "śiva+authority+conduct+who"
+"quick_gloss": "śiva+authority+functioning+who"
 },
 {
 "surface": "sa",
@@ -327,12 +315,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "paścātkuryād",
-"quick_gloss": "afterwards+should-perform"
-},
-{
-"surface": "vivāhaṃ",
-"quick_gloss": "marriage"
+"surface": "paścātkuryādvivāhaṃ",
+"quick_gloss": "afterwards+should-perform+marriage"
 },
 {
 "surface": "ca",
@@ -348,7 +332,7 @@
 },
 {
 "surface": "vatārpakaḥ",
-"quick_gloss": "vow+dedicated"
+"quick_gloss": "vow+dedicator"
 }
 ]
 },
@@ -406,7 +390,7 @@
 },
 {
 "surface": "mudrābhir",
-"quick_gloss": "seals+by"
+"quick_gloss": "by-seals"
 },
 {
 "surface": "iṣyate",
@@ -423,7 +407,7 @@
 "tokens": [
 {
 "surface": "sadvastramañjanaṃ",
-"quick_gloss": "good+garment+ointment"
+"quick_gloss": "good+garment+unguent"
 },
 {
 "surface": "tailaṃ",
@@ -431,7 +415,7 @@
 },
 {
 "surface": "nayate",
-"quick_gloss": "brings"
+"quick_gloss": "carries"
 },
 {
 "surface": "ramate",
@@ -471,8 +455,12 @@
 "quick_gloss": "should-choose"
 },
 {
-"surface": "matimānnaraḥ",
-"quick_gloss": "wise+man"
+"surface": "matimān",
+"quick_gloss": "wise"
+},
+{
+"surface": "naraḥ",
+"quick_gloss": "man"
 }
 ]
 },
@@ -521,12 +509,8 @@
 "quick_gloss": "guru+absence+in"
 },
 {
-"surface": "syād",
-"quick_gloss": "should-be"
-},
-{
-"surface": "gṛhasthānāṃ",
-"quick_gloss": "householders+of"
+"surface": "syādgṛhasthānāṃ",
+"quick_gloss": "should-be+of-householders"
 },
 {
 "surface": "svaputrakam",
@@ -592,7 +576,7 @@
 },
 {
 "surface": "evaikaḥ",
-"quick_gloss": "indeed+alone"
+"quick_gloss": "alone+one"
 },
 {
 "surface": "praśasyate",
@@ -609,7 +593,7 @@
 "tokens": [
 {
 "surface": "caturgocaramadhye",
-"quick_gloss": "four+domain+middle+in"
+"quick_gloss": "four+domain+among"
 },
 {
 "surface": "ca",
@@ -645,12 +629,8 @@
 "quick_gloss": "best"
 },
 {
-"surface": "sthāpayet",
-"quick_gloss": "should-install"
-},
-{
-"surface": "sarvadevatāḥ",
-"quick_gloss": "all+deities"
+"surface": "sthāpayetsarvadevatāḥ",
+"quick_gloss": "should-install+all+gods"
 }
 ]
 },
@@ -679,7 +659,7 @@
 },
 {
 "surface": "viśvakṛdguruḥ",
-"quick_gloss": "universe+making+guru"
+"quick_gloss": "world+maker+guru"
 }
 ]
 },
@@ -704,7 +684,7 @@
 },
 {
 "surface": "svadevavratacāriṇaḥ",
-"quick_gloss": "own+deity+vow+practitioners"
+"quick_gloss": "own+god+vow+practitioners"
 }
 ]
 }
