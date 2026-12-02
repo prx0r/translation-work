@@ -7,7 +7,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ebhiḥ",
+"surface": "ebhis",
 "quick_gloss": "with-these"
 },
 {
@@ -15,12 +15,12 @@
 "quick_gloss": "indeed"
 },
 {
-"surface": "pañcabhiḥ",
+"surface": "pañcabhir",
 "quick_gloss": "with-five"
 },
 {
 "surface": "yuktaiḥ",
-"quick_gloss": "endowed"
+"quick_gloss": "joined"
 },
 {
 "surface": "snānam",
@@ -32,7 +32,7 @@
 },
 {
 "surface": "ādi",
-"quick_gloss": "etc"
+"quick_gloss": "etc."
 },
 {
 "surface": "śodhanam",
@@ -49,15 +49,15 @@
 "tokens": [
 {
 "surface": "īśāna",
-"quick_gloss": "with-īśāna"
+"quick_gloss": "īśāna"
 },
 {
 "surface": "vaktra",
-"quick_gloss": "with-vaktra"
+"quick_gloss": "vaktra"
 },
 {
 "surface": "ghora",
-"quick_gloss": "with-ghora"
+"quick_gloss": "ghora"
 },
 {
 "surface": "āhva",
@@ -65,11 +65,11 @@
 },
 {
 "surface": "guhya",
-"quick_gloss": "with-guhya"
+"quick_gloss": "guhya"
 },
 {
-"surface": "ajāta",
-"quick_gloss": "with-ajāta"
+"surface": "ājāta",
+"quick_gloss": "ājāta"
 },
 {
 "surface": "ākhya",
@@ -110,7 +110,7 @@
 },
 {
 "surface": "sambhavāḥ",
-"quick_gloss": "born"
+"quick_gloss": "originated"
 }
 ]
 },
@@ -142,8 +142,12 @@
 "quick_gloss": "indeed"
 },
 {
-"surface": "kalāvatā",
-"quick_gloss": "possessing-parts"
+"surface": "kalā",
+"quick_gloss": "kalā"
+},
+{
+"surface": "vatā",
+"quick_gloss": "possessing"
 }
 ]
 },
@@ -156,11 +160,11 @@
 "tokens": [
 {
 "surface": "ka",
-"quick_gloss": "with-lukewarm"
+"quick_gloss": "water"
 },
 {
-"surface": "uṣṇaiḥ",
-"quick_gloss": "water"
+"surface": "uṣṇais",
+"quick_gloss": "warm"
 },
 {
 "surface": "tu",
@@ -183,7 +187,7 @@
 "quick_gloss": "wound"
 },
 {
-"surface": "āpaham",
+"surface": "apaham",
 "quick_gloss": "removing"
 }
 ]
@@ -197,15 +201,15 @@
 "tokens": [
 {
 "surface": "nidigdhikā",
-"quick_gloss": "with-nidigdhikā"
+"quick_gloss": "nidigdhikā"
 },
 {
 "surface": "balā",
-"quick_gloss": "with-balā"
+"quick_gloss": "balā"
 },
 {
 "surface": "mūlaiḥ",
-"quick_gloss": "roots"
+"quick_gloss": "with-roots"
 },
 {
 "surface": "snānaṃ",
@@ -237,7 +241,7 @@
 "quick_gloss": "with-dhātrī"
 },
 {
-"surface": "snānāt",
+"surface": "snānān",
 "quick_gloss": "from-bathing"
 },
 {
@@ -246,11 +250,11 @@
 },
 {
 "surface": "tyakte",
-"quick_gloss": "released"
+"quick_gloss": "when-released"
 },
 {
 "surface": "sadyojātena",
-"quick_gloss": "with-sadyojāta-mantra"
+"quick_gloss": "by-sadyojāta"
 },
 {
 "surface": "śuddhyati",
@@ -286,7 +290,7 @@
 "quick_gloss": "arisen"
 },
 {
-"surface": "snāpayet",
+"surface": "snāpayej",
 "quick_gloss": "one-should-bathe"
 },
 {
@@ -307,8 +311,12 @@
 "quick_gloss": "puṣkara"
 },
 {
-"surface": "naimiṣāraṇyaṃ",
-"quick_gloss": "naimiṣāraṇya"
+"surface": "naimiṣa",
+"quick_gloss": "naimiṣa"
+},
+{
+"surface": "araṇyaṃ",
+"quick_gloss": "forest"
 },
 {
 "surface": "tīrthaṃ",
@@ -377,7 +385,7 @@
 "quick_gloss": "godāvarī"
 },
 {
-"surface": "iti",
+"surface": "ity",
 "quick_gloss": "thus"
 },
 {
@@ -389,7 +397,7 @@
 "quick_gloss": "holy"
 },
 {
-"surface": "nadyaḥ",
+"surface": "nadyo",
 "quick_gloss": "rivers"
 },
 {
@@ -398,7 +406,7 @@
 },
 {
 "surface": "jalaiḥ",
-"quick_gloss": "waters"
+"quick_gloss": "with-waters"
 }
 ]
 },
@@ -410,20 +418,36 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kṣārakṣīra",
-"quick_gloss": "alkaline+milk"
+"surface": "kṣāra",
+"quick_gloss": "alkaline"
 },
 {
-"surface": "dadhisnehe",
-"quick_gloss": "curd+ghee"
+"surface": "kṣīra",
+"quick_gloss": "milk"
 },
 {
-"surface": "kṣurasa",
-"quick_gloss": "sugarcane+juice"
+"surface": "dadhi",
+"quick_gloss": "curd"
 },
 {
-"surface": "dasurodakāḥ",
-"quick_gloss": "liquor+waters"
+"surface": "sneha",
+"quick_gloss": "ghee"
+},
+{
+"surface": "ikṣu",
+"quick_gloss": "sugarcane"
+},
+{
+"surface": "rasa",
+"quick_gloss": "juice"
+},
+{
+"surface": "uda",
+"quick_gloss": "water"
+},
+{
+"surface": "surodakāḥ",
+"quick_gloss": "divine-waters"
 }
 ]
 },
@@ -439,12 +463,8 @@
 "quick_gloss": "crystal"
 },
 {
-"surface": "padya",
+"surface": "padyarāgaṃ",
 "quick_gloss": "ruby"
-},
-{
-"surface": "rāgaṃ",
-"quick_gloss": "gem"
 },
 {
 "surface": "ca",
@@ -452,7 +472,7 @@
 },
 {
 "surface": "rājāvartaḥ",
-"quick_gloss": "cat's-eye"
+"quick_gloss": "rājāvarta-gem"
 },
 {
 "surface": "suvidrumam",
@@ -477,7 +497,7 @@
 },
 {
 "surface": "udakaiḥ",
-"quick_gloss": "waters"
+"quick_gloss": "with-waters"
 },
 {
 "surface": "snānaṃ",
@@ -530,7 +550,7 @@
 },
 {
 "surface": "ādikaiḥ",
-"quick_gloss": "etc"
+"quick_gloss": "and-others"
 }
 ]
 },
@@ -542,23 +562,23 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "snāpayet",
+"surface": "snāpayed",
 "quick_gloss": "one-should-bathe"
 },
 {
 "surface": "gandha",
-"quick_gloss": "with-fragrant"
+"quick_gloss": "fragrance"
 },
 {
 "surface": "toyena",
-"quick_gloss": "water"
+"quick_gloss": "with-water"
 },
 {
-"surface": "ajātena",
-"quick_gloss": "with-ajāta-mantra"
+"surface": "ajātenā",
+"quick_gloss": "by-ajāta-mantra"
 },
 {
-"surface": "abhimantritam",
+"surface": "bhimantritam",
 "quick_gloss": "consecrated"
 }
 ]
@@ -572,7 +592,7 @@
 "tokens": [
 {
 "surface": "puṇḍarīka",
-"quick_gloss": "white-lotus"
+"quick_gloss": "puṇḍarīka"
 },
 {
 "surface": "abja",
@@ -592,11 +612,15 @@
 },
 {
 "surface": "utpala",
-"quick_gloss": "lotus"
+"quick_gloss": "utpala"
 },
 {
-"surface": "arkajam",
-"quick_gloss": "arka-born"
+"surface": "arka",
+"quick_gloss": "arka"
+},
+{
+"surface": "jam",
+"quick_gloss": "born"
 }
 ]
 },
@@ -609,7 +633,7 @@
 "tokens": [
 {
 "surface": "sahakāra",
-"quick_gloss": "mango"
+"quick_gloss": "sahakāra"
 },
 {
 "surface": "aśvamāraṃ",
@@ -687,7 +711,7 @@
 },
 {
 "surface": "patrī",
-"quick_gloss": "leaf"
+"quick_gloss": "leaved"
 },
 {
 "surface": "ca",
@@ -715,7 +739,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "bila",
+"surface": "bilā",
 "quick_gloss": "bilva"
 },
 {
@@ -761,15 +785,19 @@
 },
 {
 "surface": "kava",
-"quick_gloss": "kava"
+"quick_gloss": "kavamarda"
 },
 {
 "surface": "mardaṃ",
 "quick_gloss": "marda"
 },
 {
-"surface": "sa+tindukam",
-"quick_gloss": "with-tinduka"
+"surface": "sa",
+"quick_gloss": "with"
+},
+{
+"surface": "tindukam",
+"quick_gloss": "tinduka"
 }
 ]
 },
@@ -802,7 +830,7 @@
 },
 {
 "surface": "icchā",
-"quick_gloss": "desired"
+"quick_gloss": "desire"
 },
 {
 "surface": "phala",
@@ -831,11 +859,11 @@
 },
 {
 "surface": "sugda",
-"quick_gloss": "mudga"
+"quick_gloss": "mung-bean"
 },
 {
 "surface": "ādi",
-"quick_gloss": "etc"
+"quick_gloss": "etc."
 },
 {
 "surface": "yava",
@@ -864,14 +892,14 @@
 },
 {
 "surface": "brahma",
-"quick_gloss": "brahma"
+"quick_gloss": "brahman"
 },
 {
-"surface": "udbhavaiḥ",
-"quick_gloss": "arisen"
+"surface": "udbhavair",
+"quick_gloss": "arisen-from"
 },
 {
-"surface": "mantraiḥ",
+"surface": "mantrair",
 "quick_gloss": "with-mantras"
 },
 {
