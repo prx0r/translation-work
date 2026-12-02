@@ -8,52 +8,52 @@
 [of-ascetics](yatīnāṃ) [in-all+times](sarvakāleṣu) [of-liṅga](liṅgasya) [installation](āropaṇaṃ) [approved](matam)
 
 ## mukta-m0-p56-v1378
-[in-southern+solstice](dakṣiṇetvayane) [not-to-be-worshipped]('pūjyaṃ) [three+years+above](trivarṣordhvaṃ) [fear-causing](bhayāvaham)
+[in-southern+course](dakṣiṇetvayane) [not-to-be-worshipped]('pūjyaṃ) [three+years+beyond](trivarṣordhvaṃ) [fear+bringing](bhayāvaham)
 
 ## mukta-m0-p56-v1379
-[for-decline](kṣayāya) [for-increase](bṛddhaye) [it-may-be](syāc) [and](ca) [in-southern](yāmye) [in-northern](saumye) [in-other](pare) [sun](ravau)
+[for-decline](kṣayāya) [for-increase](bṛddhaye) [it-may-be](syāt) [and](ca) [in-southern](yāmye) [in-northern](saumye) [in-other]('pare) [in-sun](ravau)
 
 ## mukta-m0-p56-v1380
-[six+six+months+later](ṣaṭṣaṇmāsottarāṃs) [three-years](tryabdān) [from-my+opinion](mayamatāt) [result](phalaṃ) [in-order](kramāt)
+[six+six+months+later](ṣaṭṣaṇmāsottarān) [three+years](stryabdān) [according-to-Maya-doctrine](mayamatāt) [result](phalaṃ) [in-order](kramāt)
 
 ## mukta-m0-p56-v1381
-[black-magic](abhicāro) [would-be](bhavet) [there](tatra) [when-installed](sthāpite) [in-southern](dakṣiṇe) [solstice]('yane)
+[black-magic](abhicāro) [would-be](bhavet) [there](tatra) [when-installed](sthāpite) [in-southern](dakṣiṇe) [in-course]('yane)
 
 ## mukta-m0-p56-v1382
-[boys](kumārāḥ) [are-greatly-afflicted](saṃprapīḍyante) [girl+destruction](kanyānāśaś) [and](ca) [occurs](jāyate)
+[boys](kumārāḥ) [are-greatly-afflicted](saṃprapīḍyante) [daughter+destruction](kanyānāśaḥ) [and](ca) [arises](jāyate)
 
 ## mukta-m0-p56-v1383
-[of-performer](kartuḥ) [decline](kṣayaḥ) [constant+sorrow](sadāśoko) [in-house](gṛhe) [becomes](bhavati) [terrible](dāruṇaḥ)
+[of-doer](kartuḥ) [decline](kṣayaḥ) [constant+sorrow](sadāśoko) [in-house](gṛhe) [becomes](bhavati) [terrible](dāruṇaḥ)
 
 ## mukta-m0-p56-v1384
-[welfare+seeker](śubhārthī) [not](na) [should-proceed](pravarteta) [of-goddess](devyā) [mantra+etc.+scripture-from](mantrādiśāstrataḥ)
+[welfare+seeker](śubhārthī) [not](na) [should-proceed](pravarteta) [of-goddess](devyā) [mantra+etc+from-scripture](mantrādiśāstrataḥ)
 
 ## mukta-m0-p56-v1385
-[therefore](tasmāt) [place](sthānaṃ) [teacher](guruṃ) [having-obtained](prāpya) [one-should-protect](rakṣaye) [from-black-magic](dābhicārikam)
+[therefore](tasmāt) [place](sthānaṃ) [teacher](guruṃ) [having-obtained](prāpya) [should-protect+from-sorcery](rakṣayedābhicārikam)
 
 ## mukta-m0-p56-v1386
-[installation](sthāpanaṃ) [indeed](tu) [to-be-performed](prakartavyaṃ) [beginning-with-cool-season](śiśirādāv) [in-season+triad](ṛtutraye)
+[installation](sthāpanaṃ) [but](tu) [should-be-done](prakartavyaṃ) [beginning-with-cool-season](śiśirādau) [in-season+triad](ṛtutraye)
 
 ## mukta-m0-p56-v1387
-[with-moon+star+conjunction](sacandratārakāyoge) [with-good+ascendant+karaṇa+endowed](sulagnakaraṇānvitate)
+[with-moon+star+conjunction](sacandratārakāyoge) [with-good+lagna+karaṇa+endowed](sulagnakaraṇānvitate)
 
 ## mukta-m0-p56-v1388
-[in-non-dual](advaite) [and](ca) [indeed](eva) [in-dark-fortnight](kṛṣṇe) [also]('pi) [mantra+form](mantramūrti) [by-difference-of-light](prabhedataḥ)
+[in-non-dual](advaite) [and+indeed](caiva) [in-dark](kṛṣṇe) [also]('pi) [mantra+form+difference](mantramūrti) [by-luster+difference](prabhedataḥ)
 
 ## mukta-m0-p56-v1389
-[pāñcarātra-worthy](pāñcarātrārharet) [mixed](miśrā) [fifty+year](pañcāśad) [duration](varṣasaṃsthitiḥ)
+[Pāñcarātra+worthy](pāñcarātrārha) [mixed](ret) [mixed](miśrā) [fifty+year+duration](pañcāśadvarṣasaṃsthitiḥ)
 
 ## mukta-m0-p56-v1390
-[hundred+year+above](śātābdorvbaṃ) [indeed](tu) [that](sā) [should-stand](tiṣṭhed) [bāṇa+liṅga](vāṇaliṅgaṃ) [self-born+like](svayambhubat)
+[hundred+year+beyond](śātābdorvbaṃ) [but](tu) [that](sā) [should-stand](tiṣṭhed) [bāṇa+liṅga](vāṇaliṅgaṃ) [like-self-born](svayambhubat)
 
 ## mukta-m0-p56-v1391
-[because-of-many+meanings](bahvarthatvān) [of-particles](nipātānāṃ) [in-consecration+etc.](saṃskārādau) [establishment](pratiṣṭhitiḥ)
+[because-of-multiple+meaning](bahvarthatvāt) [of-particles](nipātānāṃ) [in-consecration+etc](saṃskārādau) [establishment](pratiṣṭhitiḥ)
 
 ## mukta-m0-p56-v1392
-[consecrated](saṃskṛtā) [substance+good+mantra+consecration](dravyasanmantrasaṃskṛtir) [which](yā) [of-god](suragya) [and](ca)
+[consecrated](saṃskṛtā) [substance+good+mantra+consecration](dravyasanmantrasaṃskṛtiḥ) [which](yā) [of-gods](suragya) [and](ca)
 
 ## mukta-m0-p56-v1393
-[image](pratimāṃ) [by-five+divisions](pañcabhedais) [indeed](tu) [installation](pratiṣṭhā) [fivefold](pañcadhoditā)
+[image](pratimāṃ) [by-five+kinds](pañcabhedaiḥ) [but](tu) [consecration](pratiṣṭhā) [fivefold+declared](pañcadhoditā)
 
 ## mukta-m0-p56-v1394
 [second](dvitīyā) [long-life](yumati) [should-give](dadyāt) [third](tṛtīyā) [son+prosperity](putrasaṃpadaḥ)
@@ -62,16 +62,16 @@
 [tenth](daśamī) [land+gain](bhūmilābhaṃ) [and](ca) [good-fortune](saubhāgyaṃ) [and](ca) [thirteenth](trayodaśī)
 
 ## mukta-m0-p56-v1396
-[by-one+season+śaṅkaras](ekartuśaṅkarair) [nandā](nandā) [bhadrā](bhadrā) [by-fortnight+seers+suns](pakṣarṣibhānubhiḥ)
+[by-one+season+Śaṅkaras](ekartuśaṅkaraiḥ) [nandā](nandā) [bhadrā](bhadrā) [by-fortnight+seers+suns](pakṣarṣibhānubhiḥ)
 
 ## mukta-m0-p56-v1397
 [by-arrow+direction+tithis](bāṇadiktithibhiḥ) [full](pūrṇā) [deficient+equal+beneficial](hīnatulyāhitāḥ) [in-order](kramāt)
 
 ## mukta-m0-p56-v1398
-[jupiter](vṛhaspatir) [two+five+life](dvipañcāyur) [mercury](budyo) [victory+wealths](jayadhanāni) [and](ca)
+[Jupiter](vṛhaspatiḥ) [two+five+life](dvipañcāyuḥ) [Mercury](budyo) [victory+wealths](jayadhanāni) [and](ca)
 
 ## mukta-m0-p56-v1399
-[cancer](karka) [in-taurus+libra+sagittarius+virgo+leo+scorpio+gemini](vṛṣatulācāpastrīsiṃhagrāhayugmake)
+[Cancer](karka) [in-Taurus+Libra+Sagittarius+Virgo+Leo+Scorpio+Gemini](vṛṣatulācāpastrīsiṃhagrāhayugmake)
 
 ## mukta-m0-p56-v1400
-[six+eight+four+watches](ṣaḍaṣṭacaturoyāmāc) [four](catū) [by-zodiac+order](rāśikrameṇa) [indeed](tu)
+[six+eight+four+three](ṣaḍaṣṭacaturo) [from-yāma](yāmāt) [four](catū) [by-zodiac+order](rāśikrameṇa) [but](tu)
