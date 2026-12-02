@@ -2,16 +2,16 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[having-obtained](prāpya) [there](tatra) [strength+abode](balasthānaṃ) [in-shining+gem](dīptaratneṣu) [in-mansions](veśmasu)
+[having-obtained](prāpya) [there](tatra) [strength+abode](balasthānaṃ) [shining+jewels-in](dīptaratneṣu) [mansions-in](veśmasu)
 
 ## mukta-m0-p43-v1052
-[therefore](tasmād) [this](idaṃ) [great+sacrifice](mahāyāgaṃ) [difficult-to-obtain](durllabhaṃ) [of-gods](marutām) [even](api)
+[therefore+this](tasmādidaṃ) [great+sacrifice](mahāyāgaṃ) [difficult-to-obtain](durllabhaṃ) [of-maruts+even](marutāmapi)
 
 ## mukta-m0-p43-v1053
-[by-acting-otherwise](anyathākaraṇād) [o-goddess](devī) [downfall](vinipātaḥ) [arises](prajāyate)
+[otherwise+doing-from](anyathākaraṇād) [goddess](devī) [downfall](vinipātaḥ) [arises](prajāyate)
 
 ## mukta-m0-p43-v1054
-[in-authoritative](prāmāṇike) [in-this]('smin) [o-fair-hipped-one](suśroṇi) [on-path](mārge) [living](jīvati) [trusting](viśvasan)
+[authoritative+in-this](prāmāṇike'smin) [o-fair-hipped-one](suśroṇi) [path-on+living](mārgejīvati) [trusting](viśvasan)
 
 ## mukta-m0-p43-v1055
 [in-mantra](maṃtre) [in-mantra](maṃtre) [indeed](tu) [to-be-done](karttavye) [in-medicine](bheṣaje) [in-deity](daivate) [in-guru](gurau)
@@ -20,7 +20,7 @@
 [in-vain](vṛdhā])
 
 ## mukta-m0-p43-v1057
-[behold](paśya) [faith+greatness](viśvāsamāhātmyaṃ) [stone+wood+clay+etc](śilādārumṛdādikam)
+[behold+faith+greatness](paśyaviśvāsamāhātmyaṃ) [stone+wood+clay+beginning-with](śilādārumṛdādikam)
 
 ## mukta-m0-p43-v1058
 [unconscious](acetanaṃ) [inert+substance](jaḍadravyaṃ) [by-whom](kena) [success](siddhiṃ) [bestows](prayacchati)
@@ -29,49 +29,49 @@
 [action+faith](karmaśraddhā) [tradition](saṃpradāyā) [both+these](vubhāvetau) [instigators](pravarttakau)
 
 ## mukta-m0-p43-v1060
-[always+impure](sadāmalīmasā) [fools](mūrkhāḥ) [caṇḍāla+etc](caṃḍālādyāḥ) [and](ca) [births](jātayaḥ)
+[always+impure](sadāmalīmasā) [fools+caṇḍāla+beginning-with+and](mūrkhāścaṃḍālādyāśca) [classes](jātayaḥ)
 
 ## mukta-m0-p43-v1061
-[not](na) [conduct](ācāro) [not](na) [and](ca) [or](vā) [purity](śaucaṃ) [not](na) [learning](vaiduṣyaṃ) [not](na) [intellect+qualities](dhīguṇāḥ)
+[not+conduct](nācāro) [not](na) [and](ca) [or](vā) [purity](śaucaṃ) [not](na) [learning](vaiduṣyaṃ) [not](na) [intellect+qualities](dhīguṇāḥ)
 
 ## mukta-m0-p43-v1062
-[faith](viśvāso) [indeed](nāma) [of-mind](manaso) [firmness](dṛḍhatā) [in-mantra+accomplishment](maṃtrasādhane)
+[faith](viśvāso) [indeed+of-mind](nāmamanaso) [firmness+mantra+accomplishment-in](dṛḍhatāmaṃtrasādhane)
 
 ## mukta-m0-p43-v1063
-[thus](evaṃ) [faith](viśvāsam) [attained](āpannaḥ) [fruit+seeker](phalārthi) [fruit+embodiment](phalavigrahaḥ)
+[thus](evaṃ) [faith+attained](viśvāsamāpannaḥ) [fruit+seeker+fruit+embodiment](phalārthiphalavigrahaḥ)
 
 ## mukta-m0-p43-v1064
-[of-brāhmaṇa+kṣatriya+vaiśya](brāhmaṇakṣatriya) [of-vaiśyas](viśām) [authority](adhikāro) [here](atra) [injunction](śāsanam)
+[brahmin+kshatriya](brāhmaṇakṣatriya) [of-vaishyas+authority+here+injunction](viśāmadhikāro'traśāsanam)
 
 ## mukta-m0-p43-v1065
-[hero+service](vīraśuśrūṣaṇaṃ) [of-them](teṣām) [desired+fruit+accomplishment](abhiṣṭaphalasiddhayaḥ)
+[hero+service](vīraśuśrūṣaṇaṃ) [their+desired+fruit+accomplishment-for](teṣāmabhiṣṭaphalasiddhayaḥ)
 
 ## mukta-m0-p43-v1066
-[of-vaiśya](vaiśyasya) [merchandise+gain+purpose](paṇyalābhārdhaṃ) [of-śūdra+etc](sudrāder) [not](na) [ever](kadācana)
+[of-vaishya](vaiśyasya) [merchandise+gain+for-sake-of](paṇyalābhārdhaṃ) [shudra+beginning-from+not+ever](sudrādernakadācana)
 
 ## mukta-m0-p43-v1067
-[one](eka) [indeed](iva) [birth](jātir) [woman](nārī) [thus](iti) [to-be-accepted](grāhyā) [in-mark+occurrence](lakṣaṇasaṃbhave)
+[one+alone+birth+woman+thus](ekaivajātirnārīti) [to-be-accepted](grāhyā) [characteristic+presence-in](lakṣaṇasaṃbhave)
 
 ## mukta-m0-p43-v1068
-[worship+means](pūjāsādhanam) [these](etā) [indeed](hi) [by-me](mayā) [created](sṛṣṭā) [doe-eyed-ones](mṛgīdṛśaḥ)
+[worship+instrument+these](pūjāsādhanametā) [indeed](hi) [by-me+created](mayāsṛṣṭā) [deer-eyed-ones](mṛgīdṛśaḥ)
 
 ## mukta-m0-p43-v1069
-[cows](gāvas) [indeed](tu) [from-behind](pṛṣṭhato) [pure](medhyā) [pure](medhyā) [by-mouth](vaktreṇa) [of-speakers](vādinaḥ)
+[cows+indeed](gāvastu) [from-back+pure](pṛṣṭhatomedhyā) [pure+by-mouth](medhyāvaktreṇa) [speakers](vādinaḥ)
 
 ## mukta-m0-p43-v1070
-[woman+mouth](strīmukhaṃ) [indeed](tu) [always](sadā) [purity](śuddhir) [not](na) [leftover](ucciṣṭaṃ) [there](tatra) [exists](vidyate)
+[woman+mouth](strīmukhaṃ) [indeed](tu) [always](sadā) [pure+not+leftover](śuddhirnocciṣṭaṃ) [there](tatra) [exists](vidyate)
 
 ## mukta-m0-p43-v1071
-[by-them](tābhir) [without](vinā) [not](na) [sacrifice](yajño) [is]('sti) [not](na) [austerity](tapo) [is]('sti) [not](na) [or](vā) [vow](vratam)
+[them+without](tābhirvinā) [not](na) [sacrifice+is](yajño'sti) [not](na) [austerity+is+not](tapo'stina) [or](vā) [vow](vratam)
 
 ## mukta-m0-p43-v1072
-[eight+oblation](aṣṭāhutir) [in-great+sacrifice](mahāyāge) [principal](pradhānaṃ) [female-messengers](dūtikāḥ) [remembered](smṛtāḥ)
+[eight+oblations+great-sacrifice-in](aṣṭāhutirmahāyāge) [principal](pradhānaṃ) [messengers](dūtikāḥ) [remembered](smṛtāḥ)
 
 ## mukta-m0-p43-v1073
-[having-brought](ānīya) [joins](ghaṭayati) [she](eṣā) [therefore](tasmād) [messenger](dūti) [proclaimed](prakīrtitā)
+[having-brought+joins+she](ānīyaghaṭiyatyeṣā) [therefore](tasmād) [messenger](dūti) [proclaimed](prakīrtitā)
 
 ## mukta-m0-p43-v1074
-[messenger](dūtī) [therefore](tena) [by-wise](budhaiḥ) [declared](proktā) [anxiety+suffering+removing](ciṃtā) [suffering+removing](saṃtāparodhinī)
+[messenger](dūtī) [therefore](tena) [by-wise](budhaiḥ) [declared](proktā) [anxiety](ciṃtā) [anguish+removing](saṃtāparodhinī)
 
 ## mukta-m0-p43-v1075
-[enjoyer](bhoginī) [enjoyment+goddess](bhogalakṣmīś) [and](ca) [of-her](tasyāḥ) [synonym+utterances](paryāya) [utterances](sūktayaḥ)
+[enjoyer+enjoyment+fortune+and](bhoginībhogalakṣmīśca) [her](tasyāḥ) [synonym](paryāya) [sayings](sūktayaḥ)
