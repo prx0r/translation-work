@@ -2,22 +2,22 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p04-v76
-[on-ground-altar](sthaṇḍile) [in-circle](maṇḍale) [to-be-worshipped](pūjya) [it-should-be](syād) [initiation+installation+etc.](dīkṣāsthāpanādike)
+[on-ground-platform](sthaṇḍile) [in-diagram](maṇḍale) [to-be-worshipped](pūjya) [it-should-be](syād) [in-initiation+installation+etc](dīkṣāsthāpanādike)
 
 ## mukta-m0-p04-v77
-[lord+measure+giving](prabhumānapradaṃ) [made-of-conch](śāṅkhaṃ) [army+severed](sainyacchinna) [elephant+tusk+born](āgadantajam)
+[lord+honor](prabhumāna) [bestowing](pradaṃ) [conch-made](śāṅkhaṃ) [army+severed+elephant-tusk+born](sainyacchinnāgadantajam)
 
 ## mukta-m0-p04-v78
-[minuteness+etc.](aṇimādi) [human+family+born](nṛkulyottha) [mutual+year+half+from](manyonyabdārdhataḥ) [always](sadā)
+[aṇimā+etc](aṇimādi) [human+lineage+arisen](nṛkulyottha) [mutual+year+half](manyonyabdārdhataḥ) [always](sadā)
 
 ## mukta-m0-p04-v79
 [rice+flour+born](śālipiṣṭodbhavaṃ) [for-nourishment](puṣṭyai) [made-of-ṣāṣṭika-rice](ṣāṣṭikaṃ) [nourishment+increasing](puṣṭivardhanam)
 
 ## mukta-m0-p04-v80
-[enemy+splitting+making](ripubhedakaraṃ) [made-of-mudga](maudgaṃ) [woman+giving](strīdaṃ) [śyāmāka+born](śyāmākasambhavam)
+[enemy+splitting+causing](ripubhedakaraṃ) [made-of-mudga-bean](maudgaṃ) [woman+giving](strīdaṃ) [śyāmāka+born](śyāmākasambhavam)
 
 ## mukta-m0-p04-v81
-[happiness+making](sukhakṛn) [butter](nāvanītaṃ) [indeed](tu) [cow+dung](gomayaṃ) [disease+destroying](roganāśanam)
+[happiness+making](sukhakṛn) [butter](nāvanītaṃ) [indeed](tu) [cow-dung](gomayaṃ) [disease+destroying](roganāśanam)
 
 ## mukta-m0-p04-v82
 [various+fruit+born](nānāphalodbhavaṃ) [liṅga](liṅgaṃ) [various+desire](nānākāma) [granting](pradāyakam)
@@ -26,52 +26,52 @@
 [in-eradication](uccāṭane) [indeed](tu) [made-of-dust](pāṃśavyaṃ) [made-of-earth](maulaṃ) [enemy+destruction+bringing](śatrukṣayāvaham)
 
 ## mukta-m0-p04-v84
-[city+agitation+making](purakṣobhakaraṃ) [city-made](pauraṃ) [asafoetida](rāmaṭhaṃ) [and](ca) [fierceness+making](ugryakārakam)
+[city+agitation+causing](purakṣobhakaraṃ) [city-made](pauraṃ) [asafoetida](rāmaṭhaṃ) [and+fierceness+causing](caugryakārakam)
 
 ## mukta-m0-p04-v85
 [clay+image+born](mṛdbimbodbhavam) [desired+object](iṣṭārthaṃ) [from-smearing](lepāt) [they-become](syuḥ) [all+prosperities](sarvasaṃpadaḥ)
 
 ## mukta-m0-p04-v86
-[that-much+time](tāvatkāla) [indeed](tu) [having-worshipped](saṃpūya) [having-dismissed](visṛjya) [them](tāni) [in-water](ke) [one-should-throw](kṣipet)
+[that+much+time](tāvatkāla) [indeed](tu) [having-worshipped](saṃpūya) [having-dismissed](visṛjya) [them](tāni) [in-water](ke) [one-should-cast](kṣipet)
 
 ## mukta-m0-p04-v87
 [having-boiled](niṣkvāthya) [cloth](paṭam) [having-smeared](ālepya) [having-dried](saṃśoṣya) [having-wiped](pārimārjya) [and](ca)
 
 ## mukta-m0-p04-v88
-[mineral+bilva+juices+with](dhātubilvarasair) [to-be-drawn](lekhyaṃ) [threefold](tridhā) [liṅga](liṅgaṃ) [on-cloth+etc.](paṭādike)
+[mineral+bilva](dhātubilva) [juices+with](rasair) [to-be-drawn](lekhyaṃ) [threefold](tridhā) [liṅga](liṅgaṃ) [on-cloth+etc](paṭādike)
 
 ## mukta-m0-p04-v89
-[strength+turning-back](balasaṃvartanī) [shadow](chāyā) [sight](dṛṣṭi) [state+resorting-to](bhāvāśritā) [always](sadā)
+[strength+turning-back](balasaṃvartanī) [shadow](cchāyā) [sight](dṛṣṭi) [state+dependent](bhāvāśritā) [always](sadā)
 
 ## mukta-m0-p04-v90
 [compassion+wonder+peace](karuṇādbhutaśāntāś) [and](ca) [nine+states+consisting-of](navabhāvātmikāḥ) [sometimes](kvacit)
 
 ## mukta-m0-p04-v91
-[by-one's-own-will](svecchayā) [one-should-worship](pūjayet) [this](etat) [clay+made](mṛnmayāni) [is-said](ucyate) [now]('dhunā)
+[by-own-will](svecchayā) [one-should-worship](pūjayed) [this](etan) [clay-made+ones](mṛnmayāny) [is-said](ucyate) [now]('dhunā)
 
 ## mukta-m0-p04-v92
-[sadyo+mantra+with](sadyomantreṇa) [and](ca) [unbaked](āpakvaṃ) [in-order](kramāt) [nine+handfuls+etc.](navakarādikam)
+[sadyo+mantra+with](sadyomantreṇa) [and+unbaked](cāpakvaṃ) [in-order](kramān) [nine+handfuls+etc](navakarādikam)
 
 ## mukta-m0-p04-v93
-[twice-born+etc.+classes+with](dvijādijātibhir) [clays+with](mṛdbhir) [unmanifest+etc.](avyaktādi) [and](ca) [according-to-desire](kāmataḥ)
+[twice-born+etc+classes+by](dvijādijātibhir) [clays+by](mṛdbhir) [avyakta+etc](avyaktādi) [and](ca) [at-will](kāmataḥ)
 
 ## mukta-m0-p04-v94
-[wells+ponds](vāpīkūpa) [tanks+in](taḍāgeṣu) [from-long-pond](dīrghikāyāḥ) [one-should-collect](samāharet)
+[in-wells+ponds](vāpīkūpa) [in-tanks](taḍāgeṣu) [from-long-reservoir](dīrghikāyāḥ) [one-should-collect](samāharet)
 
 ## mukta-m0-p04-v95
-[for-nourishment](puṣṭyai) [three+metal+womb](trilohagarbhaṃ) [and](ca) [wealth+treasury+increase+for](dhanakoṣavivṛddhaye)
+[for-nourishment](puṣṭyai) [three+metal+containing](trilohagarbhaṃ) [and](ca) [wealth+treasury+increase+for](dhanakoṣavivṛddhaye)
 
 ## mukta-m0-p04-v96
-[vāma+named+with](vāmākhyena) [pyre](citāṃ) [having-made](kṛtvā) [with-ghora](ghoreṇa) [having-burned](paridāhya) [and](ca)
+[by-vāma+named](vāmākhyena) [pyre](citāṃ) [having-made](kṛtvā) [by-ghora](ghoreṇa) [having-burned](paridāhya) [and](ca)
 
 ## mukta-m0-p04-v97
-[with-īśāna](īśānena) [having-taken](gṛhītvā) [indeed](tu) [then](tataḥ) [having-consecrated](saṃskṛtya) [one-should-worship](pūjayet)
+[by-īśāna](īśānena) [having-taken](gṛhītvā) [indeed](tu) [then](tataḥ) [having-consecrated](saṃskṛtya) [one-should-worship](pūjayet)
 
 ## mukta-m0-p04-v98
-[sarja+hiṅgu+pura+bola](sarjahiṅgupuraṃbola) [linseed+oil](matasītailam) [indeed](eva) [and](ca)
+[sarja+asafoetida](sarjahiṅgu) [guggulu+bdellium](puraṃbola) [linseed+oil](matasītailam) [indeed](eva) [and](ca)
 
 ## mukta-m0-p04-v99
 [in-clay](mṛdi) [having-thrown](kṣiptvā) [having-placed](vyavasthāpya) [month](māsaṃ) [that](tāṃ) [having-kneaded](parimṛdya) [and](ca)
 
 ## mukta-m0-p04-v100
-[hemp+thread+endowed](śaṇatatvanvitaṃ) [having-made](katvā) [clay+made](mṛnmayaṃ) [one-should-fashion](ghaṭayet) [auspicious](śubham)
+[hemp+thread+endowed](śaṇatatvanvitaṃ) [having-made](katvā) [clay-made](mṛnmayaṃ) [one-should-fashion](ghaṭayec) [auspicious](chubham)
