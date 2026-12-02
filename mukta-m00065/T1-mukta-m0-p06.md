@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p06-v126
-[directions](diśo) [having-purified](virecya) [and](cā) [with-weapon-mantra](streṇa) [for-obstacle+destruction](vighnanāśāya) [officiant](daiśikaḥ)
+[directions](diśo) [having-purified](virecya) [and+by-weapon](cāstreṇa) [obstacle+destruction-for](vighnanāśāya) [the-teacher](daiśikaḥ)
 
 ## mukta-m0-p06-v127
-[mantra+protection+rite](mantrarakṣāvidhi) [having-performed](kṛtvā) [should-mutter](saṃjapa) [own+deity](nniṣṭadevatām)
+[mantra+protection+rite](mantrarakṣāvidhi) [having-done](kṛtvā) [reciting](saṃjapa) [one's-own+deity-acc](nniṣṭadevatām)
 
 ## mukta-m0-p06-v128
-[thus](iti) [in-characteristics+compendium](lakṣaṇasamuccaye) [liṅga+material+determination+forest+entry](liṅgadravyanirṇayavanapraveśo) [named](nāma) [first+procedure](prathamovidhiḥ)
+[thus](iti) [characteristic+compendium-loc](lakṣaṇasamuccaye) [liṅga+material+decision+forest+entry-nom](liṅgadravyanirṇayavanapraveśo) [named](nāma) [first+rite-nom](prathamovidhiḥ)
 
 ## mukta-m0-p06-v129
-[own-nature](svarūpaṃ) [is-described](kathyate) [properly+desired+undesired](samyagiṣṭāniṣṭa) [and](ca) [in-action](karmaṇi)
+[own-form-acc](svarūpaṃ) [is-declared](kathyate) [properly+desired-and-undesired](samyagiṣṭāniṣṭa) [and](ca) [in-deed-loc](karmaṇi)
 
 ## mukta-m0-p06-v130
-[steadfast](dhīraḥ) [scripture+meaning+performing](śāstrārthakārī) [and](ca) [agent](kartā) [who](yaḥ) [sattvic](sātviko) [excellent](varaḥ)
+[steadfast-nom](dhīraḥ) [scripture+meaning+doer-nom](śāstrārthakārī) [and](ca) [agent-nom](kartā) [who-nom](yaḥ) [sattva-born-nom](sātviko) [best-nom](varaḥ)
 
 ## mukta-m0-p06-v131
-[atheist+logician](nāstikastārkikaḥ) [cruel](krūraḥ) [agent](kartā) [who+tamasic](yastāmaso) [lowest]('dhamaḥ)
+[atheist+logician-nom](nāstikastārkikaḥ) [cruel-nom](krūraḥ) [agent-nom](kartā) [who-tamasic+base-nom](yastāmaso'dhamaḥ)
 
 ## mukta-m0-p06-v132
-[therefore](tasmāt) [those](te) [teachers](guravo) [to-be-sought]('nveṣyā) [who](ye) [in-that+scriptures](tacchāstreṣu) [declared](bhāṣitāḥ)
+[therefore](tasmāt) [those-nom](te) [teachers-nom+to-be-sought](guravo'nveṣyā) [who-nom](ye) [in-that+scriptures-loc](tacchāstreṣu) [are-said-nom](bhāṣitāḥ)
 
 ## mukta-m0-p06-v133
-[from-antarvedī+](antarvedī)[from-pratiṣṭhāna+](pratiṣṭhāna)[from-śrāvastī](śrāvastyā) [teachers](guravo) [excellent](varāḥ)
+[inner-vedi+foundation+śrāvastī-in](antarvedīpratiṣṭhānaśrāvastyā) [teachers-nom](guravo) [best-nom](varāḥ)
 
 ## mukta-m0-p06-v134
-[from-aṅga](āṅgā) [jāṭa+born](jāṭodbhavāś) [and](ceti) [seven](sapta) [these](ite) [middling](madhyamāḥ) [remembered](smṛtāḥ)
+[aṅga-born-nom-pl](āṅgā) [jāṭa+born-and-thus](jāṭodbhavāśceti) [seven-these-nom](saptaite) [middle-nom-pl](madhyamāḥ) [are-remembered](smṛtāḥ)
 
 ## mukta-m0-p06-v135
-[vīra-born](vīrajā) [drāviḍa+pauṇḍra](drāviḍāpauṇḍrās) [and-eight](tvaṣṭai) [these](te) [teachers](guravo) [lowly]('dhamāḥ)
+[vīra-born-nom-pl](vīrajā) [drāviḍa+pauṇḍra-nom-pl](drāviḍāpauṇḍrās) [eight-these](tvaṣṭaite) [teachers+lowest-nom-pl](guravo'dhamāḥ)
 
 ## mukta-m0-p06-v136
-[from-vāṅga+gāndhāra+pauliṅga](vāṅgagāndhārapauliṅgā) [these](ete) [seven](sapta) [outcaste](ntyajā) [considered](matāḥ)
+[vāṅga+gāndhāra+pauliṅga-nom-pl](vāṅgagāndhārapauliṅgā) [these-nom-pl](ete) [seven+end-born-nom-pl](saptāntyajā) [are-considered](matāḥ)
 
 ## mukta-m0-p06-v137
-[from-saurāṣṭra](saurāṣṭrā) [from-devarāṣṭra](devarāṣṭrāś) [and](ca) [eight](aṣṭai) [these](te) [censured](ninditā) [greatly](bhṛśam)
+[saurāṣṭra-nom-pl](saurāṣṭrā) [devarāṣṭra-and](devarāṣṭrāśca) [eight-these-nom-pl](aṣṭaite) [blamed-nom-pl](ninditā) [greatly](bhṛśam)
 
 ## mukta-m0-p06-v138
-[lowly+and-others](adhamādyāḥ) [in-auspicious-rite](śubhe) [not](ne) [desired](ṣṭā) [in-āryāvarta](āryāvarte) [indeed](hi) [fault+giving](doṣadāḥ)
+[lowest-etc-nom-pl](adhamādyāḥ) [in-auspicious-loc](śubhe) [not-desired](neṣṭā) [in-āryāvarta-loc](āryāvarte) [indeed](hi) [fault-giving-nom-pl](doṣadāḥ)
 
 ## mukta-m0-p06-v139
-[which](yo) [country](deśo) [middle+part](madhyabhāgaḥ) [may-be](syād) [āryāvarta](āryāvartaḥ) [that](sa) [is-called](kīrtitaḥ)
+[which-nom](yo) [land-nom](deśo) [central-region-nom](madhyabhāgaḥ) [should-be+āryāvarta-nom](syādāryāvartaḥ) [he-nom](sa) [is-named](kīrtitaḥ)
 
 ## mukta-m0-p06-v140
-[gotra+](gotra)[gocara+](gocara)[endowed-with](saṃyuktāḥ) [vow+](samayā)[etc+endowed+](dyukta)[characteristics](lakṣaṇāḥ)
+[lineage+domain+connected-nom-pl](gotragocarasaṃyuktāḥ) [convention-etc+possessed+marks-nom-pl](samayādyuktalakṣaṇāḥ)
 
 ## mukta-m0-p06-v141
-[initiation+qualities+](dīkṣāguṇena)[fully-endowed](saṃpūrṇāṃ) [who](ye) [know](jānanty) [then](atha) [scripture](saṃhitām)
+[initiation+virtue+endowed-acc-fem](dīkṣāguṇenasaṃpūrṇāṃ) [who-nom-pl](ye) [know+then](jānantyatha) [the-collection-acc](saṃhitām)
 
 ## mukta-m0-p06-v142
-[from-āryāvarta+born](bhāryāvartodbhavāḥ) [śaivas](śaivāḥ) [with-all+](sarva)[characteristics+](lakṣaṇa)[marked](lakṣitāḥ)
+[bhāryāvarta+born-nom-pl](bhāryāvartodbhavāḥ) [śaiva-nom-pl](śaivāḥ) [all+marks+marked-nom-pl](sarvalakṣaṇalakṣitāḥ)
 
 ## mukta-m0-p06-v143
-[pīṭha+dhāma+etc+](pīṭhadhāmādi)[kuṇḍa+knowers](kuṇḍajñāḥ) [installation+](pratiṣṭhā)[place+](sthāna)[knowers](vedakāḥ)
+[pīṭha+abode-etc+kuṇḍa+knowers-nom-pl](pīṭhadhāmādikuṇḍajñāḥ) [consecration+place+knowers-nom-pl](pratiṣṭhāsthānavedakāḥ)
 
 ## mukta-m0-p06-v144
-[greed+delusion+](lobhamoha)[abandoned](parityaktāḥ) [peaceful](śāntā) [self-controlled](dāntā) [non-envious](vimatsarāḥ)
+[greed+delusion+abandoned-nom-pl](lobhamohaparityaktāḥ) [peaceful-nom-pl](śāntā) [self-controlled-nom-pl](dāntā) [without-envy-nom-pl](vimatsarāḥ)
 
 ## mukta-m0-p06-v145
-[sattvic](sātvikā) [skilled](nipuṇā) [capable](dakṣāḥ) [five+śrauta+](pañcaśrautā)[meaning+](rtha)[knowers](vedakāḥ)
+[sattva-born-nom-pl](sātvikā) [skilled-nom-pl](nipuṇā) [able-nom-pl](dakṣāḥ) [five+śruti+meaning+knowers-nom-pl](pañcaśrautārthavedakāḥ)
 
 ## mukta-m0-p06-v146
-[firm+vowed](dṛḍhavratā)[not-people+harming](janadrohi)[true+speaking](satyavāg)[beings+kind](bhūtavatsalāḥ)
+[firm-vow+non-injuring-to-people+truth-speech+beings+affectionate-nom-pl](dṛḍhavratājanadrohisatyavāgbhūtavatsalāḥ)
 
 ## mukta-m0-p06-v147
-[initiated](dīkṣitāḥ) [in-śiva+scripture](śivaśāstre) [in-this](smiṃś) [four](catvāro) [brāhmaṇa+and-others](brāhmaṇādayaḥ)
+[initiated-nom-pl](dīkṣitāḥ) [in-śiva+scripture-loc](śivaśāstre) [in-this-loc](smiṃśca) [four-nom-pl](catvāro) [brāhmaṇa-etc-nom-pl](brāhmaṇādayaḥ)
 
 ## mukta-m0-p06-v148
-[engaged](yojitaḥ) [in-śiva+principle](śivatattve) [who](yaḥ) [śiva+form](śivarūpam) [has-attained](avāptavān)
+[placed-nom](yojitaḥ) [in-śiva+principle-loc](śivatattve) [who-nom](yaḥ) [śiva+form-acc](śivarūpam) [obtained-nom](avāptavān)
 
 ## mukta-m0-p06-v149
-[of-śūdra+and-others](śūdrādīnāṃ) [likewise](tathā) [with-mantras+](mantrair)[endowed](yuktānāṃ) [superiority](śreṣṭhatā) [may-be](bhavet)
+[śūdra-etc-acc](śūdrādīnāṃ) [thus](tathā) [with-mantras-inst](mantraiḥ) [joined-gen-pl](yuktānāṃ) [superiority-nom](śreṣṭhatā) [becomes](bhavet)
 
 ## mukta-m0-p06-v150
-[likewise](tathā) [indeed](iva) [by-mantra+union](mantrasaṃyogāc) [four+varṇa](cāturvarṇaḥ) [śiva-possessing](śivī) [may-be](bhavet)
+[thus-even](tathaiva) [mantra+connection-inst](mantrasaṃyogāt) [four-varṇa-nom](cāturvarṇaḥ) [śaiva-nom](śivī) [becomes](bhavet)
