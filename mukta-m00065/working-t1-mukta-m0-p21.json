@@ -7,20 +7,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "granthirūpa",
-"quick_gloss": "knot+form"
+"surface": "granthi",
+"quick_gloss": "knot"
 },
 {
-"surface": "unnatagranthir",
-"quick_gloss": "+raised+knot"
+"surface": "rūponnata",
+"quick_gloss": "+form+raised"
 },
 {
-"surface": "jaṭharāmaya",
-"quick_gloss": "belly+disease"
+"surface": "granthir",
+"quick_gloss": "+knot"
 },
 {
-"surface": "dāyaka",
-"quick_gloss": "+giver"
+"surface": "jaṭharāmayadāyaka",
+"quick_gloss": "+belly+disease+giver"
 }
 ]
 },
@@ -57,20 +57,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "hemaghoṣāmayaṃ",
-"quick_gloss": "gold+sound+disease"
+"surface": "hemaghoṣā",
+"quick_gloss": "gold+sound"
+},
+{
+"surface": "mayaṃ",
+"quick_gloss": "+disease"
 },
 {
 "surface": "tāmra",
 "quick_gloss": "copper"
 },
 {
-"surface": "tadduṣṭaṃ",
-"quick_gloss": "that+defective"
+"surface": "tad",
+"quick_gloss": "that"
+},
+{
+"surface": "duṣṭaṃ",
+"quick_gloss": "+defective"
 },
 {
 "surface": "piṅgalāmate",
-"quick_gloss": "o-piṅgalā+opinion"
+"quick_gloss": "Piṅgala+opinion"
 }
 ]
 },
@@ -83,11 +91,15 @@
 "tokens": [
 {
 "surface": "janaṃ",
-"quick_gloss": "person"
+"quick_gloss": "people"
 },
 {
-"surface": "hantyāyasākrāntā",
-"quick_gloss": "kills+by-iron+overrun"
+"surface": "hanty",
+"quick_gloss": "kills"
+},
+{
+"surface": "āyasākrāntā",
+"quick_gloss": "+iron+overrun"
 },
 {
 "surface": "śilā",
@@ -119,8 +131,12 @@
 "quick_gloss": "black"
 },
 {
-"surface": "pīto'ruṇo",
-"quick_gloss": "yellow+red"
+"surface": "pīto'",
+"quick_gloss": "yellow"
+},
+{
+"surface": "ruṇo",
+"quick_gloss": "+red"
 },
 {
 "surface": "binduḥ",
@@ -169,7 +185,7 @@
 },
 {
 "surface": "dvidhā",
-"quick_gloss": "twofold"
+"quick_gloss": "+twofold"
 }
 ]
 },
@@ -260,7 +276,7 @@
 },
 {
 "surface": "sudāruṇam",
-"quick_gloss": "very-terrible"
+"quick_gloss": "very+terrible"
 }
 ]
 },
@@ -326,7 +342,7 @@
 },
 {
 "surface": "nṛparāṣṭraprajārthinā",
-"quick_gloss": "by-king+kingdom+subject+seeker"
+"quick_gloss": "king+realm+subjects+seeker"
 }
 ]
 },
@@ -342,12 +358,16 @@
 "quick_gloss": "left+side+resting"
 },
 {
-"surface": "kiṃciddhanyād",
-"quick_gloss": "somewhat+auspicious"
+"surface": "kiṃcid",
+"quick_gloss": "somewhat"
+},
+{
+"surface": "dhanyād",
+"quick_gloss": "+auspicious"
 },
 {
 "surface": "rāṣṭraṃ",
-"quick_gloss": "kingdom"
+"quick_gloss": "+realm"
 },
 {
 "surface": "sarājakam",
@@ -467,7 +487,7 @@
 },
 {
 "surface": "bhāṣitān",
-"quick_gloss": "stated"
+"quick_gloss": "spoken"
 }
 ]
 },
@@ -479,8 +499,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "valmīkoṣaracityutthā",
-"quick_gloss": "anthill+saline-ground+arisen"
+"surface": "valmīkoṣara",
+"quick_gloss": "anthill+saline"
+},
+{
+"surface": "cityutthā",
+"quick_gloss": "+pyre+arisen"
 },
 {
 "surface": "koṣṇā",
@@ -504,8 +528,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kudiksthā",
-"quick_gloss": "bad+direction+standing"
+"surface": "kudik",
+"quick_gloss": "bad+direction"
+},
+{
+"surface": "sthā",
+"quick_gloss": "+standing"
 },
 {
 "surface": "sūryasantaptā",
@@ -517,7 +545,7 @@
 },
 {
 "surface": "methyadūṣitā",
-"quick_gloss": "+urine+defiled"
+"quick_gloss": "+urine+polluted"
 }
 ]
 },
@@ -530,7 +558,7 @@
 "tokens": [
 {
 "surface": "duṣṭajīvasvarā",
-"quick_gloss": "evil+being+voiced"
+"quick_gloss": "bad+creature+sound"
 },
 {
 "surface": "yā",
@@ -563,7 +591,7 @@
 },
 {
 "surface": "yopalānulagnā",
-"quick_gloss": "stone+attached"
+"quick_gloss": "which+stone+attached"
 },
 {
 "surface": "sā",
@@ -571,7 +599,7 @@
 },
 {
 "surface": "snehavicchittikārikāḥ",
-"quick_gloss": "oil+interruption+causing"
+"quick_gloss": "oil+cutting+causing"
 }
 ]
 },
@@ -584,11 +612,15 @@
 "tokens": [
 {
 "surface": "ūṣarasthā",
-"quick_gloss": "saline-ground+standing"
+"quick_gloss": "saline+standing"
 },
 {
-"surface": "rthahṛjjñeyā",
-"quick_gloss": "+wealth+taking+to-be-known"
+"surface": "rthahṛj",
+"quick_gloss": "+wealth+taking"
+},
+{
+"surface": "jñeyā",
+"quick_gloss": "+to-be-known"
 },
 {
 "surface": "citisthā",
@@ -609,19 +641,19 @@
 "tokens": [
 {
 "surface": "pāṣadāpuṇyadeśasthā",
-"quick_gloss": "stone-giving+impure+place+standing"
+"quick_gloss": "sin+giving+unholy+place+standing"
 },
 {
-"surface": "vadhakṛdbhilla",
-"quick_gloss": "killing+doing+bhilla"
+"surface": "vadhakṛd",
+"quick_gloss": "killing+doing"
+},
+{
+"surface": "bhilla",
+"quick_gloss": "+Bhilla"
 },
 {
 "surface": "sevitā",
-"quick_gloss": "served"
-},
-{
-"surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "inhabited"
 }
 ]
 },
@@ -711,7 +743,7 @@
 "quick_gloss": "and"
 },
 {
-"surface": "rājño",
+"surface": "rājño'",
 "quick_gloss": "of-king"
 },
 {
