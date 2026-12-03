@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[from-veda+portion+falling](vedāṃśapātanāt)[corner](koṇa) [by-marda+aśas](marṭāśair)[then](atha) [blanket](kambalam)
+[veda+aṃśa+pātanāt](vedāṃśapātanāt) [koṇa](koṇa) [marṭāśaiḥ+atha](marṭāśairatha) [kambalam](kambalam)
 
 ## mukta-m0-p43-v1052
-[from-entering+third-part](tryaṃśapraveśanāt)[from-neck](kaṇṭhād)[one-by-one+emergence](ekaikanirgamaṃ) [hoof](khuram)
+[tri+aṃśa+praveśanāt](tryaṃśapraveśanāt) [kaṇṭhāt](kaṇṭhād) [eka+eka+nirgamam](ekaikanirgamaṃ) [khuram](khuram)
 
 ## mukta-m0-p43-v1053
-[bell](ghaṇṭāṃ) [and](ca) [girdle](mekhalāṃ) [and+indeed](caiva) [one-should-make](kuryāc)[horns](chṛṅgāṇi) [from-corner](koṇataḥ)
+[ghaṇṭām](ghaṇṭāṃ) [ca](ca) [mekhalām](mekhalāṃ) [ca+eva](caiva) [kuryāt+śṛṅgāṇi](kuryāchṛṅgāṇi) [koṇataḥ](koṇataḥ)
 
 ## mukta-m0-p43-v1054
-[hanging+attached](prālambyāsakta) [Revanta](revantaś)[with-umbrella+bearer+and-others](chatradhārādibhir)[endowed](yutaḥ)
+[prālambya+āsakta](prālambyāsakta) [revantaḥ](revantaś) [chatra+dhāra+ādibhiḥ](chatradhārādibhir) [yutaḥ](yutaḥ)
 
 ## mukta-m0-p43-v1055
-[various+jewel+fine-attire+rich](nānāratnasuveśāḍhyāś)[fierce+splendor](caṇḍatejāḥ) [own-nature+born](svabhāvajāḥ)
+[nānā+ratna+su+veśa+āḍhyāḥ](nānāratnasuveśāḍhyāś) [caṇḍa+tejāḥ](caṇḍatejāḥ) [sva+bhāva+jāḥ](svabhāvajāḥ)
 
 ## mukta-m0-p43-v1056
-[Soma](somaṃ) [gentle](saumyaṃ) [likewise](tathā) [white](śvetaṃ) [with-water-pot+rosary+garland](kuṇḍikājāpyamālinam)
+[somam](somaṃ) [saumyam](saumyaṃ) [tathā](tathā) [śvetam](śvetaṃ) [kuṇḍikā+jāpya+mālinam](kuṇḍikājāpyamālinam)
 
 ## mukta-m0-p43-v1057
-[Budha](budhaṃ) [dark](śyāmaṃ) [youthful](yuvānaṃ) [and](ca) [beautiful-formed](rūpiṇaṃ) [with-bow+in-hand](cāpapāṇinam)
+[budham](budhaṃ) [śyāmam](śyāmaṃ) [yuvānam](yuvānaṃ) [ca](ca) [rūpiṇam](rūpiṇaṃ) [cāpa+pāṇinam](cāpapāṇinam)
 
 ## mukta-m0-p43-v1058
-[southern+one-eyed](yāmyekākṣaṃ) [white](sitaṃ) [Śukra](śukraṃ) [with-water-pot+mantra+garland](kuṇḍikāmantramālikam)
+[yāmya+eka+akṣam](yāmyekākṣaṃ) [sitam](sitaṃ) [śukram](śukraṃ) [kuṇḍikā+mantra+mālikam](kuṇḍikāmantramālikam)
 
 ## mukta-m0-p43-v1059
-[with-averted+face](vyāvṛttāsyaṃ) [with-smile](sahāsyaṃ) [and](ca) [tawny+brow+beard+eye](piṅgabhrūśmaśrulocanam)
+[vyāvṛtta+āsyam](vyāvṛttāsyaṃ) [sa+hāsyam](sahāsyaṃ) [ca](ca) [piṅga+bhrū+śmaśru+locanam](piṅgabhrūśmaśrulocanam)
 
 ## mukta-m0-p43-v1060
-[three-hooded](triphaṇaṃ) [smoke+color+splendor](dhūmravarṇābhaṃ) [human+serpent+half+formed](naranāgārdharūpiṇam)
+[tri+phaṇam](triphaṇaṃ) [dhūmra+varṇa+ābham](dhūmravarṇābhaṃ) [nara+nāga+ardha+rūpiṇam](naranāgārdharūpiṇam)
 
 ## mukta-m0-p43-v1061
-[these](etāṃs)[but](tu) [two-armed](dvibhujān)[all](sarvān) [ornament+garment+endowed](bhūṣaṇāmbarasaṃyutān)
+[etān+tu](etāṃstu) [dvi+bhujān](dvibhujān) [sarvān](sarvān) [bhūṣaṇa+ambara+saṃyutān](bhūṣaṇāmbarasaṃyutān)
 
 ## mukta-m0-p43-v1062
-[cart](śakaṭaṃ) [ram](medham)[of-these](eteṣām)[below](adho) [vehicle](yānaṃ) [in-order](kramāt) [always](sadā)
+[śakaṭam](śakaṭaṃ) [medham](medham) [eteṣām](eteṣām) [adhaḥ](adho) [yānam](yānaṃ) [kramāt+sadā](kramātsadā)
 
 ## mukta-m0-p43-v1063
-[white](sitaḥ) [thousand+hooded](sahasrabhogo) [Hīśvara](hīśvaraḥ) [with-blue-lotus+endowed](kuvalayānvitaḥ)
+[sitaḥ](sitaḥ) [sahasra+bhogaḥ](sahasrabhogo) [hī+īśvaraḥ](hīśvaraḥ) [kuvalaya+anvitaḥ](kuvalayānvitaḥ)
 
 ## mukta-m0-p43-v1064
-[black](kṛṣṇaḥ) [Karkoṭaka](karkoṭakaḥ) [on-neck](kaṇṭhe) [with-white+line+triad+endowed](śulkarekhātrayānvitaḥ)
+[kṛṣṇaḥ](kṛṣṇaḥ) [karkoṭakaḥ](karkoṭakaḥ) [kaṇṭhe](kaṇṭhe) [śulka+rekhā+traya+anvitaḥ](śulkarekhātrayānvitaḥ)
 
 ## mukta-m0-p43-v1065
-[conch+colored](śaṅkhavarṇo) [Mahāpadma](mahāpadmo) [on-head](mastake) [black+trident+holder](kṛṣṇaśūladhṛk)
+[śaṅkha+varṇaḥ](śaṅkhavarṇo) [mahā+padmaḥ](mahāpadmo) [mastake](mastake) [kṛṣṇa+śūla+dhṛk](kṛṣṇaśūladhṛk)
 
 ## mukta-m0-p43-v1066
-[Kulika](kuliko) [red+bodied](raktadehas)[but](tu) [half-moon](candrārdha) [made+on-head](kṛtamastakaḥ)
+[kulikaḥ](kuliko) [rakta+dehaḥ+tu](raktadehastu) [candra+ardha](candrārdha) [kṛta+mastakaḥ](kṛtamastakaḥ)
 
 ## mukta-m0-p43-v1067
-[rosary+holders](akṣasūtradharāḥ) [all](sarve) [water-pot+tail+endowed](kuṇḍikāpucchasaṃyutāḥ)
+[akṣa+sūtra+dharāḥ](akṣasūtradharāḥ) [sarve](sarve) [kuṇḍikā+puccha+saṃyutāḥ](kuṇḍikāpucchasaṃyutāḥ)
 
 ## mukta-m0-p43-v1068
-[attendants](bhṛtyāś)[and](ca)[one-hooded](ekaphaṇāḥ) [to-be-made](kāryās)[of-that+form](tadrūpā) [jewel+devoid](maṇivarjitāḥ)
+[bhṛtyāḥ+ca+eka+phaṇāḥ](bhṛtyāścaikaphaṇāḥ) [kāryāḥ](kāryās) [tat+rūpāḥ](tadrūpā) [maṇi+varjitāḥ](maṇivarjitāḥ)
 
 ## mukta-m0-p43-v1069
-[with-necklace+earring+armlet](hārakuṇḍalakeyūraiḥ) [always+ornament+adorned](sadābharaṇabhūṣitā)
+[hāra+kuṇḍala+keyūraiḥ](hārakuṇḍalakeyūraiḥ) [sadā+ābharaṇa+bhūṣitā](sadābharaṇabhūṣitā)
 
 ## mukta-m0-p43-v1070
-[such](īdṛśī) [by-mind](manasā) [to-be-made](kāryā) [Śrīkaṇṭha+mind+born](śrīkaṇṭhamanasambhavā)
+[īdṛśī](īdṛśī) [manasā](manasā) [kāryā](kāryā) [śrīkaṇṭha+manas+saṃbhavā](śrīkaṇṭhamanasambhavā)
 
 ## mukta-m0-p43-v1071
-[yoga-band+encircled](yogapaṭṭāvṛto')[lotus+seated](bjasthaḥ) [water-pot](kuṇḍikā) [and](cā)[rosary+holder](kṣasūtrabhṛt)
+[yoga+paṭṭa+āvṛtaḥ](yogapaṭṭāvṛto) [abja+sthaḥ]('bjasthaḥ) [kuṇḍikā](kuṇḍikā) [ca+akṣa+sūtra+bhṛt](cākṣasūtrabhṛt)
 
 ## mukta-m0-p43-v1072
-[various+ornament+endowed](nānālaṅkārasaṃyuktāv)[blue-lotus+jewel](utpalamaṇi) [holding+hands](bhṛtkarau)
+[nānā+alaṅkāra+saṃyuktau](nānālaṅkārasaṃyuktāv) [utpala+maṇi](utpalamaṇi) [bhṛt+karau](bhṛtkarau)
 
 ## mukta-m0-p43-v1073
-[beautiful-to-behold](sudṛṣṭā) [speaking](jalpamānā) [and](ca) [in-own+lap](svotsaṅge) [son+holding](putradhāriṇī)
+[su+dṛṣṭā](sudṛṣṭā) [jalpamānā](jalpamānā) [ca](ca) [sva+utsaṅge](svotsaṅge) [putra+dhāriṇī](putradhāriṇī)
 
 ## mukta-m0-p43-v1074
-[Padmā](padmā) [Nandana+lotus+seated](nandanapadmastha) [Svāṅgādevī](svāṅgādevī) [proclaimed](prakīrtitā)
+[padmā](padmā) [nandana+padma+stha](nandanapadmastha) [svāṅgā+devī](svāṅgādevī) [prakīrtitā](prakīrtitā)
 
 ## mukta-m0-p43-v1075
-[Basu](basu)[Koka](koka)[Kapi](kapi)[Dvikṣa](dvikṣa) [Vyāghra](vyāghra)[Vyāghrāsyaka](vyāghrāsyakaṃ) [in-order](kramāt)
+[basu+koka+kapi+dvikṣa](basukokakapidvikṣa) [vyāghra+vyāghra+āsya+kam](vyāghravyāghrāsyakaṃ) [kramāt](kramāt)
