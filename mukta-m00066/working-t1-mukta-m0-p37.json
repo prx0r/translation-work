@@ -28,7 +28,7 @@
 },
 {
 "surface": "muṃcadvayaṃ",
-"quick_gloss": "releasing+pair"
+"quick_gloss": "releasing+two"
 },
 {
 "surface": "vadet",
@@ -52,12 +52,16 @@
 "quick_gloss": "mantra"
 },
 {
-"surface": "japanneva",
-"quick_gloss": "reciting+indeed"
+"surface": "japann+eva",
+"quick_gloss": "reciting+just"
 },
 {
-"surface": "liṃgatāṃḍavamācaret",
-"quick_gloss": "liṅga+taṇḍava+should-perform"
+"surface": "liṃgatāṃḍavam",
+"quick_gloss": "liṅga+dance"
+},
+{
+"surface": "ācaret",
+"quick_gloss": "should-perform"
 }
 ]
 },
@@ -90,12 +94,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "yamunāsalilairīśāḥ",
-"quick_gloss": "by-yamunā+waters+lords"
+"surface": "yamunāsalilaiḥ",
+"quick_gloss": "yamunā+water"
 },
 {
-"surface": "saṃśekaphalamaśnute",
-"quick_gloss": "consecration+fruit+enjoys"
+"surface": "īśāḥ",
+"quick_gloss": "lords"
+},
+{
+"surface": "saṃśekaphalam",
+"quick_gloss": "sprinkling+fruit"
+},
+{
+"surface": "aśnute",
+"quick_gloss": "enjoy"
 }
 ]
 },
@@ -112,7 +124,7 @@
 },
 {
 "surface": "paśupatatvaṃ",
-"quick_gloss": "lord-of-beasts+state"
+"quick_gloss": "paśupati+state"
 },
 {
 "surface": "ca",
@@ -136,12 +148,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sarveṣāmevamaṃtrāṇāṃ",
-"quick_gloss": "of-all+indeed+mantras"
+"surface": "sarveṣām",
+"quick_gloss": "of-all"
 },
 {
-"surface": "svayameva",
-"quick_gloss": "by-self+indeed"
+"surface": "evamaṃtrāṇāṃ",
+"quick_gloss": "thus+mantras"
+},
+{
+"surface": "svayam+eva",
+"quick_gloss": "by-self+only"
 },
 {
 "surface": "prakāśatā",
@@ -162,11 +178,11 @@
 },
 {
 "surface": "parākāṣṭhā",
-"quick_gloss": "highest-limit"
+"quick_gloss": "highest+limit"
 },
 {
 "surface": "rasasaubhāgyaśālinī",
-"quick_gloss": "rasa+fortune+endowed"
+"quick_gloss": "rasa+good-fortune+possessing"
 }
 ]
 },
@@ -178,28 +194,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pravṛttiṃ",
-"quick_gloss": "activity"
+"surface": "pravṛttiṃ+ca",
+"quick_gloss": "progress+and"
 },
 {
-"surface": "ca",
-"quick_gloss": "and"
+"surface": "nivṛttiṃ+ca",
+"quick_gloss": "withdrawal+and"
 },
 {
-"surface": "nivṛttiṃ",
-"quick_gloss": "cessation"
+"surface": "bhūtānām",
+"quick_gloss": "of-beings"
 },
 {
-"surface": "ca",
-"quick_gloss": "and"
-},
-{
-"surface": "bhūtānāmiva",
-"quick_gloss": "of-beings+as"
+"surface": "iva",
+"quick_gloss": "like"
 },
 {
 "surface": "sarvaśaḥ",
-"quick_gloss": "in-all-ways"
+"quick_gloss": "in-every-way"
 }
 ]
 },
@@ -212,15 +224,15 @@
 "tokens": [
 {
 "surface": "rasasiddhiṃ",
-"quick_gloss": "rasa+perfection"
+"quick_gloss": "rasa+attainment"
 },
 {
 "surface": "pādukāyāḥ",
-"quick_gloss": "of-sandals"
+"quick_gloss": "of-pādukā"
 },
 {
 "surface": "siddhiṃ",
-"quick_gloss": "perfection"
+"quick_gloss": "attainment"
 },
 {
 "surface": "nidhyaṃjanaṃ",
@@ -228,7 +240,7 @@
 },
 {
 "surface": "tathā",
-"quick_gloss": "thus"
+"quick_gloss": "and-thus"
 }
 ]
 },
@@ -241,19 +253,15 @@
 "tokens": [
 {
 "surface": "ākāśagamane",
-"quick_gloss": "sky-going"
+"quick_gloss": "sky+going"
 },
 {
-"surface": "caiva",
+"surface": "ca+eva",
 "quick_gloss": "and-indeed"
 },
 {
-"surface": "parakāya",
-"quick_gloss": "other-body"
-},
-{
-"surface": "praveśane",
-"quick_gloss": "in-entering"
+"surface": "parakāya+praveśane",
+"quick_gloss": "another-body+entering"
 }
 ]
 },
@@ -266,19 +274,15 @@
 "tokens": [
 {
 "surface": "pratimācalane",
-"quick_gloss": "statue-moving"
+"quick_gloss": "image+moving"
 },
 {
-"surface": "caiva",
+"surface": "ca+eva",
 "quick_gloss": "and-indeed"
 },
 {
-"surface": "bhūtavetāla",
-"quick_gloss": "bhūta+vetāla"
-},
-{
-"surface": "vīkṣaṇe",
-"quick_gloss": "seeing"
+"surface": "bhūtavetāla+vīkṣaṇe",
+"quick_gloss": "bhūta+vetāla+seeing"
 }
 ]
 },
@@ -290,20 +294,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pāṭavaṃ",
+"surface": "pāṭavam",
 "quick_gloss": "skill"
 },
 {
-"surface": "paramaṃghatte",
-"quick_gloss": "supreme-attains"
+"surface": "paramam",
+"quick_gloss": "supreme"
+},
+{
+"surface": "aghatte",
+"quick_gloss": "attains"
 },
 {
 "surface": "saptamāhuti",
-"quick_gloss": "seventh-oblation"
+"quick_gloss": "seventh+oblation"
 },
 {
 "surface": "sādhakaḥ",
-"quick_gloss": "the-sādhaka"
+"quick_gloss": "practitioner"
 }
 ]
 },
@@ -316,11 +324,15 @@
 "tokens": [
 {
 "surface": "mahāliṃgamaheśāna",
-"quick_gloss": "great-liṅga-maheśāna"
+"quick_gloss": "great-liṅga+great-lord"
 },
 {
-"surface": "svarasaiścāṃdracaṃdrikaiḥ",
-"quick_gloss": "with-own-essences+and+moon-rays"
+"surface": "svarasaiḥ",
+"quick_gloss": "own-sap"
+},
+{
+"surface": "cāṃdracaṃdrikaiḥ",
+"quick_gloss": "lunar+moon-rays"
 }
 ]
 },
@@ -333,11 +345,11 @@
 "tokens": [
 {
 "surface": "saptakūpāraparyaṃta",
-"quick_gloss": "seven-ocean-limit"
+"quick_gloss": "seven+oceans+extending"
 },
 {
 "surface": "vāpikīrti",
-"quick_gloss": "well-and-fame"
+"quick_gloss": "well+pond+fame"
 },
 {
 "surface": "vivardhanī",
@@ -353,12 +365,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "etadāhuti",
-"quick_gloss": "this-oblation"
-},
-{
-"surface": "velāyāṃ",
-"quick_gloss": "at-the-time"
+"surface": "etadāhutivelāyāṃ",
+"quick_gloss": "this+oblation+time"
 },
 {
 "surface": "dūtikā",
@@ -374,7 +382,7 @@
 },
 {
 "surface": "bruve",
-"quick_gloss": "i-declare"
+"quick_gloss": "I-speak"
 }
 ]
 },
@@ -386,16 +394,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ānaṃda",
-"quick_gloss": "bliss"
+"surface": "ānaṃdasukhasaṃbhārāt",
+"quick_gloss": "bliss+sukha+abundance"
 },
 {
-"surface": "sukhasaṃbhārādati",
-"quick_gloss": "from-great-mass-of-pleasure"
-},
-{
-"surface": "maṃtharatātanau",
-"quick_gloss": "in-slow-bodied-one"
+"surface": "atimaṃtharatātanau",
+"quick_gloss": "very+slow+bodied"
 }
 ]
 },
@@ -408,7 +412,7 @@
 "tokens": [
 {
 "surface": "mahānaṃdapayorāśau",
-"quick_gloss": "great-bliss-ocean"
+"quick_gloss": "great-bliss+milk-ocean"
 },
 {
 "surface": "majjanaṃ",
@@ -416,15 +420,11 @@
 },
 {
 "surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "indeed"
 },
 {
-"surface": "kṣaṇe",
-"quick_gloss": "moment"
-},
-{
-"surface": "kṣaṇe",
-"quick_gloss": "moment"
+"surface": "kṣaṇe+kṣaṇe",
+"quick_gloss": "moment+at-moment"
 }
 ]
 },
@@ -436,24 +436,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ramaṇasyabhujā",
-"quick_gloss": "of-the-lover-arm"
+"surface": "ramaṇasya",
+"quick_gloss": "of-lover"
 },
 {
-"surface": "śleṣaṃ",
-"quick_gloss": "embrace"
+"surface": "bhujā+śleṣaṃ",
+"quick_gloss": "arm+embrace"
 },
 {
 "surface": "kiṃcit",
-"quick_gloss": "a-little"
+"quick_gloss": "somewhat"
 },
 {
 "surface": "chlathanatā",
-"quick_gloss": "slackening"
+"quick_gloss": "loosening"
 },
 {
 "surface": "tathā",
-"quick_gloss": "so"
+"quick_gloss": "and-thus"
 }
 ]
 },
@@ -466,15 +466,15 @@
 "tokens": [
 {
 "surface": "nitaṃbabiṃbakaṃ",
-"quick_gloss": "hip-ornament"
+"quick_gloss": "hip+reflection"
 },
 {
 "surface": "paścāt",
-"quick_gloss": "afterward"
+"quick_gloss": "afterwards"
 },
 {
 "surface": "kāmacchatrasya",
-"quick_gloss": "of-love-parasol"
+"quick_gloss": "love+umbrella"
 },
 {
 "surface": "narttanam",
@@ -491,11 +491,11 @@
 "tokens": [
 {
 "surface": "vacovicchinna",
-"quick_gloss": "speech-broken"
+"quick_gloss": "speech+broken"
 },
 {
 "surface": "vicchinnapunaruktaṃ",
-"quick_gloss": "broken-and-repeated"
+"quick_gloss": "broken+again-spoken"
 },
 {
 "surface": "ca",
@@ -503,7 +503,7 @@
 },
 {
 "surface": "bhūyasā",
-"quick_gloss": "often"
+"quick_gloss": "repeatedly"
 }
 ]
 },
@@ -516,15 +516,15 @@
 "tokens": [
 {
 "surface": "asaṃbaṃdhārthanaṃ",
-"quick_gloss": "unrelated-speech"
+"quick_gloss": "unconnected+speech"
 },
 {
 "surface": "kiṃcit",
-"quick_gloss": "some"
+"quick_gloss": "somewhat"
 },
 {
-"surface": "kiṃcicchuṣkaṃ",
-"quick_gloss": "somewhat-dry"
+"surface": "kiṃcit+śuṣkaṃ",
+"quick_gloss": "somewhat+dried"
 },
 {
 "surface": "ca",
@@ -544,20 +544,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "alaṃ",
+"surface": "alam",
 "quick_gloss": "enough"
 },
 {
 "surface": "nātha",
-"quick_gloss": "o-lord"
+"quick_gloss": "lord"
 },
 {
-"surface": "namastubhyaṃ",
-"quick_gloss": "obeisance-to-you"
+"surface": "namas+te",
+"quick_gloss": "obeisance+to-you"
 },
 {
-"surface": "punasteracitoṃjaliḥ",
-"quick_gloss": "again-made-anjali"
+"surface": "punas+teracitoṃjaliḥ",
+"quick_gloss": "again+done+añjali"
 }
 ]
 },
@@ -573,11 +573,15 @@
 "quick_gloss": "not"
 },
 {
-"surface": "sahebhavato",
-"quick_gloss": "endure-i-of-you"
+"surface": "sahe",
+"quick_gloss": "I-bear"
 },
 {
-"surface": "vegaṃ",
+"surface": "bhavataḥ",
+"quick_gloss": "of-you"
+},
+{
+"surface": "vegam",
 "quick_gloss": "impulse"
 },
 {
@@ -585,8 +589,16 @@
 "quick_gloss": "not"
 },
 {
-"surface": "sahebhavatoratim",
-"quick_gloss": "endure-i-of-your-passion"
+"surface": "sahe",
+"quick_gloss": "I-bear"
+},
+{
+"surface": "bhavataḥ",
+"quick_gloss": "of-you"
+},
+{
+"surface": "ratim",
+"quick_gloss": "intensity"
 }
 ]
 },
@@ -598,16 +610,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kimarthaṃ",
-"quick_gloss": "why"
+"surface": "kimartham",
+"quick_gloss": "for-what-reason"
 },
 {
 "surface": "māṃrasadroṇyāṃ",
-"quick_gloss": "in-pit-of-flesh-juice"
+"quick_gloss": "flesh+lake"
 },
 {
-"surface": "majjayasyevanirghṛṇā",
-"quick_gloss": "drown-you-thus-cruel"
+"surface": "majjayasi",
+"quick_gloss": "you-drown-me"
+},
+{
+"surface": "iva",
+"quick_gloss": "like"
+},
+{
+"surface": "nirghṛṇā",
+"quick_gloss": "cruel-one"
 }
 ]
 },
@@ -620,23 +640,23 @@
 "tokens": [
 {
 "surface": "khādāmi",
-"quick_gloss": "i-shall-eat"
+"quick_gloss": "I-eat"
 },
 {
-"surface": "kiṃte",
-"quick_gloss": "what-of-you"
+"surface": "kim+te",
+"quick_gloss": "what+of-you"
 },
 {
-"surface": "sarvāṃgaṃ",
-"quick_gloss": "all-body"
+"surface": "sarvāṃgam",
+"quick_gloss": "all-limbs"
 },
 {
-"surface": "muṃcamāṃ",
-"quick_gloss": "release-me"
+"surface": "muñca+mām",
+"quick_gloss": "release+me"
 },
 {
-"surface": "muṃcavallabha",
-"quick_gloss": "release-o-beloved"
+"surface": "muñca+vallabha",
+"quick_gloss": "release+beloved"
 }
 ]
 }
