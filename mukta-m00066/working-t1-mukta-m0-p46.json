@@ -16,15 +16,19 @@
 },
 {
 "surface": "karttavyo",
-"quick_gloss": "to-be-done"
+"quick_gloss": "should-be-made"
 },
 {
-"surface": "hetuḥ",
+"surface": "hetu",
 "quick_gloss": "cause"
 },
 {
-"surface": "raṃjana+hetavaḥ",
-"quick_gloss": "delight+causes"
+"surface": "raṃjana",
+"quick_gloss": "delight"
+},
+{
+"surface": "hetavaḥ",
+"quick_gloss": "reasons"
 }
 ]
 },
@@ -36,20 +40,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ācāryamāṇaiḥ",
-"quick_gloss": "being-instructed"
+"surface": "ācāryamāṇair",
+"quick_gloss": "by-those-being-instructed"
 },
 {
-"surface": "yaḥ",
-"quick_gloss": "whose"
-},
-{
-"surface": "trīṇāṃ",
+"surface": "yastrīṇāṃ",
 "quick_gloss": "of-women"
 },
 {
-"surface": "ananya+śaraṇaṃ",
-"quick_gloss": "no-other+refuge"
+"surface": "ananya",
+"quick_gloss": "without-other"
+},
+{
+"surface": "śaraṇaṃ",
+"quick_gloss": "refuge"
 },
 {
 "surface": "manaḥ",
@@ -81,8 +85,12 @@
 "quick_gloss": "of-fault"
 },
 {
-"surface": "punar+īkṣaṇam",
-"quick_gloss": "re+examination"
+"surface": "punar",
+"quick_gloss": "again"
+},
+{
+"surface": "īkṣaṇam",
+"quick_gloss": "examination"
 }
 ]
 },
@@ -94,11 +102,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "daṇḍa+nītiḥ",
-"quick_gloss": "punishment+policy"
+"surface": "daṇḍa",
+"quick_gloss": "punishment"
 },
 {
-"surface": "na",
+"surface": "nītir",
+"quick_gloss": "policy"
+},
+{
+"surface": "nna",
 "quick_gloss": "not"
 },
 {
@@ -132,19 +144,23 @@
 },
 {
 "surface": "sāhasam",
-"quick_gloss": "boldness"
+"quick_gloss": "daring"
 },
 {
 "surface": "etāsāṃ",
-"quick_gloss": "of-these"
+"quick_gloss": "of-these-women"
 },
 {
 "surface": "svargate",
-"quick_gloss": "gone-to-heaven"
+"quick_gloss": "having-gone-to-heaven"
 },
 {
-"surface": "nija+bharttari",
-"quick_gloss": "own+husband"
+"surface": "nija",
+"quick_gloss": "own"
+},
+{
+"surface": "bharttari",
+"quick_gloss": "husband"
 }
 ]
 },
@@ -156,16 +172,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kheda+tāḍana+pāruṣyaiḥ",
-"quick_gloss": "by-grief+beating+harshness"
+"surface": "kheda",
+"quick_gloss": "by-grief"
 },
 {
-"surface": "muṃcanty+eva",
-"quick_gloss": "they-abandon+indeed"
+"surface": "tāḍana",
+"quick_gloss": "beating"
 },
 {
-"surface": "sva+jīvitam",
-"quick_gloss": "own+life"
+"surface": "pāruṣyair",
+"quick_gloss": "by-harshness"
+},
+{
+"surface": "muṃcanty",
+"quick_gloss": "they-abandon"
+},
+{
+"surface": "eva",
+"quick_gloss": "indeed"
+},
+{
+"surface": "sva",
+"quick_gloss": "own"
+},
+{
+"surface": "jīvitam",
+"quick_gloss": "life"
 }
 ]
 },
@@ -177,12 +209,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ataḥ",
+"surface": "ataś",
 "quick_gloss": "therefore"
 },
 {
-"surface": "ca+mārdavaṃ",
-"quick_gloss": "and+gentleness"
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "mārdavaṃ",
+"quick_gloss": "gentleness"
 },
 {
 "surface": "tāsu",
@@ -193,8 +229,12 @@
 "quick_gloss": "first"
 },
 {
-"surface": "citta+raṃjanam",
-"quick_gloss": "mind+delighting"
+"surface": "citta",
+"quick_gloss": "mind"
+},
+{
+"surface": "raṃjanam",
+"quick_gloss": "delighting"
 }
 ]
 },
@@ -207,19 +247,23 @@
 "tokens": [
 {
 "surface": "atyaṃtam",
-"quick_gloss": "exceedingly"
+"quick_gloss": "to-extreme"
 },
 {
 "surface": "abhivṛddhiṃ",
-"quick_gloss": "growth"
+"quick_gloss": "increase"
 },
 {
 "surface": "ca",
 "quick_gloss": "and"
 },
 {
-"surface": "nayat+cet",
-"quick_gloss": "should-lead+if"
+"surface": "nayac",
+"quick_gloss": "should-lead"
+},
+{
+"surface": "cet",
+"quick_gloss": "if"
 },
 {
 "surface": "tāsu",
@@ -244,7 +288,7 @@
 },
 {
 "surface": "prakāreṇa",
-"quick_gloss": "method"
+"quick_gloss": "by-method"
 },
 {
 "surface": "darśanaṃ",
@@ -272,8 +316,12 @@
 "quick_gloss": "attached"
 },
 {
-"surface": "pare+bhavaṃ",
+"surface": "pare",
 "quick_gloss": "to-defeat"
+},
+{
+"surface": "bhavaṃ",
+"quick_gloss": "state"
 },
 {
 "surface": "yāti",
@@ -281,7 +329,7 @@
 },
 {
 "surface": "paribhūtaḥ",
-"quick_gloss": "disrespected"
+"quick_gloss": "humiliated"
 },
 {
 "surface": "kathaṃ",
@@ -289,7 +337,7 @@
 },
 {
 "surface": "priye",
-"quick_gloss": "beloved"
+"quick_gloss": "O-beloved"
 }
 ]
 },
@@ -302,11 +350,11 @@
 "tokens": [
 {
 "surface": "vṛṣasyaṃtīṣu",
-"quick_gloss": "among-lustful-women"
+"quick_gloss": "being-lustful"
 },
 {
-"surface": "tāsu",
-"quick_gloss": "in-those"
+"surface": "tāsv",
+"quick_gloss": "in-them"
 },
 {
 "surface": "aṃba",
@@ -383,8 +431,16 @@
 "quick_gloss": "therefore"
 },
 {
-"surface": "vīra+jana+adhīnā",
-"quick_gloss": "hero+person+dependent"
+"surface": "vīra",
+"quick_gloss": "hero"
+},
+{
+"surface": "jana",
+"quick_gloss": "person"
+},
+{
+"surface": "ādhīnā",
+"quick_gloss": "dependent"
 },
 {
 "surface": "dūtikā",
@@ -396,7 +452,7 @@
 },
 {
 "surface": "śive",
-"quick_gloss": "O-Śivā"
+"quick_gloss": "O-Śiva"
 }
 ]
 },
@@ -408,7 +464,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "daṃpatyoḥ",
+"surface": "daṃpatyor",
 "quick_gloss": "of-couple"
 },
 {
@@ -420,8 +476,16 @@
 "quick_gloss": "should-speak"
 },
 {
-"surface": "puruṣa+artha+eka+kāraṇam",
-"quick_gloss": "human-goal+sole+cause"
+"surface": "puruṣārtha",
+"quick_gloss": "human-goal"
+},
+{
+"surface": "eka",
+"quick_gloss": "sole"
+},
+{
+"surface": "kāraṇam",
+"quick_gloss": "cause"
 }
 ]
 },
@@ -441,8 +505,12 @@
 "quick_gloss": "by-affection"
 },
 {
-"surface": "mahat+saukhyaṃ",
-"quick_gloss": "great+happiness"
+"surface": "mahat",
+"quick_gloss": "great"
+},
+{
+"surface": "saukhyaṃ",
+"quick_gloss": "happiness"
 },
 {
 "surface": "prajāyate",
@@ -462,12 +530,20 @@
 "quick_gloss": "therefore"
 },
 {
-"surface": "tat+ānukūlyāya",
-"quick_gloss": "for-their+favor"
+"surface": "tad",
+"quick_gloss": "that"
 },
 {
-"surface": "sva+ānukūlyaṃ",
-"quick_gloss": "own+favor"
+"surface": "ānukūlyāya",
+"quick_gloss": "for-favor"
+},
+{
+"surface": "sv",
+"quick_gloss": "own"
+},
+{
+"surface": "ānukūlyaṃ",
+"quick_gloss": "favor"
 },
 {
 "surface": "prakāśayet",
@@ -483,16 +559,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "āliṃgana+chalena",
-"quick_gloss": "by-embrace+pretext"
+"surface": "āliṃgana",
+"quick_gloss": "embrace"
 },
 {
-"surface": "eva",
+"surface": "cchalena",
+"quick_gloss": "by-pretext"
+},
+{
+"surface": "iva",
 "quick_gloss": "indeed"
 },
 {
 "surface": "sukhaṃ",
-"quick_gloss": "pleasant"
+"quick_gloss": "pleasantly"
 },
 {
 "surface": "saṃvāhanaṃ",
@@ -516,12 +596,12 @@
 "quick_gloss": "having-taken"
 },
 {
-"surface": "limpet",
+"surface": "limpec",
 "quick_gloss": "should-anoint"
 },
 {
 "surface": "caraṇe",
-"quick_gloss": "feet"
+"quick_gloss": "on-feet"
 },
 {
 "surface": "dūtyāḥ",
@@ -532,12 +612,16 @@
 "quick_gloss": "she"
 },
 {
-"surface": "na+anya+gā",
-"quick_gloss": "not+going-to-another"
+"surface": "nā",
+"quick_gloss": "not"
+},
+{
+"surface": "nyagā",
+"quick_gloss": "going-to-another"
 },
 {
 "surface": "bhavet",
-"quick_gloss": "should-become"
+"quick_gloss": "should-be"
 }
 ]
 },
@@ -549,7 +633,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "jugupsamānaḥ",
+"surface": "jugupsamāno",
 "quick_gloss": "feeling-disgust"
 },
 {
@@ -557,7 +641,7 @@
 "quick_gloss": "not"
 },
 {
-"surface": "bhavet",
+"surface": "bhaved",
 "quick_gloss": "should-be"
 },
 {
@@ -582,8 +666,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sati+lokeṣu",
-"quick_gloss": "in-good+people"
+"surface": "sati",
+"quick_gloss": "in-good"
+},
+{
+"surface": "lokeṣu",
+"quick_gloss": "worlds"
 },
 {
 "surface": "saṃcāram",
@@ -598,8 +686,12 @@
 "quick_gloss": "and"
 },
 {
-"surface": "pade+pade",
-"quick_gloss": "step+step"
+"surface": "pade",
+"quick_gloss": "at-step"
+},
+{
+"surface": "pade",
+"quick_gloss": "at-step"
 }
 ]
 },
@@ -616,23 +708,23 @@
 },
 {
 "surface": "sarasaiḥ",
-"quick_gloss": "juicy"
+"quick_gloss": "with-juicy"
 },
 {
 "surface": "pakvaiḥ",
-"quick_gloss": "ripe"
+"quick_gloss": "with-ripe"
 },
 {
 "surface": "phalaiḥ",
-"quick_gloss": "fruits"
+"quick_gloss": "with-fruits"
 },
 {
 "surface": "puṣpaiḥ",
-"quick_gloss": "flowers"
+"quick_gloss": "with-flowers"
 },
 {
 "surface": "sugaṃdhibhiḥ",
-"quick_gloss": "fragrant"
+"quick_gloss": "with-fragrant"
 }
 ]
 },
@@ -644,20 +736,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "udvarttanaiḥ",
+"surface": "udvarttanaiś",
 "quick_gloss": "with-unguents"
 },
 {
-"surface": "ca+tāṃbūlaiḥ",
-"quick_gloss": "and+betel"
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
-"surface": "aṃjanaiḥ",
-"quick_gloss": "ointments"
+"surface": "tāṃbūlair",
+"quick_gloss": "with-betel"
 },
 {
-"surface": "mukha+vāsitaiḥ",
-"quick_gloss": "mouth+perfumes"
+"surface": "aṃjanair",
+"quick_gloss": "with-ointments"
+},
+{
+"surface": "mukha",
+"quick_gloss": "with-mouth"
+},
+{
+"surface": "vāsitaiḥ",
+"quick_gloss": "perfumes"
 }
 ]
 },
@@ -669,7 +769,7 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "raṃjayet",
+"surface": "raṃjayed",
 "quick_gloss": "should-delight"
 },
 {
@@ -678,15 +778,15 @@
 },
 {
 "surface": "dhīmān",
-"quick_gloss": "wise-one"
+"quick_gloss": "wise-man"
 },
 {
-"surface": "bhogaiḥ",
+"surface": "bhogair",
 "quick_gloss": "with-enjoyments"
 },
 {
-"surface": "dīptaiḥ",
-"quick_gloss": "splendid"
+"surface": "dīptaiś",
+"quick_gloss": "with-splendid"
 },
 {
 "surface": "ca",
@@ -706,11 +806,11 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tāvat",
+"surface": "tāvad",
 "quick_gloss": "so-long"
 },
 {
-"surface": "abhiramanāḥ",
+"surface": "dhiramanā",
 "quick_gloss": "delighting"
 },
 {
@@ -718,8 +818,12 @@
 "quick_gloss": "indeed"
 },
 {
-"surface": "bhoga+bhedāḥ",
-"quick_gloss": "enjoyment+varieties"
+"surface": "bhoga",
+"quick_gloss": "enjoyment"
+},
+{
+"surface": "bhedā",
+"quick_gloss": "varieties"
 },
 {
 "surface": "tu",
@@ -747,19 +851,27 @@
 "quick_gloss": "arises"
 },
 {
-"surface": "tat+ca",
-"quick_gloss": "and+that"
+"surface": "tac",
+"quick_gloss": "that"
 },
 {
-"surface": "sa+darpāḥ",
-"quick_gloss": "with-pride"
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
-"surface": "aviphalāḥ",
-"quick_gloss": "not-fruitless"
+"surface": "sa",
+"quick_gloss": "with"
 },
 {
-"surface": "striyaḥ",
+"surface": "darpā",
+"quick_gloss": "pride"
+},
+{
+"surface": "viphalās",
+"quick_gloss": "fruitless"
+},
+{
+"surface": "triyaḥ",
 "quick_gloss": "women"
 }
 ]
