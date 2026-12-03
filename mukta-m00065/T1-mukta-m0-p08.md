@@ -17,34 +17,34 @@
 [likewise](tathaiva) [śiva+liṅgas+of](śivaliṅgānāṃ) [śaivas](śaivāḥ) [pāśupata+and-others](pāśupatādayaḥ)
 
 ## mukta-m0-p08-v181
-[liṅga+difference+fruits+joined-with](liṅgabhedaphalairyukto) [goes+he](yātyasau) [to-raurava](rauravaṃ) [certainly](dhruvam)
+[liṅga+difference+fruits+joined](liṅgabhedaphalairyukto) [goes+he](yātyasau) [to-raurava](rauravaṃ) [certainly](dhruvam)
 
 ## mukta-m0-p08-v182
 [otherwise](anyathā) [sin+doer](pāpakārī) [would-be+thus+command](syādityājñā) [supreme-lord's](pārameśvarī)
 
 ## mukta-m0-p08-v183
-[celibate-student+householder+state](brahmacārīgṛhasthatva) [difference+divided](bhedabhinnaṃ) [twofold](dvidhā) [situated](sthitam)
+[celibate-student+householder+state](brahmacārīgṛhasthatva)[difference+divided](bhedabhinnaṃ) [twofold](dvidhā) [situated](sthitam)
 
 ## mukta-m0-p08-v184
-[desired+optional+ritual](kāmyakāmikriyāṃ) [I-speak](vacmi) [now](sāmprataṃ) [proper+distinction+from](saṃprabhedataḥ)
+[optional+obligatory+rite](kāmyakāmikriyāṃ) [I-speak](vacmi) [now](sāmprataṃ) [proper+distinction+from](saṃprabhedataḥ)
 
 ## mukta-m0-p08-v185
-[enjoyment+liberation+desiring](bhuktimuktīcchukaḥ) [desirous](kāmī) [should-perform](kuryād) [initiation+etc.](dīkṣādim) [by-command](ājñayā)
+[enjoyment+liberation+desiring](bhuktimuktīcchukaḥ) [desirous](kāmī) [should-perform+initiation+etc.](kuryāddīkṣādim) [by-command](ājñayā)
 
 ## mukta-m0-p08-v186
-[consecration+etc.](pratiṣṭhādi) [rituals+all](kriyāśeṣā) [by-him+done](tatkṛtā) [is-highly-praised](saṃpraśasyate)
+[consecration+etc.+rites](pratiṣṭhādikriyā)[all](śeṣā) [by-him+done](tatkṛtā) [highly+praised](saṃpraśasyate)
 
 ## mukta-m0-p08-v187
-[śiva+authority+conduct+who](śivādhikāravṛttiryaḥ) [he](sa) [sāntānika](sāntānika) [is-called](ucyate)
+[śiva+authority+engaged+who](śivādhikāravṛttiryaḥ) [he](sa) [sāntānika](sāntānika) [is-called](ucyate)
 
 ## mukta-m0-p08-v188
-[afterward+should-perform](paścātkuryād) [marriage](vivāhaṃ) [and](ca) [householder](gṛhasthaḥ) [he](sa) [vow+dedicated](vatārpakaḥ)
+[afterwards+should-perform+marriage](paścātkuryādvivāhaṃ) [and](ca) [householder](gṛhasthaḥ) [he](sa) [vow+dedicated](vatārpakaḥ)
 
 ## mukta-m0-p08-v189
 [alms+eating](bhaikṣyāśī) [restrained+self](saṃyatātmā) [and](ca) [vow-holder](vratī) [he](sa) [is-declared](parikīrtitaḥ)
 
 ## mukta-m0-p08-v190
-[flower+falling+named](puṣpapātābhidhānaṃ) [but](tu) [maṭhī](maṭhī) [by-mudrās+is-desired](mudrābhiriṣyate)
+[flower+falling+named](puṣpapātābhidhānaṃ) [but](tu) [maṭhī](maṭhī) [seals+by+is-desired](mudrābhiriṣyate)
 
 ## mukta-m0-p08-v191
 [good+garment+ointment](sadvastramañjanaṃ) [oil](tailaṃ) [brings](nayate) [delights](ramate) [indeed](hi) [him](tam)
@@ -56,7 +56,7 @@
 [worldly](laukiko) [wealth+sharer](dravyabhāgī) [should-be+knowledge+sharer](syādvidyābhāk) [otherworldly](pāralaukikaḥ)
 
 ## mukta-m0-p08-v194
-[of-brothers](bhrātṛṇaṃ) [guru+absence+in](gurvabhāve) [should-be+of-householders](syādgṛhasthānāṃ) [own+son](svaputrakam)
+[brothers+of](bhrātṛṇaṃ) [guru+absence+in](gurvabhāve) [should-be+householders+of](syādgṛhasthānāṃ) [own+son](svaputrakam)
 
 ## mukta-m0-p08-v195
 [unfit](ayogyāḥ) [śiva+works+in](śivakāryeṣu) [bell+connected](ghaṇṭāsambandhino) [should-remove](haret)
@@ -65,13 +65,13 @@
 [in-debt](ṛṇe) [in-wealth](dravye) [and](ca) [in-offering](piṇḍe) [and](ca) [he](sa) [alone+one](evaikaḥ) [is-praised](praśasyate)
 
 ## mukta-m0-p08-v197
-[four+domain+middle+in](caturgocaramadhye) [and](ca) [śaiva](śaivo) [is-eldest](jyeṣṭhāyate) [supremely](param)
+[four+sphere+middle+in](caturgocaramadhye) [and](ca) [śaiva](śaivo) [is-eldest](jyeṣṭhāyate) [supremely](param)
 
 ## mukta-m0-p08-v198
-[śaiva+teacher+therefore](śaivācāryastataḥ) [best](śreṣṭhaḥ) [should-install](sthāpayet) [all+gods](sarvadevatāḥ)
+[śaiva+teacher](śaivācāryas) [therefore](tataḥ) [best](śreṣṭhaḥ) [should-install+all+deities](sthāpayetsarvadevatāḥ)
 
 ## mukta-m0-p08-v199
-[enjoyment+liberation+giver](bhuktimuktipradātā) [and](ca) [not+other](nānyo) [indeed](vai) [world+maker+guru](viśvakṛdguruḥ)
+[enjoyment+liberation+giver](bhuktimuktipradātā) [and](ca) [not+other](nānyo) [indeed](vai) [world+making+guru](viśvakṛdguruḥ)
 
 ## mukta-m0-p08-v200
-[that+absence+in](tadabhāve) [but](tu) [to-be-done](kartavyāḥ) [own+god+vow+practitioners](svadevavratacāriṇaḥ)
+[that+absence+in](tadabhāve) [but](tu) [to-be-appointed](kartavyāḥ) [own+deity+vow+practitioners](svadevavratacāriṇaḥ)

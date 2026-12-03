@@ -137,7 +137,7 @@
 "tokens": [
 {
 "surface": "liṅgabhedaphalairyukto",
-"quick_gloss": "liṅga+difference+fruits+joined-with"
+"quick_gloss": "liṅga+difference+fruits+joined"
 },
 {
 "surface": "yātyasau",
@@ -212,7 +212,7 @@
 "tokens": [
 {
 "surface": "kāmyakāmikriyāṃ",
-"quick_gloss": "desired+optional+ritual"
+"quick_gloss": "optional+obligatory+rite"
 },
 {
 "surface": "vacmi",
@@ -244,12 +244,8 @@
 "quick_gloss": "desirous"
 },
 {
-"surface": "kuryād",
-"quick_gloss": "should-perform"
-},
-{
-"surface": "dīkṣādim",
-"quick_gloss": "initiation+etc."
+"surface": "kuryāddīkṣādim",
+"quick_gloss": "should-perform+initiation+etc."
 },
 {
 "surface": "ājñayā",
@@ -265,12 +261,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pratiṣṭhādi",
-"quick_gloss": "consecration+etc."
+"surface": "pratiṣṭhādikriyā",
+"quick_gloss": "consecration+etc.+rites"
 },
 {
-"surface": "kriyāśeṣā",
-"quick_gloss": "rituals+all"
+"surface": "śeṣā",
+"quick_gloss": "all"
 },
 {
 "surface": "tatkṛtā",
@@ -278,7 +274,7 @@
 },
 {
 "surface": "saṃpraśasyate",
-"quick_gloss": "is-highly-praised"
+"quick_gloss": "highly+praised"
 }
 ]
 },
@@ -291,7 +287,7 @@
 "tokens": [
 {
 "surface": "śivādhikāravṛttiryaḥ",
-"quick_gloss": "śiva+authority+conduct+who"
+"quick_gloss": "śiva+authority+engaged+who"
 },
 {
 "surface": "sa",
@@ -315,12 +311,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "paścātkuryād",
-"quick_gloss": "afterward+should-perform"
-},
-{
-"surface": "vivāhaṃ",
-"quick_gloss": "marriage"
+"surface": "paścātkuryādvivāhaṃ",
+"quick_gloss": "afterwards+should-perform+marriage"
 },
 {
 "surface": "ca",
@@ -394,7 +386,7 @@
 },
 {
 "surface": "mudrābhiriṣyate",
-"quick_gloss": "by-mudrās+is-desired"
+"quick_gloss": "seals+by+is-desired"
 }
 ]
 },
@@ -490,7 +482,7 @@
 "tokens": [
 {
 "surface": "bhrātṛṇaṃ",
-"quick_gloss": "of-brothers"
+"quick_gloss": "brothers+of"
 },
 {
 "surface": "gurvabhāve",
@@ -498,7 +490,7 @@
 },
 {
 "surface": "syādgṛhasthānāṃ",
-"quick_gloss": "should-be+of-householders"
+"quick_gloss": "should-be+householders+of"
 },
 {
 "surface": "svaputrakam",
@@ -581,7 +573,7 @@
 "tokens": [
 {
 "surface": "caturgocaramadhye",
-"quick_gloss": "four+domain+middle+in"
+"quick_gloss": "four+sphere+middle+in"
 },
 {
 "surface": "ca",
@@ -609,20 +601,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śaivācāryastataḥ",
-"quick_gloss": "śaiva+teacher+therefore"
+"surface": "śaivācāryas",
+"quick_gloss": "śaiva+teacher"
+},
+{
+"surface": "tataḥ",
+"quick_gloss": "therefore"
 },
 {
 "surface": "śreṣṭhaḥ",
 "quick_gloss": "best"
 },
 {
-"surface": "sthāpayet",
-"quick_gloss": "should-install"
-},
-{
-"surface": "sarvadevatāḥ",
-"quick_gloss": "all+gods"
+"surface": "sthāpayetsarvadevatāḥ",
+"quick_gloss": "should-install+all+deities"
 }
 ]
 },
@@ -651,7 +643,7 @@
 },
 {
 "surface": "viśvakṛdguruḥ",
-"quick_gloss": "world+maker+guru"
+"quick_gloss": "world+making+guru"
 }
 ]
 },
@@ -672,11 +664,11 @@
 },
 {
 "surface": "kartavyāḥ",
-"quick_gloss": "to-be-done"
+"quick_gloss": "to-be-appointed"
 },
 {
 "surface": "svadevavratacāriṇaḥ",
-"quick_gloss": "own+god+vow+practitioners"
+"quick_gloss": "own+deity+vow+practitioners"
 }
 ]
 }
