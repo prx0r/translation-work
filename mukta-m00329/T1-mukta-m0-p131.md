@@ -1,5 +1,4 @@
 # mukta-m00329 mukta-m0-p131
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
-## mukta-m0-p131-v1
-[verse-text](not-provided)
+Please provide the verse text for mukta-m00329 mukta-m0-p131 (labeled verses) so I can draft the T1 pada-glosses in the requested format.
