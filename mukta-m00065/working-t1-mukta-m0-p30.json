@@ -7,32 +7,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "tarjany",
-"quick_gloss": "forefinger"
-},
-{
-"surface": "anāmikā",
-"quick_gloss": "ring-finger"
+"surface": "tarjanyanāmikā",
+"quick_gloss": "forefinger+ring-finger"
 },
 {
 "surface": "parva",
 "quick_gloss": "joint"
 },
 {
-"surface": "sa",
-"quick_gloss": "with"
+"surface": "sapāda",
+"quick_gloss": "with-quarter"
 },
 {
-"surface": "pāda",
-"quick_gloss": "quarter"
-},
-{
-"surface": "yava",
-"quick_gloss": "barleycorn"
-},
-{
-"surface": "varjitam",
-"quick_gloss": "deprived"
+"surface": "yavavarjitam",
+"quick_gloss": "yava+excluded"
 }
 ]
 },
@@ -44,36 +32,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dvy",
-"quick_gloss": "two"
+"surface": "dvyaṅgulo'",
+"quick_gloss": "two-fingers"
 },
 {
-"surface": "aṅgulo'",
-"quick_gloss": "fingers"
-},
-{
-"surface": "aṅguṣṭhaka",
-"quick_gloss": "thumb"
-},
-{
-"surface": "granthir",
-"quick_gloss": "knuckle"
+"surface": "ṅguṣṭhakagranthir",
+"quick_gloss": "thumb+joint"
 },
 {
 "surface": "āsāṃ",
 "quick_gloss": "of-these"
 },
 {
-"surface": "parv",
-"quick_gloss": "joint"
-},
-{
-"surface": "ārdha",
-"quick_gloss": "half"
-},
-{
-"surface": "gā",
-"quick_gloss": "reaching"
+"surface": "parvārdhagā",
+"quick_gloss": "half-joint+going"
 },
 {
 "surface": "nakhāḥ",
@@ -89,20 +61,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nāso",
-"quick_gloss": "nose"
+"surface": "nāsotsedhaḥ",
+"quick_gloss": "nose+height"
 },
 {
-"surface": "tsedhaḥ",
-"quick_gloss": "height"
-},
-{
-"surface": "sa",
-"quick_gloss": "with"
-},
-{
-"surface": "vistāro",
-"quick_gloss": "width"
+"surface": "savistāro",
+"quick_gloss": "with-breadth"
 },
 {
 "surface": "dvyaṅgulo",
@@ -131,7 +95,7 @@
 },
 {
 "surface": "yavaṃ",
-"quick_gloss": "barleycorn"
+"quick_gloss": "barley-corn"
 },
 {
 "surface": "puṭe",
@@ -147,7 +111,7 @@
 },
 {
 "surface": "vaśa",
-"quick_gloss": "septum"
+"quick_gloss": "vaśa"
 },
 {
 "surface": "stribhir",
@@ -155,7 +119,7 @@
 },
 {
 "surface": "yavaḥ",
-"quick_gloss": "barleycorns"
+"quick_gloss": "barley-corns"
 }
 ]
 },
@@ -175,24 +139,16 @@
 "quick_gloss": "another"
 },
 {
-"surface": "aṅgulakaṃ",
+"surface": "ṅgulakaṃ",
 "quick_gloss": "finger-measure"
 },
 {
 "surface": "tu",
-"quick_gloss": "indeed"
+"quick_gloss": "but"
 },
 {
-"surface": "dvyaṅgula",
-"quick_gloss": "two-finger"
-},
-{
-"surface": "cibuka",
-"quick_gloss": "chin"
-},
-{
-"surface": "sthitiḥ",
-"quick_gloss": "position"
+"surface": "dvyaṅgulacibukasthitiḥ",
+"quick_gloss": "two-finger+chin+position"
 }
 ]
 },
@@ -204,32 +160,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nāsikā",
-"quick_gloss": "nose"
-},
-{
-"surface": "mūla",
-"quick_gloss": "root"
-},
-{
-"surface": "pārśve",
-"quick_gloss": "at-sides"
+"surface": "nāsikāmūlapārśve",
+"quick_gloss": "nose+root+sides"
 },
 {
 "surface": "tu",
-"quick_gloss": "indeed"
+"quick_gloss": "but"
 },
 {
 "surface": "locane",
 "quick_gloss": "eyes"
 },
 {
-"surface": "dvyaṅgul",
-"quick_gloss": "two-fingers"
-},
-{
-"surface": "āyate",
-"quick_gloss": "long"
+"surface": "dvyaṅgulāyate",
+"quick_gloss": "two-finger+long"
 }
 ]
 },
@@ -241,28 +185,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "indīvar",
-"quick_gloss": "blue-lotus"
+"surface": "indīvarābja",
+"quick_gloss": "blue-lotus+lotus"
 },
 {
-"surface": "ābja",
-"quick_gloss": "lotus"
+"surface": "patrābhā",
+"quick_gloss": "petal+resembling"
 },
 {
-"surface": "patr",
-"quick_gloss": "petal"
-},
-{
-"surface": "ābhā",
-"quick_gloss": "resembling"
-},
-{
-"surface": "paṭola",
-"quick_gloss": "pointed-gourd"
-},
-{
-"surface": "phala",
-"quick_gloss": "fruit"
+"surface": "paṭolaphala",
+"quick_gloss": "pointed-gourd+fruit"
 },
 {
 "surface": "vat",
@@ -282,12 +214,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pañcam",
-"quick_gloss": "fifth"
-},
-{
-"surface": "āṃśaṃ",
-"quick_gloss": "part"
+"surface": "pañcamāṃśaṃ",
+"quick_gloss": "fifth+part"
 },
 {
 "surface": "bhavej",
@@ -298,12 +226,8 @@
 "quick_gloss": "pupil"
 },
 {
-"surface": "sṛkkaṇī",
-"quick_gloss": "eye-corner"
-},
-{
-"surface": "sūtra",
-"quick_gloss": "string"
+"surface": "sṛkkaṇīsūtra",
+"quick_gloss": "eye-corner+line"
 },
 {
 "surface": "tulyatā",
@@ -319,12 +243,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ardh",
-"quick_gloss": "half"
-},
-{
-"surface": "āṅgula",
-"quick_gloss": "finger"
+"surface": "ardhāṅgula",
+"quick_gloss": "half-finger"
 },
 {
 "surface": "samā",
@@ -332,15 +252,11 @@
 },
 {
 "surface": "droṇī",
-"quick_gloss": "cavity"
+"quick_gloss": "droṇī"
 },
 {
-"surface": "sārdha",
-"quick_gloss": "with-half"
-},
-{
-"surface": "dvyaṅgula",
-"quick_gloss": "two-finger"
+"surface": "sārdhadvyaṅgula",
+"quick_gloss": "with-half+two-finger"
 },
 {
 "surface": "dīrghatā",
@@ -360,32 +276,16 @@
 "quick_gloss": "of-those-two"
 },
 {
-"surface": "tara",
-"quick_gloss": "other"
-},
-{
-"surface": "mātr",
-"quick_gloss": "measure"
-},
-{
-"surface": "ārdhaṃ",
-"quick_gloss": "half"
+"surface": "taramātrārdhaṃ",
+"quick_gloss": "inner+measure+half"
 },
 {
 "surface": "striyāṃ",
 "quick_gloss": "in-woman"
 },
 {
-"surface": "yav",
-"quick_gloss": "barleycorn"
-},
-{
-"surface": "ārdha",
-"quick_gloss": "half"
-},
-{
-"surface": "vistṛte",
-"quick_gloss": "wide"
+"surface": "yavārdhavistṛte",
+"quick_gloss": "half-barley+breadth"
 }
 ]
 },
@@ -401,28 +301,16 @@
 "quick_gloss": "ears"
 },
 {
-"surface": "netra",
-"quick_gloss": "eye"
+"surface": "netradayāyāmau",
+"quick_gloss": "eye+pair+length"
 },
 {
-"surface": "dvay",
-"quick_gloss": "pair"
-},
-{
-"surface": "āyāmau",
-"quick_gloss": "long"
-},
-{
-"surface": "tad",
-"quick_gloss": "that"
-},
-{
-"surface": "ardhād",
-"quick_gloss": "half"
+"surface": "tadardhād",
+"quick_gloss": "their+half"
 },
 {
 "surface": "vistaras",
-"quick_gloss": "width"
+"quick_gloss": "breadth"
 },
 {
 "surface": "tayoḥ",
@@ -438,20 +326,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kal",
-"quick_gloss": "digit"
-},
-{
-"surface": "ārdhaṃ",
-"quick_gloss": "half"
+"surface": "kalārdhaṃ",
+"quick_gloss": "half-digit"
 },
 {
 "surface": "tadukau",
-"quick_gloss": "tragus"
+"quick_gloss": "tadukau"
 },
 {
 "surface": "khalvau",
-"quick_gloss": "small"
+"quick_gloss": "khalvau"
 },
 {
 "surface": "pāśau",
@@ -475,16 +359,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "indra",
-"quick_gloss": "Indra"
-},
-{
-"surface": "saṅkhy",
-"quick_gloss": "number"
-},
-{
-"surface": "āṅgulaṃ",
-"quick_gloss": "finger"
+"surface": "indrasaṅkhyāṅgulaṃ",
+"quick_gloss": "Indra+number+fingers"
 },
 {
 "surface": "paścāt",
@@ -516,16 +392,8 @@
 "quick_gloss": "forehead"
 },
 {
-"surface": "aṣṭ",
-"quick_gloss": "eight"
-},
-{
-"surface": "āṅgul",
-"quick_gloss": "finger"
-},
-{
-"surface": "āyāmas",
-"quick_gloss": "length"
+"surface": "ṣṭāṅgulāyāmas",
+"quick_gloss": "eight-finger+length"
 },
 {
 "surface": "tryaṅgulaḥ",
@@ -558,19 +426,15 @@
 },
 {
 "surface": "tu",
-"quick_gloss": "indeed"
+"quick_gloss": "but"
 },
 {
 "surface": "sāṅgulau",
 "quick_gloss": "with-finger"
 },
 {
-"surface": "sayav",
-"quick_gloss": "with-barleycorn"
-},
-{
-"surface": "occhrayau",
-"quick_gloss": "height"
+"surface": "sayavocchrayau",
+"quick_gloss": "with-barley+height"
 }
 ]
 },
@@ -590,24 +454,16 @@
 "quick_gloss": "digit"
 },
 {
-"surface": "tra",
-"quick_gloss": "three"
-},
-{
-"surface": "dīrghau",
-"quick_gloss": "long"
+"surface": "tradīrghau",
+"quick_gloss": "three-digit+long"
 },
 {
 "surface": "vdikalaś",
-"quick_gloss": "two-digits"
+"quick_gloss": "two-digit"
 },
 {
-"surface": "cibuk",
-"quick_gloss": "chin"
-},
-{
-"surface": "odgamaḥ",
-"quick_gloss": "projection"
+"surface": "cibukodgamaḥ",
+"quick_gloss": "chin+projection"
 }
 ]
 },
@@ -623,32 +479,16 @@
 "quick_gloss": "shoulder"
 },
 {
-"surface": "aṣṭ",
-"quick_gloss": "eight"
+"surface": "ṣṭāṅgulavistāras",
+"quick_gloss": "eight-finger+breadth"
 },
 {
-"surface": "āṅgula",
-"quick_gloss": "finger"
+"surface": "tadāyāmaś",
+"quick_gloss": "its+length"
 },
 {
-"surface": "vistāras",
-"quick_gloss": "width"
-},
-{
-"surface": "tad",
-"quick_gloss": "its"
-},
-{
-"surface": "āyāmaś",
-"quick_gloss": "length"
-},
-{
-"surface": "catuṣ",
-"quick_gloss": "four"
-},
-{
-"surface": "kalā",
-"quick_gloss": "digits"
+"surface": "catuṣkalā",
+"quick_gloss": "four-digits"
 }
 ]
 },
@@ -661,7 +501,7 @@
 "tokens": [
 {
 "surface": "vistāraḥ",
-"quick_gloss": "width"
+"quick_gloss": "breadth"
 },
 {
 "surface": "kūrparas",
@@ -672,16 +512,12 @@
 "quick_gloss": "from-that"
 },
 {
-"surface": "bhūt",
-"quick_gloss": "five"
-},
-{
-"surface": "āṅgulair",
-"quick_gloss": "fingers"
+"surface": "bhūtāṅgulair",
+"quick_gloss": "five-fingers"
 },
 {
 "surface": "yavais",
-"quick_gloss": "barleycorns"
+"quick_gloss": "barley-corns"
 },
 {
 "surface": "tathā",
@@ -697,16 +533,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "catur",
-"quick_gloss": "four"
-},
-{
-"surface": "aṅgula",
-"quick_gloss": "finger"
-},
-{
-"surface": "vistāro",
-"quick_gloss": "width"
+"surface": "caturaṅgulavistāro",
+"quick_gloss": "four-finger+breadth"
 },
 {
 "surface": "maṇibandhaḥ",
@@ -714,7 +542,7 @@
 },
 {
 "surface": "prakīrtitaḥ",
-"quick_gloss": "declared"
+"quick_gloss": "is-declared"
 }
 ]
 },
@@ -739,19 +567,15 @@
 },
 {
 "surface": "tayoḥ",
-"quick_gloss": "their"
+"quick_gloss": "of-those-two"
 },
 {
 "surface": "prāntau",
-"quick_gloss": "tips"
+"quick_gloss": "ends"
 },
 {
-"surface": "dvi",
-"quick_gloss": "two"
-},
-{
-"surface": "netrakau",
-"quick_gloss": "eyes"
+"surface": "dvinetrakau",
+"quick_gloss": "two-eyes"
 }
 ]
 },
@@ -767,28 +591,16 @@
 "quick_gloss": "navel"
 },
 {
-"surface": "pradakṣiṇ",
-"quick_gloss": "clockwise"
-},
-{
-"surface": "āvartā",
-"quick_gloss": "whorl"
+"surface": "pradakṣiṇāvartā",
+"quick_gloss": "clockwise+whorl"
 },
 {
 "surface": "nimnato'",
 "quick_gloss": "in-depth"
 },
 {
-"surface": "ardh",
-"quick_gloss": "half"
-},
-{
-"surface": "āṅgul",
-"quick_gloss": "finger"
-},
-{
-"surface": "oditā",
-"quick_gloss": "stated"
+"surface": "rdhāṅguloditā",
+"quick_gloss": "half-finger+stated"
 }
 ]
 },
@@ -804,24 +616,16 @@
 "quick_gloss": "heart"
 },
 {
-"surface": "viṃśaty",
-"quick_gloss": "twenty"
-},
-{
-"surface": "aṅgulaṃ",
-"quick_gloss": "fingers"
+"surface": "viṃśatyaṅgulaṃ",
+"quick_gloss": "twenty-fingers"
 },
 {
 "surface": "proktaṃ",
 "quick_gloss": "declared"
 },
 {
-"surface": "nābhi",
-"quick_gloss": "navel"
-},
-{
-"surface": "deśaś",
-"quick_gloss": "region"
+"surface": "nābhideśaś",
+"quick_gloss": "navel+region"
 },
 {
 "surface": "caturdaśa",
@@ -837,24 +641,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pañcādaś",
-"quick_gloss": "fifteen"
-},
-{
-"surface": "āṅgulaṃ",
-"quick_gloss": "fingers"
+"surface": "pañcādaśāṅgulaṃ",
+"quick_gloss": "fifteen-fingers"
 },
 {
 "surface": "vakṣo",
 "quick_gloss": "chest"
 },
 {
-"surface": "hṛd",
-"quick_gloss": "heart"
-},
-{
-"surface": "deśaḥ",
-"quick_gloss": "region"
+"surface": "hṛddeśaḥ",
+"quick_gloss": "heart+region"
 },
 {
 "surface": "pañcabhir",
@@ -886,24 +682,12 @@
 "quick_gloss": "stated"
 },
 {
-"surface": "śatāc",
+"surface": "śatācc",
 "quick_gloss": "from-hundred"
 },
 {
-"surface": "ca",
-"quick_gloss": "and"
-},
-{
-"surface": "dvy",
-"quick_gloss": "two"
-},
-{
-"surface": "adhik",
-"quick_gloss": "more"
-},
-{
-"surface": "āṅgulā",
-"quick_gloss": "fingers"
+"surface": "dvyadhikāṅgulā",
+"quick_gloss": "two+more+fingers"
 }
 ]
 },
@@ -915,27 +699,15 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "catur",
-"quick_gloss": "four"
+"surface": "caturnetrapravistārau",
+"quick_gloss": "four-eyes+breadth"
 },
 {
-"surface": "netra",
-"quick_gloss": "eye"
+"surface": "gajakumbho",
+"quick_gloss": "elephant+frontal-globe"
 },
 {
-"surface": "pravistārau",
-"quick_gloss": "wide"
-},
-{
-"surface": "gaja",
-"quick_gloss": "elephant"
-},
-{
-"surface": "kumbh",
-"quick_gloss": "frontal-globe"
-},
-{
-"surface": "opamau",
+"surface": "pamau",
 "quick_gloss": "resembling"
 },
 {
