@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p21-v501
-[diseases](rogāṇi) [necessarily](avaśyaṃ) [they-destroy](nighnaṃti) [own-nature](svabhāvaḥ) [or](vā) [of-this](asya) [thing](vastunaḥ)
+[diseases](rogāṇy) [necessarily](avaśyaṃ) [they-destroy](nighnaṃti) [own+nature](svabhāvo) [or](vā) [of-this](sya) [thing](vastunaḥ)
 
 ## mukta-m0-p21-v502
-[he](sa) [Vīrabhadra](vīrabhadraḥ) [O-fair-hipped-one](suśroṇi) [directly](sākṣāt) [destruction+Bhairava](saṃhāra) [Bhairava](bhairavaḥ)
+[he](sa) [vīrabhadra](vīrabhadraḥ) [o-fair-hipped-one](suśroṇi) [directly](sākṣāt) [destruction](saṃhāra) [bhairava](bhairavaḥ)
 
 ## mukta-m0-p21-v503
-[Dakṣa+anger-from](dakṣakopāt) [blazing](prajvalataḥ) [his+limb-from](tasyāṃgāt) [hair-pore-from](romakūpataḥ)
+[from-dakṣa+wrath](dakṣa+kopāt) [blazing](prajvalataḥ) [from-his+body](tasyāṃgād) [from-hair-pore](roma+kūpataḥ)
 
 ## mukta-m0-p21-v504
-[him+after+arisen](tamanuproddhitāḥ) [all](sarve) [diseases](vyādhayo) [various+courses](vividhakramāḥ)
+[him+after+arisen](tam+anu+proddhitāḥ) [all](sarve) [diseases](vyādhayo) [of-various+kinds](vividha+kramāḥ)
 
 ## mukta-m0-p21-v505
-[extremely+restless](atyaṃtalolā) [unrestrainable](durvārāḥ) [blazing](prajvalaṃtaḥ) [always+by-him](sadāmuṣā)
+[extremely+restless](atyaṃta+lolā) [uncontrollable](durvārāḥ) [blazing](prajvalaṃtaḥ) [always](sadā) [by-him](muṣā)
 
 ## mukta-m0-p21-v506
-[him+having-resorted-to](tamāśritya) [great+being](mahāsatvaṃ) [Vīrabhadra](vīrabhadraṃ) [great+arising](mahodayam)
+[him+having-resorted-to](tam+āśritya) [great+being](mahā+satvaṃ) [vīrabhadra](vīrabhadraṃ) [of-great-rise](mahā+udayam)
 
 ## mukta-m0-p21-v507
-[evil+natured](pāpaśīlān) [bad+conducted](durācārān) [maiden+hatred+doers](kanyāvidveṣakāriṇaḥ)
+[of-evil+nature](pāpa+śīlān) [of-bad+conduct](dur+ācārān) [of-maiden](kanyā) [hatred+doers](vidveṣa+kāriṇaḥ)
 
 ## mukta-m0-p21-v508
-[scripture](āgama) [betrayers](drohiṇo) [sinful](pāpān) [vain+quarrel+doers](vṛthākalahakāriṇaḥ)
+[scripture](āgama) [betrayers](drohiṇo) [sinful](pāpān) [vain+quarrel+makers](vṛthā+kalaha+kāriṇaḥ)
 
 ## mukta-m0-p21-v509
-[they-devour](bhakṣayaṃti) [great+diseases](mahārogāḥ) [they-drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
+[they-devour](bhakṣayaṃti) [great+diseases](mahā+rogāḥ) [they-drink](pibaṃti) [blood](rudhiraṃ) [much](bahu)
 
 ## mukta-m0-p21-v510
-[fragmentary-reading](vṛdhe-) [fragmentary-reading](])
+[for](vṛ) [increase](dhe) [fragment-marker](-) [close-bracket](])
 
 ## mukta-m0-p21-v511
-[vital-point+piercing](marmabheda) [terrible+speech](karālāpāṃ) [righteous+conduct](dhārmikācāra) [revilers](niṃdakān)
+[vital-point+piercing](marma+bheda) [terrible+speech](karālāpāṃ) [righteous+conduct](dhārmika+ācāra) [revilers](niṃdakān)
 
 ## mukta-m0-p21-v512
-[they-harm](hiṃsaṃti) [diseases+fierce](vyādhayastīvrāḥ) [their+contact-from](tatsaṃgāt) [others+also](aparānapi)
+[they-harm](hiṃsaṃti) [diseases](vyādhayas) [fierce](tīvrās) [from-their+contact](tat+saṃgād) [others](aparān) [also](api)
 
 ## mukta-m0-p21-v513
-[fearing+dissolution](āśaṃkamānairvilaya) [great+swan+prayed-to](mahaṃsaṃprārthitaḥ) [formerly](purā)
+[by-those-fearing](āśaṃkamānair) [dissolution](vilaya) [i+was-entreated](mahaṃ+saṃprārthitaḥ) [formerly](purā)
 
 ## mukta-m0-p21-v514
-[supreme+Brahman](parabrahmaḥ) [with-taste+consisting-of+bliss+giving](sāsvādamayamānaṃdadāyakam)
+[supreme+brahman](para+brahmaḥ) [with-essence+consisting-of+bliss+giving](sāsvāda+maya+mānaṃda+dāyakam)
 
 ## mukta-m0-p21-v515
-[he](sa) [drop](biṃdu) [hundred+thousand](śatasāhasra) [stream](pravahaḥ) [wind+struck](pavanāhatam)
+[that](sa) [drop](biṃdu) [hundred+thousand](śata+sāhasra) [stream](pravahaḥ) [by-wind+struck](pavana+āhatam)
 
 ## mukta-m0-p21-v516
-[entered+and](viveśa) [herbs](cauṣadhiḥ) [all](sarvāḥ) [soma+form+great+essence](somarūpomahārasaḥ)
+[entered](viveśa) [and](ca) [herbs](auṣadhiḥ) [all](sarvāḥ) [soma+form+great+essence](soma+rūpo+mahā+rasaḥ)
 
 ## mukta-m0-p21-v517
-[then](tataḥ) [from](prabhṛti) [in-plants](vīrutsu) [awakens](jāgartti) [supreme+nectar](paramāmṛtam)
+[from-then](tataḥ) [onwards](prabhṛti) [in-plants](vīrutsu) [awoke](jāgartti) [supreme+nectar](parama+amṛtam)
 
 ## mukta-m0-p21-v518
-[various](vividhaṃ) [medical+treatise](vaidyataṃtraṃ) [indeed](tu) [fever+etc-of](jvarādīnāṃ) [for-removal](vinuttaye)
+[various](vividhaṃ) [medical+treatise](vaidya+taṃtraṃ) [indeed](tu) [of-fevers+etc](jvara+ādīnāṃ) [for-removal](vinuttaye)
 
 ## mukta-m0-p21-v519
-[in-bodily+medicine](śārīravaidyake) [declared](proktāḥ) [decoction+pills+etc](prakvāthaghuṭikādayaḥ)
+[in-bodily+medicine](śārīra+vaidyake) [declared](proktāḥ) [decoctions+pills+etc](prakvātha+ghuṭikā+ādayaḥ)
 
 ## mukta-m0-p21-v520
-[as](yathā) [in-body+fever](dehojvaraṃ) [cold](śītaṃ) [bile](pittaṃ) [phlegm+impurity+wind](śleṣmamalonilaḥ)
+[as](yathā) [in-body](deho) [fever](jvaraṃ) [cold](śītaṃ) [bile](pittaṃ) [phlegm+impurity+wind](śleṣma+mala+anilaḥ)
 
 ## mukta-m0-p21-v521
-[so](tathā) [in-soul](jīve) [diseases](gadāḥ) [declared](proktāḥ) [anger+hatred+and+jealousy](krodhodveṣaścamatsaraḥ)
+[so](tathā) [in-soul](jīve) [diseases](gadāḥ) [declared](proktāḥ) [anger+hatred](krodha+udveṣaḥ) [and+envy](ca+matsaraḥ)
 
 ## mukta-m0-p21-v522
-[despondency+and](nirvedaśca) [terror](paritrāsaḥ) [doubt+despicable+thought](śaṃkākutsitaciṃtanam)
+[despondency](nirvedaḥ) [and](ca) [terror](paritrāsaḥ) [doubt+despicable+thought](śaṃkā+kutsita+ciṃtanam)
 
 ## mukta-m0-p21-v523
-[tremblingness](vikaṃpatvaṃ) [delusion](vimūḍhatvaṃ) [knowledge+light](vidyāloka) [deprived-of](navarjitam)
+[trembling-state](vikaṃpa+tvaṃ) [bewilderment-state](vimūḍha+tvaṃ) [knowledge+light](vidyā+loka) [not+devoid](na+varjitam)
 
 ## mukta-m0-p21-v524
-[of-all+censure](sarvasyakutsā) [habituality](śīlatvaṃ) [everywhere+also](sarvatrāpi) [disgust](jugupsanam)
+[of-all+censure](sarvasya+kutsā) [habit-state](śīla+tvaṃ) [everywhere+also](sarvatra+api) [disgust](jugupsanam)
 
 ## mukta-m0-p21-v525
-[these](etā) [such+many+kinds](dṛśānaikabhedāḥ) [of-crores](koṭīnāṃ) [also+crores](apikoṭayaḥ)
+[these](etā) [such+many+kinds](dṛśā+naika+bhedāḥ) [of-crores+even](koṭīnām+api) [crores](koṭayaḥ)
