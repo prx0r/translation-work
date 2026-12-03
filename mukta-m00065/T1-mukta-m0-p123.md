@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p123-v3051
-[fragrance](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense+and-so-forth](dhūpādyaṃ) [with-unbroken-rice](sākṣataṃ) [and](ca) [sacred-thread](pavitrakam)
+[fragrance](gandhaṃ) [flower](puṣpaṃ) [and](ca) [incense+etcetera](dhūpa+ādyaṃ) [with+unbroken-rice](sa+akṣataṃ) [and](ca) [sacred-object](pavitrakam)
 
 ## mukta-m0-p123-v3052
-[śiva](śivaṃ) [one-should-offer](nivedayen) [on-head](mūrdhni) [by-exhalation](recakena) [made-immortal](amṛtīkṛtam)
+[to-śiva](śivaṃ) [should-offer](nivedayet) [on-head](mūrdhni) [by-exhalation](recakena) [made+immortal](amṛtī+kṛtam)
 
 ## mukta-m0-p123-v3053
-[at-dawn](prātaḥ) [bathed](snātaḥ) [clean](śuciḥ) [pure](śuddhaḥ) [worship](pūjāṃ) [one-should-perform](kuryāt) [according-to-own+wealth](svavittataḥ)
+[at-dawn](prātaḥ) [bathed](snātaḥ) [clean](śuciḥ) [pure](śuddhaḥ) [worship](pūjāṃ) [should-perform](kuryāt) [according-to-own+means](sva+vittataḥ)
 
 ## mukta-m0-p123-v3054
-[with-five](pañcabhir) [with-sweet-substances](madhuraiḥ) [bath](snānaṃ) [with-water+intervals](jalāntarair) [drying](virukṣaṇam)
+[with-five](pañcabhir) [sweet-substances](madhuraiḥ) [bath](snānaṃ) [with-water+intervals](jala+antarair) [drying](virukṣaṇam)
 
 ## mukta-m0-p123-v3055
-[eight-limbed+oblation](aṣṭāṅgo'rghaṃ) [having-offered](pradāyātha) [having-touched](samālabhya) [one-should-worship](prapūjayet)
+[eight-limbed-prostration](aṣṭāṅgo) [arghya]('rghaṃ) [having-offered](pradāya) [then](atha) [having-touched](samālabhya) [should-worship](prapūjayet)
 
 ## mukta-m0-p123-v3056
-[with-garments](vastraiḥ) [covered](saṃchāditaṃ) [chamber](veśma) [with-pot+chowrie+ornaments](ghaṭācāmarabhūṣaṇaiḥ)
+[with-garments](vastraiḥ) [covered](saṃchāditaṃ) [abode](veśma) [with-pot+chowrie+ornaments](ghaṭa+ācāmara+bhūṣaṇaiḥ)
 
 ## mukta-m0-p123-v3057
-[with-plantain+mango](kadalīcūta) [with-garlands](mālābhir) [with-nutmeg+seed](jātabīja) [with-sarocaka](sarocakaiḥ)
+[with-plantain](kadalī+) [mango](cūta+) [garlands](mālābhir) [with-nutmeg](jāta+) [seed](bīja+) [sarocaka-plants](sarocakaiḥ)
 
 ## mukta-m0-p123-v3058
-[with-dance+songs](nṛtyagītaiḥ) [with-sweet](kalair) [with-instruments](vādyair) [one-should-spend](nayed) [night](rātriṃ) [with-great-festivals](mahotsavaiḥ)
+[with-dance+songs](nṛtya+gītaiḥ) [with-melodious](kalair) [instruments](vādyair) [should-spend](nayed) [night](rātriṃ) [with-great+festivals](mahā+utsavaiḥ)
 
 ## mukta-m0-p123-v3059
-[with-devotion](bhakttyā) [one-should-satisfy](santoṣayet) [all](sarvān) [with-garment+gift+and-so-forth+food](vastradānādibhojanaiḥ)
+[with-devotion](bhakttyā) [should-please](santoṣayet) [all](sarvān) [with-garment+gift+etcetera+foods](vastra+dāna+ādi+bhojanaiḥ)
 
 ## mukta-m0-p123-v3060
-[from-all+sins](sarvapāpa) [freed](vinirmukto) [in-rudra+world](rudraloke) [is-honored](mahīyate)
+[all+sin+freed](sarva+pāpa+vinirmukto) [in-rudra+world](rudra+loke) [is-honored](mahīyate)
 
 ## mukta-m0-p123-v3061
-[bed+lying](khaṭvāśayana) [false-speech](mithyokti) [woman+travel+meat](strīyātrāmiṣa) [abstaining](varjakaḥ)
+[bed+sleeping](khaṭvā+śayana) [false+speech](mithyā+ukti) [woman+pilgrimage+meat+avoiding](strī+yātrā+āmiṣa+varjakaḥ)
 
 ## mukta-m0-p123-v3062
-[worship](pūjāṃ) [having-done](kṛtvā) [śiva](śivaṃ) [having-bowed](natvā) [sacred-thread](pavitraṃ) [and](ca) [one-should-dismiss](visarjayet)
+[worship](pūjāṃ) [having-done](kṛtvā) [śiva](śivaṃ) [having-bowed](natvā) [sacred-object](pavitraṃ) [and](ca) [should-dismiss](visarjayet)
 
 ## mukta-m0-p123-v3063
-[having-done](kṛtvā) [one-should-cast](kṣipet) [sacred-threads](pavitrāṇi) [in-śiva+fire](śivāgnau) [or](vā) [in-always+water](sadāmbhasi)
+[having-done](kṛtvā) [should-cast](kṣipet) [sacred-objects](pavitrāṇi) [in-śiva+fire](śiva+agnau) [or](vā) [in-ever+water](sadā+ambhasi)
 
 ## mukta-m0-p123-v3064
-[would-be+expiation+downward-going](syātprāyaścityadhogāmī) [made](kṛto) [rudra](rudro') [year](bda) [by-crores](koṭiśaḥ)
+[should-be](syāt) [expiation+downward-going](prāyaścitya+adhogāmī) [made](kṛto) [rudra](rudro) [for-aeons]('bda) [by-millions](koṭiśaḥ)
 
 ## mukta-m0-p123-v3065
-[from-copper+liṅga+worship](tāmraliṅgārcanād) [sun](arkaḥ) [piśāca](piśāco) [from-bamboo+birth](vaṃśasambhavāt)
+[copper+liṅga+worship-from](tāmra+liṅga+arcanād) [sun](arkaḥ) [piśāca](piśāco) [bamboo+born-from](vaṃśa+sambhavāt)
 
 ## mukta-m0-p123-v3066
-[from-lead+born](sīsajā) [guhyakas](dguhyakāḥ) [all](sarve) [from-iron](lohād) [rakṣas](rakṣo') [demon-slayer](surāntakāḥ)
+[lead-born](sīsajā) [guhyakas](dguhyakāḥ) [all](sarve) [from-iron](lohād) [rakṣasa](rakṣo) [demon-slayer]('surāntakāḥ)
 
 ## mukta-m0-p123-v3067
-[from-ruby](padmarāgād) [fire](dhutāśaś) [and](ca) [from-sapphire+worship](indranīlārcanād) [hari](dhariḥ)
+[ruby+from](padma+rāgād) [fire-god](dhutāśaś) [and](ca) [sapphire+worship-from](indra+nīla+arcanād) [hari](dhariḥ)
 
 ## mukta-m0-p123-v3068
-[from-coral+worship](vaidrumāsyārcanān) [nāgas](nāgāḥ) [śukra](śukraḥ) [from-cat's-eye](kārketanāt) [always](sadā)
+[coral+worship-from](vaidrumā+asya+arcanān) [nāgas](nāgāḥ) [śukra](śukraḥ) [cat's-eye+from](kārketanāt) [always](sadā)
 
 ## mukta-m0-p123-v3069
-[paulastya](paulastyo) [from-living+species](jīvajātibhyaṣṭai) [from-ṭaiṭṭibha](ṭṭibhāt) [siddhas+kinnaras](siddhakinnarāḥ)
+[paulastya](paulastyo) [living+species+from](jīva+jātibhyaṣ) [ṭaiṭṭibha+from](ṭai+ṭṭibhāt) [siddhas+kinnaras](siddha+kinnarāḥ)
 
 ## mukta-m0-p123-v3070
-[aśvins](aśvinau) [from-baked+clay+born](pakvamṛdbhūtād) [gandharvas](gandharvā) [from-wood+birth](dārasambhavāt)
+[aśvins](aśvinau) [baked+clay+born-from](pakva+mṛd+bhūtād) [gandharvas](gandharvā) [wood+born-from](dāra+sambhavāt)
 
 ## mukta-m0-p123-v3071
-[tortoise+kauśi](kūrmakauśi) [kaśa+born](kasabhūtād) [vāsuki](vāsuki) [nāga+leader](nayināyakaḥ)
+[tortoise+kauśika+born-from](kūrma+kauśi+kasabhūtād) [vāsuki+serpent-leader](vāsuki+nayināyakaḥ)
 
 ## mukta-m0-p123-v3072
-[liṅga](liṅga) [installation](saṃsthāpana) [worship](arcana) [from](t)
+[liṅga](liṅga+) [installation](saṃ+sthāpana+) [worship-from](arcanāt)
 
 ## mukta-m0-p123-v3073
-[soma](soma) [drinkers](pāḥ) [soma-drinkers](somapāḥ) [become](bhavanti)
+[soma](soma+) [drinkers](pāḥ)
 
 ## mukta-m0-p123-v3074
-[various+fruit+arisen](nānāphalottha) [liṅgas](liṅgāni) [by-rule](vidhinā) [worshipped](sevitāni) [and](ca)
+[various+fruit+arisen+liṅgas](nānā+phala+uttha+liṅgāni) [by-rule](vidhinā) [worshipped](sevitāni) [and](ca)
 
 ## mukta-m0-p123-v3075
-[from-sand](saikatād) [viśvakarman](viśvakarmā) [and](ca) [śacī+lord](śacīśo) [from-salt](lavaṇo) [born](dbhavāt)
+[sand+from](saikatād) [viśvakarmā](viśvakarmā) [and](ca) [śacī+lord](śacī+śo) [salt+born-from](lavaṇo+dbhavāt)
