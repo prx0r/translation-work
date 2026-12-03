@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "mahāratnaṃ",
-"quick_gloss": "great+gem"
+"quick_gloss": "great+jewel"
 },
 {
 "surface": "mahāmūlyaṃ",
@@ -37,7 +37,7 @@
 "tokens": [
 {
 "surface": "supratāpo",
-"quick_gloss": "good+splendor"
+"quick_gloss": "great-splendor"
 },
 {
 "surface": "yaśaś",
@@ -49,11 +49,11 @@
 },
 {
 "surface": "bhaveyur",
-"quick_gloss": "may-be"
+"quick_gloss": "may-they-be"
 },
 {
 "surface": "nṛpateś",
-"quick_gloss": "of-king"
+"quick_gloss": "of-the-king"
 },
 {
 "surface": "ciram",
@@ -86,11 +86,11 @@
 },
 {
 "surface": "śastaṃ",
-"quick_gloss": "auspicious"
+"quick_gloss": "praised"
 },
 {
 "surface": "ratnamanirmitam",
-"quick_gloss": "gem+made"
+"quick_gloss": "jewel+made"
 }
 ]
 },
@@ -102,20 +102,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śaṅkhasphaṭika",
-"quick_gloss": "conch+crystal"
+"surface": "śaṅkha",
+"quick_gloss": "conch"
+},
+{
+"surface": "sphaṭika",
+"quick_gloss": "crystal"
 },
 {
 "surface": "saṃkāśaṃ",
-"quick_gloss": "+resembling"
+"quick_gloss": "resembling"
 },
 {
-"surface": "javārambhā",
-"quick_gloss": "china-rose+plantain"
+"surface": "javā",
+"quick_gloss": "china-rose"
 },
 {
-"surface": "daladyuti",
-"quick_gloss": "+petal+splendor"
+"surface": "rambhā",
+"quick_gloss": "plantain"
+},
+{
+"surface": "dala",
+"quick_gloss": "petal"
+},
+{
+"surface": "dyuti",
+"quick_gloss": "splendor"
 }
 ]
 },
@@ -128,7 +140,7 @@
 "tokens": [
 {
 "surface": "dhautāsyābho",
-"quick_gloss": "washed+face+resembling"
+"quick_gloss": "washed+mouth+appearance"
 },
 {
 "surface": "dvijātīnāṃ",
@@ -153,7 +165,7 @@
 "tokens": [
 {
 "surface": "talliṅgam",
-"quick_gloss": "that+linga"
+"quick_gloss": "that+liṅga"
 },
 {
 "surface": "āyuṣo",
@@ -178,7 +190,7 @@
 "tokens": [
 {
 "surface": "śakrāgni(gnī",
-"quick_gloss": "śakra+fire"
+"quick_gloss": "indra+fire"
 },
 {
 "surface": "casamitroye",
@@ -189,8 +201,16 @@
 "quick_gloss": "fourfold"
 },
 {
-"surface": "tatkvacinmatam",
-"quick_gloss": "that+somewhere+considered"
+"surface": "tat",
+"quick_gloss": "that"
+},
+{
+"surface": "kvacin",
+"quick_gloss": "somewhere"
+},
+{
+"surface": "matam",
+"quick_gloss": "considered"
 }
 ]
 },
@@ -235,8 +255,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sagarbhamūrmisaṃyuktaṃ",
-"quick_gloss": "with-interior+wave+endowed"
+"surface": "sagarbha",
+"quick_gloss": "with-inclusion"
+},
+{
+"surface": "mūrmisaṃyuktaṃ",
+"quick_gloss": "wave+endowed"
 },
 {
 "surface": "jyotirmuktaghanaṃ",
@@ -265,7 +289,7 @@
 },
 {
 "surface": "kuśaṃ",
-"quick_gloss": "bad"
+"quick_gloss": "defective"
 },
 {
 "surface": "hrasvaṃ",
@@ -273,7 +297,7 @@
 },
 {
 "surface": "madhyādyanteṣu",
-"quick_gloss": "in-middle+beginning+ends"
+"quick_gloss": "in-middle+and+ends"
 },
 {
 "surface": "vā",
@@ -306,7 +330,7 @@
 },
 {
 "surface": "bhītikaraṃ",
-"quick_gloss": "fear+causing"
+"quick_gloss": "fear-causing"
 },
 {
 "surface": "tyajet",
@@ -327,7 +351,7 @@
 },
 {
 "surface": "liṅgam",
-"quick_gloss": "linga"
+"quick_gloss": "liṅga"
 },
 {
 "surface": "iṣṭārthaṃ",
@@ -352,7 +376,7 @@
 "tokens": [
 {
 "surface": "liṅgaṃ",
-"quick_gloss": "linga"
+"quick_gloss": "liṅga"
 },
 {
 "surface": "sadāgnihotrābhaṃ",
@@ -426,7 +450,7 @@
 "tokens": [
 {
 "surface": "ratnaliṅgaṃ",
-"quick_gloss": "gem+linga"
+"quick_gloss": "jewel+liṅga"
 },
 {
 "surface": "dvidhākhyātaṃ",
@@ -451,7 +475,7 @@
 "tokens": [
 {
 "surface": "calaliṅgaṃ",
-"quick_gloss": "movable+linga"
+"quick_gloss": "movable+liṅga"
 },
 {
 "surface": "dvidhākāryaṃ",
@@ -459,7 +483,7 @@
 },
 {
 "surface": "dhāturatnamayaṃ",
-"quick_gloss": "metal+gem+made"
+"quick_gloss": "metal+jewel+made"
 },
 {
 "surface": "śubham",
@@ -476,7 +500,7 @@
 "tokens": [
 {
 "surface": "kṣudraratnottham",
-"quick_gloss": "small+gem+arisen"
+"quick_gloss": "small+jewel+arisen"
 },
 {
 "surface": "apyevaṃ",
@@ -488,7 +512,7 @@
 },
 {
 "surface": "dvararatnajam",
-"quick_gloss": "door+gem+born"
+"quick_gloss": "two+vara+jewel+born"
 }
 ]
 },
@@ -505,7 +529,7 @@
 },
 {
 "surface": "manmathāntaṃ",
-"quick_gloss": "manmatha+ending"
+"quick_gloss": "manmatha+limit"
 },
 {
 "surface": "syāc",
@@ -542,7 +566,7 @@
 },
 {
 "surface": "trayoviṃśatikāṅgulam",
-"quick_gloss": "twenty-three+finger"
+"quick_gloss": "twenty-three+aṅgula"
 }
 ]
 },
@@ -559,11 +583,15 @@
 },
 {
 "surface": "khadrūbhasthāyi",
-"quick_gloss": "sky+tree+dwelling"
+"quick_gloss": "sky+tree+born+abiding"
 },
 {
-"surface": "karādanavasāmakam",
-"quick_gloss": "from-hand+to-nine+equal"
+"surface": "karād",
+"quick_gloss": "from-hasta"
+},
+{
+"surface": "anavasāmakam",
+"quick_gloss": "nine+equal"
 }
 ]
 },
@@ -584,7 +612,7 @@
 },
 {
 "surface": "liṅgaṃ",
-"quick_gloss": "linga"
+"quick_gloss": "liṅga"
 },
 {
 "surface": "nordhvaṃ",
@@ -613,11 +641,11 @@
 "tokens": [
 {
 "surface": "ṣaḍḍhastān",
-"quick_gloss": "from-six+cubits"
+"quick_gloss": "six+cubits+than"
 },
 {
 "surface": "nādhikaṃ",
-"quick_gloss": "not+greater"
+"quick_gloss": "not+higher"
 },
 {
 "surface": "vārkṣaṃ",
@@ -629,7 +657,7 @@
 },
 {
 "surface": "śailavat",
-"quick_gloss": "like-stone"
+"quick_gloss": "stone+like"
 },
 {
 "surface": "sadā",
@@ -645,8 +673,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "yakṣarakṣo'suravyāla",
-"quick_gloss": "yakṣa+rakṣas+asura+vyāla"
+"surface": "yakṣa",
+"quick_gloss": "yakṣa"
+},
+{
+"surface": "rakṣo'suravyāla",
+"quick_gloss": "rakṣas+asura+serpent"
 },
 {
 "surface": "gandharvāpsarasāṃ",
@@ -667,7 +699,7 @@
 "tokens": [
 {
 "surface": "pariṇāhocchrayābhyāṃ",
-"quick_gloss": "by-circumference+height"
+"quick_gloss": "circumference+height+by-two"
 },
 {
 "surface": "ca",
@@ -691,12 +723,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pañcāṅgulaṃtu",
-"quick_gloss": "five+fingers+but"
+"surface": "pañcāṅgulaṃ",
+"quick_gloss": "five+aṅgula"
+},
+{
+"surface": "tu",
+"quick_gloss": "but"
 },
 {
 "surface": "paiṣṭyādyaṃ",
-"quick_gloss": "made-of-flour+etc"
+"quick_gloss": "flour+etc"
 },
 {
 "surface": "phalajaṃ",
@@ -704,7 +740,7 @@
 },
 {
 "surface": "svapramāṇataḥ",
-"quick_gloss": "by-own+measure"
+"quick_gloss": "own+measure+from"
 }
 ]
 }
