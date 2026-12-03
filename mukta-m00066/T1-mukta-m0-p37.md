@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p37-v901
-[in-mind](citte) [thus](iti) [the-word](padaṃ) [having-declared](procya) [semen](reto) [emitting+two](muṃcat+dvayaṃ) [should-speak](vadet)
+[in-mind](citte) [thus](iti) [word](padaṃ) [having-proclaimed](procya) [semen](reto) [emitting+two](muṃcat+dvayaṃ) [should-say](vadet)
 
 ## mukta-m0-p37-v902
-[thus](evaṃ) [mantra](maṃtraṃ) [reciting+just](japan+eva) [phallus+dance](liṃga+tāṇḍavam) [should-perform](ācaret)
+[thus](evaṃ) [mantra](maṃtraṃ) [reciting+indeed](japann+eva) [liṅga+tāṇḍava](liṃga+tāṃḍavam) [should-perform](ācaret)
 
 ## mukta-m0-p37-v903
-[throbbing+gupi+gupit+sound](sphurad+gupi+gupit+kāram) [releases](vimuṃcati) [supreme+nectar](parā+amṛtam)
+[throbbing+gupi+gupit+sound](sphurat+gupi+gupit+kāram) [releases](vimuṃcati) [supreme+nectar](parā+mṛtam)
 
 ## mukta-m0-p37-v904
-[yamuna+waters+by](yamunā+salilaiḥ) [lords](īśāḥ) [sprinkling+fruit](saṃśeka+phalam) [enjoys](aśnute)
+[yamunā+waters](yamunā+salilaiḥ) [lords](īśāḥ) [sprinkling+fruit](saṃśeka+phalam) [enjoys](aśnute)
 
 ## mukta-m0-p37-v905
-[gives](datte) [lord-of-beasts+state](paśupati+tvaṃ) [and](ca) [sacrificer+consisting-of](yajamāna+mayīm) [state](sthitim)
+[gives](datte) [animal+lordship](paśu+patitvam) [and](ca) [sacrificer+consisting-of](yajamāna+mayīm) [state](sthitim)
 
 ## mukta-m0-p37-v906
-[of-all](sarveṣām) [thus+of-mantras](evaṃ+mantrāṇāṃ) [by-himself+only](svayam+eva) [manifestation](prakāśatā)
+[of-all+indeed+mantras](sarveṣām+eva+mantrāṇām) [by-itself+indeed](svayam+eva) [manifestation](prakāśatā)
 
 ## mukta-m0-p37-v907
-[of-poetry](kavitvasya) [highest+limit](parā+kāṣṭhā) [rasa+good-fortune+possessing](rasa+saubhāgya+śālinī)
+[of-poetic-skill](kavitvasya) [supreme+limit](parā+kāṣṭhā) [rasa+fortune+possessing](rasa+saubhāgya+śālinī)
 
 ## mukta-m0-p37-v908
-[activity](pravṛttiṃ) [and](ca) [cessation](nivṛttiṃ) [and](ca) [of-beings](bhūtānām) [like](iva) [everywhere](sarvaśaḥ)
+[action](pravṛttim) [and](ca) [inaction](nivṛttim) [and](ca) [of-beings+like](bhūtānām+iva) [everywhere](sarvaśaḥ)
 
 ## mukta-m0-p37-v909
-[rasa+perfection](rasa+siddhiṃ) [of-sandals](pādukāyāḥ) [perfection](siddhiṃ) [eye-ointment](nidhyaṃjanaṃ) [and-also](tathā)
+[rasa+perfection](rasa+siddhim) [of-sandals](pādukāyāḥ) [perfection](siddhim) [anointing](nidhyāñjanam) [and-also](tathā)
 
 ## mukta-m0-p37-v910
-[sky+going](ākāśa+gamane) [and-also](ca+eva) [other+body](para+kāya) [entering](praveśane)
+[sky+going](ākāśa+gamane) [and+indeed](ca+eva) [other+body](para+kāya) [entering](praveśane)
 
 ## mukta-m0-p37-v911
-[idol+moving](pratimā+calane) [and-also](ca+eva) [ghost+demon](bhūta+vetāla) [seeing](vīkṣaṇe)
+[statue+moving](pratimā+calane) [and+indeed](ca+eva) [bhūta+vetāla](bhūta+vetāla) [seeing](vīkṣaṇe)
 
 ## mukta-m0-p37-v912
-[skill](pāṭavaṃ) [supreme+attains](paramam+ghatte) [seventh+oblation](saptama+āhuti) [practitioner](sādhakaḥ)
+[skill](pāṭavam) [supreme+attains](paramam+ādatte) [seventh+oblation](sapta+māhuti) [practitioner](sādhakaḥ)
 
 ## mukta-m0-p37-v913
-[great+linga+great-lord](mahā+liṅga+maheśāna) [with-sounds+and+moon+moonlight](svarasaiḥ+ca+āndra+candrikaiḥ)
+[great+liṅga+great-lord](mahā+liṅga+maheśāna) [tones+and+moon+moonlight](svarasaiḥ+ca+candra+candrikaiḥ)
 
 ## mukta-m0-p37-v914
-[seven+oceans+until](sapta+kūpāra+paryanta) [well+fame](vāpī+kīrti) [increasing](vivardhanī)
+[seven+ocean+until](sapta+kūpāra+paryantam) [well+fame](vāpi+kīrti) [increasing](vivardhanī)
 
 ## mukta-m0-p37-v915
-[this+oblation](etat+āhuti) [at-time](velāyām) [female-messenger](dūtikā) [or](va) [state](sthitim) [I-speak](bruve)
+[this+oblation](etad+āhuti) [at-time](velāyām) [messenger-women](dūtikāḥ) [or](vā) [state](sthitim) [I-say](bruve)
 
 ## mukta-m0-p37-v916
-[bliss](ānanda) [pleasure+accumulation+from](sukha+saṃbhārāt) [very+slow+in-body](ati+maṃthara+tānau)
+[bliss+pleasure+from-heap](ānanda+sukha+sambhārāt) [very+slow+in-body](ati+manthara+tānau)
 
 ## mukta-m0-p37-v917
-[great+bliss+milk+ocean-in](mahā+ānanda+payas+rāśau) [immersion](majjanaṃ) [but](tu) [at-moment](kṣaṇe) [at-moment](kṣaṇe)
+[great+bliss+milk+ocean-in](mahā+ānanda+payas+rāśau) [diving](majjanam) [but](tu) [moment](kṣaṇe) [moment](kṣaṇe)
 
 ## mukta-m0-p37-v918
-[of-lover](ramaṇasya) [by-arm](bhujā) [embrace](śleṣam) [a-little](kiṃcit) [loosening](chlathanatā) [and-also](tathā)
+[of-lover+arm](ramaṇasya+bhujā) [embrace](śleṣam) [a-little](kiṃcit) [slackness](ślathanatā) [also](tathā)
 
 ## mukta-m0-p37-v919
-[hip+disk](nitaṃba+bimbakam) [after](paścāt) [of-love+umbrella](kāma+chatrasya) [dancing](narttanam)
+[hip+disk](nitamba+bimbakam) [after](paścāt) [love+umbrella-of](kāma+chatrasya) [dancing](nartanam)
 
 ## mukta-m0-p37-v920
-[speech+broken](vacas+vicchinna) [broken+again+said](vicchinna+punar+uktam) [and](ca) [much](bhūyasā)
+[speech+broken](vaco+vicchinna) [broken+again+spoken](vicchinna+punar+uktam) [and](ca) [mostly](bhūyasā)
 
 ## mukta-m0-p37-v921
-[without-connection+speech](asaṃbandha+arthanam) [a-little](kiṃcit) [a-little+dry](kiṃcit+śuṣkam) [and](ca) [weeping](rodanam)
+[unrelated+meaning](asambandha+arthanam) [a-little](kiṃcit) [a-little+dry](kiṃcit+śuṣkam) [and](ca) [weeping](rodanam)
 
 ## mukta-m0-p37-v922
-[enough](alam) [lord](nātha) [salutation+to-you](namas+tubhyam) [again+to-you+made+folded-hands](punas+te+racita+añjaliḥ)
+[enough](alam) [lord](nātha) [obeisance+to-you](namas+tubhyam) [again+to-you+made+folded-hands](punas+te+racita+añjaliḥ)
 
 ## mukta-m0-p37-v923
-[not](na) [endure](sahe) [of-you](bhavataḥ) [force](vegam) [not](na) [endure](sahe) [of-you-two](bhavatoḥ) [passion](ratim)
+[not](na) [I-endure+of-you](sahe+bhavataḥ) [force](vegam) [not](na) [I-endure+of-you-two](sahe+bhavatoḥ) [pleasure](ratim)
 
 ## mukta-m0-p37-v924
-[for-what-reason](kimartham) [me](mām) [flesh+juice+in-bowl](māṃsa+rasa+droṇyām) [you-drown+like+cruel](majjayasi+iva+nirghṛṇā)
+[why+purpose](kim+artham) [flesh+juice+in-trough](māṃsa+rasa+droṇyām) [you-drown+like+cruel](majjayasi+iva+nirghṛṇā)
 
 ## mukta-m0-p37-v925
-[I-eat](khādāmi) [what+of-you](kim+te) [whole+body](sarva+aṅgam) [release+me](muñca+mām) [release+lover](muñca+vallabha)
+[I-eat](khādāmi) [what+of-you](kim+te) [all+limb](sarva+aṅgam) [release+me](muñca+mām) [release+beloved](muñca+vallabha)
