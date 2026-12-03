@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p03-v51
-[great+gem](mahāratnaṃ) [great+value](mahāmūlyaṃ) [quality+endowed](guṇayuktaṃ) [one-should-worship](yajet) [always](sadā)
+[great](mahā)+[gem](ratnaṃ) [great](mahā)+[value](mūlyaṃ) [quality](guṇa)+[endowed](yuktaṃ) [one-should-worship](yajet)+[always](sadā)
 
 ## mukta-m0-p03-v52
-[great+splendor](supratāpo) [fame](yaśaś) [and+life](cāyur) [may-be](bhaveyur) [of-king](nṛpateś) [long](ciram)
+[great-splendor](supratāpo) [fame](yaśaś)+[and](ca)+[life](āyur)+[may-be](bhaveyur)+[of-king](nṛpateś)+[for-long](ciram)
 
 ## mukta-m0-p03-v53
-[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [and+also](cāpi) [commended](śastaṃ) [gem](ratnam) [not+artificial](anirmitam)
+[blue](nīlaṃ) [yellow](pītaṃ) [white](sitaṃ) [and](ca)+[also](api) [commended](śastaṃ) [gem](ratna)+[not-made](manirmitam)
 
 ## mukta-m0-p03-v54
-[conch+crystal](śaṅkhasphaṭika) [+resembling](saṃkāśaṃ) [china-rose+plantain](javārambhā) [+petal+splendor](daladyuti)
+[conch](śaṅkha)+[crystal](sphaṭika)+[resembling](saṃkāśaṃ) [china-rose](javā)+[plantain](rambhā)+[petal](dala)+[luster](dyuti)
 
 ## mukta-m0-p03-v55
-[polished+mouth+resembling](dhautāsyābho) [of-twice-born](dvijātīnāṃ) [for-kings+suitable](nṛpārhau) [yellow+red](pītaraktakau)
+[washed](dhauta)+[mouth](āsya)+[luster](ābho) [of-twice-born](dvijātīnāṃ) [for-king](nṛpa)+[fit](ārhau) [yellow](pīta)+[red](raktakau)
 
 ## mukta-m0-p03-v56
-[that+linga](talliṅgam) [of-life](āyuṣo) [for-increase](vṛddhayai) [all+disease+destroying](sarvarogavināśakam)
+[that](tal)+[liṅga](liṅgam)+[of-life](āyuṣo) [for-increase](vṛddhayai) [all](sarva)+[disease](roga)+[destroying](vināśakam)
 
 ## mukta-m0-p03-v57
-[indra+fire](śakrāgni(gnī)) [and+friend+born](casamitroye) [fourfold](caturdhā) [that](tat) [somewhere](kvacin) [considered](matam)
+[indra](śakra)+[fire](āgni(gnī)) [and-mitra](casamitroye) [fourfold](caturdhā) [that](tat)+[somewhere](kvacin)+[considered](matam)
 
 ## mukta-m0-p03-v58
-[autumn+water+resembling](śaradambunibhaṃ) [clear](svacchaṃ) [smooth](snigdhaṃ) [and](ca) [crystal](sphāṭikaṃ) [beneficial](hitam)
+[autumn](śarad)+[water](ambu)+[resembling](nibhaṃ) [clear](svacchaṃ) [smooth](snigdhaṃ) [and](ca) [crystal](sphāṭikaṃ) [beneficial](hitam)
 
 ## mukta-m0-p03-v59
-[with+internal+wave](sagarbhamūrmi) [+endowed](saṃyuktaṃ) [light+devoid+dense](jyotirmuktaghanaṃ) [one-should-reject](tyajet)
+[with](sa)+[embryo](garbha)+[wave](mūrmi)+[joined](saṃyuktaṃ) [light](jyotir)+[pearl](mukta)+[dense](ghanaṃ) [one-should-reject](tyajet)
 
 ## mukta-m0-p03-v60
-[thick](sthūlaṃ) [long](dīrgha) [bad](kuśaṃ) [short](hrasvaṃ) [in-middle+beginning+ends](madhyādyanteṣu) [or](vā) [thin](kṛśam)
+[thick](sthūlaṃ) [long](dīrgha) [bad](kuśaṃ) [short](hrasvaṃ) [middle](madhya)+[beginning](ādy)+[ends](anteṣu) [or](vā) [thin](kṛśam)
 
 ## mukta-m0-p03-v61
-[other+kind+attached](anyajātivilagnaṃ) [and](ca) [pierced](viddhaṃ) [fear+causing](bhītikaraṃ) [one-should-reject](tyajet)
+[other](anya)+[class](jāti)+[attached](vilagnaṃ) [and](ca) [pierced](viddhaṃ) [fear](bhīti)+[causing](karaṃ) [one-should-reject](tyajet)
 
 ## mukta-m0-p03-v62
-[crystal](sphāṭikaṃ) [linga](liṅgam) [desired+object](iṣṭārthaṃ) [death+conquering+desire+giving](mṛtyujitkāmadaṃ) [one-should-worship](yajet)
+[crystal](sphāṭikaṃ) [liṅga](liṅgam)+[desired](iṣṭa)+[purpose](arthaṃ) [death](mṛtyu)+[conquering](jit)+[desire](kāma)+[giving](daṃ) [one-should-worship](yajet)
 
 ## mukta-m0-p03-v63
-[linga](liṅgaṃ) [always+agnihotra+resembling](sadāgnihotrābhaṃ) [to-be-worshipped](pūjya) [not](no) [fault+making](doṣakṛn) [of-men](nṛṇām)
+[liṅga](liṅgaṃ) [always](sadā)+[fire-offering](agnihotra)+[resembling](ābhaṃ) [to-be-worshipped](pūjya) [not](no) [fault](doṣa)+[making](kṛn)+[for-men](nṛṇām)
 
 ## mukta-m0-p03-v64
-[always](sadā) [by-low](nimnena) [success](siddhiḥ) [may-be](syād) [in-high](ucce) [but+high](tūccā) [in-equal](same) [equal](samā)
+[always](sadā) [by-low](nimnena) [success](siddhiḥ) [may-be](syād)+[in-high](ucce) [but](tu)+[high](uccā) [in-equal](same) [equal](samā)
 
 ## mukta-m0-p03-v65
-[gem+linga](ratnaliṅgaṃ) [twofold+declared](dvidhākhyātaṃ) [own+pedestal](svapīṭhaṃ) [metal+pedestal+born](dhātupīṭhajam)
+[gem](ratna)+[liṅga](liṅgaṃ) [twofold](dvidhā)+[declared](khyātaṃ) [own](sva)+[pedestal](pīṭhaṃ) [metal](dhātu)+[pedestal](pīṭha)+[born](jam)
 
 ## mukta-m0-p03-v66
-[movable+linga](calaliṅgaṃ) [twofold+to-be-made](dvidhākāryaṃ) [metal+gem+made](dhāturatnamayaṃ) [auspicious](śubham)
+[movable](cala)+[liṅga](liṅgaṃ) [twofold](dvidhā)+[to-be-made](kāryaṃ) [metal](dhātu)+[gem](ratna)+[made](mayaṃ) [auspicious](śubham)
 
 ## mukta-m0-p03-v67
-[small+gem+arisen](kṣudraratnottham) [also+thus](apyevaṃ) [own+measure](svamānā) [superior+gem+born](dvararatnajam)
+[small](kṣudra)+[gem](ratna)+[arisen](uttham)+[also](apy)+[thus](evaṃ) [own](sva)+[measure](mānā) [two](dva)+[vara](ra)+[gem](ratna)+[born](jam)
 
 ## mukta-m0-p03-v68
-[of-vaiśyas](vaiśyānāṃ) [cupid+ending](manmathāntaṃ) [may-be](syāc) [of-śūdras](chūdrāṇāṃ) [twelve+limit](dvādaśāvadhiḥ)
+[of-vaiśyas](vaiśyānāṃ) [manmatha](manmatha)+[end](antaṃ) [may-be](syāc)+[of-śūdras](chūdrāṇāṃ) [twelve](dvādaśa)+[limit](avadhiḥ)
 
 ## mukta-m0-p03-v69
-[movable](calaṃ) [that+above](tadūrdhvaṃ) [of-gods](devānāṃ) [twenty-three+finger](trayoviṃśatikāṅgulam)
+[movable](calaṃ) [that](tad)+[above](ūrdhvaṃ) [of-gods](devānāṃ) [twenty-three](trayoviṃśati)+[ka](kā)+[aṅgula](ṅgulam)
 
 ## mukta-m0-p03-v70
-[immovable](acalaṃ) [sky+tree+born+abiding](khadrūbhasthāyi) [from-hand](karād) [up-to-nine+equal](anavasāmakam)
+[immovable](acalaṃ) [sky](kha)+[tree](dru)+[earth](bha)+[situated](sthāyi) [from-hand](karād)+[a](a)+[nine](nava)+[equal](sāmakam)
 
 ## mukta-m0-p03-v71
-[six+struck](saḍḍhataṃ) [mixed](miśrakaṃ) [linga](liṅgaṃ) [not+above](nordhvaṃ) [and](ca) [fixed](sthiram) [is-desired](iṣyate)
+[six](saḍḍ)+[cubit](hataṃ) [mixed](miśrakaṃ) [liṅga](liṅgaṃ) [not](nor)+[above](dhvaṃ) [and](ca) [fixed](sthiram)+[is-desired](iṣyate)
 
 ## mukta-m0-p03-v72
-[six+cubits+than](ṣaḍḍhastān) [not+more](nādhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [stone+like](śailavat) [always](sadā)
+[six](ṣaḍḍ)+[cubit](hastān)+[not](nā)+[more](dhikaṃ) [wooden](vārkṣaṃ) [earthen](pārthivaṃ) [stone](śaila)+[like](vat)+[always](sadā)
 
 ## mukta-m0-p03-v73
-[yakṣa+demon+asura](yakṣarakṣo'sura) [+serpent](vyāla) [gandharva+apsaras](gandharvāpsarasāṃ) [sometimes](kvacit)
+[yakṣa](yakṣa)+[rakṣas](rakṣo')+[asura](sura)+[serpent](vyāla) [gandharva](gandharva)+[apsaras](apsarasāṃ) [sometimes](kvacit)
 
 ## mukta-m0-p03-v74
-[circumference+height+by-two](pariṇāhocchrayābhyāṃ) [and](ca) [of-gods](devānām) [twenty-one](ekaviṃśatiḥ)
+[by-circumference](pariṇāho)+[and-height](cchrayābhyāṃ) [and](ca) [of-gods](devānām)+[twenty-one](ekaviṃśatiḥ)
 
 ## mukta-m0-p03-v75
-[five+finger](pañcāṅgulaṃ) [but](tu) [flour+etc](paiṣṭyādyaṃ) [fruit+born](phalajaṃ) [own+measure+by](svapramāṇataḥ)
+[five](pañcā)+[aṅgula](ṅgulaṃ)+[but](tu) [flour-made](paiṣṭy)+[beginning](ādyaṃ) [fruit](phala)+[born](jaṃ) [own](sva)+[by-measure](pramāṇataḥ)
