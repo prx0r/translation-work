@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p51-v1251
-[therefore](tasmāl) [liṅga+conforming](liṅgānugaṃ) [pedestal](pīṭhaṃ) [should-be-made](kartavyaṃ) [patron+lifetime](kartṛjīvane)
+[therefore](tasmāt) [linga+conforming](liṅgānugaṃ) [pedestal](pīṭhaṃ) [should-be-made](kartavyaṃ) [patron+in-lifetime](kartṛjīvane)
 
 ## mukta-m0-p51-v1252
-[if](yadi) [it-be](syāt) [is-afflicted](pīḍyate) [by-diseases](rogaiḥ) [patron](kartā) [kingdom](rāṣṭraṃ) [gurus+likewise](gurūstathā)
+[if](yadi) [it-may-be](syāt) [is-afflicted](pīḍyate) [by-diseases](rogaiḥ) [patron](kartā) [kingdom](rāṣṭraṃ) [teachers+likewise](gurūstathā)
 
 ## mukta-m0-p51-v1253
-[by-height](ucchrayeṇa) [three+liṅgas](triliṅgānāṃ) [not](na) [less](nyūno) [not+greater](nādhiko) [of-hari](hareḥ)
+[by-height](ucchrayeṇa) [of-three+lingas](triliṅgānāṃ) [not](na) [less](nyūno) [not+more](nādhiko) [of-hari](hareḥ)
 
 ## mukta-m0-p51-v1254
-[by-seven-and-a-half+more](munisārdhādhikaiḥ) [śambhu](śambhuṃ) [should-make+rich](kuryādāḍhyaṃ) [than-vasu+hari](vasorharim)
+[by-sage+half+more](munisārdhādhikaiḥ) [śambhu](śambhuṃ) [one-should-make](kuryāt) [wealthy](āḍhyaṃ) [than-vasu](vasor) [hari](harim)
 
 ## mukta-m0-p51-v1255
-[quarter+less+by-eighth](pādonāṣṭāṃśato) [brahmā](brahmā) [should-be-made](kāryaṃ) [and+not-rich](cānāḍhyakaṃ) [sometimes](kvacit)
+[by-quarter+less+eighth-part](pādonāṣṭāṃśato) [brahmā](brahmā) [should-be-made](kāryaṃ) [and](ca) [not-wealthy](anāḍhyakaṃ) [sometimes](kvacit)
 
 ## mukta-m0-p51-v1256
-[one](ekaṃ) [god+worshipped](surārcite) [in-liṅga](liṅge) [brahmā](brahmā) [in-seventh+part](saptāṃśake) [certainly](dhruvam)
+[one](ekaṃ) [in-god+worshipped](surārcite) [linga](liṅge) [brahmā](brahmā) [in-seven+part](saptāṃśake) [certainly](dhruvam)
 
 ## mukta-m0-p51-v1257
-[white+etc](sitādi) [color+class+of](varṇāvarṇānāṃ) [pedestal+etc](pīṭhādyā) [not](na) [different-color+born](vivarṇajāḥ)
+[of-white+etc+color+classes](sitādivarṇāvarṇānāṃ) [pedestal+etc](pīṭhādyā) [not](na) [discolored+born](vivarṇajāḥ)
 
 ## mukta-m0-p51-v1258
-[jewel+born](ratnajā) [or+then](vātha) [by-metals+or](lohairvā) [especially](viśeṣāt) [for-fame+now](kīrtaye'dhunā)
+[jewel+born](ratnajā) [or](vā) [now](atha) [with-metals](lohair) [or](vā) [specially](viśeṣāt) [i-declare](kīrtaye) [now](dhunā)
 
 ## mukta-m0-p51-v1259
-[cat's-eye+etc+best](vaiḍūryādyuttame) [always](nityaṃ) [gold+born](hemajā) [pedestal](piṇḍikā) [excellent](varā)
+[in-cat's-eye+etc+excellent](vaiḍūryādyuttame) [always](nityaṃ) [gold+born](hemajā) [pedestal-base](piṇḍikā) [best](varā)
 
 ## mukta-m0-p51-v1260
-[part+two+more](bhāgadrayamathikaṃ) [or](vā) [should-place](vinyaset) [pedestal+basin](piṇḍikāvaṭau)
+[part+two](bhāgadrayam) [more](athikaṃ) [or](vā) [one-should-place](vinyaset) [in-pedestal-base+cavity](piṇḍikāvaṭau)
 
 ## mukta-m0-p51-v1261
-[girdle+etc](mekhalādi) [division+of-it](vibhāgo'syāḥ) [as-before](pūrvavat) [declared](samudāhṛtaḥ)
+[girdle+etc+division](mekhalādivibhāgo) [of-it](syāḥ) [as-before](pūrvavat) [declared](samudāhṛtaḥ)
 
 ## mukta-m0-p51-v1262
-[not](na) [less](nyūnaṃ) [not+more](nādhikaṃ) [than-measure](mānāt) [beautiful](śobhanaṃ) [basin](śvabhram) [is-desired](iṣyate)
+[not](na) [less](nyūnaṃ) [not+more](nādhikaṃ) [than-measure](mānāt) [beautiful](śobhanaṃ) [cavity](śvabhram) [is-desired](iṣyate)
 
 ## mukta-m0-p51-v1263
-[pedestal+fault+from](pīṭhadoṣāt) [destruction](kṣayo) [of-wife](nāryāḥ) [of-maker](kāro) [of-patron+and](kartuṃśca) [always](sarvadā)
+[from-pedestal+defect](pīṭhadoṣāt) [destruction](kṣayo) [of-wife](nāryāḥ) [causing](kāro) [of-patron+and](kartuṃśca) [always](sarvadā)
 
 ## mukta-m0-p51-v1264
-[enjoyment+liberation+both+attainment](bhuktimuktyubhayaprāptyai) [another](anyaḥ) [of-desired-object](kāmyasya) [for-cause](hetave)
+[for-enjoyment+liberation+both+attainment](bhuktimuktyubhayaprāptyai) [other](anyaḥ) [of-desired-object](kāmyasya) [for-sake](hetave)
 
 ## mukta-m0-p51-v1265
-[lotus+half+moon+group+named](padmārdhendugaṇākhyā) [and](ca) [desire+giving](kāmadā) [auspicious+head](śubhamastake)
+[lotus+half-moon+group+named](padmārdhendugaṇākhyā) [and](ca) [desire+giving](kāmadā) [on-auspicious+head](śubhamastake)
 
 ## mukta-m0-p51-v1266
-[two+girdled](dvimekhalā) [and](ca) [four+cornered](vedāsrā) [bhadrā](bhadrā) [yoga+prosperity+giving](yogarddhidāyinī)
+[two+girdled](dvimekhalā) [and](ca) [four+cornered](vedāsrā) [bhadra](bhadrā) [yoga+prosperity+giving](yogarddhidāyinī)
 
 ## mukta-m0-p51-v1267
-[six+cornered+life](ṣaḍasrāyuḥ) [giving](pradā) [vajrī](vajrī) [girdle+triad+endowed](mekhalātritayānvitā)
+[six+cornered](ṣaḍasrā) [life+giving](yuḥpradā) [vajrī](vajrī) [with-girdle+triad+endowed](mekhalātritayānvitā)
 
 ## mukta-m0-p51-v1268
-[circular](maṇḍalā) [full+moon+splendor](pūrṇacandrābhā) [but+wealth+giving](tvarthadā) [five+girdled](pañcamekhalā)
+[circular](maṇḍalā) [full+moon+resembling](pūrṇacandrābhā) [but+wealth+giving](tvarthadā) [five+girdled](pañcamekhalā)
 
 ## mukta-m0-p51-v1269
-[moon+lotus+highest](candrāmburuparāmai) [ka+fire+two+parts+by](kāgnidyaṃśais) [lunar-day](tithi) [divided](bhājitaiḥ)
+[moon+water+...](candrāmburuparāmai) [by-one+fire+two+parts+by-tithi](kāgnidyaṃśaistithi) [divided](bhājitaiḥ)
 
 ## mukta-m0-p51-v1270
-[round](vṛttā) [lotus+petal+shaped](padmapuṭākārā) [pericarp](karṇiko) [both+touched](bhayacumbitā)
+[round](vṛttā) [lotus+petal+shaped](padmapuṭākārā) [pericarp](karṇiko) [on-both-sides+touched](bhayacumbitā)
 
 ## mukta-m0-p51-v1271
-[eight+cornered](aṣṭakoṇā) [gaṇa+named](gaṇākhyātā) [liberation+giving](muktidā) [should-be](syād) [two+girdled](dvimekhalā)
+[eight+cornered](aṣṭakoṇā) [group+named](gaṇākhyātā) [liberation+giving](muktidā) [should-be](syād) [two+girdled](dvimekhalā)
 
 ## mukta-m0-p51-v1272
-[previously+said](pūrvokta) [girdle](mekhalā) [cavity](garta) [channel+etc+endowed](nālakādisamanvitā)
+[previously-mentioned](pūrvokta) [girdle+cavity](mekhalāgarta) [channel+etc](nālakādi) [endowed-with](samanvitā)
 
 ## mukta-m0-p51-v1273
-[width+height+channel+etc](vistarokchrayanālādi) [all](sarbaṃ) [previously+stated](pūrvoṃditaṃ) [in-order](kramāt)
+[breadth+height+channel+etc](vistarokchrayanālādi) [all](sarbaṃ) [previously+stated](pūrvoṃditaṃ) [in-order](kramāt)
 
 ## mukta-m0-p51-v1274
-[having-enclosed](saṃveṣṭya) [should-fashion](vartayet) [pedestal](piṇḍīṃ) [of-patron](kartuḥ) [desire+fulfilling](kāmaprasādhikam)
+[having-encircled](saṃveṣṭya) [one-should-make](vartayet) [pedestal-base](piṇḍīṃ) [of-patron](kartuḥ) [desire+fulfilling](kāmaprasādhikam)
 
 ## mukta-m0-p51-v1275
-[of-wind](mārūtīṃ) [wealth-giving](dhānadīṃ) [of-rudra](raudrīṃ) [of-viṣṇu](vaiṣṇāvīṃ) [brahma+born](brahmajāṃ) [always](sadā)
+[mārutī](mārūtīṃ) [dhānadī](dhānadīṃ) [raudrī](raudrīṃ) [vaiṣṇavī](vaiṣṇāvīṃ) [brahmā+born](brahmajāṃ) [always](sadā)
