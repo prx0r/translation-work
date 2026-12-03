@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p01-v1
-[bliss](ānaṃda)+[deity](devatā)+[abode](sthānam) [in-this](asmin) [liṅga](liṃge) [o-great-goddess](maheśvari)
+[bliss+deity+abode](ānaṃdadevatāsthānam) [in-this](asmin) [in-liṅga](liṃge) [O-great-goddess](maheśvari)
 
 ## mukta-m0-p01-v2
-[when](yadā) [own](sva)+[power](śakti)+[descent](pātena) [awakened](prabuddhaḥ) [he](sa) [endowed-with-reflective-awareness](vimarśavān)
+[when](yadā) [own+power+descent](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [endowed-with-reflective-awareness](vimarśavān)
 
 ## mukta-m0-p01-v3
-[then](tadā) [he](sa) [teacher](deśikaḥ) [śaiva](śaivyā) [by-gaze](dṛṣṭyā) [of-that](tasya) [nine](nava)+[self](ātmanaḥ)
+[then](tadā) [that](sa) [teacher](deśikaḥ) [by-śaiva](śaivyā) [by-gaze](dṛṣṭyā) [of-that](tasya) [ninefold+self](navātmanaḥ)
 
 ## mukta-m0-p01-v4
-[other](anya)+[indeed](deva) [again](punar)+[may-be](bhūyāt) [of-kaula-practitioner](kaulikasya) [great](mahā)+[souled](ātmanaḥ)
+[other+indeed](anyadeva) [again+may-become](punarbhūyāt) [of-the-kaulika](kaulikasya) [great+soul](mahātmanaḥ)
 
 ## mukta-m0-p01-v5
-[family](kulaṃ) [birth](jātiḥ)+[and](ca) [conduct](śīlaṃ) [and](ca)+[also](api)+[eight](aṣṭau) [bonds](pāśāḥ) [are-declared](prakīrtitāḥ)
+[family](kulaṃ) [birth+and](jātiśca) [conduct](śīlaṃ) [and+also+eight](cāpyaṣṭau) [bonds](pāśāḥ) [are-declared](prakīrtitāḥ)
 
 ## mukta-m0-p01-v6
-[of-that](tasya) [devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good](su)+[field](kṣetram)+[is-called](ucyate)
+[of-that](tasya) [of-devotee](bhaktasya) [entire](sakalaṃ) [body](vapuḥ) [good+field](sukṣetram) [is-called](ucyate)
 
 ## mukta-m0-p01-v7
-[śākta-initiation](śāktiḥ) [śakti](śakti)+[unfolding](unmīlanena) [māntra-initiation](māṃtrī) [mantra](maṃtra)+[instruction](upadeśataḥ)
+[śākta-initiation](śāktiḥ) [power+unfolding](śaktyunmīlanena) [māntrī-initiation](māṃtrī) [mantra+instruction](maṃtropadeśataḥ)
 
 ## mukta-m0-p01-v8
-[by-these](etābhiḥ) [by-three](tisṛbhiḥ)+[and](ca)+[indeed](eva) [by-initiations](dīkṣābhir)+[initiated](dīkṣito) [man](naraḥ)
+[by-these](etābhiḥ) [by-three+and+indeed](tisṛbhiścaiva) [by-initiations](dīkṣābhir) [initiated](dīkṣito) [man](naraḥ)
 
 ## mukta-m0-p01-v9
-[awakening](bodha)+[liṅga](liṃga)+[nature](svarūpo) [this]('sau) [becomes](jāyate) [latent-impression](vāsanā)+[destruction](kṣayāt)
+[awakening+liṅga+nature](bodhaliṃgasvarūpo) [this-one]('sau) [becomes](jāyate) [impression+destruction](vāsanākṣayāt)
 
 ## mukta-m0-p01-v10
-[women](stri)+[hatred](dviṣṭaṃ) [world](loka)+[hatred](vidviṣṭam)+[laziness](ālasyaṃ) [and](ca)+[indeed](eva) [fickleness](cāpalam)
+[women+hated](stridviṣṭaṃ) [world+hated](lokavidviṣṭam) [laziness](ālasyaṃ) [and+indeed](caiva) [fickleness](cāpalam)
 
 ## mukta-m0-p01-v11
-[other](para)+[wife](dārā)+[touching](avamarśaṃ) [and](ca) [other](para)+[harm](drohasya) [contemplation](ciṃtanam)
+[other+wives+touching](paradārāvamarśaṃ) [and](ca) [of-other+harm](paradrohasya) [contemplation](ciṃtanam)
 
 ## mukta-m0-p01-v12
-[excessive](ati)+[harsh](niṣṭura)+[character](śīlatvam)+[excessive](ati)+[wretchedness](dainyam)+[excessive](ati)+[grasping](grahaḥ)
+[excessive+harsh](atiniṣṭura) [nature](śīlatvam) [excessive+wretchedness](atidainyam) [excessive+grasping](atigrahaḥ)
 
 ## mukta-m0-p01-v13
-[such](iti)+[and-others](ādayo) [great](mahā)+[faults](doṣāḥ) [of-teacher](deśikasya)+[indeed](eva) [from-gaze](vīkṣaṇāt)
+[thus+beginning](ityādayo) [great+faults](mahādoṣāḥ) [of-teacher+alone](deśikasyaiva) [from-gaze](vīkṣaṇāt)
 
 ## mukta-m0-p01-v14
-[kalā](kalā) [vidyā](vidyā) [and](ca) [rāga](rāgaḥ)+[and](ca) [niyati](niyatiḥ) [kāla](kāla) [indeed](eva) [and](ca)
+[kalā](kalā) [vidyā](vidyā) [and](ca) [rāga+and](rāgaśca) [niyati](niyatiḥ) [kāla](kāla) [indeed](eva) [and](ca)
 
 ## mukta-m0-p01-v15
-[by-these](etābhiḥ)+[indeed](eva) [by-intense](tīvrābhiḥ) [by-powers](śaktibhiḥ) [sheath](kañcuka)+[coverings](āṭamabhiḥ)
+[by-these+indeed](etābhireva) [by-intense](tīvrābhiḥ) [by-powers](śaktibhiḥ) [by-sheath-formed](kañcukāṭamabhiḥ)
 
 ## mukta-m0-p01-v16
-[by-them](tābhir)+[jīva-state](jjivatvam)+[attained](āpannaḥ) [transmigrator](saṃsārī)+[like](iva) [acts](viceṣṭate)
+[by-those](tābhir) [jīva-hood+attained](jjivatvamāpannaḥ) [worldly-being+like](saṃsārīva) [moves-about](viceṣṭate)
 
 ## mukta-m0-p01-v17
-[hence](itas)+[and-thence](tato) [taken-away](hṛtaṃ) [jīva](jīvaḥ) [by-self](svayam)+[indeed](eva) [self](svam)+[perceiving](āmṛśan)
+[here+there](itastato) [seized](hṛtaṃ) [jīva](jīvaḥ) [by-itself+indeed](svayameva) [self+reflecting](svamāmṛśan)
 
 ## mukta-m0-p01-v18
-[reflection](pratibimba) [not](na) [from-capacity](sāmarthyān) [in-tarnished](maline) [mirror](darpaṇe) [as](yathā)
+[reflection](pratibimba) [not](na) [from-capacity](sāmarthyān) [in-dirty](maline) [in-mirror](darpaṇe) [as](yathā)
 
 ## mukta-m0-p01-v19
-[therefore](tasmān)+[impurity](mala)+[destruction](praṇāśena) [śiva-hood](śivatā)+[attainment](āpatti)+[cause](kāraṇā)
+[therefore](tasmān) [impurity+destruction](malapraṇāśena) [śiva-hood+attainment](śivatāpatti) [cause](kāraṇā)
 
 ## mukta-m0-p01-v20
-[beginningless](anādi)+[ignorance](avidyā)+[by-force](vaśato) [impurity](mala)+[heap](rāśir)+[great](mahān) [if](yadi)
+[beginningless+ignorance+power](anādyavidyāvaśato) [impurity+mass](malarāśir) [great](mahān) [if](yadi)
 
 ## mukta-m0-p01-v21
-[time](kāla)+[fire](agni)+[crore](koṭi)+[like](vat)+[blazing](dīptāṃ) [burning](dahaṃtīṃ) [bond](pāśam)+[bright](ujvalām)
+[doomsday+fire+crore+like](kālāgnikoṭivad) [blazing](dīptāṃ) [burning](dahaṃtīṃ) [bond](pāśam) [radiant](ujvalām)
 
 ## mukta-m0-p01-v22
-[own](nijāṃ) [power](śaktim)+[mantra](anuṃ) [should-meditate](dhyāyed) [guru](guru)+[gaze](vīkṣaṇa)+[purified](nirmalām)
+[own](nijāṃ) [power](śaktim) [anu](anuṃ) [should-meditate](dhyāyed) [guru+gaze+purified](guruvīkṣaṇanirmalām)
 
 ## mukta-m0-p01-v23
-[so-long](tāvad) [meditation](dhyānam)+[this](idaṃ) [to-be-done](kāryaṃ) [all](sarva)+[bad](dur)+[impurity](mala)+[cutting](kartanam)
+[so-long](tāvad) [meditation](dhyānam) [this](idaṃ) [to-be-done](kāryaṃ) [all+bad+impurity+cutting](sarvadurmalakartanam)
 
 ## mukta-m0-p01-v24
-[by-self](svayam)+[indeed](eva) [should-shine-forth](prakāśeta) [own](sva)+[self](ātmā) [good-fortune](saubhāgya)+[receptacle](bhājanam)
+[by-itself+indeed](svayameva) [would-shine-forth](prakāśeta) [own+self](svātmā) [good-fortune+receptacle](saubhāgyabhājanam)
 
 ## mukta-m0-p01-v25
-[shines-forth](bhāsate)
+[shines-forth](bhāsate) [itself](svayam) [clearly](sphuṭam) [thus](iti)
