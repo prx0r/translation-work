@@ -24,7 +24,7 @@
 },
 {
 "surface": "daiśikaḥ",
-"quick_gloss": "officiant"
+"quick_gloss": "the-teacher"
 }
 ]
 },
@@ -45,11 +45,11 @@
 },
 {
 "surface": "saṃjapa",
-"quick_gloss": "muttering"
+"quick_gloss": "having-muttered"
 },
 {
 "surface": "nniṣṭadevatām",
-"quick_gloss": "chosen+deity"
+"quick_gloss": "one's-own+deity"
 }
 ]
 },
@@ -66,7 +66,7 @@
 },
 {
 "surface": "lakṣaṇasamuccaye",
-"quick_gloss": "in-Lakṣaṇasamuccaya"
+"quick_gloss": "in-characteristics+compendium"
 },
 {
 "surface": "liṅgadravyanirṇayavanapraveśo",
@@ -78,7 +78,7 @@
 },
 {
 "surface": "prathamovidhiḥ",
-"quick_gloss": "first+chapter"
+"quick_gloss": "first+procedure"
 }
 ]
 },
@@ -91,19 +91,15 @@
 "tokens": [
 {
 "surface": "svarūpaṃ",
-"quick_gloss": "own-nature"
+"quick_gloss": "own+nature"
 },
 {
 "surface": "kathyate",
 "quick_gloss": "is-described"
 },
 {
-"surface": "samyag",
-"quick_gloss": "properly"
-},
-{
-"surface": "iṣṭāniṣṭa",
-"quick_gloss": "desired+and-undesired"
+"surface": "samyagiṣṭāniṣṭa",
+"quick_gloss": "properly+desired+and-undesired"
 },
 {
 "surface": "ca",
@@ -128,7 +124,7 @@
 },
 {
 "surface": "śāstrārthakārī",
-"quick_gloss": "scripture+meaning+performer"
+"quick_gloss": "scripture+meaning+performing"
 },
 {
 "surface": "ca",
@@ -144,7 +140,7 @@
 },
 {
 "surface": "sātviko",
-"quick_gloss": "sattvic+excellent"
+"quick_gloss": "sattvic"
 },
 {
 "surface": "varaḥ",
@@ -172,12 +168,8 @@
 "quick_gloss": "agent"
 },
 {
-"surface": "yas",
-"quick_gloss": "who"
-},
-{
-"surface": "tāmaso'dhamaḥ",
-"quick_gloss": "tamasic+lowest"
+"surface": "yastāmaso'dhamaḥ",
+"quick_gloss": "who+tamasic+lowest"
 }
 ]
 },
@@ -193,12 +185,8 @@
 "quick_gloss": "therefore+they"
 },
 {
-"surface": "guravo",
-"quick_gloss": "teachers"
-},
-{
-"surface": "'nveṣyā",
-"quick_gloss": "to-be-sought"
+"surface": "guravo'nveṣyā",
+"quick_gloss": "teachers+to-be-sought"
 },
 {
 "surface": "ye",
@@ -206,11 +194,11 @@
 },
 {
 "surface": "tacchāstreṣu",
-"quick_gloss": "in-those+scriptures"
+"quick_gloss": "in-that+scriptures"
 },
 {
 "surface": "bhāṣitāḥ",
-"quick_gloss": "declared"
+"quick_gloss": "described"
 }
 ]
 },
@@ -222,8 +210,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "antarvedīpratiṣṭhānaśrāvastyā",
-"quick_gloss": "Antarvedī+Pratiṣṭhāna+Śrāvastī"
+"surface": "antarvedī",
+"quick_gloss": "Antarvedī"
+},
+{
+"surface": "pratiṣṭhāna",
+"quick_gloss": "Pratiṣṭhāna"
+},
+{
+"surface": "śrāvastyā",
+"quick_gloss": "Śrāvastī"
 },
 {
 "surface": "guravo",
@@ -232,10 +228,6 @@
 {
 "surface": "varāḥ",
 "quick_gloss": "best"
-},
-{
-"surface": "smṛtāḥ",
-"quick_gloss": "are"
 }
 ]
 },
@@ -248,11 +240,11 @@
 "tokens": [
 {
 "surface": "āṅgā",
-"quick_gloss": "from-Aṅga+Jāṭa-born"
+"quick_gloss": "Aṅgas"
 },
 {
 "surface": "jāṭodbhavāśceti",
-"quick_gloss": "and+thus"
+"quick_gloss": "Jaṭa+born+and+thus"
 },
 {
 "surface": "saptaite",
@@ -277,11 +269,11 @@
 "tokens": [
 {
 "surface": "vīrajā",
-"quick_gloss": "from-Vīraja"
+"quick_gloss": "Vīrajas"
 },
 {
 "surface": "drāviḍāpauṇḍrās",
-"quick_gloss": "Drāviḍa+Pauṇḍras"
+"quick_gloss": "Drāviḍas+Pauṇḍras"
 },
 {
 "surface": "tvaṣṭaite",
@@ -289,7 +281,7 @@
 },
 {
 "surface": "guravo'dhamāḥ",
-"quick_gloss": "teachers+lowest"
+"quick_gloss": "teachers+low"
 }
 ]
 },
@@ -302,19 +294,15 @@
 "tokens": [
 {
 "surface": "vāṅgagāndhārapauliṅgā",
-"quick_gloss": "Vāṅga+Gāndhāra+Pauliṅgas"
+"quick_gloss": "Vāṅga+Gāndhāra+Pauliṅga"
 },
 {
 "surface": "ete",
 "quick_gloss": "these"
 },
 {
-"surface": "sapta",
-"quick_gloss": "seven"
-},
-{
-"surface": "antyajā",
-"quick_gloss": "outcasts"
+"surface": "saptāntyajā",
+"quick_gloss": "seven+outcaste"
 },
 {
 "surface": "matāḥ",
@@ -360,7 +348,7 @@
 "tokens": [
 {
 "surface": "adhamādyāḥ",
-"quick_gloss": "lowest-and-others"
+"quick_gloss": "lowest+and-others"
 },
 {
 "surface": "śubhe",
@@ -368,7 +356,7 @@
 },
 {
 "surface": "neṣṭā",
-"quick_gloss": "not-desired"
+"quick_gloss": "not+desired"
 },
 {
 "surface": "āryāvarte",
@@ -380,7 +368,7 @@
 },
 {
 "surface": "doṣadāḥ",
-"quick_gloss": "fault-giving"
+"quick_gloss": "fault+giving"
 }
 ]
 },
@@ -404,12 +392,8 @@
 "quick_gloss": "middle+part"
 },
 {
-"surface": "syād",
-"quick_gloss": "may-be"
-},
-{
-"surface": "āryāvartaḥ",
-"quick_gloss": "Āryāvarta"
+"surface": "syādāryāvartaḥ",
+"quick_gloss": "should-be+Āryāvarta"
 },
 {
 "surface": "sa",
@@ -430,15 +414,15 @@
 "tokens": [
 {
 "surface": "gotragocara",
-"quick_gloss": "lineage+domain"
+"quick_gloss": "lineage+family"
 },
 {
 "surface": "saṃyuktāḥ",
 "quick_gloss": "endowed-with"
 },
 {
-"surface": "samayādyuktalakṣaṇāḥ",
-"quick_gloss": "observance+and-other+endowed"
+"surface": "samayādyukta",
+"quick_gloss": "observance+etc.+endowed"
 },
 {
 "surface": "lakṣaṇāḥ",
@@ -454,24 +438,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dīkṣāguṇena",
-"quick_gloss": "initiation+qualities"
-},
-{
-"surface": "saṃpūrṇāṃ",
-"quick_gloss": "fully-endowed"
+"surface": "dīkṣāguṇenasaṃpūrṇāṃ",
+"quick_gloss": "initiation+qualities+filled-with"
 },
 {
 "surface": "ye",
 "quick_gloss": "who"
 },
 {
-"surface": "jānanty",
-"quick_gloss": "know"
-},
-{
-"surface": "atha",
-"quick_gloss": "then"
+"surface": "jānantyatha",
+"quick_gloss": "know+then"
 },
 {
 "surface": "saṃhitām",
@@ -487,20 +463,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "bhāryāvarta",
-"quick_gloss": "Āryāvarta"
-},
-{
-"surface": "udbhavāḥ",
-"quick_gloss": "born"
+"surface": "bhāryāvartodbhavāḥ",
+"quick_gloss": "Āryāvarta+born"
 },
 {
 "surface": "śaivāḥ",
 "quick_gloss": "Śaivas"
 },
 {
-"surface": "sarvalakṣaṇalakṣitāḥ",
-"quick_gloss": "all+characteristics+marked"
+"surface": "sarvalakṣaṇa",
+"quick_gloss": "all+characteristics"
+},
+{
+"surface": "lakṣitāḥ",
+"quick_gloss": "marked-by"
 }
 ]
 },
@@ -513,11 +489,11 @@
 "tokens": [
 {
 "surface": "pīṭhadhāmādi",
-"quick_gloss": "pīṭha+shrine+and-other"
+"quick_gloss": "pīṭha+shrine+etc."
 },
 {
 "surface": "kuṇḍajñāḥ",
-"quick_gloss": "fire-pit+knowers"
+"quick_gloss": "pit+knowers"
 },
 {
 "surface": "pratiṣṭhāsthāna",
@@ -550,7 +526,7 @@
 },
 {
 "surface": "vimatsarāḥ",
-"quick_gloss": "free-from-envy"
+"quick_gloss": "without-envy"
 }
 ]
 },
@@ -567,7 +543,7 @@
 },
 {
 "surface": "nipuṇā",
-"quick_gloss": "skillful"
+"quick_gloss": "skilled"
 },
 {
 "surface": "dakṣāḥ",
@@ -592,11 +568,11 @@
 },
 {
 "surface": "janadrohi",
-"quick_gloss": "not-harming-people"
+"quick_gloss": "not-people+harming"
 },
 {
 "surface": "satyavāg",
-"quick_gloss": "truth+speaking"
+"quick_gloss": "true+speaking"
 },
 {
 "surface": "bhūtavatsalāḥ",
@@ -620,12 +596,8 @@
 "quick_gloss": "in-Śiva+scripture"
 },
 {
-"surface": "smiṃś",
-"quick_gloss": "in-this"
-},
-{
-"surface": "catvāro",
-"quick_gloss": "four"
+"surface": "smiṃścatvāro",
+"quick_gloss": "in-this+four"
 },
 {
 "surface": "brāhmaṇādayaḥ",
@@ -642,7 +614,7 @@
 "tokens": [
 {
 "surface": "yojitaḥ",
-"quick_gloss": "united"
+"quick_gloss": "engaged"
 },
 {
 "surface": "śivatattve",
@@ -653,12 +625,8 @@
 "quick_gloss": "who"
 },
 {
-"surface": "śivarūpam",
-"quick_gloss": "Śiva+form"
-},
-{
-"surface": "avāptavān",
-"quick_gloss": "has-attained"
+"surface": "śivarūpamavāptavān",
+"quick_gloss": "Śiva+form+has-attained"
 }
 ]
 },
@@ -671,7 +639,7 @@
 "tokens": [
 {
 "surface": "śūdrādīnāṃ",
-"quick_gloss": "of-Śūdra+and-others"
+"quick_gloss": "Śūdra+and-others"
 },
 {
 "surface": "tathā",
@@ -687,7 +655,7 @@
 },
 {
 "surface": "bhavet",
-"quick_gloss": "may-be"
+"quick_gloss": "should-be"
 }
 ]
 },
@@ -700,23 +668,19 @@
 "tokens": [
 {
 "surface": "tathaiva",
-"quick_gloss": "likewise+indeed"
+"quick_gloss": "thus+indeed"
 },
 {
-"surface": "mantrasaṃyogāc",
-"quick_gloss": "from-mantra+union"
-},
-{
-"surface": "cāturvarṇaḥ",
-"quick_gloss": "four+varṇas"
+"surface": "mantrasaṃyogāccāturvarṇaḥ",
+"quick_gloss": "mantra+connection+from-four-varṇas"
 },
 {
 "surface": "śivī",
-"quick_gloss": "Śiva-like"
+"quick_gloss": "Śiva-possessing"
 },
 {
 "surface": "bhavet",
-"quick_gloss": "may-become"
+"quick_gloss": "should-be"
 }
 ]
 }
