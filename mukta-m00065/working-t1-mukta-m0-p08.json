@@ -66,15 +66,11 @@
 },
 {
 "surface": "sāmānyā",
-"quick_gloss": "general"
+"quick_gloss": "common"
 },
 {
-"surface": "gurur",
-"quick_gloss": "guru"
-},
-{
-"surface": "apy",
-"quick_gloss": "also"
+"surface": "gururapy",
+"quick_gloss": "guru+also"
 },
 {
 "surface": "evameva",
@@ -82,7 +78,7 @@
 },
 {
 "surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "indeed"
 }
 ]
 },
@@ -106,12 +102,8 @@
 "quick_gloss": "as"
 },
 {
-"surface": "tadvat",
-"quick_gloss": "so"
-},
-{
-"surface": "śaivā",
-"quick_gloss": "śaivas"
+"surface": "tadvacchaivā",
+"quick_gloss": "so+śaivas"
 },
 {
 "surface": "na",
@@ -132,7 +124,7 @@
 "tokens": [
 {
 "surface": "tathaiva",
-"quick_gloss": "so+indeed"
+"quick_gloss": "likewise"
 },
 {
 "surface": "śivaliṅgānāṃ",
@@ -144,7 +136,7 @@
 },
 {
 "surface": "pāśupatādayaḥ",
-"quick_gloss": "pāśupata+and-others"
+"quick_gloss": "pāśupata+etc."
 }
 ]
 },
@@ -156,20 +148,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "liṅgabhedaphalair",
-"quick_gloss": "liṅga+difference+fruits+by"
+"surface": "liṅgabhedaphalairyukto",
+"quick_gloss": "liṅga+difference+fruits+endowed-with"
 },
 {
-"surface": "yukto",
-"quick_gloss": "joined"
-},
-{
-"surface": "yāty",
-"quick_gloss": "goes"
-},
-{
-"surface": "asau",
-"quick_gloss": "he"
+"surface": "yātyasau",
+"quick_gloss": "goes+he"
 },
 {
 "surface": "rauravaṃ",
@@ -201,12 +185,8 @@
 "quick_gloss": "would-be"
 },
 {
-"surface": "ity",
-"quick_gloss": "thus"
-},
-{
-"surface": "ājñā",
-"quick_gloss": "command"
+"surface": "ityājñā",
+"quick_gloss": "thus+command"
 },
 {
 "surface": "pārameśvarī",
@@ -227,7 +207,7 @@
 },
 {
 "surface": "bhedabhinnaṃ",
-"quick_gloss": "difference+divided"
+"quick_gloss": "+difference+divided"
 },
 {
 "surface": "dvidhā",
@@ -248,7 +228,7 @@
 "tokens": [
 {
 "surface": "kāmyakāmikriyāṃ",
-"quick_gloss": "kāmya+kāmi+action"
+"quick_gloss": "desire-based+ritual"
 },
 {
 "surface": "vacmi",
@@ -284,12 +264,8 @@
 "quick_gloss": "should-perform"
 },
 {
-"surface": "dīkṣādim",
-"quick_gloss": "initiation+etc"
-},
-{
-"surface": "ājñayā",
-"quick_gloss": "by-command"
+"surface": "dīkṣādimājñayā",
+"quick_gloss": "initiation+etc.+by-command"
 }
 ]
 },
@@ -301,16 +277,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pratiṣṭhādikriyāśeṣā",
-"quick_gloss": "installation+etc+rites+all"
+"surface": "pratiṣṭhādikriyā",
+"quick_gloss": "consecration+etc.+rituals"
 },
 {
-"surface": "tat",
-"quick_gloss": "by-that"
+"surface": "śeṣā",
+"quick_gloss": "+all"
 },
 {
-"surface": "kṛtā",
-"quick_gloss": "done"
+"surface": "tatkṛtā",
+"quick_gloss": "by-him+done"
 },
 {
 "surface": "saṃpraśasyate",
@@ -326,12 +302,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śivādhikāravṛttir",
-"quick_gloss": "śiva+authority+conduct"
-},
-{
-"surface": "yaḥ",
-"quick_gloss": "who"
+"surface": "śivādhikāravṛttiryaḥ",
+"quick_gloss": "śiva+authority+engaged+who"
 },
 {
 "surface": "sa",
@@ -359,12 +331,8 @@
 "quick_gloss": "afterwards"
 },
 {
-"surface": "kuryād",
-"quick_gloss": "should-perform"
-},
-{
-"surface": "vivāhaṃ",
-"quick_gloss": "marriage"
+"surface": "kuryādvivāhaṃ",
+"quick_gloss": "should-perform+marriage"
 },
 {
 "surface": "ca",
@@ -380,7 +348,7 @@
 },
 {
 "surface": "vatārpakaḥ",
-"quick_gloss": "vow+dedicator"
+"quick_gloss": "vow+dedicated"
 }
 ]
 },
@@ -430,19 +398,15 @@
 },
 {
 "surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "indeed"
 },
 {
 "surface": "maṭhī",
-"quick_gloss": "maṭhī"
+"quick_gloss": "monastery-dweller"
 },
 {
-"surface": "mudrābhir",
-"quick_gloss": "by-mudrās"
-},
-{
-"surface": "iṣyate",
-"quick_gloss": "is-desired"
+"surface": "mudrābhiriṣyate",
+"quick_gloss": "by-seals+is-desired"
 }
 ]
 },
@@ -503,12 +467,8 @@
 "quick_gloss": "should-choose"
 },
 {
-"surface": "matimān",
-"quick_gloss": "wise+man"
-},
-{
-"surface": "naraḥ",
-"quick_gloss": "man"
+"surface": "matimānnaraḥ",
+"quick_gloss": "intelligent+man"
 }
 ]
 },
@@ -628,7 +588,7 @@
 },
 {
 "surface": "evaikaḥ",
-"quick_gloss": "indeed+alone"
+"quick_gloss": "alone+one"
 },
 {
 "surface": "praśasyate",
@@ -685,12 +645,8 @@
 "quick_gloss": "best"
 },
 {
-"surface": "sthāpayet",
-"quick_gloss": "should-install"
-},
-{
-"surface": "sarvadevatāḥ",
-"quick_gloss": "all+deities"
+"surface": "sthāpayetsarvadevatāḥ",
+"quick_gloss": "should-install+all+deities"
 }
 ]
 },
@@ -736,7 +692,7 @@
 },
 {
 "surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "indeed"
 },
 {
 "surface": "kartavyāḥ",
