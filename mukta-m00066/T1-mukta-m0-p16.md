@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p16-v376
-[unafflictedness](akliṣṭatā) [plumpness](puṣṭatā) [and](ca) [chariot+wheel-rim+similarity](rathanemisamānatā)
+[unblemishedness](akliṣṭatā) [plumpness](puṣṭatā) [and](ca) [chariot+wheel+similarity](ratha+nemi+samānatā)
 
 ## mukta-m0-p16-v377
-[serpent+head+similarity](phaṇiśīrṣasamānatvaṃ) [clear](prasanna) [+fluidity](dravatā) [likewise](tathā)
+[serpent+head+similarity](phaṇi+śīrṣa+samānatvaṃ) [clear+fluidity](prasanna+dravatā) [likewise](tathā) [and](ca)
 
 ## mukta-m0-p16-v378
-[all+marks](sarvalakṣaṇa) [endowedness](yuktatvaṃ) [bad+marks](kulakṣaṇa) [devoidness](vihīnatā)
+[all+marks](sarva+lakṣaṇa) [endowedness](yuktatvaṃ) [bad+marks](ku+lakṣaṇa) [devoidness](vihīnatā)
 
 ## mukta-m0-p16-v379
-[of-consecration](saṃskārasya) [by-greatness+indeed](mahimneva) [shine](bhāsaṃte) [those](te) [qualities](guṇāḥ) [O-beloved](priye)
+[of-consecration](saṃskārasya) [by-greatness-indeed](mahimneva) [shine](bhāsaṃte) [those](te) [qualities](guṇāḥ) [O-beloved](priye)
 
 ## mukta-m0-p16-v380
-[consecration](saṃskāro) [+also](pi) [all](samastāni) [things](vastūni) [should-establish](nyāvaset) [O-beloved](priye)
+[consecration+also](saṃskāro+pi) [all](samastāni) [objects+should-establish+O-beloved](vastūni+nyāvaset+priye)
 
 ## mukta-m0-p16-v381
-[all+good-fortune](sarvasaubhāgya) [+producing](janakaṃ) [all+siddhi](sarvasiddhi) [+great+abode](mahāpadaṃ)
+[all+good-fortune](sarva+saubhāgya) [producing](janakaṃ) [all+accomplishments](sarva+siddhi) [great+abode](mahā+padaṃ)
 
 ## mukta-m0-p16-v382
-[bliss](ānaṃda) [of-Bhairava+worship+instrument](bhairavasyārcāsādhanaṃ) [universe](viśva) [+enchanting](mohanam)
+[bliss](ānanda) [of-Bhairava+worship](bhairavasya+rcā) [instrument](sādhanaṃ) [universe+enchanting](viśva+mohanam)
 
 ## mukta-m0-p16-v383
-[very+beautiful](suśobha) [+giving+sequence+devourer](dakramagrāsī) [all+calamities](samastāpanni) [+destroying](kṛṃtanam)
+[well+beauty+giving](su+śobha+da) [sequence+devourer](krama+grāsī) [all+calamities](samasta+āpad) [destroying](nikṛṃtanam)
 
 ## mukta-m0-p16-v384
-[of-mansion](veśma) [+moon+digits](caṃdrakalānāṃ) [and](ca) [of-abode+good-fortune+riches](sadmasaubhāgyasaṃpadām)
+[abode](veśma) [moon+digits-of](caṃdra+kalānāṃ) [and](ca) [dwelling+good-fortune+riches-of](sadma+saubhāgya+saṃpadām)
 
 ## mukta-m0-p16-v385
-[all+disease](samastaroga) [+producing](janakaṃ) [of-misfortune](daurbhāgyasya) [+promoter](pravartakam)
+[all+diseases](samasta+roga) [producing](janakaṃ) [of-misfortune](daurbhāgyasya) [instigator](pravartakam)
 
 ## mukta-m0-p16-v386
-[people+outcry](lokopakrośa) [+producing](janakaṃ) [people+reproach](lokadhikkāra) [+giving](dāyakam)
+[people+censure](loka+upakrośa) [producing](janakaṃ) [people+reproach](loka+dhikkāra) [causing](dāyakam)
 
 ## mukta-m0-p16-v387
-[frothy](phelinaṃ) [spoiled](naṣṭam) [leftover](ucchiṣṭam) [debased](apakṛṣṭaṃ) [smeared](vicarcitam)
+[frothy](phelinaṃ) [spoiled+leftover](naṣṭam+ucchiṣṭam) [debased](apakṛṣṭaṃ) [smeared](vicarcitam)
 
 ## mukta-m0-p16-v388
-[inside](aṃtaḥ) [hard+skin](karkkaśacarma) [+abundant](āḍhyam) [inside+cow-tongue+endowed](aṃtargojihvayānvitam)
+[inside](aṃtaḥ) [rough+skin+abounding](karkkaśa+carma+āḍhyam) [within+cow-tongue+endowed](aṃtar+gojihvayā+nvitam)
 
 ## mukta-m0-p16-v389
-[scabies+itch+abounding](pāmakaṇḍūpracuritaṃ) [most-sinful](pāpiṣṭaṃ) [declared](kathitaṃ) [fluid](dravam)
+[scabies+itch+abounding](pāma+kaṇḍū+pracuritaṃ) [most-sinful](pāpiṣṭaṃ) [declared](kathitaṃ) [fluid](dravam)
 
 ## mukta-m0-p16-v390
-[one's-own](svakīya) [body+indeed](vapure) [indeed](vai) [that](tat) [worship+instrument](pūjāsādhanam) [+is-desired](iṣyate)
+[own](sva+kīya) [body+indeed](vapur+e) [verily](vai) [that](tat) [worship+instrument+is-desired](pūjā+sādhanam+iṣyate)
 
 ## mukta-m0-p16-v391
-[is-present](sannidhatte) [supreme](paraḥ) [directly](sākṣād) [bliss+non-dual](ānaṃdādvaita) [form+bearing](rūpadhṛt)
+[is-present](sannidhatte) [supreme](paraḥ) [directly](sākṣād) [bliss+non-dual+form+bearing](ānaṃda+advaita+rūpa+dhṛt)
 
 ## mukta-m0-p16-v392
-[of-messenger-woman](dūtī) [of-mouth](mukhasya) [consecration](saṃskāraḥ) [is-told](kathyate) [listen+O-beautiful-one](śṛṇusaṃdari)
+[messenger+mouth-of](dūtī+mukhasya) [consecration](saṃskāraḥ) [is-told](kathyate) [listen+O-beautiful-one](śṛṇu+saṃdari)
 
 ## mukta-m0-p16-v393
-[stimulation](uttejanaṃ) [and](ca) [with-instrument](śastreṇa) [purification](nirmalīkaraṇaṃ) [again](punaḥ)
+[stimulation](uttejanaṃ) [and](ca) [with-instrument](śastreṇa) [purification+making](nirmalī+karaṇaṃ) [again](punaḥ)
 
 ## mukta-m0-p16-v394
-[from-oil+gargling](tailagaṇḍuṣaṇāt) [radiance](kāṃtir) [of-teeth](daṃtānām) [arises](upajāyate)
+[oil+gargling-from](taila+gaṇḍuṣaṇāt) [luster](kāṃtir) [of-teeth](daṃtānām) [arises](upajāyate)
 
 ## mukta-m0-p16-v395
-[three-pungents](trikaṭu) [three-fruits](triphalā) [+flesh](māṃsi) [jaggery+bark+leaf+filaments](guḍatvakpatrakesaraiḥ)
+[three+pungents](tri+kaṭu) [three+fruits](tri+phalā) [flesh](māṃsi) [jaggery+cinnamon+leaf+filaments-with](guḍa+tvak+patra+kesaraiḥ)
 
 ## mukta-m0-p16-v396
-[having-made](kṛtvā) [seed](akṣa) [similar](sadṛśān) [balls](piṇḍān) [that](taṃ) [before](pūrvaṃ) [messenger-woman](dūtikā) [should-swallow](gilet)
+[having-made](kṛtvā) [berry+similar](akṣa+sadṛśān) [balls](piṇḍān) [that](taṃ) [previously](pūrvaṃ) [messenger+should-swallow](dūtikā+gilet)
 
 ## mukta-m0-p16-v397
-[by-impurity+indeed](malenaiva) [+water](pa) [of-created](sṛṣṭānāṃ) [of-all](sarveṣāṃ) [pacification](śamanaṃ) [should-be](bhavet)
+[by-impurity+indeed+water](malena+iva+āpa) [created-of](sṛṣṭānāṃ) [of-all](sarveṣāṃ) [pacification](śamanaṃ) [should-be](bhavet)
 
 ## mukta-m0-p16-v398
-[should-be-rubbed](mardaniyaṃ) [with-effort](prayatnena) [pill](guṭikā) [+should-make](kārayed) [the-wise](budhaḥ)
+[should-be-kneaded](mardaniyaṃ) [with-effort](prayatnena) [pill](guṭikā) [should-make+wise-one](kārayed+budhaḥ)
 
 ## mukta-m0-p16-v399
-[foul-smelling+mind](pūtikāmati) [fragrance](saurabhya) [rice+mouth](śālivaktraṃ) [should-make](prakalpayet)
+[foul+desire+very](pūti+kāma+ti) [fragrant](saurabhya) [rice+mouth](śāli+vaktraṃ) [should-make](prakalpayet)
 
 ## mukta-m0-p16-v400
-[thus](itthaṃ) [body+consecration](śarīrasaṃskāro) [external+internal](bāhyābhyaṃtara) [declared](īritaḥ)
+[thus](itthaṃ) [body+consecration](śarīra+saṃskāraḥ) [external+internal](bāhya+ābhyaṃtara) [declared](īritaḥ)
