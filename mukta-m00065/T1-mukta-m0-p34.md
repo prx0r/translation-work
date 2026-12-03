@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p34-v826
-[hara](haraś) [and](ca) [many+formed](bahurūpaś) [and](ca) [three+eyed](tryambakaś) [and](ca) [lord-of-gods](sureśvaraḥ)
+[śiva-and](haraśca) [many-formed-and](bahurūpaśca) [three-eyed-and](tryambakaśca) [lord-of-gods](sureśvaraḥ)
 
 ## mukta-m0-p34-v827
-[sadyas](sadyaḥ) [beginning-with+born](prabhṛtijau) [two](dvau) [two](dvau) [similarly](tadvat) [wall+lotus+joined](kuḍyabjasaṃyutāḥ)
+[sadyas](sadyaḥ) [beginning-with-born](prabhṛti+jau) [two](dvau) [two](dvau) [similarly](tadvat) [wall-lotus-united](kuḍya+abja+saṃyutāḥ)
 
 ## mukta-m0-p34-v828
-[bull+standing](vṛṣasthā) [boon+giving](varadāḥ) [water-pot+trident+lotus](kuṇḍīśūlapaṅkaja) [+hands](+pāṇayaḥ)
+[bull-standing](vṛṣa+sthāḥ) [boon-giving](vara+dāḥ) [water-pot](kuṇḍī) [trident-lotus-handed](śūla+paṅkaja+pāṇayaḥ)
 
 ## mukta-m0-p34-v829
-[conch+discus+bearing](śaṅkhacakrabhṛtaṃ) [on-left](vāme) [on-rest](śeṣe) [peace+mace+bearing](śāntigadābhṛtam)
+[conch-disc-bearing](śaṅkha+cakra+bhṛtaṃ) [on-left](vāme) [on-rest](śeṣe) [peace-mace-bearing](śānti+gadā+bhṛtam)
 
 ## mukta-m0-p34-v830
-[śrīvatsa+kaustubha](śrīvatsakaustubha) [+chested](+uraskaṃ) [stout+limbed](pīnāṅgaṃ) [broad+chested](pṛthuvakṣasam)
+[śrīvatsa-kaustubha-chested](śrīvatsakaustubhoraskaṃ) [stout-limbed](pīnāṅgaṃ) [broad](pṛthu) [chested](vakṣasam)
 
 ## mukta-m0-p34-v831
-[cheerful+faced](prasannavadanaṃ) [gentle](saumyaṃ) [all+ornament](sarvābharaṇa) [+adorned](+bhūṣitam)
+[serene](prasanna) [faced](vadanaṃ) [gentle](saumyaṃ) [all-ornament-adorned](sarva+ābharaṇa+bhūṣitam)
 
 ## mukta-m0-p34-v832
-[conch+discus+holders](śaṅkhacakradhare) [should-be-made](kārye) [his+gentle+fiery](tatsaumyāgneya) [+sides-at](+pārśvataḥ)
+[conch-disc-holding](śaṅkha+cakra+dhare) [should-be-made](kārye) [their](tat) [northern-southern-sides](saumya+āgneya+pārśvataḥ)
 
 ## mukta-m0-p34-v833
-[on-left](vāme) [fearlessness+giving]('bhayapradaṃ) [on-rest](śeṣe) [conch+handed](śaṅkhahastaṃ) [two+armed](dvibhāhukam)
+[on-left](vāme') [fearlessness-giving](abhayapradaṃ) [on-rest](śeṣe) [conch-handed](śaṅkha+hastaṃ) [two-armed](dvi+bāhukam)
 
 ## mukta-m0-p34-v834
-[angry](kruddha) [raised+hand](udyatahastaś) [and](ca) [temple+standing](prāsādasthaḥ) [always](sadā) [considered](mataḥ)
+[angry](kruddhaḥ) [raised-hand-and](udyata+hastaśca) [temple-standing](prāsāda+sthaḥ) [always](sadā) [considered](mataḥ)
 
 ## mukta-m0-p34-v835
-[bitten+lip+fold](sandaṣṭauṣṭhapuṭaḥ) [angry](kruddho) [Viṣṇu](viṣṇur) [eight+armed](aṣṭabhujo) [considered](mataḥ)
+[bitten-lip-fold](sandaṣṭa+oṣṭha+puṭaḥ) [angry](kruddhaḥ) [viṣṇu](viṣṇuḥ) [eight-armed](aṣṭa+bhujaḥ) [considered](mataḥ)
 
 ## mukta-m0-p34-v836
-[discus](cakraṃ) [bow](cāpaṃ) [and](ca) [shield](kheṭaṃ) [and](ca) [conch](śaṅkhaṃ) [left+hand-in](vāmakare) [likewise](tathā)
+[discus](cakraṃ) [and](ca) [bow](cāpaṃ) [and](ca) [shield](khetaṃ) [and](ca) [conch](śaṅkhaṃ) [in-left-hand](vāma+kare) [likewise](tathā)
 
 ## mukta-m0-p34-v837
-[one+faced](ekāsyaś) [four+faced](caturāsyaś) [and](ca) [three+faced](trimukho) [or](vā) [by-me](maye) [considered](mate)
+[one-faced-and](eka+āsyaśca) [four-faced-and](catur+āsyaśca) [three-faced](tri+mukhaḥ) [or](vā) [by-me](maye) [considered](mate)
 
 ## mukta-m0-p34-v838
-[its+third-part+width](tattryaṃśavistaraṃ) [and](ca) [indeed](eva) [tail](puccho) [below]('dhaṃ) [seven+parts-by](saptabhāgaśaḥ)
+[its-third-part-width](tat+tri+aṃśa+vistaraṃ) [and-indeed](ca+eva) [tail-below](puccho'dhaṃ) [in-seven-parts](sapta+bhāgaśaḥ)
 
 ## mukta-m0-p34-v839
-[two-hands](hastau) [lap+near+standing](kroḍasamīpasthau) [two-feet](pādau) [belly+sides-at](jaṭharapārśvataḥ)
+[two-hands](hastau) [snout-near-situated](kroḍa+samīpa+sthau) [two-feet](pādau) [belly-sides-at](jaṭhara+pārśvataḥ)
 
 ## mukta-m0-p34-v840
-[half+finger](ardhāṅgulaṃ) [indeed](tu) [its+eye](tannetraṃ) [two+with-half+one+half+part-from](dvisārdhaikārdhabhāgataḥ)
+[half-finger](ardha+aṅgulaṃ) [indeed](tu) [its-eye](tat+netraṃ) [two-and-half-one-half-part](dvi+sārdha+eka+ardha+bhāgataḥ)
 
 ## mukta-m0-p34-v841
-[rest](śeṣaṃ) [rohita-fish+like](rohitavat) [one-should-make](kuryān) [fish+form+bearing](matsyarūpadhare) [lord-in](vibhau)
+[rest](śeṣaṃ) [like-rohita-fish](rohita+vat) [one-should-make](kuryāt) [fish-form-bearing](matsya+rūpa+dhare) [lord](vibhau)
 
 ## mukta-m0-p34-v842
-[its+two+part+from-middle](taddvyaṃśamadhyato) [round](vṛttaṃ) [digit+less](kalāhīnaṃ) [indeed](tu) [on-sides](pārśvayoḥ)
+[its-two-part-middle](tat+dvi+aṃśa+madhyataḥ) [round](vṛttaṃ) [digit-less](kalā+hīnaṃ) [indeed](tu) [on-sides](pārśvayoḥ)
 
 ## mukta-m0-p34-v843
-[two+times](dviguṇaṃ) [from-foot](pādato) [from-length](dairghyād) [neck](grīvāṃ) [head+joined](mastakasaṃyutām)
+[twice](dvi+guṇaṃ) [from-foot](pādataḥ) [from-length](dairghyāt) [neck](grīvāṃ) [head-joined](mastaka+saṃyutām)
 
 ## mukta-m0-p34-v844
-[nose+eye+nail+ear+etc](nāsākṣinakhakarṇādi) [having-known](jñātvā) [tortoise](kūrmaṃ) [one-should-fashion](vivartayet)
+[nose-eye-nail-ear-etc](nāsā+akṣi+nakha+karṇa+ādi) [having-known](jñātvā) [tortoise](kūrmaṃ) [one-should-fashion](vivartayet)
 
 ## mukta-m0-p34-v845
-[two-jaws](hanū) [its+face+part-in](tadvaktrabhāge) [and](ca) [in-length](dairghyāt) [seven+fingers](saptāṅgulau) [considered](matau)
+[two-jaws](hanū) [its-mouth-part](tat+vaktra+bhāge) [and](ca) [in-length](dairghyāt) [seven-fingers](sapta+aṅgulau) [considered](matau)
 
 ## mukta-m0-p34-v846
-[two-tusks](daṃṣṭre) [and](ca) [three+fingers](tryaṅgule) [in-face](vaktre) [white+sage+bud+resembling](sitarṣikalikopame)
+[two-tusks](daṃṣṭre) [and](ca) [three-fingers](tri+aṅgule) [in-mouth](vaktre) [white-ṛṣi-bud-resembling](sita+ṛṣi+kalikā+upame)
 
 ## mukta-m0-p34-v847
-[prior+measure+etc](prāṅmānādy) [+devoid](+avahīnaṃ) [indeed](tu) [discus+reddish+eyed](cakragāruṇalocanam)
+[prior-measure-etc.](prāk+māna+ādi) [devoid](avahīnaṃ) [indeed](tu) [discus-garuḍa-eyed](cakra+gāruṇa+locanam)
 
 ## mukta-m0-p34-v848
-[mace+discus+lotus+conch](gadācakrābjaśaṅkhā) [+endowed](+ḍhyam) [ālīḍha+posture-in](ālīḍhakaraṇe) [standing](sthitam)
+[mace-discus-lotus-conch](gadā+cakra+abja+śaṅkha) [endowed](āḍhyam) [ālīḍha-posture](ālīḍha+karaṇe) [standing](sthitam)
 
 ## mukta-m0-p34-v849
-[thus](evaṃ) [boar+form](varāharūpaṃ) [should-be](syād) [forest+garland+adorned](vanamālāvibhūṣitam)
+[thus](evaṃ) [boar-form](varāha+rūpaṃ) [should-be](syāt) [forest-garland-adorned](vana+mālā+vibhūṣitam)
 
 ## mukta-m0-p34-v850
-[man+limbed](narāṅgaṃ) [lion+faced](siṃhavaktraṃ) [and](ca) [round+eyed](vṛttākṣaṃ) [frown+endowed](bhrukuṭīyutam)
+[human-bodied](nara+aṅgaṃ) [lion-faced](siṃha+vaktraṃ) [and](ca) [round-eyed](vṛtta+akṣaṃ) [frown-endowed](bhrukuṭī+yutam)
