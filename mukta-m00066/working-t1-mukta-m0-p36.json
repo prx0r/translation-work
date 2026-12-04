@@ -41,7 +41,7 @@
 },
 {
 "surface": "svastiliṃgāya",
-"quick_gloss": "well-being+liṅga-for"
+"quick_gloss": "auspicious+liṅga-to"
 },
 {
 "surface": "śaṃbhave",
@@ -57,8 +57,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śivārpaṇamidaṃ",
-"quick_gloss": "to-Śiva+offering+this"
+"surface": "śivārpaṇam",
+"quick_gloss": "to-Śiva+offering"
+},
+{
+"surface": "idaṃ",
+"quick_gloss": "this"
 },
 {
 "surface": "bhūyāt",
@@ -66,7 +70,7 @@
 },
 {
 "surface": "punarastu",
-"quick_gloss": "again+may-it-be"
+"quick_gloss": "again+may-be"
 },
 {
 "surface": "śivārpaṇam",
@@ -137,7 +141,7 @@
 "tokens": [
 {
 "surface": "evamādiguṇā",
-"quick_gloss": "thus+beginning+quality"
+"quick_gloss": "thus+beginning+qualities"
 },
 {
 "surface": "dūtyāḥ",
@@ -262,7 +266,7 @@
 "tokens": [
 {
 "surface": "svayaṃtadavaśiṣṭaṃ",
-"quick_gloss": "by-oneself+that+remaining"
+"quick_gloss": "by-oneself+that+leftover"
 },
 {
 "surface": "ca",
@@ -278,7 +282,7 @@
 },
 {
 "surface": "bharānataḥ",
-"quick_gloss": "weight+bent-with"
+"quick_gloss": "weight+bent"
 }
 ]
 },
@@ -299,11 +303,15 @@
 },
 {
 "surface": "naṃdadevasya",
-"quick_gloss": "Ānanda+deva-of"
+"quick_gloss": "of-Ānanda+deva"
 },
 {
-"surface": "śataśovāsahasraśaḥ",
-"quick_gloss": "hundreds+by+or+thousands+by"
+"surface": "śataśo",
+"quick_gloss": "hundreds"
+},
+{
+"surface": "vāsahasraśaḥ",
+"quick_gloss": "or+thousands"
 }
 ]
 },
@@ -316,7 +324,7 @@
 "tokens": [
 {
 "surface": "ayuktayaṃtraḥ",
-"quick_gloss": "improper+method-one"
+"quick_gloss": "unprepared+instrument"
 },
 {
 "surface": "prajaped",
@@ -428,7 +436,7 @@
 },
 {
 "surface": "pronnatā",
-"quick_gloss": "elevated"
+"quick_gloss": "raised"
 },
 {
 "surface": "caṃdracaṃdrikā",
@@ -457,7 +465,7 @@
 },
 {
 "surface": "gatā",
-"quick_gloss": "gone-to"
+"quick_gloss": "gone"
 }
 ]
 },
@@ -482,7 +490,7 @@
 },
 {
 "surface": "cuṃbanaiḥ",
-"quick_gloss": "kisses-by"
+"quick_gloss": "by-kisses"
 }
 ]
 },
@@ -495,19 +503,19 @@
 "tokens": [
 {
 "surface": "nābhaucapeṭa",
-"quick_gloss": "navel-on+slap"
+"quick_gloss": "navel+on+slap"
 },
 {
 "surface": "patanair",
-"quick_gloss": "falls-by"
+"quick_gloss": "by-falls"
 },
 {
 "surface": "nitaṃbe",
-"quick_gloss": "buttock-on"
+"quick_gloss": "on-buttock"
 },
 {
 "surface": "hastamardanaiḥ",
-"quick_gloss": "hand+rubblings-by"
+"quick_gloss": "hand+rubblings"
 }
 ]
 },
@@ -544,20 +552,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "paiṣṭimadya",
-"quick_gloss": "flour+liquor"
+"surface": "paiṣṭi",
+"quick_gloss": "flour"
 },
 {
-"surface": "samāmodaṃ",
-"quick_gloss": "equal+fragrance"
+"surface": "madyasamāmodaṃ",
+"quick_gloss": "liquor+equal+fragrance"
 },
 {
-"surface": "bāṇapuṣpo",
-"quick_gloss": "bāṇa+flower"
-},
-{
-"surface": "lbaṇadyuti",
-"quick_gloss": "intense+splendor"
+"surface": "bāṇapuṣpolbaṇadyuti",
+"quick_gloss": "Bāṇa+flower+intense+splendor"
 }
 ]
 },
@@ -577,11 +581,11 @@
 "quick_gloss": "producing"
 },
 {
-"surface": "sarvaiśvaryā",
+"surface": "sarvaiśvarya",
 "quick_gloss": "all+sovereignty"
 },
 {
-"surface": "khyavāṅmayam",
+"surface": "ākhyavāṅmayam",
 "quick_gloss": "called+consisting-of-speech"
 }
 ]
