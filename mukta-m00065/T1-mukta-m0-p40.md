@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p40-v976
-[secondary](gauṇaḥ) [in+field](kṣetre) [or](’thavā) [six+arm+one+faced](ṣaḍdor+ekavaktraḥ) [is-praised](praśasyate)
+[secondary](gauṇaḥ) [in-field](kṣetre) [or](athavā) [six-armed](ṣaḍ+doḥ) [one-faced](eka+vaktraḥ) [is-praised](praśasyate)
 
 ## mukta-m0-p40-v977
-[in+order](yathākramaṃ) [always](sadā) [with+six](ṣaḍbhir) [right+left+hands](dakṣiṇottarapāṇibhiḥ)
+[in-due-order](yathākramaṃ) [always](sadā) [with-six](ṣaḍbhiḥ) [with-right-and-left-hands](dakṣiṇa+uttara+pāṇibhiḥ)
 
 ## mukta-m0-p40-v978
-[holding](bibhrac) [spear](chaktiṃ) [in+hand](kare) [right](yāmye) [copper+crest](tāmracūḍaṃ) [likewise](tathā) [in+other](itare)
+[holding-spear](bibhrac+chaktiṃ) [in-hand](kare) [right](yāmye) [copper-crested-cock](tāmra+cūḍaṃ) [likewise](tathā) [in-other](itare)
 
 ## mukta-m0-p40-v979
-[peacock+mounted](śikhyārūḍhas) [but](tu) [śārva](śārvo) [this](’yaṃ) [all+ornament+adorned](sarvālaṅkārabhaṣitaḥ)
+[peacock-mounted-and](śikhi+ārūḍhaḥ+tu) [belonging-to-śiva](śārvaḥ) [this](ayaṃ) [adorned-with-all-ornaments](sarva+alaṅkāra+bhaṣitaḥ)
 
 ## mukta-m0-p40-v980
-[stone+gold+etc+metals](śilāhemādilohair) [or](vā) [bull](vṛṣaṃ) [one-should-make](kuryād) [as+desired](yathepsitam)
+[with-stone-gold-and-other-metals](śilā+hema+ādi+lohaiḥ) [or](vā) [bull](vṛṣaṃ) [one-should-make](kuryāt) [as-desired](yathā+īpsitam)
 
 ## mukta-m0-p40-v981
-[in+common](sādhāraṇeṣu) [in+liṅgas](liṅgeṣu) [by+context](prastāvād) [prescribed](vihito) [bull](vṛṣaḥ)
+[in-common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [by-context](prastāvāt) [prescribed](vihitaḥ) [bull](vṛṣaḥ)
 
 ## mukta-m0-p40-v982
-[liṅga+third+less](liṅgatryaṃśojhitaḥ) [to-be-made](kāryas) [that+double+length+body](taddvirāyativigrahaḥ)
+[devoid-of-liṅga-third](liṅga+tryaṃśa+ujhitaḥ) [should-be-made](kāryaḥ) [having-body-twice-that-length](tat+dvi+rāyati+vigrahaḥ)
 
 ## mukta-m0-p40-v983
-[auspicious+opened+eye+marked](śubhonmolitadṛglakṣma) [liṅga+top+headed](liṅgamastakamastakaḥ)
+[with-beautiful-opened-eye-marks](śubha+unmolita+dṛg+lakṣma) [having-head-at-liṅga-head](liṅga+mastaka+mastakaḥ)
 
 ## mukta-m0-p40-v984
-[from+length](dairghyāc) [eighty-four](caturaśotyaśāś) [and+aṅgula](cāṅgulaṃ) [by+that](tena) [calculation](kalpanam)
+[from-length](dairghyāt) [eighty-four](caturaśa+utyaśāḥ) [aṅgula](cāṅgulaṃ) [by-that](tena) [calculation](kalpanam)
 
 ## mukta-m0-p40-v985
-[eight+eye+width](aṣṭanetrapṛthutvaṃ) [should-be](syāt) [in+height](proccais) [that+face+length](tadvaktradīrghatā)
+[eight-eye-width](aṣṭa+netra+pṛthutvaṃ) [should-be](syāt) [in-height](proccaiḥ) [its-face-length](tat+vaktra+dīrghatā)
 
 ## mukta-m0-p40-v986
-[string+part](tantribhāgaṃ) [but](tu) [pupil](tārā) [should-be](syāj) [light](jyotis) [that+fifth+part](tatpañcamāṃśataḥ)
+[third-part](tantri+bhāgaṃ) [but](tu) [width](tārā) [should-be](syāt) [light](jyotiḥ) [from-its-fifth-part](tat+pañcama+aṃśataḥ)
 
 ## mukta-m0-p40-v987
-[nose+aṅgula+measure+round](nāsāṅgulapramāvṛttā) [two+eye](dvinetraṃ) [nostril+interval](śuṣirāntaram)
+[nose-aṅgula-measure-round](nāsā+aṅgula+pramā+vṛttā) [two-eye](dvi+netraṃ) [nostril-interval](śuṣira+antaram)
 
 ## mukta-m0-p40-v988
-[five+eye](pañcanetraṃ) [but](tu) [width](vistāraṃ) [that+above](tadūrdhva) [but](tu) [increases](vivardhate)
+[five-eye](pañca+netraṃ) [but](tu) [width](vistāraṃ) [above-that](tat+ūrdhva) [but](tu) [it-increases](vivardhate)
 
 ## mukta-m0-p40-v989
-[four+eye](caturnetro) [on+both](bhayoḥ) [sides](pārśve) [face+measure](vaktramānaṃ) [but](tu) [from+joint](sandhitaḥ)
+[four-eye-on-both-sides](catur+netra+ubhayoḥ) [on-sides](pārśve) [face-measure](vaktra+mānaṃ) [but](tu) [from-joint](sandhitaḥ)
 
 ## mukta-m0-p40-v990
-[its+root](tanmūle) [seven+width](saptavistāraṃ) [ear+root+endowed](karṇamūlasamanvitam)
+[at-its-base](tat+mūle) [seven-width](sapta+vistāraṃ) [endowed-with-ear-root](karṇa+mūla+samanvitam)
 
 ## mukta-m0-p40-v991
-[aṅgula+half+equal](aṅgulārdhasamaṃ) [as+far+as](yāvan) [root](mūlaṃ) [fivefold+round](pañcakavartulam)
+[equal-to-half-aṅgula](aṅgula+ardha+samaṃ) [as-far-as](yāvat) [base](mūlaṃ) [fivefold-round](pañcaka+vartulam)
 
 ## mukta-m0-p40-v992
-[from+ear+root](karṇamūlāt) [but](tu) [nose+half](nāsārdhaṃ) [by+string+reduction](sūtrahāsān) [one-should-draw](nayet) [equal](samam)
+[from-ear-root](karṇa+mūlāt) [but](tu) [half-nose](nāsa+ardhaṃ) [by-string-smile](sūtra+hāsāt) [one-should-bring-equal](nayet+samam)
 
 ## mukta-m0-p40-v993
-[conch+root](śaṅkhamūla) [two+eye](dvinetraṃ) [should-be](syād) [as](yathā) [at+tip](agre) [eye+quarter](netrapādakam)
+[conch-base](śaṅkha+mūla) [two-eye](dvi+netraṃ) [should-be](syāt) [as](yathā) [at-front](agre) [quarter-eye](netra+pādakam)
 
 ## mukta-m0-p40-v994
-[side+ball](pārśvapiṇḍī) [two+eye+half](dvinetrārdhaṃ) [six+eye+front+depression](ṣaḍnetrāgrāvaṭuḥ) [remembered](smṛtaḥ)
+[side-ball](pārśva+piṇḍī) [half-two-eye](dvi+netra+ardhaṃ) [six-eye-front-depression](ṣaḍ+netra+agra+avaṭuḥ) [is-remembered](smṛtaḥ)
 
 ## mukta-m0-p40-v995
-[two+eye+height](dvinetrocchrayator) [above](dhvaṃ) [should-be](syād) [round](vṛttam) [above](ūrdhvaṃ) [as](yathā) [may-be](bhavet)
+[at-two-eye-height](dvi+netra+ucchrayataḥ) [above](ūrdhvaṃ) [should-be](syāt) [round](vṛttam) [above](ūrdhvaṃ) [as](yathā) [it-may-be](bhavet)
 
 ## mukta-m0-p40-v996
-[joint](sandhir) [eye+more](netrādhikaḥ) [declared](proktaś) [four+eye+lower-leg](caturnetropajaṅghikā)
+[joint](sandhiḥ) [exceeding-by-eye](netra+adhikaḥ) [is-declared](proktaḥ) [four-eye-upper-leg](catur+netra+upajaṅghikā)
 
 ## mukta-m0-p40-v997
-[ankle+half](gulphārdhaṃ) [hoof+one+eye](khurikānetraṃ) [of+foot](pādasyāt) [by+measure](parimāṇataḥ)
+[half-ankle](gulpha+ardhaṃ) [hoof-one-eye](khurikā+netraṃ) [of-foot](pādasya) [thus](āt) [in-measure](parimāṇataḥ)
 
 ## mukta-m0-p40-v998
-[fourteen+beginning](caturdaśādi) [that+statement](tadvaca) [three+less](trihīne) [and](co) [lower-leg](pajaṅghrikā)
+[beginning-with-fourteen](caturdaśa+ādi) [that-word](tat+vaca) [in-less-by-three](tri+hīne) [and](ca) [upper-leg](upajaṅghrikā)
 
 ## mukta-m0-p40-v999
-[six+eye+end](ṣaḍnetrāntas) [thus](tathā) [to-be-known](jñeyā) [from+that](tasmāt) [should-be](syāt) [tail+extension](pucchasantatiḥ)
+[ending-at-six-eyes](ṣaḍ+netra+antaḥ) [thus](tathā) [should-be-known](ājñeyā) [from-that](tasmāt) [should-be](syāt) [tail-extension](puccha+santatiḥ)
 
 ## mukta-m0-p40-v1000
-[palm+three](tālatrayaṃ) [very+long](pradīrghaṃ) [should-be](syāt) [palm+half](tālārdhaṃ) [mane+mass](keśasaṃhatiḥ)
+[three-palms](tāla+trayaṃ) [long](pradīrghaṃ) [should-be](syāt) [half-palm](tāla+ardhaṃ) [mass-of-hair](keśa+saṃhatiḥ)
