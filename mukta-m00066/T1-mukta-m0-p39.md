@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p39-v951
-[kāmeśvarī](kāmeśvarī)+[mantra-acc](manuṃ) [and+indeed](caiva) [five](paṃca)+[vidyā](vidyā)+[mantra-acc](manuṃ) [should-recollect](anusmaret)
+[kāmeśvarī+mantra](kāmeśvarīmanuṃ) [and+indeed](caiva) [five+knowledge+mantra](paṃcavidyāmanu) [should-recollect](smaret)
 
 ## mukta-m0-p39-v952
-[by-this](anena)+[even](api) [and](ca) [by-yoga](yogena) [if](yadi) [she](sā) [not](na) [indeed](hi) [should-flee](vidravet)
+[by-this](anena) [also](api) [and](ca) [by-method](yogena) [if](yadi) [she](sā) [not](na) [indeed](hi) [should-flee](vidravet)
 
 ## mukta-m0-p39-v953
-[one-should-employ](prāyuṃjīta) [by-procedure](vidhānena) [muttering](japann) [nectar](amṛta)+[heroine-acc](nāyikām)
+[one-should-employ](prāyuṃjīta) [by-procedure](vidhānena) [muttering](japan) [nectar+mistress](namṛtanāyikām)
 
 ## mukta-m0-p39-v954
-[ghaṭṭālī](ghaṭṭālī)+[laka-inst](lakayā) [o-mother-voc](mātaḥ) [should-agitate](kṣobhayen)+[madana](madana)+[abode-acc](ālayam)
+[by-ghaṭṭālī+play](ghaṭṭālīlakayā) [o-mother](mātaḥ) [one-should-agitate](kṣobhayet) [love+abode](madanālayam)
 
 ## mukta-m0-p39-v955
-[by-that](tena) [flows](dratyatī)+[swiftly](cīra) [fluid](dravā)+[moon](caṃdra)+[digit](kalā)+[channel](sirā)
+[by-that](tena) [flows](dratyatī) [quickly](cīra) [flowing+moon+digit+channel](dravācaṃdrakalāsirā)
 
 ## mukta-m0-p39-v956
-[very](ati)+[secret](gupta)+[great](mahā)+[vidyā](vidyā)+[own-form-nom](svarūpāḥ) [mountain](śaila)+[daughter-nom](naṃdinī)
+[very+secret](atigupta) [great+knowledge](mahāvidyā) [own+form](svarūpāḥ) [mountain+daughter](śailanaṃdinī)
 
 ## mukta-m0-p39-v957
-[if](yadi) [true](satyaṃ) [world](jagad)+[creator-nom](dhātā) [five](paṃca)+[acts](kṛtya)+[holder-nom](dharaḥ) [śiva-nom](śivaḥ)
+[if](yadi) [true](satyaṃ) [world+creator](jagaddhātā) [five+acts+holder](paṃcakṛtyadharaḥ) [śiva](śivaḥ)
 
 ## mukta-m0-p39-v958
-[if](yadi) [true](satyaṃ) [of-all-gen](samastānāṃ) [of-śāstras-gen](śāstrāṇāṃ) [goal-nom](gatir)+[self](ātma)+[seer-nom](dṛk)
+[if](yadi) [true](satyaṃ) [of-all](samastānāṃ) [of-scriptures](śāstrāṇāṃ) [goal+self+seeing](gatirātmadṛk)
 
 ## mukta-m0-p39-v959
-[if](yadi) [true](satyaṃ) [rati-nom](ratiḥ) [kāma-nom](kāmo) [conquer-dual](vijayete)+[by-you](tvayā) [world-acc](jagat)
+[if](yadi) [true](satyaṃ) [rati](ratiḥ) [kāma](kāmo) [conquer](vijayete) [by-you](tvayā) [world](jagat)
 
 ## mukta-m0-p39-v960
-[if](yadi) [true](satyaṃ) [body](deha)+[bearers-gen](bhājāṃ) [of-all-gen](sarveṣāṃ) [happiness](sukha)+[giver-nom](daḥ)+[smara-nom](smaraḥ)
+[if](yadi) [true](satyaṃ) [of-body+bearers](dehabhājāṃ) [of-all](sarveṣāṃ) [pleasure+giver+smara](sukhadaḥsmaraḥ)
 
 ## mukta-m0-p39-v961
-[if](yadi) [true](satyaṃ) [good-giving-ness-nom](sudātvaṃ) [and](ca) [supreme](paramā)+[bliss](naṃda) [giver-voc](dāyake)
+[if](yadi) [true](satyaṃ) [good+giver-ness](sudātvaṃ) [and](ca) [supreme+bliss](paramānaṃda) [giver](dāyake)
 
 ## mukta-m0-p39-v962
-[if](yadi) [true](satyaṃ) [all](sarva)+[worshipped-nom](pūjyā) [throne](siṃhāsana) [great-goddess-voc](maheśvarī)
+[if](yadi) [true](satyaṃ) [all+worshipped](sarvapūjyā) [throne](siṃhāsana) [great+goddess](maheśvarī)
 
 ## mukta-m0-p39-v963
-[if](yadi) [true](satyaṃ) [guru-gen](guror)+[command-nom](ājñā) [everywhere-unfailing-arising-inst](sarvatrāskhalitodayā)
+[if](yadi) [true](satyaṃ) [guru+command](gurorājñā) [everywhere+unfailing+rise](sarvatrāskhalitodayā)
 
 ## mukta-m0-p39-v964
-[thus](ity)+[eight](aṣṭa)+[verse](kārikā)+[recitation](pāṭha) [immediately-after-acc](samanaṃtaram)+[indeed](eva) [she-nom](sā)
+[thus](iti) [eight+verse+recitation](aṣṭakārikāpāṭha) [immediately+after+indeed](samanaṃtarameva) [she](sā)
 
 ## mukta-m0-p39-v965
-[by-that](tenā)+[nectar-inst](mṛtena) [by-pure-inst](śuddhena) [by-cool-inst](śītalena) [by-very-light-inst](laghīyasā)
+[by-that+nectar](tenāmṛtena) [by-pure](śuddhena) [by-cool](śītalena) [by-very-light](laghīyasā)
 
 ## mukta-m0-p39-v966
-[gaṅgā](gaṃgo)+[water](daka)+[form-inst](svarūpeṇa) [one-should-satisfy](tarpayel)+[liṅga](liṃga)+[fire-acc](pāvakam)
+[gaṅgā+water](gaṃgodaka) [form+by](svarūpeṇa) [should-satisfy](tarpayet) [liṅga+fire](liṃgapāvakam)
 
 ## mukta-m0-p39-v967
-[this-nom](idaṃ) [sacrifice](yajña) [offering](pradānāṃ)+[limb-nom](gam)+[this-nom](īyaṃ) [liberation](kaivalya)+[path-nom](paddhatiḥ)
+[this](idaṃ) [sacrifice+offering+limb](yajñapradānāṃgam) [this](īyaṃ) [liberation+path](kaivalyapaddhatiḥ)
 
 ## mukta-m0-p39-v968
-[self](ātma)+[knowledge](vidyā)+[fruit-nom](phalaṃ) [and](cai)+[this-nom](tad) [self](ātma)+[knowledge](vidyā)+[fruit-nom](phalaṃ) [indeed](tvi)+[this-nom](dam)
+[self+knowledge+fruit](ātmavidyāphalaṃ) [and+this](caitad) [self+knowledge+fruit](ātmavidyāphalaṃ) [indeed+this](tvidam)
 
 ## mukta-m0-p39-v969
-[by-that](tena) [worshipped-nom](saṃpūjitaś)+[and](cā)+[he-nom](sau) [terrible](bhīma)+[ness-acc](tvaṃ) [of-him-gen](tasya) [gives](yacchati)
+[by-that](tena) [worshipped+and](saṃpūjitaśca) [he](asau) [terribleness](bhīmatvaṃ) [to-him](tasya) [gives](yacchati)
 
 ## mukta-m0-p39-v970
-[with-devotion-nom](sabhaktaḥ) [supreme](paramā)+[space](kāśa) [form-nom](rūpo)+[purity-acc](nirmalatāṃ)+[gone-nom](gataḥ)
+[he](sa) [devotee](bhaktaḥ) [supreme+space+form](paramākāśarūpo) [purity+gone](nirmalatāṃgataḥ)
 
 ## mukta-m0-p39-v971
-[earth](bhūmyā)+[beginning-with-nom](di) [all](sarva)+[beings-gen](bhūtānām)+[space](avakāśa) [giver-nom](prada)+[himself-nom](svayam)
+[earth+etc](bhūmyādi) [of-all+beings](sarvabhūtānām) [space+giver](avakāśaprada) [self](svayam)
 
 ## mukta-m0-p39-v972
-[not](na) [by-merits-ins](puṇyairn)+[not](na) [and](ca) [by-sins-ins](pāpaiś)+[and](ca) [not](na) [dharma](dharmā)+[adharma](dharma)+[transgressing-ins](bhaṅgibhiḥ)
+[not](na) [by-merits](puṇyair) [not](nna) [and](ca) [by-sins+and](pāpaiśca) [not](na) [by-dharma+adharma+breaking](dharmādharmabhaṅgibhiḥ)
 
 ## mukta-m0-p39-v973
-[not](nā)+[injury](pakāro)+[and-benefit-ins](pakāraiś)+[and](ca) [not](na) [poverty](dāridrya)+[splendors-ins](vibhūtibhiḥ)
+[not](nā) [by-harm+help+and](pakāropakāraiśca) [not](na) [by-poverty+powers](dāridryavibhūtibhiḥ)
 
 ## mukta-m0-p39-v974
-[not](na) [and](ca) [bondage](baṃdha)+[liberation-abl-dual](vimokṣābhyāṃ) [untouched-nom](aspṛṣṭaś)+[consciousness](cit)+[nectar](sudhā)+[made-of-nom](mayaḥ)
+[not](na) [and](ca) [by-bondage+liberation](baṃdhavimokṣābhyāṃ) [untouched](aspṛṣṭaś) [consciousness+nectar+made](citsudhāmayaḥ)
 
 ## mukta-m0-p39-v975
-[gandharva](gaṃdharva) [city](nagarā)+[form-acc](kāram)+[even](api) [and](cā)+[experiences](nubhavaty)+[hence](ataḥ)
+[gandharva+city+form](gaṃdharvanagarākāram) [even](api) [and](ca) [experiences](anubhavati) [therefore](ataḥ)
