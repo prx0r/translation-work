@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p27-v651
-[striking](tāḍana) [foremost](pramukhaṃ) [action+that](karmataṃ) [cause](hetuṃ) [tell](kathaya) [o-lord](prabho)
+[beating](tāḍana) [beginning-with](pramukhaṃ) [action](karma) [therefore](taṃ) [cause](hetuṃ) [tell](kathaya) [lord](prabho)
 
 ## mukta-m0-p27-v652
-[delusion](mohaṃ) [in-moment](kṣaṇe) [in-moment+by-messengers](kṣaṇe+dūtyā) [they-resort](bhajaṃte) [in-jest+action](narma+karmaṇi)
+[delusion](mohaṃ) [moment](kṣaṇe) [moment](kṣaṇe) [messengers](dūtyā) [resort-to](bhajaṃte) [playful](narma) [action](karmaṇi)
 
 ## mukta-m0-p27-v653
-[therefore+from-laziness](tasmād+alasatāṃ) [having-attained](prāptā) [not](na) [run+indeed](dravaṃti+eva) [female-messengers](dūtikāḥ)
+[therefore](tasmāt) [languor](alasatāṃ) [having-attained](prāptā) [not](na) [flow](dravaṃti) [indeed](eva) [female-messengers](dūtikāḥ)
 
 ## mukta-m0-p27-v654
-[delays](vilaṃbate) [pleasure](ratiṃ) [to-give](dātuṃ) [from-that+delay](tad+vilaṃbāt) [happiness+whence](sukhaṃ+kutaḥ)
+[delays](vilaṃbate) [pleasure](ratiṃ) [to-give](dātuṃ) [therefore](tat) [by-delay](vilaṃbāt) [happiness](sukhaṃ) [whence](kutaḥ)
 
 ## mukta-m0-p27-v655
-[they](tāḥ) [awakened](prabuddhāḥ) [with-great-zeal](samutsāha) [begin](mārabhaṃte) [in-love+sacrifice](rata+adhvare)
+[they](tāḥ) [awakened](prabuddhāḥ) [with-ardor](samutsāha) [undertake](mārabhaṃte) [in-love](rata) [sacrifice](adhvare)
 
 ## mukta-m0-p27-v656
-[messenger+runs](dūtyā+udravati) [often+like-butter](bahuśaḥ+navanītam+iva) [by-fire](agninā)
+[messenger](dūtyā) [flows](udravati) [much](bahuśaḥ) [like-butter](navanītam) [as-if](iva) [by-fire](agninā)
 
 ## mukta-m0-p27-v657
-[dissolution](layam) [meaning+dissolution](artha+layaṃ) [and+also](ca+api) [then](tadā) [union+dissolution](ghaṭṭa+layaṃ) [o-beloved](priye)
+[dissolution](layam) [meaning](artha) [dissolution](layaṃ) [and](ca) [also](api) [then](tadā) [rubbing](ghaṭṭa) [dissolution](layaṃ) [beloved](priye)
 
 ## mukta-m0-p27-v658
-[moved](acaran) [messenger+body](dūtikā+gātram) [bliss+fullness](ānaṃda+mayatāṃ) [should-lead](nayet)
+[moving](acaran) [messenger](dūtikā) [body](gātram) [bliss](ānaṃda) [making](mayatāṃ) [may-lead](nayet)
 
 ## mukta-m0-p27-v659
-[oneself](svayam) [extremely](atyaṃta) [firm+self](dhīra+ātmā) [contemplating](bhāvayan) [linga+key](liṃga+kuṃcikām)
+[oneself](svayam) [extremely](atyaṃta) [firm](dhīra) [self](ātmā) [contemplating](bhāvayan) [linga](liṃga) [key](kuṃcikām)
 
 ## mukta-m0-p27-v660
-[eternal+bliss+full](nitya+ānaṃda+mayaṃ) [principle](tatvaṃ) [world+pervading](jagad+vyāptaṃ) [should-contemplate](viciṃtayat)
+[eternal](nitya) [bliss](ānaṃda) [consisting-of](mayaṃ) [principle](tatvaṃ) [world](jagat) [pervading](vyāptaṃ) [should-contemplate](viciṃtayat)
 
 ## mukta-m0-p27-v661
-[this+indeed](ayam+eva) [great+sacrifice](mahā+yajñas) [austerity+and+this](tapaḥ+ca+idam) [unsurpassed](anuttamam)
+[this](ayam) [indeed](eva) [great](mahā) [sacrifice](yajñaḥ) [austerity](tapaḥ) [and](ca) [this](idam) [unsurpassed](anuttamam)
 
 ## mukta-m0-p27-v662
-[this](idaṃ) [vow](vrataṃ) [great+merit](mahā+puṇyam) [bliss+non-dual+giving](ānaṃda+advaita+dāyakaṃ)
+[this](idaṃ) [vow](vrataṃ) [great](mahā) [merit](puṇyam) [bliss](ānaṃda) [non-duality](advaita) [giving](dāyakaṃ)
 
 ## mukta-m0-p27-v663
-[drop+emission](biṃdu+vikṣaraṇaṃ) [by-name](nāma) [sacrifice+concluding-bath](yajña+avabhṛtha) [is-called](ucyate)
+[drop](biṃdu) [flowing](vikṣaraṇaṃ) [named](nāma) [sacrifice](yajña) [concluding-bath](avabhṛtha) [is-called](ucyate)
 
 ## mukta-m0-p27-v664
-[as](yathā) [as](yathā) [time+length](kāla+dairghyaṃ) [by-firmness+bond](dhairya+baṃdhena) [greater](bhūyasā)
+[as](yathā) [as](yathā) [time](kāla) [length](dairghyaṃ) [firmness](dhairya) [bond](baṃdhena) [abundantly](bhūyasā)
 
 ## mukta-m0-p27-v665
-[fire+in-mouth](agnir+mukhe) [like-mercury](pārada+vat) [not](na) [firmness](dhairyam) [runs-away](anudhāvati)
+[fire](agniḥ) [in-mouth](mukhe) [like-mercury](pārada+vat) [not](na) [firmness](dhairyam) [runs-away](anudhāvati)
 
 ## mukta-m0-p27-v666
-[how](kathaṃ) [becomes](bhavati) [o-caṇḍīśa](caṇḍīśa) [firm](prastabdhaṃ) [semen](śuklam) [in-body](aṃgake)
+[how](kathaṃ) [becomes](bhavati) [O-Caṇḍīśa](caṇḍīśa) [arrested](prastabdhaṃ) [semen](śuklam) [in-body](aṃgake)
 
 ## mukta-m0-p27-v667
-[extremely+wonder+producing](atyaṃta+āścarya+janakaṃ) [if](yadi) [of-semen](śuklasya) [retention](dhāraṇā)
+[extremely](atyaṃta) [wonder](āścarya) [producing](janakaṃ) [if](yadi) [of-semen](śuklasya) [retention](dhāraṇā)
 
 ## mukta-m0-p27-v668
-[not+indeed+by-any+even](na+tu+kena+api) [by-effort](yatnena) [arises](jāyate) [semen+retention](śukla+dhāraṇā)
+[not](na) [by-any](kena) [also](api) [effort](yatnena) [arises](jāyate) [semen](śukla) [retention](dhāraṇā)
 
 ## mukta-m0-p27-v669
-[in-kāma+tantras](kāma+taṃtreṣu) [often](bahuśaḥ) [by-enjoyers+which](bhogibhir+yad) [practiced](anuṣṭhitam)
+[in-desire](kāma) [treatises](taṃtreṣu) [many-times](bahuśaḥ) [by-enjoyers](bhogibhiḥ) [which](yat) [practiced](anuṣṭhitam)
 
 ## mukta-m0-p27-v670
-[that](tad) [I-say](vadāmi) [o-great+fortunate-one](mahā+bhāge) [arresting](staṃbhanaṃ) [of-fluid+treasures](rasa+saṃpadām)
+[that](tat) [I-tell](vadāmi) [O-great-fortunate-one](mahābhāge) [arresting](staṃbhanaṃ) [of-fluids](rasa) [wealth](saṃpadām)
 
 ## mukta-m0-p27-v671
-[is-praised](naṃdavyate) [somehow](katham+api) [mature](prauḍham) [one+essence+by-wise](eka+raso+budhaiḥ)
+[is-praised](naṃdavyate) [somehow](kathamapi) [mature](prauḍham) [one](eka) [essence](rasaḥ) [by-wise](budhaiḥ)
 
 ## mukta-m0-p27-v672
-[all+also](sarve+api) [elements+o-goddess](dhātavo+devī) [own+own+place](sva+sva+sthāne) [made+resort](kṛta+āśrayāḥ)
+[all](sarve) [also](api) [elements](dhātavaḥ) [O-goddess](devī) [in-own](sva+sva) [place](sthāne) [made](kṛta) [resort](āśrayāḥ)
 
 ## mukta-m0-p27-v673
-[in-nāḍī+circles](nāḍī+cakreṣu) [in-all](sarveṣu) [dwelling+also](vasan+api) [fluid+lord](rasa+īśvaraḥ)
+[in-channel](nāḍī) [circles](cakreṣu) [in-all](sarveṣu) [dwelling](vasan) [also](api) [fluid](rasa) [lord](īśvaraḥ)
 
 ## mukta-m0-p27-v674
-[some+say](kecid+vadaṃti) [in-brow+middle](bhrū+madhye) [some+in-heart](kecid+dhṛdi) [others+in-jewel](pare+maṇau)
+[some](kecit) [say](vadaṃti) [in-brow](bhrū) [middle](madhye) [some](kecit) [in-heart](hṛdi) [others](pare) [in-jewel](maṇau)
 
 ## mukta-m0-p27-v675
-[some+on-thigh+surface+o-goddess](decid+ūrvo+sthale+devi) [some+on-hip+border](decij+jaghana+sīmani)
+[some](kecit) [in-dūrvā-grass](dūrvaḥ) [surface](tale) [O-goddess](devi) [some](kecit) [in-hip](jaghana) [border](sīmani)
