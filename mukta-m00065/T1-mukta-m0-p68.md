@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p68-v1676
-[with-these+indeed](ebhistu) [with-five+endowed](paṃcabhiryuktaiḥ) [bath](snānam) [worship+etc+purification](arcādiśodhanam)
+[with-these+but](ebhis+tu) [with-five+joined](paṃcabhir+yuktaiḥ) [bathing](snānam) [worship+etc+purification](arcā+ādi+śodhanam)
 
 ## mukta-m0-p68-v1677
-[īśāna+vaktra](īśānavaktra) [ghora+named](ghorāhva) [guhya+ajāta](guhyājāta) [called+consecrated-by-mantras](ākhyamantritaiḥ)
+[īśāna+face](īśāna+vaktra) [ghora+named](ghora+āhva) [guhya+ajāta](guhya+ajāta) [called+consecrated-by-mantras](ākhya+mantritaiḥ)
 
 ## mukta-m0-p68-v1678
-[bull+horn](vṛṣaśṛṅga) [dug-up](samutkhātāḥ) [fire+abode](pavakāśraya) [born](sambhavāḥ)
+[bull+horn](vṛṣa+śṛṅga) [dug-up](samutkhātāḥ) [fire+abode](pavaka+āśraya) [born](sambhavāḥ)
 
 ## mukta-m0-p68-v1679
-[by-goat](ajena) [from-washing+earth](kṣālanātpṛthvī) [in-order+indeed](kramatastu) [by-kalā-possessing](kalāvatā)
+[by-unborn](ajena) [from-washing+earth](kṣālanāt+pṛthvī) [in-order+but](kramatas+tu) [possessing-kalā](kalāvatā)
 
 ## mukta-m0-p68-v1680
-[with-lukewarm+indeed](kavoṣṇaistu) [by-third](tṛtīyena) [bath](snānaṃ) [chisel+wound+removing](ṭaṅkakṣatāpaham)
+[with-lukewarm+but](kavoṣṇais+tu) [with-third](tṛtīyena) [bathing](snānaṃ) [chisel+wound+removing](ṭaṅka+kṣata+āpaham)
 
 ## mukta-m0-p68-v1681
-[with-nidigdhikā](nidigdhikā) [balā+roots](balāmūlaiḥ) [bath](snānaṃ) [by-guhya](guhyena) [defect+removing](doṣahṛt)
+[with-nidigdhikā](nidigdhikā) [balā+roots](balā+mūlaiḥ) [bathing](snānaṃ) [with-guhya](guhyena) [defect+removing](doṣa+hṛt)
 
 ## mukta-m0-p68-v1682
-[with-dhātrī](dhātryā) [from-bath+earth](snānānmahī) [abandoned](tyakte) [by-sadyojāta](sadyojātena) [is-purified](śuddhyati)
+[with-dhātrī](dhātryā) [from-bathing+earth+abandoned](snānān+mahī+tyakte) [with-sadyojāta](sadyojātena) [is-purified](śuddhyati)
 
 ## mukta-m0-p68-v1683
-[having-rubbed](samudvartya) [great-god](mahādevaṃ) [from-holy-places+arisen](tīrthotthaiḥ) [one-should-bathe](snāpayet) [with-waters](jalaiḥ)
+[having-rubbed](samudvartya) [mahādeva](mahādevaṃ) [holy-place+arisen](tīrtha+utthaiḥ) [one-should-bathe+with-waters](snāpayej+jalaiḥ)
 
 ## mukta-m0-p68-v1684
 [puṣkara](puṣkaraṃ) [naimiṣāraṇya](naimiṣāraṇyaṃ) [holy-place](tīrthaṃ) [and](ca) [varuṇa](varūṇaṃ) [likewise](tathā)
 
 ## mukta-m0-p68-v1685
-[jāhnavī](jāhnavī) [yamunā](yamunā) [kauśī](kauśī) [sarayū](sarayū) [śoṇa+narmadā](śoṇanarmadā)
+[jāhnavī](jāhnavī) [yamunā](yamunā) [kauśī](kauśī) [sarayū](sarayū) [śoṇa+narmadā](śoṇa+narmadā)
 
 ## mukta-m0-p68-v1686
-[sapta+godāvarī](saptagodāvarī) [thus+these](ityetāḥ) [holy+rivers](puṇyanadyo) [with-great+waters](mahājalaiḥ)
+[seven+godāvarī+thus-these](sapta+godāvarī+iti+etāḥ) [holy+rivers](puṇya+nadyo) [great+waters](mahā+jalaiḥ)
 
 ## mukta-m0-p68-v1687
-[alkaline+milk](kṣārakṣīra) [curd+oil](dadhisneha) [sugarcane-juice+water](ikṣurasoda) [liquor+water](surodakāḥ)
+[alkali+milk](kṣāra+kṣīra) [curd+oil](dadhi+snehe) [sugarcane+juice](kṣu+rasa) [liquor+water](dasu+rodakāḥ)
 
 ## mukta-m0-p68-v1688
-[crystal](sphāṭikaṃ) [ruby](padyarāgaṃ) [and](ca) [rājāvarta+coral](rājāvartaḥsuvidrumam)
+[crystal](sphāṭikaṃ) [ruby](padyarāgaṃ) [and](ca) [rājāvarta+good-coral](rājāvartaḥ+suvidrumam)
 
 ## mukta-m0-p68-v1689
-[this+gem+waters](etadratnodakaiḥ) [bath](snānaṃ) [great+prosperity+making](mahābhūtikaraṃ) [supreme](param)
+[this+gem+waters](etad+ratna+udakaiḥ) [bathing](snānaṃ) [great+prosperity+making](mahā+bhūti+karaṃ) [supreme](param)
 
 ## mukta-m0-p68-v1690
-[camphor](karpūra) [aguru+musk](āgurukastūrī) [kāśmarī+sandal](kāśmarīcandana) [etc](ādikaiḥ)
+[camphor](karpūra) [aguru](aguru) [musk](kastūrī) [kāśmarī+sandal+etc](kāśmarī+candana+ādikaiḥ)
 
 ## mukta-m0-p68-v1691
-[one-should-bathe](snāpayed) [with-fragrant+water](gandhatoyena) [by-ajāta](ajātena) [consecrated](abhimantritam)
+[one-should-bathe+with-fragrant+water](snāpayed+gandha+toyena) [by-ajāta](ajātena) [consecrated](abhimantritam)
 
 ## mukta-m0-p68-v1692
-[white-lotus+lotus](puṇḍarīkābja) [mālūra+blue](mālūranīla) [red+lotus](raktotpala) [arka-born](ārkajam)
+[white-lotus+lotus](puṇḍarīka+abja) [stem](mālūra) [blue+red+lotus](nīla+rakta+utpala) [arka-born](arka+jam)
 
 ## mukta-m0-p68-v1693
-[mango+aśvamāra](sahakārāśvamāraṃ) [and](ca) [punnāga+bakula](punnāgabakulāni) [and](ca)
+[mango+aśvamāra](sahakāra+aśvamāraṃ) [and](ca) [punnāga+bakula](punnāga+bakulāni) [and](ca)
 
 ## mukta-m0-p68-v1694
-[pāṭalā+droṇa](pāṭalādroṇa) [nepālī](nepālī) [kuśa+kiṃśuka](kuśakiṃśuka) [siṃhikā](siṃhikāḥ)
+[pāṭalā](pāṭalā) [droṇa](droṇa) [nepālī](nepālī) [kuśa+kiṃśuka+siṃhikā](kuśa+kiṃśuka+siṃhikāḥ)
 
 ## mukta-m0-p68-v1695
-[soft+kundā](mṛdukundā) [lotus+leaf](bjapatrī) [and](ca) [vṛṣa+ṛṣibuka+flower](vṛṣarṣibukapuṣpakam)
+[soft+kundā](mṛdu+kunda) [lotus+leaf](abja+patrī) [and](ca) [vṛṣa+ṛṣibuka+flower](vṛṣa+ṛṣibuka+puṣpakam)
 
 ## mukta-m0-p68-v1696
-[bilva+mango](bilāmra) [mocana+orange](mocanāraṅga) [jackfruit](panasaṃ) [coconut](nālikerakam)
+[bilva+mango](bila+āmra) [banana+orange](mocana+āraṅga) [jackfruit](panasaṃ) [coconut](nālikerakam)
 
 ## mukta-m0-p68-v1697
-[jujube+citron](vadarībījapūraṃ) [and](ca) [kava](kava) [marda](mardaṃ) [with-tinduka](satindukam)
+[jujube](vadarī) [citron](bījapūraṃ) [and](ca) [kavamarda](kava) [mardaṃ](mardaṃ) [with-tinduka](sa+tindukam)
 
 ## mukta-m0-p68-v1698
-[fruit+bath+this](phalasnānamidaṃ) [meritorious](pupyaṃ) [of-doer+desire](karturicchā) [fruit+giving](phalapradam)
+[fruit+bathing+this](phala+snānam+idaṃ) [meritorious](pupyaṃ) [of-doer+desire](kartur+icchā) [fruit+giving](phala+pradam)
 
 ## mukta-m0-p68-v1699
-[sesame+wheat](tilagodhuma) [mudga+etc](sugdādi) [barley+grain](yavadhānya) [with-priyaṅgu](priyaṅgubhiḥ)
+[sesame+wheat](tila+godhuma) [mung+etc](sugd+ādi) [barley+grain](yava+dhānya) [with-priyaṅgu](priyaṅgubhiḥ)
 
 ## mukta-m0-p68-v1700
-[five+brahma](pañcabrahmo) [arisen+with-mantras](dbhavairmantrair) [great+bath](mahāsnānaṃ) [auspicious+giving](śubhapradam)
+[five+brahma+arisen](pañca+brahma+udbhavair) [with-mantras](mantrair) [great+bathing](mahā+snānaṃ) [auspicious+giving](śubha+pradam)
