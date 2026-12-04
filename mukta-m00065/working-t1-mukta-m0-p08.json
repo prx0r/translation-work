@@ -37,7 +37,7 @@
 "tokens": [
 {
 "surface": "śivāntanāmakāḥ",
-"quick_gloss": "śiva+ending+named"
+"quick_gloss": "śiva-ending+named"
 },
 {
 "surface": "sarve",
@@ -62,15 +62,19 @@
 "tokens": [
 {
 "surface": "viśeṣayātu",
-"quick_gloss": "let-distinguish"
+"quick_gloss": "should-distinguish"
 },
 {
 "surface": "sāmānyā",
 "quick_gloss": "general"
 },
 {
-"surface": "gururapyevameva",
-"quick_gloss": "guru+also+thus+indeed"
+"surface": "gururapy",
+"quick_gloss": "guru+also"
+},
+{
+"surface": "evameva",
+"quick_gloss": "thus+indeed"
 },
 {
 "surface": "tu",
@@ -120,11 +124,11 @@
 "tokens": [
 {
 "surface": "tathaiva",
-"quick_gloss": "so+indeed"
+"quick_gloss": "likewise"
 },
 {
 "surface": "śivaliṅgānāṃ",
-"quick_gloss": "of-śiva+liṅgas"
+"quick_gloss": "of-śiva-liṅgas"
 },
 {
 "surface": "śaivāḥ",
@@ -144,12 +148,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "liṅgabhedaphalairyukto",
-"quick_gloss": "liṅga+difference+results+endowed"
+"surface": "liṅgabhedaphalair",
+"quick_gloss": "liṅga+difference+results"
 },
 {
-"surface": "yātyasau",
-"quick_gloss": "goes+he"
+"surface": "yukto",
+"quick_gloss": "endowed-with"
+},
+{
+"surface": "yāty",
+"quick_gloss": "goes"
+},
+{
+"surface": "asau",
+"quick_gloss": "he"
 },
 {
 "surface": "rauravaṃ",
@@ -198,8 +210,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "brahmacārīgṛhasthatvabhedabhinnaṃ",
-"quick_gloss": "celibate+householder+state+difference+divided"
+"surface": "brahmacārīgṛhasthatva",
+"quick_gloss": "celibate+householder+state"
+},
+{
+"surface": "bhedabhinnaṃ",
+"quick_gloss": "difference+divided"
 },
 {
 "surface": "dvidhā",
@@ -208,10 +224,6 @@
 {
 "surface": "sthitam",
 "quick_gloss": "established"
-},
-{
-"surface": "asti",
-"quick_gloss": "is"
 }
 ]
 },
@@ -224,11 +236,11 @@
 "tokens": [
 {
 "surface": "kāmyakāmikriyāṃ",
-"quick_gloss": "desire-based+optional+rite"
+"quick_gloss": "desire-based+ritual"
 },
 {
 "surface": "vacmi",
-"quick_gloss": "I-speak"
+"quick_gloss": "I-say"
 },
 {
 "surface": "sāmprataṃ",
@@ -236,7 +248,7 @@
 },
 {
 "surface": "saṃprabhedataḥ",
-"quick_gloss": "by-proper+division"
+"quick_gloss": "by-proper+distinction"
 }
 ]
 },
@@ -253,11 +265,19 @@
 },
 {
 "surface": "kāmī",
-"quick_gloss": "desirous-one"
+"quick_gloss": "desirous"
 },
 {
-"surface": "kuryāddīkṣādimājñayā",
-"quick_gloss": "should-perform+initiation+etc+by-command"
+"surface": "kuryād",
+"quick_gloss": "should-perform"
+},
+{
+"surface": "dīkṣādim",
+"quick_gloss": "initiation+etc"
+},
+{
+"surface": "ājñayā",
+"quick_gloss": "by-command"
 }
 ]
 },
@@ -269,16 +289,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pratiṣṭhādikriyāśeṣā",
-"quick_gloss": "consecration+etc+rites+all"
+"surface": "pratiṣṭhādi",
+"quick_gloss": "consecration+etc"
+},
+{
+"surface": "kriyāśeṣā",
+"quick_gloss": "rites+all"
 },
 {
 "surface": "tatkṛtā",
-"quick_gloss": "done+by-him"
+"quick_gloss": "by-him+done"
 },
 {
 "surface": "saṃpraśasyate",
-"quick_gloss": "is-highly+commended"
+"quick_gloss": "well+praised"
 }
 ]
 },
@@ -290,8 +314,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śivādhikāravṛttiryaḥ",
-"quick_gloss": "śiva+authority+conduct+who"
+"surface": "śivādhikāravṛttir",
+"quick_gloss": "śiva+authority+conduct"
+},
+{
+"surface": "yaḥ",
+"quick_gloss": "who"
 },
 {
 "surface": "sa",
@@ -316,11 +344,15 @@
 "tokens": [
 {
 "surface": "paścāt",
-"quick_gloss": "afterward"
+"quick_gloss": "afterwards"
 },
 {
-"surface": "kuryādvivāhaṃ",
-"quick_gloss": "should-perform+marriage"
+"surface": "kuryād",
+"quick_gloss": "should-perform"
+},
+{
+"surface": "vivāhaṃ",
+"quick_gloss": "marriage"
 },
 {
 "surface": "ca",
@@ -336,7 +368,7 @@
 },
 {
 "surface": "vatārpakaḥ",
-"quick_gloss": "vow+dedicated"
+"quick_gloss": "vow+dedicator"
 }
 ]
 },
@@ -361,7 +393,7 @@
 },
 {
 "surface": "vratī",
-"quick_gloss": "vow-observer"
+"quick_gloss": "vow-holder"
 },
 {
 "surface": "sa",
@@ -382,7 +414,7 @@
 "tokens": [
 {
 "surface": "puṣpapātābhidhānaṃ",
-"quick_gloss": "flower+falling+named"
+"quick_gloss": "flower+fall+named"
 },
 {
 "surface": "tu",
@@ -390,11 +422,15 @@
 },
 {
 "surface": "maṭhī",
-"quick_gloss": "maṭhī"
+"quick_gloss": "monastery-dweller"
 },
 {
-"surface": "mudrābhiriṣyate",
-"quick_gloss": "by-seals+is-desired"
+"surface": "mudrābhir",
+"quick_gloss": "by-seals"
+},
+{
+"surface": "iṣyate",
+"quick_gloss": "is-desired"
 }
 ]
 },
@@ -411,7 +447,7 @@
 },
 {
 "surface": "añjanaṃ",
-"quick_gloss": "unguent"
+"quick_gloss": "ointment"
 },
 {
 "surface": "tailaṃ",
@@ -448,7 +484,7 @@
 },
 {
 "surface": "vratinaṃ",
-"quick_gloss": "vow-observer"
+"quick_gloss": "vow-holder"
 },
 {
 "surface": "caiva",
@@ -506,7 +542,7 @@
 },
 {
 "surface": "gurvabhāve",
-"quick_gloss": "guru+absence"
+"quick_gloss": "in-guru+absence"
 },
 {
 "surface": "syād",
@@ -584,7 +620,7 @@
 },
 {
 "surface": "praśasyate",
-"quick_gloss": "is-commended"
+"quick_gloss": "is-praised"
 }
 ]
 },
@@ -671,7 +707,7 @@
 },
 {
 "surface": "viśvakṛdguruḥ",
-"quick_gloss": "world+making+guru"
+"quick_gloss": "all+making+guru"
 }
 ]
 },
@@ -684,7 +720,7 @@
 "tokens": [
 {
 "surface": "tadabhāve",
-"quick_gloss": "that+absence"
+"quick_gloss": "in-his+absence"
 },
 {
 "surface": "tu",
@@ -692,7 +728,7 @@
 },
 {
 "surface": "kartavyāḥ",
-"quick_gloss": "to-be-appointed"
+"quick_gloss": "should-be-made"
 },
 {
 "surface": "svadevavratacāriṇaḥ",
