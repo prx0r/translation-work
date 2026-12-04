@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p26-v626
-[somewhere](kvacit) [particle+entry](kaṇaṃpraveśena) [having-marked](lāñchayitvā) [sharpening](siśātanam)
+[sometimes](kvacit) [particle+entry-by](kaṇaṃ+praveśena) [having-marked](lāñchayitvā) [sword+sharpening](asi+śātanam)
 
 ## mukta-m0-p26-v627
-[its+middle](tanmadhye) [thread+rotation](sūtrasambhrānte) [Rudra](rudro) [becomes](bhavati) [circular](vartulaḥ)
+[its+middle-in](tan+madhye) [string+rotation-by](sūtra+sambhrānte) [Rudra-part](rudro) [becomes](bhavati) [round](vartulaḥ)
 
 ## mukta-m0-p26-v628
-[should-cast](kṣiped) [or](vā) [void+defect+destroying](śūnyadoṣaghnaṃ) [from-hand](hastād) [one-finger](ekāṅgulaṃ) [gradually](kramāt)
+[should-cast](kṣiped) [or](vā) [emptiness+defect+removing](śūnya+doṣa+ghnaṃ) [from-cubit](hastād) [one+finger](eka+aṅgulaṃ) [in-order](kramāt)
 
 ## mukta-m0-p26-v629
-[sixteenth-part](ṣoḍaśāṃśa) [should-cast](kṣiped) [in-first](ādye) [fourth-part](vedāṃśam) [for-god+worship](amarorcite)
+[sixteenth+part](ṣoḍaśāṃśa) [should-cast](kṣiped) [in-first](ādye) [fourth+part](veda+aṃśam) [immortal+worshipped-in](amara+arcite)
 
 ## mukta-m0-p26-v630
-[of-Piṅgalā](piṅgalāyā) [in-opinion](mate) [declared](proktam) [by-first+god+worship](ādyāmarārcitena) [indeed](tu)
+[of-Piṅgalā](piṅgalāyā) [in-opinion](mate) [declared](proktam) [first+immortal+worshipped-by](ādya+amara+arcitena) [but](tu)
 
 ## mukta-m0-p26-v631
-[should-be](bhaveyur) [increasing](vardhamānāni) [eight+two+six](vasudviṣaṭ) [hundreds](śatāni) [and](ca)
+[they-should-be](bhaveyur) [increasing](vardhamānāni) [eight+two+six](vasu+dvi+ṣaṭ) [hundreds](śatāni) [and](ca)
 
 ## mukta-m0-p26-v632
-[Viśvakarman+opinion](viśvakarmamataṃ) [having-seen](dṛṣṭvā) [should-be-stated](vaktavyaṃ) [pedestal+shaping](pīṭhavartanam)
+[Viśvakarman+doctrine](viśvakarma+mataṃ) [having-seen](dṛṣṭvā) [should-be-stated](vaktavyaṃ) [pedestal+shaping](pīṭha+vartanam)
 
 ## mukta-m0-p26-v633
-[that+and](tacca) [with-equal+pedestal](savasamaṃ) [liṅga](liṅgaṃ) [in-temple](prāsāde) [or](vā) [in-house](gṛhe) [suitable](hitam)
+[that](tac) [and](ca) [all+equal](sava+samaṃ) [liṅga](liṅgaṃ) [in-temple](prāsāde) [or](vā) [in-house](gṛhe) [beneficial](hitam)
 
 ## mukta-m0-p26-v634
-[two](dvau) [feet](pādau) [up-to-knee](jānuparyantaṃ) [in-square](caturasre) [Brahmā](pitāmahaḥ)
+[two](dvau) [feet](pādau) [knee+up-to](jānu+paryantaṃ) [square+in](catur+asre) [Brahmā](pitāmahaḥ)
 
 ## mukta-m0-p26-v635
-[up-to-head](āmūrdhaṃ) [from-navel+and+upward](nābhitaścordhvaṃ) [in-circular+part](vṛttabhāge) [Hara](haraḥ) [himself](svayam)
+[up-to-head](ā+mūrdhaṃ) [from-navel](nābhitaś) [and](c) [upward](ūrdhvaṃ) [round+part-in](vṛtta+bhāge) [Hara](haraḥ) [himself](svayam)
 
 ## mukta-m0-p26-v636
-[fivefold](pañcadhā) [unmanifest+liṅgas](vyaktaliṅgāni) [equal+pedestals](samapīṭhāni) [those](tāni) [and](ca)
+[fivefold](pañcadhā) [unmanifest+liṅgas](avyakta+liṅgāni) [equal+pedestal-having](sama+pīṭhāni) [those](tāni) [and](ca)
 
 ## mukta-m0-p26-v637
-[five+liṅga+arrangement](pañcaliṅgavyavasthe) [this](yaṃ) [in-head+turning](śirovartiny) [now+is-stated](athocyate)
+[five+liṅga+arrangement](pañca+liṅga+vyavasth) [this](eyaṃ) [head+section-in](śiro+vartiny) [as](atha) [is-said](ucyate)
 
 ## mukta-m0-p26-v638
-[of-each-one](ekaikasya) [by-four+divisions](caturbhedaiḥ) [from-desired+form](kāmyarūpāt) [fruit](phala) [should-state](vadet)
+[each+of-each](eka+ekasya) [four+divisions-by](catur+bhedaiḥ) [desired+form-according-to](kāmya+rūpāt) [fruit](phala) [should-declare](vadet)
 
 ## mukta-m0-p26-v639
-[long+reign+giving](cirarājyaprada) [known](khyātaṃ) [umbrella+types](chatrabhedāś) [fourfold](caturvidhāḥ)
+[long+rule+giving](cira+rājya+prada) [known](khyātaṃ) [umbrella+varieties](chatra+bhedāś) [fourfold](catur+vidhāḥ)
 
 ## mukta-m0-p26-v640
-[measure+giving](mānada) [part](pakṣa) [from-loss+and](lopācca) [extensive](vipulaṃ) [fame+giving](khyātidaṃ) [should-be](bhavet)
+[honor+giving](māna+da) [side+loss-from](pakṣa+lopāc) [and](ca) [Vipula](vipulaṃ) [fame+giving](khyāti+daṃ) [would-be](bhavet)
 
 ## mukta-m0-p26-v641
-[Śrīvāsa](śrīvāsaṃ) [son+giving](putradaṃ) [of-maker](kurtur) [Dakṣa+egg](dakṣāṇḍaṃ) [should-be](syāc) [fourfold](caturvidham)
+[Śrīvāsa](śrī+vāsaṃ) [son+giving](putra+daṃ) [of-maker](kurtur) [Dakṣa+egg](dakṣa+aṇḍaṃ) [would-be](syāc) [fourfold](catur+vidham)
 
 ## mukta-m0-p26-v642
-[prosperity+giving](puṣṭidaṃ) [by-two+diminution](dvikṣayāt) [full](pūrṇaṃ) [great+joy+making](mahāhlādakara) [always](sadā)
+[nourishment+giving](puṣṭi+daṃ) [two+loss-from](dvi+kṣayāt) [Pūrṇa](pūrṇaṃ) [great+joy+making](mahā+āhlāda+kara) [always](sadā)
 
 ## mukta-m0-p26-v643
-[life+giving](āyudaṃ) [Kumuda](kumudaṃ) [should-be-known](jñeyaṃ) [Canda](candaṃ) [fourfold](caturvidhaṃ) [opinion](matam)
+[life+giving](āyu+daṃ) [Kumuda](kumudaṃ) [should-be-known](jñeyaṃ) [Canda](candaṃ) [fourfold](catur+vidhaṃ) [considered](matam)
 
 ## mukta-m0-p26-v644
-[all+desire+giving](sarvakāmapradaṃ) [declared](proktaṃ) [Vināśa](vināśaṃ) [by-two+diminution](dvikṣayāc) [for-prosperity](chriye)
+[all+desire+giving](sarva+kāma+pradaṃ) [declared](proktaṃ) [loss](vināśaṃ) [two+loss-from](dvi+kṣayāc) [for-prosperity](chriye)
 
 ## mukta-m0-p26-v645
-[dearness+giving](ballabhatvaprada) [that+and](tacca) [fourfold](caturdhā) [Trapuṣa](trapuṣaṃ) [should-be](bhavet)
+[belovedness+giving](ballabhatva+prada) [that](tac) [and](ca) [fourfold](caturdhā) [Trapuṣa](trapuṣaṃ) [would-be](bhavet)
 
 ## mukta-m0-p26-v646
-[should-make](kuryād) [brahmin+etc+task+purpose](viprādikāryārtham) [one](ekaṃ) [or](vā) [cock+egg](kukkuṭāṇḍakam)
+[one-should-make](kuryād) [brahmin+etc+rite+purpose-for](vipra+ādi+kārya+artham) [one](ekaṃ) [or](vā) [cock+egg-shaped](kukkuṭa+aṇḍakam)
 
 ## mukta-m0-p26-v647
-[long+life](dīrghāyuṣṭvam) [then](atha) [and+from-moon](cendoḥ) [from-cock+egg](kṛkavākvaṇḍataḥ) [wisdoms](prajñāḥ)
+[long+life-ness](dīrgha+āyuṣṭvam) [then](atha) [and](ca) [of-moon](indoḥ) [cock+egg-from](kṛkavākv+aṇḍataḥ) [wisdoms](prajñāḥ)
 
 ## mukta-m0-p26-v648
-[jina+twenty+tigers](jinaviṃśatiśārdūlair) [in-first](ādye) [Brahmā+etc+enclosure](brahmādiveṣṭanam)
+[jina+twenty+śārdūla-by](jina+viṃśati+śārdūlair) [in-first](ādye) [Brahmā+beginning+enclosure](brahma+ādi+veṣṭanam)
 
 ## mukta-m0-p26-v649
-[by-vikāra](vikāreṇa) [by-smara](smareṇa) [part+third+part+joined](aṃśatṛtīyāṃśayutena) [and](ca)
+[by-vikāra](vikāreṇa) [by-smara](smareṇa) [part+third+part+joined-with](aṃśa+tṛtīya+aṃśa+yutena) [and](ca)
 
 ## mukta-m0-p26-v650
-[part](bhāga) [third+part](tṛtīyabhāgena) [nail+moon+endowed](nakhacandrānvitena) [and](ca)
+[part+third+part-by](bhāga+tṛtīya+bhāgena) [nakha+moon+accompanied-by](nakha+candra+anvitena) [and](ca)
