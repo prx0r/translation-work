@@ -12,7 +12,7 @@
 },
 {
 "surface": "sarpacakrāsyakaṃ",
-"quick_gloss": "serpent+wheel+mouthed"
+"quick_gloss": "serpent+wheel+faced"
 },
 {
 "surface": "ca",
@@ -48,8 +48,12 @@
 "quick_gloss": "fire"
 },
 {
-"surface": "prajendrenduharo'ditiḥ",
-"quick_gloss": "prajāpati+indra+moon+śiva+aditi"
+"surface": "prajendrenduharo'",
+"quick_gloss": "prajāpati+indra+moon+śiva"
+},
+{
+"surface": "ditiḥ",
+"quick_gloss": "aditi"
 }
 ]
 },
@@ -69,8 +73,12 @@
 "quick_gloss": "wind"
 },
 {
-"surface": "surendro'gnir",
-"quick_gloss": "lord+of+gods+fire"
+"surface": "surendro'",
+"quick_gloss": "indra"
+},
+{
+"surface": "gnir",
+"quick_gloss": "fire"
 },
 {
 "surface": "mitrendrau",
@@ -78,7 +86,7 @@
 },
 {
 "surface": "yāvatpāmpatiḥ",
-"quick_gloss": "demon+lord"
+"quick_gloss": "yāvatpāmpati"
 }
 ]
 },
@@ -98,8 +106,8 @@
 "quick_gloss": "vasu"
 },
 {
-"surface": "rajaikādipādahirbudhna",
-"quick_gloss": "raja+one-footed+ahirbudhnya"
+"surface": "ajaikādipādahirbudhna",
+"quick_gloss": "aja+one-footed+ahirbudhna"
 },
 {
 "surface": "pūṣakāḥ",
@@ -156,12 +164,8 @@
 "quick_gloss": "woman"
 },
 {
-"surface": "naus",
-"quick_gloss": "boat"
-},
-{
-"surface": "tholkāsibhṛtkanyā",
-"quick_gloss": "standing+torch+sword+bearing+maiden"
+"surface": "naustholkāsibhṛtkanyā",
+"quick_gloss": "boat+large+torch+sword+bearing+maiden"
 },
 {
 "surface": "tulādhāro",
@@ -173,7 +177,7 @@
 },
 {
 "surface": "tulā",
-"quick_gloss": "scales"
+"quick_gloss": "scale"
 }
 ]
 },
@@ -193,8 +197,16 @@
 "quick_gloss": "five"
 },
 {
-"surface": "caivānye",
-"quick_gloss": "and+also+others"
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "eva",
+"quick_gloss": "indeed"
+},
+{
+"surface": "anye",
+"quick_gloss": "others"
 },
 {
 "surface": "svanāmatulyarūpakāḥ",
@@ -211,19 +223,23 @@
 "tokens": [
 {
 "surface": "hemābhaḥ",
-"quick_gloss": "golden-hued"
+"quick_gloss": "golden+lustrous"
 },
 {
-"surface": "sakirīṭaśca",
+"surface": "sakirīṭaś",
 "quick_gloss": "with+crown"
 },
 {
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
 "surface": "devarājaḥ",
-"quick_gloss": "king+of+gods"
+"quick_gloss": "king+of-gods"
 },
 {
 "surface": "surāvṛtaḥ",
-"quick_gloss": "surrounded+by+gods"
+"quick_gloss": "by-gods+surrounded"
 }
 ]
 },
@@ -236,15 +252,15 @@
 "tokens": [
 {
 "surface": "chāgasthaḥ",
-"quick_gloss": "standing+on+goat"
+"quick_gloss": "goat+standing"
 },
 {
 "surface": "sākṣasūtrograḥ",
-"quick_gloss": "with+axe+and+rosary+fierce"
+"quick_gloss": "with+rosary+fierce"
 },
 {
 "surface": "saptārciḥ",
-"quick_gloss": "seven-flamed"
+"quick_gloss": "seven+flamed"
 },
 {
 "surface": "śaktidhārakaḥ",
@@ -260,12 +276,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "raktahṛkpāśabhṛtkṛṣṇo",
-"quick_gloss": "red+heart+noose+bearing+dark"
+"surface": "raktahṛkpāśabhṛt",
+"quick_gloss": "red+heart+noose+bearing"
 },
 {
-"surface": "mahiṣasthogradūtavān",
-"quick_gloss": "standing+on+buffalo+fierce+messenger"
+"surface": "kṛṣṇo",
+"quick_gloss": "dark"
+},
+{
+"surface": "mahiṣastho",
+"quick_gloss": "buffalo+standing"
+},
+{
+"surface": "gradūtavān",
+"quick_gloss": "fierce+messenger-possessing"
 }
 ]
 },
@@ -278,19 +302,23 @@
 "tokens": [
 {
 "surface": "puṃsthita",
-"quick_gloss": "standing+as+man"
+"quick_gloss": "man+standing"
 },
 {
-"surface": "khaḍgahastaśca",
+"surface": "khaḍgahastaś",
 "quick_gloss": "sword+handed"
 },
 {
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
 "surface": "nīlābho",
-"quick_gloss": "blue-hued"
+"quick_gloss": "dark-blue+lustrous"
 },
 {
 "surface": "rākṣasāvṛtaḥ",
-"quick_gloss": "surrounded+by+demons"
+"quick_gloss": "by-demons+surrounded"
 }
 ]
 },
@@ -302,8 +330,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sarvābharaṇasaṃyukto",
-"quick_gloss": "all+ornament+endowed"
+"surface": "sarvābharaṇa",
+"quick_gloss": "all+ornament"
+},
+{
+"surface": "saṃyukto",
+"quick_gloss": "endowed"
 },
 {
 "surface": "varūṇaḥ",
@@ -324,23 +356,27 @@
 "tokens": [
 {
 "surface": "raktakṣo",
-"quick_gloss": "red-eyed"
+"quick_gloss": "red+eyed"
 },
 {
-"surface": "raktavāsaśca",
+"surface": "raktavāsaś",
 "quick_gloss": "red+garmented"
 },
 {
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
 "surface": "mṛgasthaś",
-"quick_gloss": "standing+on+deer"
+"quick_gloss": "deer+standing"
 },
 {
 "surface": "caṅkuśī",
-"quick_gloss": "and+goad-bearer"
+"quick_gloss": "goad-bearing"
 },
 {
 "surface": "dhvajī",
-"quick_gloss": "banner-bearer"
+"quick_gloss": "banner-bearing"
 }
 ]
 },
@@ -353,15 +389,15 @@
 "tokens": [
 {
 "surface": "dhaneśo",
-"quick_gloss": "lord+of+wealth"
+"quick_gloss": "lord+of-wealth"
 },
 {
 "surface": "varadaḥ",
-"quick_gloss": "boon-giver"
+"quick_gloss": "boon-giving"
 },
 {
 "surface": "kāryo",
-"quick_gloss": "to+be+made"
+"quick_gloss": "should-be-made"
 },
 {
 "surface": "nānābharaṇamaṇḍitaḥ",
@@ -385,8 +421,12 @@
 "quick_gloss": "snake+moon+bearing"
 },
 {
-"surface": "caite",
-"quick_gloss": "and+these"
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "ete",
+"quick_gloss": "these"
 },
 {
 "surface": "lokapālā",
@@ -394,7 +434,7 @@
 },
 {
 "surface": "dvibāhavaḥ",
-"quick_gloss": "two-armed"
+"quick_gloss": "two+armed"
 }
 ]
 },
@@ -431,12 +471,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ālīḍhakaraṇāsaktaṃ",
-"quick_gloss": "ālīḍha+posture+engaged"
+"surface": "ālīḍhakaraṇā",
+"quick_gloss": "ālīḍha+posture"
+},
+{
+"surface": "saktaṃ",
+"quick_gloss": "engaged"
 },
 {
 "surface": "mahākāyaṃ",
-"quick_gloss": "great-bodied"
+"quick_gloss": "great+bodied"
 },
 {
 "surface": "subhīṣaṇam",
@@ -457,7 +501,7 @@
 },
 {
 "surface": "vāme",
-"quick_gloss": "in+left"
+"quick_gloss": "in-left"
 },
 {
 "surface": "tarjanīṃ",
@@ -469,7 +513,7 @@
 },
 {
 "surface": "hṛdagrataḥ",
-"quick_gloss": "at+heart+tip"
+"quick_gloss": "heart+in-front-of"
 }
 ]
 },
@@ -482,7 +526,7 @@
 "tokens": [
 {
 "surface": "saṃpīḍya",
-"quick_gloss": "having+pressed"
+"quick_gloss": "having-pressed"
 },
 {
 "surface": "rākasān",
@@ -490,7 +534,7 @@
 },
 {
 "surface": "padbhyāṃ",
-"quick_gloss": "with+feet"
+"quick_gloss": "with-feet"
 },
 {
 "surface": "muñcannādaṃ",
@@ -498,7 +542,7 @@
 },
 {
 "surface": "marutsutam",
-"quick_gloss": "son+of+wind"
+"quick_gloss": "wind+son"
 }
 ]
 },
@@ -511,7 +555,7 @@
 "tokens": [
 {
 "surface": "skandhayakṣānvitā",
-"quick_gloss": "with+shoulder+yakṣas+endowed"
+"quick_gloss": "skanda+yakṣas+endowed-with"
 },
 {
 "surface": "nityaṃ",
@@ -519,11 +563,11 @@
 },
 {
 "surface": "kartavyā",
-"quick_gloss": "to+be+made"
+"quick_gloss": "should-be-made"
 },
 {
 "surface": "yoṣidanvitāḥ",
-"quick_gloss": "with+women+endowed"
+"quick_gloss": "woman+endowed-with"
 }
 ]
 },
@@ -548,7 +592,7 @@
 },
 {
 "surface": "khasthā",
-"quick_gloss": "sky-dwelling"
+"quick_gloss": "sky+standing"
 },
 {
 "surface": "vidyādharāḥ",
@@ -568,8 +612,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "piṅgavarvarakeśāśva",
-"quick_gloss": "tawny+curly+hair+horsed"
+"surface": "piṅgavarvara",
+"quick_gloss": "tawny+curly"
+},
+{
+"surface": "keśāśva",
+"quick_gloss": "hair+and"
 },
 {
 "surface": "vetālā",
@@ -577,11 +625,7 @@
 },
 {
 "surface": "vikṛtānanāḥ",
-"quick_gloss": "distorted-faced"
-},
-{
-"surface": "ca",
-"quick_gloss": "and"
+"quick_gloss": "deformed+faced"
 }
 ]
 },
@@ -598,7 +642,7 @@
 },
 {
 "surface": "śūladhārīṇaḥ",
-"quick_gloss": "trident+bearing"
+"quick_gloss": "trident+holders"
 },
 {
 "surface": "kṣetra",
@@ -623,15 +667,19 @@
 },
 {
 "surface": "mahodarāḥ",
-"quick_gloss": "big-bellied"
+"quick_gloss": "big+bellied"
 },
 {
 "surface": "pretā",
-"quick_gloss": "ghosts"
+"quick_gloss": "pretas"
 },
 {
-"surface": "khalvagallāśca",
+"surface": "khalvagallāś",
 "quick_gloss": "bald+cheeked"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 },
 {
 "surface": "lomaśāḥ",
@@ -656,11 +704,11 @@
 },
 {
 "surface": "yathoktaṃ",
-"quick_gloss": "as+stated"
+"quick_gloss": "as+said"
 },
 {
 "surface": "brahmayāmale",
-"quick_gloss": "in+brahmayāmala"
+"quick_gloss": "in-brahmayāmala"
 }
 ]
 }

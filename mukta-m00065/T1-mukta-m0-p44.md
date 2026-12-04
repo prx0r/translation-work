@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-[demon+pair+crocodile](rakṣodvitayakumbhīra) [serpent+wheel+mouthed](sarpacakrāsyakaṃ) [and](ca) [asterism](bham)
+[demon+pair+crocodile](rakṣodvitayakumbhīra) [serpent+wheel+faced](sarpacakrāsyakaṃ) [and](ca) [asterism](bham)
 
 ## mukta-m0-p44-v1077
-[two-aśvins](aśvinau) [and](ca) [yama](yamo) [fire](vahniḥ) [prajāpati+indra+moon+śiva+aditi](prajendrenduharo'ditiḥ)
+[two-aśvins](aśvinau) [and](ca) [yama](yamo) [fire](vahniḥ) [prajāpati+indra+moon+śiva](prajendrenduharo') [aditi](ditiḥ)
 
 ## mukta-m0-p44-v1078
-[tvaṣṭṛ](tvaṣṭā) [wind](vāyuḥ) [lord+of+gods+fire](surendro'gnir) [mitra+indra](mitrendrau) [demon+lord](yāvatpāmpatiḥ)
+[tvaṣṭṛ](tvaṣṭā) [wind](vāyuḥ) [indra](surendro') [fire](gnir) [mitra+indra](mitrendrau) [yāvatpāmpati](yāvatpāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-[viṣṇu](viṣṇur) [vasu](vasur) [raja+one-footed+ahirbudhnya](rajaikādipādahirbudhna) [pūṣans](pūṣakāḥ)
+[viṣṇu](viṣṇur) [vasu](vasur) [aja+one-footed+ahirbudhna](ajaikādipādahirbudhna) [pūṣans](pūṣakāḥ)
 
 ## mukta-m0-p44-v1080
 [male](pumān) [mace-bearer](gadī) [with-lute](savīṇā) [and](ca) [woman](yoṣitta) [pair](nmithunaṃ) [bow](dhanuḥ)
 
 ## mukta-m0-p44-v1081
-[woman](strī) [boat](naus) [standing+torch+sword+bearing+maiden](tholkāsibhṛtkanyā) [scale+holder](tulādhāro) [man](naras) [scales](tulā)
+[woman](strī) [boat+large+torch+sword+bearing+maiden](naustholkāsibhṛtkanyā) [scale+holder](tulādhāro) [man](naras) [scale](tulā)
 
 ## mukta-m0-p44-v1082
-[aries+beginning-with](meṣādyāḥ) [five](pañca) [and+also+others](caivānye) [own+name+equal+form](svanāmatulyarūpakāḥ)
+[aries+beginning-with](meṣādyāḥ) [five](pañca) [and](ca) [indeed](eva) [others](anye) [own+name+equal+form](svanāmatulyarūpakāḥ)
 
 ## mukta-m0-p44-v1083
-[golden-hued](hemābhaḥ) [with+crown](sakirīṭaśca) [king+of+gods](devarājaḥ) [surrounded+by+gods](surāvṛtaḥ)
+[golden+lustrous](hemābhaḥ) [with+crown](sakirīṭaś) [and](ca) [king+of-gods](devarājaḥ) [by-gods+surrounded](surāvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-[standing+on+goat](chāgasthaḥ) [with+axe+and+rosary+fierce](sākṣasūtrograḥ) [seven-flamed](saptārciḥ) [spear+holder](śaktidhārakaḥ)
+[goat+standing](chāgasthaḥ) [with+rosary+fierce](sākṣasūtrograḥ) [seven+flamed](saptārciḥ) [spear+holder](śaktidhārakaḥ)
 
 ## mukta-m0-p44-v1085
-[red+heart+noose+bearing+dark](raktahṛkpāśabhṛtkṛṣṇo) [standing+on+buffalo+fierce+messenger](mahiṣasthogradūtavān)
+[red+heart+noose+bearing](raktahṛkpāśabhṛt) [dark](kṛṣṇo) [buffalo+standing](mahiṣastho) [fierce+messenger-possessing](gradūtavān)
 
 ## mukta-m0-p44-v1086
-[standing+as+man](puṃsthita) [sword+handed](khaḍgahastaśca) [blue-hued](nīlābho) [surrounded+by+demons](rākṣasāvṛtaḥ)
+[man+standing](puṃsthita) [sword+handed](khaḍgahastaś) [and](ca) [dark-blue+lustrous](nīlābho) [by-demons+surrounded](rākṣasāvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-[all+ornament+endowed](sarvābharaṇasaṃyukto) [varuṇa](varūṇaḥ) [yellow+garment+bearing](pītavastrabhṛt)
+[all+ornament](sarvābharaṇa) [endowed](saṃyukto) [varuṇa](varūṇaḥ) [yellow+garment+bearing](pītavastrabhṛt)
 
 ## mukta-m0-p44-v1088
-[red-eyed](raktakṣo) [red+garmented](raktavāsaśca) [standing+on+deer](mṛgasthaś) [and+goad-bearer](caṅkuśī) [banner-bearer](dhvajī)
+[red+eyed](raktakṣo) [red+garmented](raktavāsaś) [and](ca) [deer+standing](mṛgasthaś) [goad-bearing](caṅkuśī) [banner-bearing](dhvajī)
 
 ## mukta-m0-p44-v1089
-[lord+of+wealth](dhaneśo) [boon-giver](varadaḥ) [to+be+made](kāryo) [various+ornament+adorned](nānābharaṇamaṇḍitaḥ)
+[lord+of-wealth](dhaneśo) [boon-giving](varadaḥ) [should-be-made](kāryo) [various+ornament+adorned](nānābharaṇamaṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-[īśāna](īśāno') [snake+moon+bearing](hīndubhṛc) [and+these](caite) [world+guardians](lokapālā) [two-armed](dvibāhavaḥ)
+[īśāna](īśāno') [snake+moon+bearing](hīndubhṛc) [and](ca) [these](ete) [world+guardians](lokapālā) [two+armed](dvibāhavaḥ)
 
 ## mukta-m0-p44-v1091
 [viśvakarman](viśvakarmā) [always](sadā) [white](gauro) [knowledge+gesture+rosary+bearing](jñānamudrākṣasūtrabhṛt)
 
 ## mukta-m0-p44-v1092
-[ālīḍha+posture+engaged](ālīḍhakaraṇāsaktaṃ) [great-bodied](mahākāyaṃ) [very+terrifying](subhīṣaṇam)
+[ālīḍha+posture](ālīḍhakaraṇā) [engaged](saktaṃ) [great+bodied](mahākāyaṃ) [very+terrifying](subhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-[yellow+banner+holding](pītadhvajadharaṃ) [in+left](vāme) [forefinger](tarjanīṃ) [or](vā) [at+heart+tip](hṛdagrataḥ)
+[yellow+banner+holding](pītadhvajadharaṃ) [in-left](vāme) [forefinger](tarjanīṃ) [or](vā) [heart+in-front-of](hṛdagrataḥ)
 
 ## mukta-m0-p44-v1094
-[having+pressed](saṃpīḍya) [demons](rākasān) [with+feet](padbhyāṃ) [releasing+sound](muñcannādaṃ) [son+of+wind](marutsutam)
+[having-pressed](saṃpīḍya) [demons](rākasān) [with-feet](padbhyāṃ) [releasing+sound](muñcannādaṃ) [wind+son](marutsutam)
 
 ## mukta-m0-p44-v1095
-[with+shoulder+yakṣas+endowed](skandhayakṣānvitā) [always](nityaṃ) [to+be+made](kartavyā) [with+women+endowed](yoṣidanvitāḥ)
+[skanda+yakṣas+endowed-with](skandhayakṣānvitā) [always](nityaṃ) [should-be-made](kartavyā) [woman+endowed-with](yoṣidanvitāḥ)
 
 ## mukta-m0-p44-v1096
-[garland+bearing](mālābhṛto') [or](thavā) [joyful](hṛṣṭāḥ) [sky-dwelling](khasthā) [vidyādharas](vidyādharāḥ) [always](sadā)
+[garland+bearing](mālābhṛto') [or](thavā) [joyful](hṛṣṭāḥ) [sky+standing](khasthā) [vidyādharas](vidyādharāḥ) [always](sadā)
 
 ## mukta-m0-p44-v1097
-[tawny+curly+hair+horsed](piṅgavarvarakeśāśva) [vetālas](vetālā) [distorted-faced](vikṛtānanāḥ) [and](ca)
+[tawny+curly](piṅgavarvara) [hair+and](keśāśva) [vetālas](vetālā) [deformed+faced](vikṛtānanāḥ)
 
 ## mukta-m0-p44-v1098
-[skull+garlanded](kapālamālinaḥ) [trident+bearing](śūladhārīṇaḥ) [field](kṣetra) [guardians](pālakāḥ)
+[skull+garlanded](kapālamālinaḥ) [trident+holders](śūladhārīṇaḥ) [field](kṣetra) [guardians](pālakāḥ)
 
 ## mukta-m0-p44-v1099
-[emaciated](kṛśā) [big-bellied](mahodarāḥ) [ghosts](pretā) [bald+cheeked](khalvagallāśca) [hairy](lomaśāḥ)
+[emaciated](kṛśā) [big+bellied](mahodarāḥ) [pretas](pretā) [bald+cheeked](khalvagallāś) [and](ca) [hairy](lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-[own+body+color+bearing](svāṅgavarṇadharāḥ) [all](sarvā) [as+stated](yathoktaṃ) [in+brahmayāmala](brahmayāmale)
+[own+body+color+bearing](svāṅgavarṇadharāḥ) [all](sarvā) [as+said](yathoktaṃ) [in-brahmayāmala](brahmayāmale)
