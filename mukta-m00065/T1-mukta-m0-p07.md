@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p07-v151
-[by-initiation+yoga+from+thus](dīkṣāyogāttathā) [of-īśa](īśasya) [śūdra+and-others](śūdrādiḥ) [śiva-hood](śivatāṃ) [may-attain](vrajet)
+[initiation+union-from](dīkṣāyogāt) [thus](tathā) [of-īśa](īśasya) [śūdra+beginning-with](śūdrādiḥ) [śiva-hood](śivatāṃ) [may-attain](vrajet)
 
 ## mukta-m0-p07-v152
-[as](yathā) [potter+wheel+standing](kulālacakrastho') [uninterruptedly](avicchinnaṃ) [turns](bhramate) [pot](ghaṭaḥ)
+[just-as](yathā) [potter+wheel+standing](kulālacakrastho) [uninterruptedly]('vicchinnaṃ) [turns](bhramate) [pot](ghaṭaḥ)
 
 ## mukta-m0-p07-v153
-[impurity](malaṃ) [poison+giving](viṣamadaṃ) [as](yadvad) [they-destroy](dhanti) [indeed](vai) [by-mantra+power](mantratejasā)
+[impurity](malaṃ) [poison+intoxicating](viṣamadaṃ) [just-as](yadvad) [destroys](dhanti) [indeed](vai) [mantra+power-by](mantratejasā)
 
 ## mukta-m0-p07-v154
-[may-be](syāt) [by-kataka+fruits](katakaphalair) [by-application](yogāt) [so](tadvan) [by-mantras](mantrais) [indeed](tu) [human](mānavaḥ)
+[may-be](syāt) [kataka+fruits-by](katakaphalair) [application-from](yogāt) [likewise](tadvan) [mantras-by](mantrais) [indeed](tu) [human](mānavaḥ)
 
 ## mukta-m0-p07-v155
-[thus+indeed](tathaiva) [by-mantra+power](mantrasāmarthyān) [impurity](malaṃ) [having-destroyed](hatvā) [śiva-like](śivī) [may-become](bhavet)
+[thus+indeed](tathaiva) [mantra+power-from](mantrasāmarthyān) [impurity](malaṃ) [having-struck](hatvā) [śiva-possessing](śivī) [may-become](bhavet)
 
 ## mukta-m0-p07-v156
-[thus](tathā) [by-īśa+mantra+contact](īśamantrasaṃparkā) [śiva-hood](cchivatvaṃ) [is-born](jāyate) [of-the-bound-soul](paśoḥ)
+[thus](tathā) [īśa+mantra+contact-from](īśamantrasaṃparkāc) [śiva-hood](chivatvaṃ) [is-born](jāyate) [of-bound-soul](paśoḥ)
 
 ## mukta-m0-p07-v157
-[śaiva+teachers](śaivācāryāḥ) [bestow](prayacchanti) [śiva-hood](śivatvaṃ) [he](sa) [in-moving+and-unmoving](carācare)
+[śaiva+teachers](śaivācāryāḥ) [bestow](prayacchanti) [śiva-hood](śivatvaṃ) [that](sa) [moving+unmoving-in](carācare)
 
 ## mukta-m0-p07-v158
-[teacher](ācāryo') [also](pi) [thus+indeed](tathaiva) [here](atra) [śiva-hood](śivatvaṃ) [attains](yāti) [mantra+knower](mantravit)
+[teacher+also](ācāryo'pi) [thus+indeed+here](tathaivātra) [śiva-hood](śivatvaṃ) [goes-to](yāti) [mantra+knower](mantravit)
 
 ## mukta-m0-p07-v159
-[are-consecrated](saṃskriyante) [indeed](hi) [by-mantras](mantraiś) [and](ca) [gods+teachers+ascetics](devācāryatapasvinaḥ)
+[are-consecrated](saṃskriyante) [for](hi) [mantras-by](mantraiś) [and](ca) [god+teacher+ascetics](devācāryatapasvinaḥ)
 
 ## mukta-m0-p07-v160
-[as](yathā) [worship-worthy+veda+knower](pūjyavedajñas) [thus](tathā) [śūdra](śudro') [also](pi) [initiator](daiśikaḥ)
+[as](yathā) [worshipable+veda+knower](pūjyavedajñas) [so](tathā) [śūdra+also](śudro'pi) [initiator](daiśikaḥ)
 
 ## mukta-m0-p07-v161
-[he](sa) [śiva](śivaḥ) [by-himself+indeed](svayameva) [may-be](syān) [not+other+form](nānyarūpaḥ) [ever](kadācana)
+[he](sa) [śiva](śivaḥ) [self+indeed](svayameva) [may-be](syān) [not+other+form](nānyarūpaḥ) [ever](kadācana)
 
 ## mukta-m0-p07-v162
-[by-mantra+application](mantrayogād) [they-awaken](vibudhyante) [destroyed+harm](naṣṭāniṣṭaṃ) [thus](tathā) [in-śiva](śive)
+[mantra+union-from](mantrayogād) [awaken](vibudhyante) [destroyed+evil](naṣṭāniṣṭaṃ) [thus](tathā) [in-śiva](śive)
 
 ## mukta-m0-p07-v163
-[śaiva+teacher](śaivācāryaḥ) [supreme](paraṃ) [abode](sthānaṃ) [likewise](tadvat) [that](tā) [by-mantra+boat](nmantranaukayā)
+[śaiva+teacher](śaivācāryaḥ) [supreme](paraṃ) [place](sthānaṃ) [likewise](tadvat) [them](tān) [mantra+boat-by](mantranaukayā)
 
 ## mukta-m0-p07-v164
-[in-the-remainder](śeṣe) [but](tv) [one+by+one+loss](ekaikahāniḥ) [may-be](syāt) [in-thousand](sahasre) [and](ca) [by-hundred+sequence](śatakramāt)
+[in-remainder](śeṣe) [but](tv) [one+one+loss](ekaikahāniḥ) [may-be](syāt) [in-thousand](sahasre) [and](ca) [hundred+order-from](śatakramāt)
 
 ## mukta-m0-p07-v165
-[grandfather+hundred](pitāmahaśataṃ) [up-to](yāvad) [of-viṣṇu](viṣṇor) [measure](mānaṃ) [is-prescribed](vidhīyate)
+[Brahmā+hundred](pitāmahaśataṃ) [as-long-as](yāvad) [of-Viṣṇu](viṣṇor) [measure](mānaṃ) [is-prescribed](vidhīyate)
 
 ## mukta-m0-p07-v166
-[perish](vinaśyanti) [thus](tathā) [upendras](upendrā) [innumerable](asaṃkhyātāḥ) [grandfathers](pitāmahāḥ)
+[perish](vinaśyanti) [thus](tathā) [Upendras](upendrā) [uncounted](asaṃkhyātāḥ) [Brahmās](pitāmahāḥ)
 
 ## mukta-m0-p07-v167
-[by-sadākhya+twinkling](sādākhyanimiṣeṇa) [īśa](īśo) [dissolution](layaṃ) [goes](yāti) [no](na) [doubt](saṃśayḥ)
+[Sādākhya+twinkling-in](sādākhyanimiṣeṇe) [Īśa](śo) [dissolution](layaṃ) [goes](yāti) [no](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p07-v168
-[than-śiva](śivāt) [higher](parataraṃ) [not](nāsti) [thus](iti) [in-scriptures](śāstreṣu) [certainty](niścayaḥ)
+[than-Śiva](śivāt) [higher+more](parataraṃ) [not+is](nāsti) [thus](iti) [in-scriptures](śāstreṣu) [certainty](niścayaḥ)
 
 ## mukta-m0-p07-v169
-[therefore](tasmāc) [from-śiva+given](chivadito) [mantra](mantraḥ) [siddhi+liberation+fruit+giving](siddhimuktiphalapradaḥ)
+[therefore](tasmāc) [from-Śiva+originated](chivadito) [mantra](mantraḥ) [accomplishment+liberation+fruit+giver](siddhimuktiphalapradaḥ)
 
 ## mukta-m0-p07-v170
-[by-mantras](mantraiḥ) [in-śiva+rite](śivādhvare) [born](jātaḥ) [he](sa) [śūdra](śūdraḥ) [may-be](syāt) [how](kathaṃ) [again](punaḥ)
+[mantras-by](mantraiḥ) [Śiva+ritual-in](śivādhvare) [born](jātaḥ) [that](sa) [śūdra](śūdraḥ) [may-be](syāt) [how](kathaṃ) [again](punaḥ)
 
 ## mukta-m0-p07-v171
-[thus+indeed](tathaiva) [sin+removal](pāpahānaṃ) [and](ca) [of-material-ones](prākṛtās) [but](tu) [is-produced](prajāyate)
+[thus+indeed](tathaiva) [sin+removal](pāpahānaṃ) [and](ca) [material](prākṛtās) [indeed](tu) [is-produced](prajāyate)
 
 ## mukta-m0-p07-v172
-[to-be-observed](lakṣyā) [from-brahmin+etc+conduct](viprādikācārān) [not](na) [hell-leading](ārakīṇo) [not](na) [delivering](tārakāḥ)
+[to-be-observed](lakṣyā) [brahmin+etc+conduct-from](viprādikācārān) [hell-leading](nārakīṇo) [not](na) [delivering](tārakāḥ)
 
 ## mukta-m0-p07-v173
-[not](na) [they-would-be](bhaveyus) [then](tadā) [certainly](nūnaṃ) [twice-born](dvijā) [god+and-others+initiators](devādidaiśikāḥ)
+[not](na) [would-be](bhaveyus) [then](tadā) [certainly](nūnaṃ) [twice-born](dvijā) [god+etc+initiators](devādidaiśikāḥ)
 
 ## mukta-m0-p07-v174
-[poison+spirit+seizers+and-others](viṣabhūtagrahādyāś) [and](ca) [are-restrained](nigṛhyante) [indeed](hi) [by-mantra-power](mantrataḥ)
+[poison+spirit+graha+etc](viṣabhūtagrahādyāś) [and](ca) [are-restrained](nigṛhyante) [for](hi) [by-mantra](mantrataḥ)
 
 ## mukta-m0-p07-v175
-[moving+and-unmoving](carācaraṃ) [may-attain](prapadyeta) [śiva-hood](śivatvaṃ) [from-that+moment](tatkṣaṇād) [certainly](dhruvam)
+[moving+unmoving](carācaraṃ) [would-attain](prapadyeta) [śiva-hood](śivatvaṃ) [that+moment-from](tatkṣaṇād) [certainly](dhruvam)
