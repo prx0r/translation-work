@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p40-v976
-[secondary](gauṇaḥ) [in-field+or](kṣetre'thavā) [six+arm+one+faced](ṣaḍdorekavaktraḥ) [is-recommended](praśasyate)
+[secondary](gauṇaḥ) [in-field+or](kṣetre'thavā) [six+armed](ṣaḍ+doḥ) [one+faced](eka+vaktraḥ) [is-praised](praśasyate)
 
 ## mukta-m0-p40-v977
 [in-due-order](yathākramaṃ) [always](sadā) [with-six](ṣaḍbhir) [right+left+hands](dakṣiṇottarapāṇibhiḥ)
 
 ## mukta-m0-p40-v978
-[holding+śakti](bibhrachaktiṃ) [in-hand](kare) [right](yāmye) [copper+crest](tāmracūḍaṃ) [so+in-other](tathetare)
+[holding+spear](bibhrachaktiṃ) [in-hand](kare) [right](yāmye) [copper+crest](tāmra+cūḍaṃ) [likewise+in-other](tathetare)
 
 ## mukta-m0-p40-v979
-[peacock+mounted+but](śikhyārūḍhastu) [of-śarva](śārvo') [this](yaṃ) [all+ornament+adorned](sarvālaṅkārabhaṣitaḥ)
+[peacock+mounted+indeed](śikhyārūḍhastu) [of-śiva+this](śārvo'yaṃ) [all+ornament+adorned](sarvālaṅkāra+bhaṣitaḥ)
 
 ## mukta-m0-p40-v980
-[stone+gold+etc+metals+or](śilāhemādilohairvā) [bull](vṛṣaṃ) [one-should-make+as-desired](kuryādyathepsitam)
+[with-stone+gold+and-other+metals+or](śilāhemādilohairvā) [bull](vṛṣaṃ) [one-should-make+as-desired](kuryādyathepsitam)
 
 ## mukta-m0-p40-v981
-[in-common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [from-context](prastāvād) [prescribed](vihito) [bull](vṛṣaḥ)
+[in-common](sādhāraṇeṣu) [liṅgas](liṅgeṣu) [from-context+prescribed](prastāvādvihito) [bull](vṛṣaḥ)
 
 ## mukta-m0-p40-v982
-[liṅga+third-part+deprived](liṅgatryaṃśojhitaḥ) [to-be-made+its](kāryastad) [double+length](dvirāyati) [body](vigraḥ)
+[deprived+of-liṅga+third-part](liṅgatryaṃśojhitaḥ) [should-be-made](kāryas) [its+twice+length+body](taddvirāyativigrahaḥ)
 
 ## mukta-m0-p40-v983
-[auspicious+opened](śubhonmolita) [eye+marked](dṛglakṣma) [liṅga+head](liṅgamastaka) [headed](mastakaḥ)
+[having+auspicious+opened+eye+marks](śubhonmolitadṛglakṣma) [having+head+at+liṅga+head](liṅgamastakamastakaḥ)
 
 ## mukta-m0-p40-v984
-[from-length](dairghyāc) [eighty-four+parts+and](caturaśotyaśāś) [aṅgula](cāṅgulaṃ) [by-that](tena) [calculation](kalpanam)
+[from-length+eighty-four+aṅgulas+and](dairghyāccaturaśotyaśāscāṅgulaṃ) [by-that](tena) [measurement](kalpanam)
 
 ## mukta-m0-p40-v985
-[eight+eye](aṣṭanetra) [breadth](pṛthutvaṃ) [should-be+by-height](syāproccais) [its+face+length](tadvaktradīrghatā)
+[eight+eye+width](aṣṭanetrapṛthutvaṃ) [should-be+in-height](syāproccais) [its+face+length](tadvaktradīrghatā)
 
 ## mukta-m0-p40-v986
-[third+part](tantribhāgaṃ) [but](tu) [pupil](tārā) [should-be+light](syājjyotis) [its+fifth+part](tatpañcamāṃśataḥ)
+[string+part](tantribhāgaṃ) [but](tu) [pupil](tārā) [should-be+light](syājjyotis) [from-its+fifth+part](tatpañcamāṃśataḥ)
 
 ## mukta-m0-p40-v987
-[nose+aṅgula+measure](nāsāṅgulapramā) [round](vṛttā) [two+eye](dvinetraṃ) [nostril+interval](śuṣirāntaram)
+[nose+aṅgula+measure+round](nāsāṅgulapramāvṛttā) [two+eyes](dvinetraṃ) [nostril+interval](śuṣirāntaram)
 
 ## mukta-m0-p40-v988
-[five+eye](pañcanetraṃ) [but](tu) [width](vistāraṃ) [its+above](tadūrdhva) [but](tu) [increases](vivardhate)
+[five+eyes](pañcanetraṃ) [but](tu) [width](vistāraṃ) [above+that](tadūrdhva) [but](tu) [increases](vivardhate)
 
 ## mukta-m0-p40-v989
-[four+eye+of-both](caturnetrobhayoḥ) [on-sides](pārśve) [face+measure](vaktramānaṃ) [but](tu) [from-joint](sandhitaḥ)
+[four+eyes+on-both](caturnetrobhayoḥ) [sides](pārśve) [face+measure](vaktramānaṃ) [but](tu) [from-joint](sandhitaḥ)
 
 ## mukta-m0-p40-v990
-[its+at-base](tanmūle) [seven](sapta) [breadth](vistāraṃ) [ear+root+endowed](karṇamūlasamanvitam)
+[at-its+base](tanmūle) [seven+width](saptavistāraṃ) [endowed+with+ear+base](karṇamūlasamanvitam)
 
 ## mukta-m0-p40-v991
-[aṅgula+half](aṅgulārdha) [equal](samaṃ) [as-far-as+root](yāvanmūlaṃ) [five+fold+round](pañcakavartulam)
+[equal+to+half+aṅgula](aṅgulārdhasamaṃ) [up-to+base](yāvanmūlaṃ) [fivefold+round](pañcakavartulam)
 
 ## mukta-m0-p40-v992
-[from-ear+root+but](karṇamūlāttu) [nose+half](nāsārdhaṃ) [from-sūtra+depression](sūtrahāsān) [should-draw+equal](nayetsamam)
+[from-ear+base+but](karṇamūlāttu) [nose+half](nāsārdhaṃ) [from-sūtra+reduction](sūtrahāsān) [one-should-lead+equal](nayetsamam)
 
 ## mukta-m0-p40-v993
-[conch+root](śaṅkhamūla) [two+eye](dvinetraṃ) [should-be](syād) [as+at-tip](yathāgre) [eye+quarter](netrapādakam)
+[conch+base](śaṅkhamūla) [two+eyes](dvinetraṃ) [should-be+as+at-tip](syādyathāgre) [eye+quarter](netrapādakam)
 
 ## mukta-m0-p40-v994
-[side+ball](pārśvapiṇḍī) [two+eye+half](dvinetrārdhaṃ) [six+eye+tip+depression](ṣaḍnetrāgrāvaṭuḥ) [remembered](smṛtaḥ)
+[side+ball](pārśvapiṇḍī) [two+eye+half](dvinetrārdhaṃ) [six+eye+front+depression](ṣaḍnetrāgrāvaṭuḥ) [is-remembered](smṛtaḥ)
 
 ## mukta-m0-p40-v995
-[two+eye+height+above](dvinetrocchrayatordhvaṃ) [should-be+round+above](syādvṛttamūrdhvaṃ) [as](yathā) [may-be](bhavet)
+[from-two+eye+height+above](dvinetrocchrayatordhvaṃ) [should-be+round+above](syādvṛttamūrdhvaṃ) [as](yathā) [it-should-be](bhavet)
 
 ## mukta-m0-p40-v996
-[joint+eye+more](sandhirnetrādhikaḥ) [declared+four+eye](proktaścaturnetro) [lower-leg](pajaṅghikā)
+[joint+greater+by+eye](sandhirnetrādhikaḥ) [declared](proktaś) [four+eye+lower-leg](caturnetropajaṅghikā)
 
 ## mukta-m0-p40-v997
-[ankle+half](gulphārdhaṃ) [hoof+eye](khurikānetraṃ) [of-foot+from](pādasyāt) [by-measure](parimāṇataḥ)
+[ankle+half](gulphārdhaṃ) [hoof+eye](khurikānetraṃ) [of-foot+in-measurement](pādasyātparimāṇataḥ)
 
 ## mukta-m0-p40-v998
-[fourteen+beginning](caturdaśādi) [like-that+and](tadvaca) [three+less+and](trihīne) [and+lower-leg](copajaṅghrikā)
+[beginning+with+fourteen](caturdaśādi) [like+that+and](tadvaca) [less+by+three](trihīne) [and](ca) [lower-leg](upajaṅghrikā)
 
 ## mukta-m0-p40-v999
-[six+eye+end](ṣaḍnetrāntas) [thus+to-be-known](tathājñeyā) [from-that+should-be](tasmātsyāt) [tail+extension](pucchasantatiḥ)
+[six+eye+end+thus+should-be-known](ṣaḍnetrāntastathājñeyā) [from-that+should-be](tasmātsyāt) [tail+extension](pucchasantatiḥ)
 
 ## mukta-m0-p40-v1000
-[palm+three](tālatrayaṃ) [extended](pradīrghaṃ) [should-be+palm+half](syāttālārdhaṃ) [hair+mass](keśasaṃhatiḥ)
+[three+tālas](tālatrayaṃ) [long](pradīrghaṃ) [should-be+half+tāla](syāttālārdhaṃ) [hair+mass](keśasaṃhatiḥ)
