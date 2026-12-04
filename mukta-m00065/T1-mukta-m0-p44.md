@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-demon+pair+crocodile(rakṣodvitayakumbhīra) serpent+wheel+mouth(sarpacakrāsyakaṃ) and(ca) star(bham)
+demon+pair+crocodile(rakṣo+dvitaya+kumbhīra) serpent+wheel+faced(sarpa+cakra+āsyakaṃ) and(ca) star(bham)
 
 ## mukta-m0-p44-v1077
-two-aśvins(aśvinau) and(ca) yama(yamo) fire(vahniḥ) prajā+indra+moon+hara+aditi(prajendrenduharo'ditiḥ)
+aśvins(aśvinau) and(ca) yama(yamo) fire(vahniḥ) prajāpati+indra+moon+śiva+aditi(prajendra+indu+haro+'ditiḥ)
 
 ## mukta-m0-p44-v1078
-tvaṣṭṛ(tvaṣṭā) wind(vāyuḥ) lord-of-gods+fire(surendro'gnir) mitra+indra(mitrendrau) lord-of-demons(yāvatpāmpatiḥ)
+tvaṣṭṛ(tvaṣṭā) wind(vāyuḥ) indra+fire(surendro+'gnir) mitra+indra(mitrendrau) lord-of-demons(yāvatpāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-viṣṇu(viṣṇur) vasu(vasur) raja+eka+ādi+pāda+ahirbudhna+pūṣas(rajaikādipādahirbudhna) pūṣakas(pūṣakāḥ)
+viṣṇu(viṣṇur) vasu(vasur) aja+ekapād+ahirbudhna+pūṣans(aja+eka+ādi+pād+ahirbudhna+pūṣakāḥ)
 
 ## mukta-m0-p44-v1080
-male(pumān) mace-bearer(gadī) with-lute(savīṇā) and(ca) female(yoṣitta) pair(nmithunaṃ) bow(dhanuḥ)
+male(pumān) mace-bearing(gadī) with-lute(sa+vīṇā) and(ca) female(yoṣitta) pair(nmithunaṃ) bow(dhanuḥ)
 
 ## mukta-m0-p44-v1081
-woman(strī) boat(nau) big+torch+sword+bearer+maiden(stholkāsibhṛtkanyā) scale+holder(tulādhāro) man+scale(narastulā)
+female(strī) boat(nauḥ) thick+torch+sword-bearing+maiden(sthūla+ulkā+asi+bhṛt+kanyā) scale-holder(tulā+dhāro) man+scales(naras+tulā)
 
 ## mukta-m0-p44-v1082
-aries+beginning-with(meṣādyāḥ) five(pañca) and+indeed+others(caivānye) own+name+equal+form(svanāmatulyarūpakāḥ)
+aries-etc(meṣa+ādyāḥ) five(pañca) and+also+others(ca+eva+anye) own+name+like+forms(sva+nāma+tulya+rūpakāḥ)
 
 ## mukta-m0-p44-v1083
-golden-hued(hemābhaḥ) with-crown(sakirīṭaśca) king-of-gods(devarājaḥ) surrounded-by-gods(surāvṛtaḥ)
+golden-hued(hema+ābhaḥ) with-crown(sa+kirīṭaḥ+ca) king-of-gods(deva+rājaḥ) surrounded-by-gods(sura+āvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-goat-seated(chāgasthaḥ) with-rosary+fierce(sākṣasūtrograḥ) seven-flamed(saptārciḥ) spear-bearer(śaktidhārakaḥ)
+goat-seated(chāga+sthaḥ) with-rosary+fierce(sa+akṣa+sūtro+graḥ) seven-flamed(sapta+arciḥ) spear-holder(śakti+dhārakaḥ)
 
 ## mukta-m0-p44-v1085
-red+heart+noose+bearer+dark(raktahṛkpāśabhṛtkṛṣṇo) buffalo-seated+fierce+messenger(mahiṣasthogradūtavān)
+red+heart+noose-bearing+dark(rakta+hṛk+pāśa+bhṛt+kṛṣṇo) buffalo-seated+fierce+messengered(mahiṣa+stha+ugra+dūtavān)
 
 ## mukta-m0-p44-v1086
-man-standing(puṃsthita) sword+handed(khaḍgahastaśca) blue-hued(nīlābho) surrounded-by-demons(rākṣasāvṛtaḥ)
+man-standing(puṃ+sthita) sword-in-hand(khaḍga+hastaḥ+ca) blue-hued(nīla+ābhaḥ) surrounded-by-demons(rākṣasa+āvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-all+ornament+endowed(sarvābharaṇasaṃyukto) varuṇa(varūṇaḥ) yellow+garment+bearer(pītavastrabhṛt)
+adorned-with-all-ornaments(sarva+ābharaṇa+saṃyukto) varuṇa(varūṇaḥ) wearing-yellow-garment(pīta+vastra+bhṛt)
 
 ## mukta-m0-p44-v1088
-red-eyed(raktakṣo) red+garmented(raktavāsaśca) deer-seated(mṛgasthaśca) goad-bearer(ṅkuśī) banner-bearer(dhvajī)
+red-eyed(rakta+kṣo) red-garmented(rakta+vāsaḥ+ca) deer-seated(mṛga+sthaḥ+ca) goad-bearing(aṅkuśī) banner-bearing(dhvajī)
 
 ## mukta-m0-p44-v1089
-lord-of-wealth(dhaneśo) boon-giver(varadaḥ) to-be-made(kāryo) various+ornament+adorned(nānābharaṇamaṇḍitaḥ)
+lord-of-wealth(dhana+īśo) boon-giver(vara+daḥ) should-be-made(kāryo) adorned-with-various-ornaments(nānā+ābharaṇa+maṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-īśāna+serpent+moon+bearer(īśāno'hīndubhṛc) and-these(caite) world-guardians(lokapālā) two-armed(dvibāhavaḥ)
+īśāna(īśāno) snake+moon-bearing(ahi+indu+bhṛc+ca) these(ete) world-guardians(loka+pālā) two-armed(dvi+bāhavaḥ)
 
 ## mukta-m0-p44-v1091
-viśvakarman(viśvakarmā) always(sadā) white(gauraḥ) knowledge+gesture+rosary+bearer(jñānamudrākṣasūtrabhṛt)
+viśvakarman(viśvakarmā) always(sadā) white(gauraḥ) knowledge-gesture+rosary-bearing(jñāna+mudrā+akṣa+sūtra+bhṛt)
 
 ## mukta-m0-p44-v1092
-ālīḍha+posture+engaged(ālīḍhakaraṇāsaktaṃ) great-bodied(mahākāyaṃ) very-terrifying(subhīṣaṇam)
+engaged-in-ālīḍha-posture(ālīḍha+karaṇa+āsaktaṃ) great-bodied(mahā+kāyaṃ) very-terrible(su+bhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-yellow+banner+holder(pītadhvajadharaṃ) in-left(vāme) threatening-finger(tarjanīṃ) or(vā) in-front-of-heart(hṛdagrataḥ)
+holding-yellow-banner(pīta+dhvaja+dharaṃ) in-left(vāme) threatening-finger(tarjanīṃ) or(vā) in-front-of-heart(hṛd+agrataḥ)
 
 ## mukta-m0-p44-v1094
-having-pressed(saṃpīḍya) demons(rākasān) with-feet(padbhyāṃ) releasing+sound(muñcannādaṃ) son-of-wind(marutsutam)
+having-pressed(saṃpīḍya) demons(rākasān) with-feet(padbhyāṃ) releasing-sound(muñcan+nādaṃ) son-of-wind(marut+sutam)
 
 ## mukta-m0-p44-v1095
-skanda+yakṣa+accompanied(s kandhayakṣānvitā) always(nityaṃ) to-be-made(kartavyā) woman+accompanied(yoṣidanvitāḥ)
+accompanied-by-skanda-and-yakṣas(skanda+yakṣa+anvitā) always(nityaṃ) should-be-made(kartavyā) accompanied-by-women(yoṣid+anvitāḥ)
 
 ## mukta-m0-p44-v1096
-garland+bearers(mālābhṛto') or(athavā) joyful(hṛṣṭāḥ) sky-standing(khasthā) vidyādharas(vidyādharāḥ) always(sadā)
+garland-bearing(mālā+bhṛto) or(atha+vā) joyful(hṛṣṭāḥ) sky-standing(kha+sthāḥ) vidyādharas(vidyā+dharāḥ) always(sadā)
 
 ## mukta-m0-p44-v1097
-tawny+curly+haired(piṅgavarvarakeśāś) and(ca) vetālas(vetālā) distorted+faced(vikṛtānanāḥ)
+tawny+curly+haired(piṅga+varvara+keśāś) and(ca) vetālas(vetālā) distorted-faced(vikṛta+ānanāḥ)
 
 ## mukta-m0-p44-v1098
-skull+garlanded(kapālamālinaḥ) trident+bearers(śūladhārīṇaḥ) field-guardians(kṣetrapālakāḥ)
+skull-garlanded(kapāla+mālinaḥ) trident-bearing(śūla+dhārīṇaḥ) kṣetrapālas(kṣetra+pālakāḥ)
 
 ## mukta-m0-p44-v1099
-emaciated(kṛśā) big-bellied(mahodarāḥ) pretas(pretā) bald+cheeked(khalvagallāśca) hairy(lomaśāḥ)
+emaciated(kṛśā) big-bellied(mahā+udarāḥ) pretas(pretā) bald-cheeked(khalva+gallāś+ca) hairy(lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-own+body+color+wearing(svāṅgavarṇadharāḥ) all(sarvā) as-stated(yathoktaṃ) in-brahmayāmala(brahmayāmale)
+bearing-own-body-color(sva+aṅga+varṇa+dharāḥ) all(sarvā) as-stated(yathā+uktaṃ) in-brahmayāmala(brahma+yāmale)
