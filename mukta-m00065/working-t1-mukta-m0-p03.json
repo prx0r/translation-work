@@ -7,20 +7,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "mahāratnaṃ",
-"quick_gloss": "great+jewel"
+"surface": "mahā",
+"quick_gloss": "great"
 },
 {
-"surface": "mahāmūlyaṃ",
-"quick_gloss": "great+value"
+"surface": "ratnaṃ",
+"quick_gloss": "gem"
 },
 {
-"surface": "guṇayuktaṃ",
-"quick_gloss": "quality+endowed"
+"surface": "mahā",
+"quick_gloss": "great"
+},
+{
+"surface": "mūlyaṃ",
+"quick_gloss": "value"
+},
+{
+"surface": "guṇa",
+"quick_gloss": "quality"
+},
+{
+"surface": "yuktaṃ",
+"quick_gloss": "endowed"
 },
 {
 "surface": "yajet",
-"quick_gloss": "one-should-worship"
+"quick_gloss": "should-worship"
 },
 {
 "surface": "sadā",
@@ -37,7 +49,7 @@
 "tokens": [
 {
 "surface": "supratāpo",
-"quick_gloss": "great+splendor"
+"quick_gloss": "great-splendor"
 },
 {
 "surface": "yaśaścāyur",
@@ -54,6 +66,10 @@
 {
 "surface": "ciram",
 "quick_gloss": "for-long"
+},
+{
+"surface": "ciram",
+"quick_gloss": "long-lasting"
 }
 ]
 },
@@ -77,16 +93,24 @@
 "quick_gloss": "white"
 },
 {
-"surface": "cāpi",
-"quick_gloss": "and+also"
+"surface": "ca",
+"quick_gloss": "and"
+},
+{
+"surface": "api",
+"quick_gloss": "also"
 },
 {
 "surface": "śastaṃ",
 "quick_gloss": "praised"
 },
 {
-"surface": "ratnamanirmitam",
-"quick_gloss": "jewel+unfashioned"
+"surface": "ratnam",
+"quick_gloss": "gem"
+},
+{
+"surface": "anirmitam",
+"quick_gloss": "unmade"
 }
 ]
 },
@@ -98,20 +122,40 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śaṅkhasphaṭika",
-"quick_gloss": "conch+crystal"
+"surface": "śaṅkha",
+"quick_gloss": "conch"
+},
+{
+"surface": "sphaṭika",
+"quick_gloss": "crystal"
 },
 {
 "surface": "saṃkāśaṃ",
 "quick_gloss": "resembling"
 },
 {
-"surface": "javārambhādala",
-"quick_gloss": "hibiscus+plantain+petal"
+"surface": "javā",
+"quick_gloss": "china-rose"
+},
+{
+"surface": "rambhā",
+"quick_gloss": "plantain"
+},
+{
+"surface": "dala",
+"quick_gloss": "petal"
 },
 {
 "surface": "dyuti",
 "quick_gloss": "luster"
+},
+{
+"surface": "dyuti",
+"quick_gloss": "shining"
+},
+{
+"surface": "saṃkāśaṃ",
+"quick_gloss": "like"
 }
 ]
 },
@@ -123,20 +167,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dhautāsyābho",
-"quick_gloss": "polished+face+luster"
+"surface": "dhauta",
+"quick_gloss": "washed"
+},
+{
+"surface": "āsya",
+"quick_gloss": "mouth"
+},
+{
+"surface": "ābho",
+"quick_gloss": "resembling"
 },
 {
 "surface": "dvijātīnāṃ",
-"quick_gloss": "for-twice-born"
+"quick_gloss": "of-twice-born"
 },
 {
 "surface": "nṛpārhau",
-"quick_gloss": "for-king+fit"
+"quick_gloss": "for-kings"
 },
 {
-"surface": "pītaraktakau",
-"quick_gloss": "yellow+red"
+"surface": "pīta",
+"quick_gloss": "yellow"
+},
+{
+"surface": "raktakau",
+"quick_gloss": "red"
 }
 ]
 },
@@ -148,8 +204,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "talliṅgam",
-"quick_gloss": "that+linga"
+"surface": "tal",
+"quick_gloss": "that"
+},
+{
+"surface": "liṅgam",
+"quick_gloss": "liṅga"
 },
 {
 "surface": "āyuṣo",
@@ -160,8 +220,16 @@
 "quick_gloss": "for-increase"
 },
 {
-"surface": "sarvarogavināśakam",
-"quick_gloss": "all+disease+destroying"
+"surface": "sarva",
+"quick_gloss": "all"
+},
+{
+"surface": "roga",
+"quick_gloss": "disease"
+},
+{
+"surface": "vināśakam",
+"quick_gloss": "destroying"
 }
 ]
 },
@@ -173,12 +241,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śakrāgni",
-"quick_gloss": "śakra+agni"
+"surface": "śakrā",
+"quick_gloss": "indra"
 },
 {
-"surface": "casamitroye",
-"quick_gloss": "casa+mitra+arising"
+"surface": "gni(gnī",
+"quick_gloss": "fire"
+},
+{
+"surface": "ca",
+"quick_gloss": "casa"
+},
+{
+"surface": "samitro",
+"quick_gloss": "mitra"
+},
+{
+"surface": "ye",
+"quick_gloss": "born"
 },
 {
 "surface": "caturdhā",
@@ -206,8 +286,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śaradambunibhaṃ",
-"quick_gloss": "autumn+water+resembling"
+"surface": "śarad",
+"quick_gloss": "autumn"
+},
+{
+"surface": "ambu",
+"quick_gloss": "water"
+},
+{
+"surface": "nibhaṃ",
+"quick_gloss": "resembling"
 },
 {
 "surface": "svacchaṃ",
@@ -239,12 +327,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sagarbhamūrmisaṃyuktaṃ",
-"quick_gloss": "with-inclusion+wave+endowed"
+"surface": "sa",
+"quick_gloss": "with"
 },
 {
-"surface": "jyotirmukta",
-"quick_gloss": "light+devoid"
+"surface": "garbham",
+"quick_gloss": "embryo"
+},
+{
+"surface": "ūrmi",
+"quick_gloss": "wave"
+},
+{
+"surface": "saṃyuktaṃ",
+"quick_gloss": "endowed"
+},
+{
+"surface": "jyotir",
+"quick_gloss": "light"
+},
+{
+"surface": "mukta",
+"quick_gloss": "pearl"
 },
 {
 "surface": "ghanaṃ",
@@ -252,7 +356,7 @@
 },
 {
 "surface": "tyajet",
-"quick_gloss": "one-should-reject"
+"quick_gloss": "should-reject"
 }
 ]
 },
@@ -280,8 +384,12 @@
 "quick_gloss": "short"
 },
 {
-"surface": "madhyādyanteṣu",
-"quick_gloss": "in-middle+beginning+ends"
+"surface": "madhyādy",
+"quick_gloss": "in-middle"
+},
+{
+"surface": "anteṣu",
+"quick_gloss": "and-ends"
 },
 {
 "surface": "vā",
@@ -301,8 +409,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "anyajātivilagnaṃ",
-"quick_gloss": "other+kind+attached"
+"surface": "anya",
+"quick_gloss": "other"
+},
+{
+"surface": "jāti",
+"quick_gloss": "kind"
+},
+{
+"surface": "vilagnaṃ",
+"quick_gloss": "attached"
 },
 {
 "surface": "ca",
@@ -313,12 +429,16 @@
 "quick_gloss": "pierced"
 },
 {
-"surface": "bhītikaraṃ",
-"quick_gloss": "fear+causing"
+"surface": "bhīti",
+"quick_gloss": "fear"
+},
+{
+"surface": "karaṃ",
+"quick_gloss": "causing"
 },
 {
 "surface": "tyajet",
-"quick_gloss": "one-should-reject"
+"quick_gloss": "should-reject"
 }
 ]
 },
@@ -335,19 +455,35 @@
 },
 {
 "surface": "liṅgam",
-"quick_gloss": "linga"
+"quick_gloss": "liṅga"
 },
 {
-"surface": "iṣṭārthaṃ",
-"quick_gloss": "desired+purpose"
+"surface": "iṣṭa",
+"quick_gloss": "desired"
 },
 {
-"surface": "mṛtyujitkāmadaṃ",
-"quick_gloss": "death+conquering+desire+giving"
+"surface": "arthaṃ",
+"quick_gloss": "object"
+},
+{
+"surface": "mṛtyu",
+"quick_gloss": "death"
+},
+{
+"surface": "jit",
+"quick_gloss": "conquering"
+},
+{
+"surface": "kāma",
+"quick_gloss": "desire"
+},
+{
+"surface": "daṃ",
+"quick_gloss": "giving"
 },
 {
 "surface": "yajet",
-"quick_gloss": "one-should-worship"
+"quick_gloss": "should-worship"
 }
 ]
 },
@@ -360,11 +496,19 @@
 "tokens": [
 {
 "surface": "liṅgaṃ",
-"quick_gloss": "linga"
+"quick_gloss": "liṅga"
 },
 {
-"surface": "sadāgnihotrābhaṃ",
-"quick_gloss": "always+agnihotra+resembling"
+"surface": "sadā",
+"quick_gloss": "always"
+},
+{
+"surface": "agnihotrā",
+"quick_gloss": "fire-offering"
+},
+{
+"surface": "bhaṃ",
+"quick_gloss": "resembling"
 },
 {
 "surface": "pūjya",
@@ -375,12 +519,16 @@
 "quick_gloss": "not"
 },
 {
-"surface": "doṣakṛn",
-"quick_gloss": "fault+causing"
+"surface": "doṣa",
+"quick_gloss": "fault"
+},
+{
+"surface": "kṛn",
+"quick_gloss": "making"
 },
 {
 "surface": "nṛṇām",
-"quick_gloss": "of-men"
+"quick_gloss": "for-men"
 }
 ]
 },
@@ -404,12 +552,20 @@
 "quick_gloss": "success"
 },
 {
-"surface": "syāducce",
-"quick_gloss": "may-be+in-high"
+"surface": "syād",
+"quick_gloss": "may-be"
 },
 {
-"surface": "tūccā",
-"quick_gloss": "but+high"
+"surface": "ucce",
+"quick_gloss": "in-high"
+},
+{
+"surface": "tu",
+"quick_gloss": "but"
+},
+{
+"surface": "uccā",
+"quick_gloss": "high"
 },
 {
 "surface": "same",
@@ -429,20 +585,40 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ratnaliṅgaṃ",
-"quick_gloss": "jewel+linga"
+"surface": "ratna",
+"quick_gloss": "gem"
 },
 {
-"surface": "dvidhākhyātaṃ",
-"quick_gloss": "twofold+declared"
+"surface": "liṅgaṃ",
+"quick_gloss": "liṅga"
 },
 {
-"surface": "svapīṭhaṃ",
-"quick_gloss": "own+pedestal"
+"surface": "dvidhā",
+"quick_gloss": "twofold"
 },
 {
-"surface": "dhātupīṭhajam",
-"quick_gloss": "metal+pedestal+born"
+"surface": "khyātaṃ",
+"quick_gloss": "declared"
+},
+{
+"surface": "sva",
+"quick_gloss": "own"
+},
+{
+"surface": "pīṭhaṃ",
+"quick_gloss": "pedestal"
+},
+{
+"surface": "dhātu",
+"quick_gloss": "metal"
+},
+{
+"surface": "pīṭha",
+"quick_gloss": "pedestal"
+},
+{
+"surface": "jam",
+"quick_gloss": "born"
 }
 ]
 },
@@ -454,16 +630,32 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "calaliṅgaṃ",
-"quick_gloss": "movable+linga"
+"surface": "cala",
+"quick_gloss": "movable"
 },
 {
-"surface": "dvidhākāryaṃ",
-"quick_gloss": "twofold+to-be-made"
+"surface": "liṅgaṃ",
+"quick_gloss": "liṅga"
 },
 {
-"surface": "dhāturatnamayaṃ",
-"quick_gloss": "metal+jewel+made-of"
+"surface": "dvidhā",
+"quick_gloss": "twofold"
+},
+{
+"surface": "kāryaṃ",
+"quick_gloss": "to-be-made"
+},
+{
+"surface": "dhātu",
+"quick_gloss": "metal"
+},
+{
+"surface": "ratna",
+"quick_gloss": "gem"
+},
+{
+"surface": "mayaṃ",
+"quick_gloss": "made-of"
 },
 {
 "surface": "śubham",
@@ -479,20 +671,48 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kṣudraratnottham",
-"quick_gloss": "small+jewel+arisen"
+"surface": "kṣudra",
+"quick_gloss": "small"
 },
 {
-"surface": "apyevaṃ",
-"quick_gloss": "also+thus"
+"surface": "ratna",
+"quick_gloss": "gem"
 },
 {
-"surface": "svamānā",
-"quick_gloss": "own+measure"
+"surface": "uttham",
+"quick_gloss": "arisen"
 },
 {
-"surface": "dvararatnajam",
-"quick_gloss": "excellent+jewel+born"
+"surface": "apy",
+"quick_gloss": "also"
+},
+{
+"surface": "evaṃ",
+"quick_gloss": "thus"
+},
+{
+"surface": "sva",
+"quick_gloss": "own"
+},
+{
+"surface": "mānā",
+"quick_gloss": "measure"
+},
+{
+"surface": "dvara",
+"quick_gloss": "door"
+},
+{
+"surface": "ratna",
+"quick_gloss": "gem"
+},
+{
+"surface": "jam",
+"quick_gloss": "born"
+},
+{
+"surface": "evaṃ",
+"quick_gloss": "thus"
 }
 ]
 },
@@ -505,11 +725,15 @@
 "tokens": [
 {
 "surface": "vaiśyānāṃ",
-"quick_gloss": "for-vaiśyas"
+"quick_gloss": "of-vaiśyas"
 },
 {
-"surface": "manmathāntaṃ",
-"quick_gloss": "manmatha+up-to"
+"surface": "manmatha",
+"quick_gloss": "cupid"
+},
+{
+"surface": "antaṃ",
+"quick_gloss": "up-to"
 },
 {
 "surface": "syāc",
@@ -517,11 +741,15 @@
 },
 {
 "surface": "chūdrāṇāṃ",
-"quick_gloss": "for-śūdras"
+"quick_gloss": "of-śūdras"
 },
 {
-"surface": "dvādaśāvadhiḥ",
-"quick_gloss": "twelve+limit"
+"surface": "dvādaśa",
+"quick_gloss": "twelve"
+},
+{
+"surface": "āvadhiḥ",
+"quick_gloss": "limit"
 }
 ]
 },
@@ -537,16 +765,24 @@
 "quick_gloss": "movable"
 },
 {
-"surface": "tadūrdhvaṃ",
-"quick_gloss": "that+above"
+"surface": "tad",
+"quick_gloss": "that"
+},
+{
+"surface": "ūrdhvaṃ",
+"quick_gloss": "above"
 },
 {
 "surface": "devānāṃ",
-"quick_gloss": "for-gods"
+"quick_gloss": "of-gods"
 },
 {
-"surface": "trayoviṃśatikāṅgulam",
-"quick_gloss": "twenty-three+finger-measure"
+"surface": "trayoviṃśati",
+"quick_gloss": "twenty-three"
+},
+{
+"surface": "kāṅgulam",
+"quick_gloss": "finger-measure"
 }
 ]
 },
@@ -562,16 +798,36 @@
 "quick_gloss": "immovable"
 },
 {
-"surface": "khadrūbhasthāyi",
-"quick_gloss": "sky+tree+star+abiding"
+"surface": "kha",
+"quick_gloss": "sky"
+},
+{
+"surface": "drū",
+"quick_gloss": "tree"
+},
+{
+"surface": "bha",
+"quick_gloss": "bha"
+},
+{
+"surface": "sthāyi",
+"quick_gloss": "standing"
 },
 {
 "surface": "karād",
 "quick_gloss": "from-hand"
 },
 {
-"surface": "anavasāmakam",
-"quick_gloss": "up-to+nine+equal"
+"surface": "anava",
+"quick_gloss": "up-to-nine"
+},
+{
+"surface": "sāmakam",
+"quick_gloss": "equal"
+},
+{
+"surface": "acalaṃ",
+"quick_gloss": "fixed"
 }
 ]
 },
@@ -583,8 +839,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "saḍḍhataṃ",
-"quick_gloss": "six+struck"
+"surface": "saḍ",
+"quick_gloss": "six"
+},
+{
+"surface": "ḍhataṃ",
+"quick_gloss": "struck"
 },
 {
 "surface": "miśrakaṃ",
@@ -592,11 +852,15 @@
 },
 {
 "surface": "liṅgaṃ",
-"quick_gloss": "linga"
+"quick_gloss": "liṅga"
 },
 {
-"surface": "nordhvaṃ",
-"quick_gloss": "not+above"
+"surface": "nor",
+"quick_gloss": "not"
+},
+{
+"surface": "dhvaṃ",
+"quick_gloss": "above"
 },
 {
 "surface": "ca",
@@ -620,12 +884,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ṣaḍḍhastān",
-"quick_gloss": "six+cubit+from"
+"surface": "ṣaḍ",
+"quick_gloss": "six"
 },
 {
-"surface": "nādhikaṃ",
-"quick_gloss": "not+more"
+"surface": "ḍhastān",
+"quick_gloss": "cubits"
+},
+{
+"surface": "nā",
+"quick_gloss": "not"
+},
+{
+"surface": "dhikaṃ",
+"quick_gloss": "more"
 },
 {
 "surface": "vārkṣaṃ",
@@ -637,7 +909,7 @@
 },
 {
 "surface": "śailavat",
-"quick_gloss": "stone+like"
+"quick_gloss": "like-stone"
 },
 {
 "surface": "sadā",
@@ -657,12 +929,24 @@
 "quick_gloss": "yakṣa"
 },
 {
-"surface": "rakṣo'suravyāla",
-"quick_gloss": "+rakṣas+asura+vyāla"
+"surface": "rakṣo'",
+"quick_gloss": "rakṣas"
 },
 {
-"surface": "gandharvāpsarasāṃ",
-"quick_gloss": "of-gandharva+apsaras"
+"surface": "asura",
+"quick_gloss": "asura"
+},
+{
+"surface": "vyāla",
+"quick_gloss": "serpent"
+},
+{
+"surface": "gandharvā",
+"quick_gloss": "gandharva"
+},
+{
+"surface": "apsarasāṃ",
+"quick_gloss": "apsaras"
 },
 {
 "surface": "kvacit",
@@ -678,8 +962,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pariṇāhocchrayābhyāṃ",
-"quick_gloss": "circumference+height+by-two"
+"surface": "pariṇāh",
+"quick_gloss": "circumference"
+},
+{
+"surface": "occhrayābhyāṃ",
+"quick_gloss": "height"
 },
 {
 "surface": "ca",
@@ -687,11 +975,15 @@
 },
 {
 "surface": "devānām",
-"quick_gloss": "for-gods"
+"quick_gloss": "of-gods"
 },
 {
 "surface": "ekaviṃśatiḥ",
 "quick_gloss": "twenty-one"
+},
+{
+"surface": "pariṇāh",
+"quick_gloss": "measure"
 }
 ]
 },
@@ -703,24 +995,40 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pañcāṅgulam",
-"quick_gloss": "five+finger"
+"surface": "pañca",
+"quick_gloss": "five"
+},
+{
+"surface": "aṅgulaṃ",
+"quick_gloss": "aṅgula"
 },
 {
 "surface": "tu",
 "quick_gloss": "but"
 },
 {
-"surface": "paiṣṭyādyaṃ",
-"quick_gloss": "flour-made+etc"
+"surface": "paiṣṭyā",
+"quick_gloss": "made-of-flour"
 },
 {
-"surface": "phalajaṃ",
-"quick_gloss": "fruit+born"
+"surface": "dyaṃ",
+"quick_gloss": "etc"
 },
 {
-"surface": "svapramāṇataḥ",
-"quick_gloss": "by-own+measure"
+"surface": "phala",
+"quick_gloss": "fruit"
+},
+{
+"surface": "jaṃ",
+"quick_gloss": "born"
+},
+{
+"surface": "sva",
+"quick_gloss": "by-own"
+},
+{
+"surface": "pramāṇataḥ",
+"quick_gloss": "measure"
 }
 ]
 }
