@@ -11,12 +11,8 @@
 "quick_gloss": "thus"
 },
 {
-"surface": "+eteṣām",
-"quick_gloss": "of-these"
-},
-{
-"surface": "+abhāve",
-"quick_gloss": "in-absence"
+"surface": "eteṣām+abhāve",
+"quick_gloss": "of-these+in-absence"
 },
 {
 "surface": "tu",
@@ -27,12 +23,8 @@
 "quick_gloss": "mercury"
 },
 {
-"surface": "vajra",
-"quick_gloss": "diamond"
-},
-{
-"surface": "+saṃyutam",
-"quick_gloss": "joined-with"
+"surface": "vajra+saṃyutam",
+"quick_gloss": "diamond+joined-with"
 }
 ]
 },
@@ -44,36 +36,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "gavya",
-"quick_gloss": "cow-product"
+"surface": "gavya+sarja+yutaiḥ",
+"quick_gloss": "cow-product+resin+mixed-with"
 },
 {
-"surface": "+sarja",
-"quick_gloss": "resin"
-},
-{
-"surface": "+yutaiḥ",
-"quick_gloss": "mixed-with"
-},
-{
-"surface": "+ca",
-"quick_gloss": "and"
-},
-{
-"surface": "+eva",
-"quick_gloss": "indeed"
+"surface": "ca+eva",
+"quick_gloss": "and+indeed"
 },
 {
 "surface": "lepyaṃ",
 "quick_gloss": "to-be-smeared"
 },
 {
-"surface": "varṇaka",
-"quick_gloss": "color"
-},
-{
-"surface": "+puṣṭaye",
-"quick_gloss": "for-nourishment"
+"surface": "varṇaka+puṣṭaye",
+"quick_gloss": "color+nourishment-for"
 }
 ]
 },
@@ -85,40 +61,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sat",
-"quick_gloss": "good"
+"surface": "sat+vāra+ṛkṣa+ṛtu+yuktena",
+"quick_gloss": "good+weekday+constellation+season+endowed"
 },
 {
-"surface": "+vāra",
-"quick_gloss": "weekday"
-},
-{
-"surface": "+ṛkṣa",
-"quick_gloss": "lunar-mansion"
-},
-{
-"surface": "+ṛtu",
-"quick_gloss": "season"
-},
-{
-"surface": "+yuktena",
-"quick_gloss": "endowed-with"
-},
-{
-"surface": "+hi",
+"surface": "hi",
 "quick_gloss": "indeed"
 },
 {
-"surface": "cāru",
-"quick_gloss": "beautiful"
-},
-{
-"surface": "+lagna",
-"quick_gloss": "ascendant"
-},
-{
-"surface": "+samanvite",
-"quick_gloss": "accompanied-by"
+"surface": "cāru+lagna+samanvite",
+"quick_gloss": "beautiful+ascendant+accompanied-by"
 }
 ]
 },
@@ -130,32 +82,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "divya",
-"quick_gloss": "celestial"
+"surface": "divya+āntarikṣa+bhaumāni",
+"quick_gloss": "divine+atmospheric+terrestrial"
 },
 {
-"surface": "+āntarikṣa",
-"quick_gloss": "atmospheric"
-},
-{
-"surface": "+bhaumāni",
-"quick_gloss": "terrestrial"
-},
-{
-"surface": "śubha",
-"quick_gloss": "auspicious"
-},
-{
-"surface": "+aśubha",
-"quick_gloss": "inauspicious"
-},
-{
-"surface": "+phala",
-"quick_gloss": "fruit"
-},
-{
-"surface": "+āptaye",
-"quick_gloss": "for-obtaining"
+"surface": "śubha+aśubha+phala+āptaye",
+"quick_gloss": "auspicious+inauspicious+fruit+obtaining-for"
 }
 ]
 },
@@ -167,44 +99,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "iti",
-"quick_gloss": "thus"
+"surface": "iti+ādi",
+"quick_gloss": "thus+beginning"
 },
 {
-"surface": "+ādi",
-"quick_gloss": "etcetera"
+"surface": "śubha+kṛt+divyam",
+"quick_gloss": "auspicious+making+divine"
 },
 {
-"surface": "śubha",
-"quick_gloss": "auspicious"
-},
-{
-"surface": "+kṛt",
-"quick_gloss": "making"
-},
-{
-"surface": "+divyam",
-"quick_gloss": "divine"
-},
-{
-"surface": "+ataḥ",
+"surface": "ataḥ",
 "quick_gloss": "therefore"
 },
 {
-"surface": "+aśubha",
-"quick_gloss": "inauspicious"
+"surface": "aśubha+karaṃ",
+"quick_gloss": "inauspicious+making"
 },
 {
-"surface": "+karaṃ",
-"quick_gloss": "making"
-},
-{
-"surface": "tu",
-"quick_gloss": "but"
-},
-{
-"surface": "+idam",
-"quick_gloss": "this"
+"surface": "tu+idam",
+"quick_gloss": "but+this"
 }
 ]
 },
@@ -216,36 +128,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dig",
-"quick_gloss": "direction"
+"surface": "dik+dāhaḥ",
+"quick_gloss": "direction+burning"
 },
 {
-"surface": "+dāhaḥ",
-"quick_gloss": "burning"
+"surface": "tīvra+vātaḥ",
+"quick_gloss": "fierce+wind"
 },
 {
-"surface": "+tīvra",
-"quick_gloss": "fierce"
-},
-{
-"surface": "+vātaḥ",
-"quick_gloss": "wind"
-},
-{
-"surface": "+ca",
+"surface": "ca",
 "quick_gloss": "and"
 },
 {
-"surface": "candra",
-"quick_gloss": "moon"
-},
-{
-"surface": "+sūrya",
-"quick_gloss": "sun"
-},
-{
-"surface": "+upamardanam",
-"quick_gloss": "eclipse"
+"surface": "candra+sūrya+upamardanam",
+"quick_gloss": "moon+sun+eclipse"
 }
 ]
 },
@@ -257,36 +153,16 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "vāsa",
-"quick_gloss": "dwelling"
+"surface": "vāsa+vṛkṣa+agra+saṃsthāyī",
+"quick_gloss": "dwelling+tree+top+perched"
 },
 {
-"surface": "+vṛkṣa",
-"quick_gloss": "tree"
+"surface": "bali+bhuk",
+"quick_gloss": "offering+eater"
 },
 {
-"surface": "+agra",
-"quick_gloss": "top"
-},
-{
-"surface": "+saṃsthāyi",
-"quick_gloss": "situated-on"
-},
-{
-"surface": "bali",
-"quick_gloss": "offering"
-},
-{
-"surface": "+bhuk",
-"quick_gloss": "eating"
-},
-{
-"surface": "+madhura",
-"quick_gloss": "sweet"
-},
-{
-"surface": "+ārutiḥ",
-"quick_gloss": "crying"
+"surface": "madhura+ārutiḥ",
+"quick_gloss": "sweet+cry"
 }
 ]
 },
@@ -298,27 +174,19 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pāṃsu",
-"quick_gloss": "dust"
-},
-{
-"surface": "+asṛk",
-"quick_gloss": "blood"
-},
-{
-"surface": "+varṣaṇaṃ",
-"quick_gloss": "raining"
+"surface": "pāṃsu+asṛk+varṣaṇaṃ",
+"quick_gloss": "dust+blood+rain"
 },
 {
 "surface": "ghoram",
 "quick_gloss": "terrible"
 },
 {
-"surface": "+āntarikṣam",
+"surface": "āntarikṣam",
 "quick_gloss": "atmospheric"
 },
 {
-"surface": "+aśobhanam",
+"surface": "aśobhanam",
 "quick_gloss": "inauspicious"
 }
 ]
@@ -331,16 +199,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "dadhi",
-"quick_gloss": "curd"
-},
-{
-"surface": "+akṣata",
-"quick_gloss": "unbroken-rice"
-},
-{
-"surface": "+yavā",
-"quick_gloss": "barley"
+"surface": "dadhi+akṣata+yavāḥ",
+"quick_gloss": "curd+unbroken-rice+barley"
 },
 {
 "surface": "dūrvā",
@@ -351,12 +211,8 @@
 "quick_gloss": "lamp"
 },
 {
-"surface": "go",
-"quick_gloss": "cow"
-},
-{
-"surface": "+rocanā",
-"quick_gloss": "yellow-pigment"
+"surface": "gorocanā",
+"quick_gloss": "cow-yellow"
 },
 {
 "surface": "dhvajaḥ",
@@ -372,15 +228,11 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "go",
-"quick_gloss": "cow"
+"surface": "go+vṛṣaḥ",
+"quick_gloss": "cow+bull"
 },
 {
-"surface": "+vṛṣaḥ",
-"quick_gloss": "bull"
-},
-{
-"surface": "+ca",
+"surface": "ca",
 "quick_gloss": "and"
 },
 {
@@ -392,23 +244,15 @@
 "quick_gloss": "horse"
 },
 {
-"surface": "bhasma",
-"quick_gloss": "ash"
+"surface": "bhasma+akṣaḥ",
+"quick_gloss": "ash+eyed"
 },
 {
-"surface": "+akṣaḥ",
-"quick_gloss": "eyed"
+"surface": "bhūpatiḥ",
+"quick_gloss": "king"
 },
 {
-"surface": "bhū",
-"quick_gloss": "earth"
-},
-{
-"surface": "+patiḥ",
-"quick_gloss": "lord"
-},
-{
-"surface": "+dvipaḥ",
+"surface": "dvipaḥ",
 "quick_gloss": "elephant"
 }
 ]
@@ -422,35 +266,19 @@
 "tokens": [
 {
 "surface": "śivaḥ",
-"quick_gloss": "Śiva"
+"quick_gloss": "auspicious-one"
 },
 {
-"surface": "śiva",
-"quick_gloss": "Śiva"
-},
-{
-"surface": "+uda",
-"quick_gloss": "water"
-},
-{
-"surface": "+kuṃbha",
-"quick_gloss": "pot"
-},
-{
-"surface": "+sthaḥ",
-"quick_gloss": "situated-in"
+"surface": "śiva+uda+kuṃbha+sthaḥ",
+"quick_gloss": "auspicious+water+pot+standing"
 },
 {
 "surface": "kauśikaḥ",
 "quick_gloss": "owl"
 },
 {
-"surface": "vāma",
-"quick_gloss": "left"
-},
-{
-"surface": "+taḥ",
-"quick_gloss": "side"
+"surface": "vāmataḥ",
+"quick_gloss": "left-side"
 },
 {
 "surface": "śubhaḥ",
@@ -466,31 +294,23 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "mukta",
-"quick_gloss": "loosened"
+"surface": "mukta+keśaḥ",
+"quick_gloss": "loose+haired"
 },
 {
-"surface": "+keśaḥ",
-"quick_gloss": "hair"
-},
-{
-"surface": "para",
-"quick_gloss": "rejection"
-},
-{
-"surface": "+ākṣepaḥ",
-"quick_gloss": "throwing"
+"surface": "parākṣepaḥ",
+"quick_gloss": "reviling"
 },
 {
 "surface": "kṣāraḥ",
 "quick_gloss": "alkali"
 },
 {
-"surface": "+aṅgāraḥ",
+"surface": "aṅgāraḥ",
 "quick_gloss": "charcoal"
 },
 {
-"surface": "+ca",
+"surface": "ca",
 "quick_gloss": "and"
 },
 {
@@ -511,32 +331,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "chinna",
-"quick_gloss": "severed"
+"surface": "chinna+aṅgaḥ",
+"quick_gloss": "mutilated+limb"
 },
 {
-"surface": "+aṅgaḥ",
-"quick_gloss": "limb"
-},
-{
-"surface": "+alocanaḥ",
+"surface": "alocanaḥ",
 "quick_gloss": "sightless"
 },
 {
 "surface": "rogī",
-"quick_gloss": "sick"
+"quick_gloss": "sick-one"
 },
 {
 "surface": "kapālī",
 "quick_gloss": "skull-bearer"
 },
 {
-"surface": "bhū",
-"quick_gloss": "earth"
-},
-{
-"surface": "+prakampanaḥ",
-"quick_gloss": "trembling"
+"surface": "bhū+prakampanaḥ",
+"quick_gloss": "earth+tremor"
 }
 ]
 },
@@ -548,36 +360,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "kṣut",
-"quick_gloss": "hunger"
-},
-{
-"surface": "+kṣāma",
-"quick_gloss": "emaciated"
-},
-{
-"surface": "+unmattakau",
-"quick_gloss": "madman"
+"surface": "kṣut+kṣāma+unmattakau",
+"quick_gloss": "hunger+emaciated+mad-one"
 },
 {
 "surface": "tantuḥ",
 "quick_gloss": "thread"
 },
 {
-"surface": "+ca",
+"surface": "ca",
 "quick_gloss": "and"
 },
 {
-"surface": "+auṣadhī",
-"quick_gloss": "herb"
-},
-{
-"surface": "+īṣaṇa",
-"quick_gloss": "lord"
-},
-{
-"surface": "+sañcayaḥ",
-"quick_gloss": "collection"
+"surface": "auṣadhī+īśāna+sañcayaḥ",
+"quick_gloss": "herb+lord+collection"
 }
 ]
 },
@@ -589,16 +385,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pakṣa",
-"quick_gloss": "fortnight"
-},
-{
-"surface": "+ardha",
-"quick_gloss": "half"
-},
-{
-"surface": "+ardhaṃ",
-"quick_gloss": "half"
+"surface": "pakṣa+ardha+ardham",
+"quick_gloss": "fortnight+half+half"
 },
 {
 "surface": "tu",
@@ -631,35 +419,27 @@
 "tokens": [
 {
 "surface": "vedase",
-"quick_gloss": "for-Veda"
+"quick_gloss": "for-veda"
 },
 {
-"surface": "syād",
-"quick_gloss": "should-be"
+"surface": "syāt",
+"quick_gloss": "may-be"
 },
 {
-"surface": "+vite",
+"surface": "vite",
 "quick_gloss": "gone"
 },
 {
 "surface": "yātā",
-"quick_gloss": "having-gone"
+"quick_gloss": "departed"
 },
 {
 "surface": "tu",
 "quick_gloss": "but"
 },
 {
-"surface": "+agni",
-"quick_gloss": "fire"
-},
-{
-"surface": "+daṇḍa",
-"quick_gloss": "staff"
-},
-{
-"surface": "+anatikramāt",
-"quick_gloss": "non-transgression"
+"surface": "agni+daṇḍa+anatikramāt",
+"quick_gloss": "fire+staff+non-transgression-from"
 }
 ]
 },
@@ -671,40 +451,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "iṣṭa",
-"quick_gloss": "desired"
-},
-{
-"surface": "+ādau",
-"quick_gloss": "beginning"
+"surface": "iṣṭa+ādau",
+"quick_gloss": "desired+beginning-in"
 },
 {
 "surface": "śaṅkaraṃ",
-"quick_gloss": "Śaṅkara"
+"quick_gloss": "śaṅkara"
 },
 {
-"surface": "śastaṃ",
-"quick_gloss": "commended"
+"surface": "śastam",
+"quick_gloss": "praised"
 },
 {
-"surface": "prāk",
-"quick_gloss": "east"
-},
-{
-"surface": "+īśa",
-"quick_gloss": "Īśa"
-},
-{
-"surface": "+indu",
-"quick_gloss": "Indu"
-},
-{
-"surface": "+vanaṃ",
-"quick_gloss": "forest"
+"surface": "prāk+īśa+indu+vanam",
+"quick_gloss": "east+lord+moon+forest"
 },
 {
 "surface": "vrajet",
-"quick_gloss": "one-should-go"
+"quick_gloss": "should-go"
 }
 ]
 },
@@ -716,44 +480,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "budha",
-"quick_gloss": "Mercury"
-},
-{
-"surface": "+arka",
-"quick_gloss": "Sun"
-},
-{
-"surface": "+indu",
-"quick_gloss": "Moon"
-},
-{
-"surface": "+site",
-"quick_gloss": "Venus"
+"surface": "budha+arka+indu+site",
+"quick_gloss": "mercury+sun+moon+venus-in"
 },
 {
 "surface": "jīve",
-"quick_gloss": "Jupiter"
+"quick_gloss": "jupiter-in"
 },
 {
-"surface": "vā",
-"quick_gloss": "or"
+"surface": "vā+ṛkṣe",
+"quick_gloss": "or+constellation-in"
 },
 {
-"surface": "+ṛkṣe",
-"quick_gloss": "lunar-mansion"
-},
-{
-"surface": "prāk",
-"quick_gloss": "east"
-},
-{
-"surface": "+uttara",
-"quick_gloss": "north"
-},
-{
-"surface": "+sthite",
-"quick_gloss": "situated"
+"surface": "prāk+uttara+sthite",
+"quick_gloss": "east+north+situated"
 }
 ]
 },
@@ -765,32 +505,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "eka",
-"quick_gloss": "one"
-},
-{
-"surface": "+antarāsu",
-"quick_gloss": "alternating"
+"surface": "eka+antarāsu",
+"quick_gloss": "one+interval-in"
 },
 {
 "surface": "tārāsu",
-"quick_gloss": "stars"
+"quick_gloss": "stars-in"
 },
 {
 "surface": "śeṣe",
-"quick_gloss": "in-remaining"
+"quick_gloss": "remaining-in"
 },
 {
 "surface": "ca",
 "quick_gloss": "and"
 },
 {
-"surface": "+aniṣṭa",
-"quick_gloss": "inauspicious"
-},
-{
-"surface": "+karmaṇi",
-"quick_gloss": "action"
+"surface": "aniṣṭa+karmaṇi",
+"quick_gloss": "undesired+action-in"
 }
 ]
 },
@@ -802,36 +534,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "niṣadho",
-"quick_gloss": "Niṣadha"
+"surface": "niṣadhaḥ",
+"quick_gloss": "niṣadha"
 },
 {
-"surface": "nīla",
-"quick_gloss": "blue"
-},
-{
-"surface": "+gandha",
-"quick_gloss": "fragrance"
-},
-{
-"surface": "+ākhyaḥ",
-"quick_gloss": "named"
+"surface": "nīla+gandha+ākhyaḥ",
+"quick_gloss": "blue+fragrance+named"
 },
 {
 "surface": "śaṅgī",
-"quick_gloss": "Śaṅgī"
+"quick_gloss": "śaṅgī"
 },
 {
-"surface": "+ketuḥ",
-"quick_gloss": "Ketu"
+"surface": "ketuḥ",
+"quick_gloss": "ketu"
 },
 {
-"surface": "+naga",
-"quick_gloss": "mountain"
-},
-{
-"surface": "+adhipāḥ",
-"quick_gloss": "lords"
+"surface": "naga+adhipāḥ",
+"quick_gloss": "mountain+lords"
 }
 ]
 },
@@ -843,32 +563,28 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "nanda",
-"quick_gloss": "Nanda"
+"surface": "nanda+ākhyaḥ",
+"quick_gloss": "nanda+named"
 },
 {
-"surface": "+ākhyaḥ",
-"quick_gloss": "named"
+"surface": "malayaḥ",
+"quick_gloss": "malaya"
 },
 {
-"surface": "malayo",
-"quick_gloss": "Malaya"
-},
-{
-"surface": "vindhya",
-"quick_gloss": "Vindhya"
+"surface": "vindhyaḥ",
+"quick_gloss": "vindhya"
 },
 {
 "surface": "ujjayantaḥ",
-"quick_gloss": "Ujjayanta"
+"quick_gloss": "ujjayanta"
 },
 {
-"surface": "+atha",
+"surface": "atha",
 "quick_gloss": "then"
 },
 {
 "surface": "ṛkṣakaḥ",
-"quick_gloss": "Ṛkṣaka"
+"quick_gloss": "ṛkṣaka"
 }
 ]
 },
@@ -888,16 +604,16 @@
 "quick_gloss": "ten"
 },
 {
-"surface": "+eteṣāṃ",
+"surface": "eteṣām",
 "quick_gloss": "of-these"
 },
 {
-"surface": "girīṇāṃ",
-"quick_gloss": "of-mountains"
+"surface": "girīṇām",
+"quick_gloss": "mountains-of"
 },
 {
 "surface": "nikaṭe",
-"quick_gloss": "near"
+"quick_gloss": "vicinity-in"
 },
 {
 "surface": "vanam",
@@ -913,16 +629,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "etat",
-"quick_gloss": "this"
-},
-{
-"surface": "+kṣetra",
-"quick_gloss": "region"
-},
-{
-"surface": "+utthitāḥ",
-"quick_gloss": "arisen"
+"surface": "etat+kṣetra+utthitāḥ",
+"quick_gloss": "this+field+arisen"
 },
 {
 "surface": "ye",
@@ -937,7 +645,7 @@
 "quick_gloss": "stones"
 },
 {
-"surface": "+taravaḥ",
+"surface": "taravaḥ",
 "quick_gloss": "trees"
 },
 {
@@ -954,32 +662,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "sa",
-"quick_gloss": "with"
-},
-{
-"surface": "+ācāryaḥ",
-"quick_gloss": "teacher"
+"surface": "sa+ācāryaḥ",
+"quick_gloss": "with+teacher"
 },
 {
 "surface": "sādhakaḥ",
 "quick_gloss": "practitioner"
 },
 {
-"surface": "śilpi",
-"quick_gloss": "artisan"
+"surface": "śilpi+janaiḥ",
+"quick_gloss": "artisan+people-by"
 },
 {
-"surface": "+janaiḥ",
-"quick_gloss": "people"
-},
-{
-"surface": "parivataḥ",
+"surface": "parivṛtaḥ",
 "quick_gloss": "surrounded"
 },
 {
 "surface": "śubhaiḥ",
-"quick_gloss": "by-auspicious"
+"quick_gloss": "auspicious-by"
 }
 ]
 },
@@ -995,11 +695,11 @@
 "quick_gloss": "having-meditated"
 },
 {
-"surface": "+adhaḥ",
+"surface": "adhaḥ",
 "quick_gloss": "below"
 },
 {
-"surface": "prākṛtaṃ",
+"surface": "prākṛtam",
 "quick_gloss": "material"
 },
 {
@@ -1007,16 +707,8 @@
 "quick_gloss": "principle"
 },
 {
-"surface": "śiva",
-"quick_gloss": "Śiva"
-},
-{
-"surface": "+tattva",
-"quick_gloss": "principle"
-},
-{
-"surface": "+mayīṃ",
-"quick_gloss": "consisting-of"
+"surface": "śiva+tattva+mayīm",
+"quick_gloss": "śiva+principle+consisting-of"
 },
 {
 "surface": "mahīm",
