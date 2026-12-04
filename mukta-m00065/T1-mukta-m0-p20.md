@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p20-v476
-[thus](iti) [eighteen](aṣṭādaśa) [images](bimbāni) [described](kathitāny) [here](atra) [by-number](saṃkhyayā)
+[thus+eighteen](ityaṣṭādaśa) [images](bimbāni) [declared+here](kathitānyatra) [by-number](saṃkhyayā)
 
 ## mukta-m0-p20-v477
-[may-be](bhaveyuḥ) [worms](kṛmayo) [in-womb](garbhe) [destruction](nāśo) [of-body+and-wealth](dehārthayos) [from-that](tataḥ)
+[may-be](bhaveyuḥ) [worms](kṛmayo) [in-womb](garbhe) [destruction](nāśo) [of-body+and-wealth+from-that](dehārthayostataḥ)
 
 ## mukta-m0-p20-v478
 [by-that](tena) [king](rājā) [and](ca) [minister](mantrī) [and](ca) [maker](kārako) [dies](mriyate) [in-order](kramāt)
 
 ## mukta-m0-p20-v479
-[in-red+variegated](raktacitre) [and](ca) [horned-figure](śṛṅgī) [may-be](syāt) [by-that](tayā) [sorrow+fear](śokabhayaṃ) [repeatedly](muhuḥ)
+[in-red+mark](raktacitre) [and](ca) [horned-animal](śṛṅgī) [may-be+by-that](syāttayā) [sorrow+fear](śokabhayaṃ) [repeatedly](muhuḥ)
 
 ## mukta-m0-p20-v480
-[in-black+variegated](kṛṣṇacitre) [and](ca) [cattle+destruction](gonāśaḥ) [that](so') [many+disease+causing](nekavyādhikāraka)
+[in-black+mark](kṛṣṇacitre) [and](ca) [cow+destruction](gonāśaḥ) [that+many+disease+causing](so'nekavyādhikāraka)
 
 ## mukta-m0-p20-v481
-[seven+these](saptaitāni) [indeed](tu) [variegated-marks](citrāṇi) [to-be-known](jñeyāni) [by-external+characteristics](bāhyalakṣaṇaiḥ)
+[seven+these](saptaitāni) [indeed](tu) [marks](citrāṇi) [to-be-known](jñeyāni) [by-external+characteristics](bāhyalakṣaṇaiḥ)
 
 ## mukta-m0-p20-v482
-[by-four+defect+distinction](caturvikārabhedena) [womb](garbhaṃ) [one-should-know](vidyāt) [from-plaster](pralepataḥ)
+[by-four+defect+distinction](caturvikārabhedena) [flaw](garbhaṃ) [one-should-know+from-coating](vidyātpralepataḥ)
 
 ## mukta-m0-p20-v483
-[saurāṣṭrī-earth](saurāṣṭrī) [mixed+with-orpiment](tālasaṃyuktaṃ) [with-sauvīra](sauvīreṇa) [and](ca) [one-should-grind](peṣayet)
+[saurāṣṭrī-alum](saurāṣṭrī) [mixed-with-tāla](tālasaṃyuktaṃ) [with-sauvīra](sauvīreṇa) [and](ca) [one-should-grind](peṣayet)
 
 ## mukta-m0-p20-v484
-[bhṛṅgāhī-fish](bhṛṅgāhī) [black+fish](kṛṣṇamatsyaṃ) [or](vā) [having-recognized](jñātvā) [those](tā) [fault+giving](doṣadās) [one-should-discard](tyajet)
+[bhṛṅgāhī-fish](bhṛṅgāhī) [black+fish](kṛṣṇamatsyaṃ) [or](vā) [having-known](jñātvā) [those](tā) [fault-giving+one-should-reject](doṣadāstyajet)
 
 ## mukta-m0-p20-v485
-[having-ground+thus](piṣṭvaivaṃ) [equal+part](samabhāgaṃ) [indeed](tu) [woman](nārī) [with-milk](kṣīreṇa) [one-should-smear](lepayet)
+[having-ground+thus](piṣṭavaivaṃ) [equal+part](samabhāgaṃ) [indeed](tu) [woman](nārī) [with-milk](kṣīreṇa) [one-should-smear](lepayet)
 
 ## mukta-m0-p20-v486
-[by-that](tena) [of-maker](kartur) [may-be](bhaven) [death](mṛtyus) [therefore](tasmāt) [that](tāṃ) [in-water](salile) [one-should-throw](kṣipet)
+[by-that](tena) [of-maker+may-be+death](karturbhavenmṛtyus) [therefore+that](tasmāttāṃ) [in-water](salile) [one-should-throw](kṣipet)
 
 ## mukta-m0-p20-v487
-[kept-day+night](ahorātroṣite) [red](raktaṃ) [to-be-rejected](tyājyam) [wave+endowed](ūrmānvitaṃ) [and](ca) [which](yat)
+[day+night+dwelt](ahorātroṣite) [red](raktaṃ) [to-be-rejected+wave+endowed](tyājyamūrmānvitaṃ) [and](ca) [which](yat)
 
 ## mukta-m0-p20-v488
-[sharp](tīkṣṇaṃ) [joined+with-rudrajaṭā](rudrajaṭāyuktam) [with-sheep+milk](avikṣīraiḥ) [having-ground](prapeṣya) [and](ca)
+[sharp](tīkṣṇaṃ) [rudrajaṭā+joined](rudrajaṭāyuktam) [with-sheep+milks](avikṣīraiḥ) [having-ground](prapeṣya) [and](ca)
 
 ## mukta-m0-p20-v489
-[of-two](dvayor) [two+form](dvirūpakaṃ) [in-womb](garbhe) [having-recognized](jñātvā) [previously](prāg) [fault+giving](doṣadāṃs) [one-should-discard](tyajet)
+[of-two+two+forms](dvayordvirūpakaṃ) [in-flaw](garbhe) [having-known](jñātvā) [previously+fault-giving+one-should-reject](prāgdoṣadāṃstyajet)
 
 ## mukta-m0-p20-v490
-[of-maker](kartus) [that+family+destroying](tatkulahṛn) [certainly](nūnaṃ) [of-guru](guror) [it-would-give](dadyāt) [consumption+disease](kṣayāmayam)
+[of-maker](kartus) [that+family+destroying](tatkulahṛn) [certainly](nūnaṃ) [of-guru](guror) [would-give](dadyāt) [wasting+disease](kṣayāmayam)
 
 ## mukta-m0-p20-v491
-[from-chisel+blow](ṭaṅkāghātād) [fissure+making](bhidākārī) [joint](sandhiḥ) [maker+destroying](kartṛvināśakaḥ)
+[from-chisel+blow](ṭaṅkāghātād) [split+shaped](bhidākārī) [joint](sandhiḥ) [maker+destroying](kartṛvināśakaḥ)
 
 ## mukta-m0-p20-v492
 [blister](sphoṭaṃ) [crack](sphuṭitakaṃ) [one-should-know](vidyāc) [weapon+blow+end+giving](chastraghātāntadāyakam)
 
 ## mukta-m0-p20-v493
-[sky+shaped](vyomākāro) [may-be](bhaved) [void](vyoma) [that+soon](so'cirāt) [maker+destroying](kartṛnāśakaḥ)
+[sky+shaped](vyomākāro) [may-be+cavity](bhavedvyoma) [that+not-long](so'cirāt) [maker+destroying](kartṛnāśakaḥ)
 
 ## mukta-m0-p20-v494
-[by-that](tayā) [maker+offspring+destruction](kartṛprajānāśaḥ) [quickly](śīghram) [indeed](eva) [no](na) [doubt](saṃśayaḥ)
+[by-that](tayā) [maker+people+destruction](kartṛprajānāśaḥ) [quickly+indeed](śīghrameva) [not](na) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p20-v495
-[by-that](tena) [one-should-make](kuryān) [not](na) [liṅgas](liṅgāni) [if-made](kṛte) [and](ca) [two](dvau) [perish](vinaśyataḥ)
+[by-that](tena) [one-should-not-make](kuryānna) [liṅgas](liṅgāni) [if-made](kṛte) [and](ca) [two](dvau) [are-destroyed](vinaśyataḥ)
 
 ## mukta-m0-p20-v496
 [yellow](pītaṃ) [white](sitaṃ) [likewise](tathā) [black](kṛṣṇaṃ) [red](raktaṃ) [blue](nīlaṃ) [and](ca) [mixed](miśrakam)
 
 ## mukta-m0-p20-v497
-[ninety+half](navatyardhaṃ) [great+faults](mahādoṣā) [by-distinction+divided](bhedabhinno) [thus](iti) [remembered](smṛtāḥ)
+[ninety+half](navatyardhaṃ) [great+faults](mahādoṣā) [distinction+divided](bhedabhinno) [thus](iti) [remembered](smṛtāḥ)
 
 ## mukta-m0-p20-v498
-[situated+in-brahma+upendra+division](brahmopendravibhāgasthāṃs) [threefold](tridhā) [in-liṅgas](liṅgeṣv) [not-fault+giving](adoṣadān)
+[brahma+upendra+division+standing](brahmopendravibhāgasthāṃs) [threefold](tridhā) [in-liṅgas](liṅgeṣv) [not-fault-giving](adoṣadān)
 
 ## mukta-m0-p20-v499
-[veins](śirā) [with-knots+hoarfrost](granthituṣāraiś) [and](ca) [spotless](vimalaṃ) [dadu-marks](dadu) [with-dots](bindubhiḥ)
+[veins](śirā) [knots+frost+and](granthituṣāraiśca) [spotless](vimalaṃ) [dadu-mark](dadu) [with-dots](bindubhiḥ)
 
 ## mukta-m0-p20-v500
-[marked+with-cat+horse+camel](viḍālāśvoṣṭra) [jackal+crow](gomāyukāka) [foot+marked](pādāṅkitāṃs) [one-should-discard](tyajet)
+[cat+horse](viḍālāśva) [camel+jackal](uṣṭragomāyu) [crow+foot+marked](kākapādāṅkitāṃs) [one-should-reject](tyajet)
