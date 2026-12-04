@@ -66,7 +66,7 @@
 },
 {
 "surface": "sāmānyā",
-"quick_gloss": "common"
+"quick_gloss": "general"
 },
 {
 "surface": "gururapy",
@@ -91,23 +91,19 @@
 "tokens": [
 {
 "surface": "ambhojaṃ",
-"quick_gloss": "water+born"
+"quick_gloss": "water-born"
 },
 {
 "surface": "paṅkajaṃ",
-"quick_gloss": "mud+born"
+"quick_gloss": "mud-born"
 },
 {
 "surface": "yadvat",
 "quick_gloss": "as"
 },
 {
-"surface": "tadvat",
-"quick_gloss": "so"
-},
-{
-"surface": "śaivā",
-"quick_gloss": "śaivas"
+"surface": "tadvacchaivā",
+"quick_gloss": "so+śaivas"
 },
 {
 "surface": "na",
@@ -128,7 +124,7 @@
 "tokens": [
 {
 "surface": "tathaiva",
-"quick_gloss": "so+indeed"
+"quick_gloss": "likewise"
 },
 {
 "surface": "śivaliṅgānāṃ",
@@ -152,12 +148,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "liṅgabhedaphalair",
-"quick_gloss": "liṅga+difference+results+with"
-},
-{
-"surface": "yukto",
-"quick_gloss": "joined"
+"surface": "liṅgabhedaphalairyukto",
+"quick_gloss": "liṅga+difference+fruits+with"
 },
 {
 "surface": "yāty",
@@ -169,7 +161,7 @@
 },
 {
 "surface": "rauravaṃ",
-"quick_gloss": "to-Raurava"
+"quick_gloss": "to-raurava"
 },
 {
 "surface": "dhruvam",
@@ -240,7 +232,7 @@
 "tokens": [
 {
 "surface": "kāmyakāmikriyāṃ",
-"quick_gloss": "desire+desireless+rite"
+"quick_gloss": "desire+ritual"
 },
 {
 "surface": "vacmi",
@@ -306,7 +298,7 @@
 },
 {
 "surface": "saṃpraśasyate",
-"quick_gloss": "is-highly-praised"
+"quick_gloss": "well+praised"
 }
 ]
 },
@@ -318,8 +310,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śivādhikāravṛttiryaḥ",
-"quick_gloss": "śiva+authority+conduct+who"
+"surface": "śivādhikāravṛttir",
+"quick_gloss": "śiva+authority+conduct"
+},
+{
+"surface": "yaḥ",
+"quick_gloss": "who"
 },
 {
 "surface": "sa",
@@ -422,11 +418,11 @@
 },
 {
 "surface": "maṭhī",
-"quick_gloss": "maṭhī"
+"quick_gloss": "maṭha-dweller"
 },
 {
 "surface": "mudrābhir",
-"quick_gloss": "seals+by"
+"quick_gloss": "with-seals"
 },
 {
 "surface": "iṣyate",
@@ -476,7 +472,7 @@
 "tokens": [
 {
 "surface": "mākṣāya",
-"quick_gloss": "for-Mākṣa"
+"quick_gloss": "for-mākṣā"
 },
 {
 "surface": "vratinaṃ",
@@ -521,7 +517,7 @@
 },
 {
 "surface": "pāralaukikaḥ",
-"quick_gloss": "otherworldly"
+"quick_gloss": "other-worldly"
 }
 ]
 },
@@ -612,7 +608,7 @@
 },
 {
 "surface": "evaikaḥ",
-"quick_gloss": "alone+one"
+"quick_gloss": "indeed+one"
 },
 {
 "surface": "praśasyate",
@@ -724,7 +720,7 @@
 },
 {
 "surface": "kartavyāḥ",
-"quick_gloss": "should-be-appointed"
+"quick_gloss": "to-be-done"
 },
 {
 "surface": "svadevavratacāriṇaḥ",
