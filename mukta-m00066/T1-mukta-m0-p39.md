@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p39-v951
-[kāmeśvarī+mantra](kāmeśvarīmanuṃ) [and](ca) [indeed](eva) [five+knowledge+mantra](paṃcavidyāmanu)[should-recollect](smaret)
+[kāmeśvarī+mantra](kāmeśvarīmanuṃ) [and+indeed](caiva) [five+vidyā+mantra](paṃcavidyāmanu) [should-remember](smaret)
 
 ## mukta-m0-p39-v952
-[by-this](anena) [also](api) [and](ca) [by-method](yogena) [if](yadi) [she](sā) [not](na) [indeed](hi) [should-flee](vidravet)
+[by-this](anena) [also](api) [and](ca) [by-yoga](yogena) [if](yadi) [she](sā) [not](na) [indeed](hi) [should-flee](vidravet)
 
 ## mukta-m0-p39-v953
-[one-should-employ](prāyuṃjīta) [by-rule](vidhānena) [muttering](japan)[nectar+heroine](namṛtanāyikām)
+[one-should-employ](prāyuṃjīta) [by-rule](vidhānena) [muttering](japan) [nectar+heroine](namṛtanāyikām)
 
 ## mukta-m0-p39-v954
-[by-ghaṭṭālī+gesture](ghaṭṭālīlakayā)[then](mātaḥ) [one-should-agitate](kṣobhayen)[love+abode](madanālayam)
+[by-ghaṭṭālī+play](ghaṭṭālīlakayā) [then](mātaḥ) [one-should-agitate](kṣobhayet) [love+abode](madanālayam)
 
 ## mukta-m0-p39-v955
-[by-that](tena) [flows](dratyatī)[swiftly](cīra) [flowing](dravā)[moon+digit+stream](caṃdrakalā+sirā)
+[by-that](tena) [flowing](draty) [very+quickly](atīcīra) [fluid+moon+digit+stream](dravācaṃdrakalāsirā)
 
 ## mukta-m0-p39-v956
-[very+secret](atigupta)[great+knowledge](mahāvidyā) [own+form](sva+rūpāḥ) [mountain+daughter](śaila+naṃdinī)
+[very+secret](atigupta) [great+vidyā](mahāvidyā) [own+form](svarūpāḥ) [mountain+daughter](śailanaṃdinī)
 
 ## mukta-m0-p39-v957
-[if](yadi) [true](satyaṃ) [world+creator](jagad+dhātā) [five+action+holder](paṃca+kṛtya+dharaḥ) [Śiva](śivaḥ)
+[if](yadi) [true](satyaṃ) [world+creator](jagaddhātā) [five+acts+holder](paṃcakṛtyadharaḥ) [Śiva](śivaḥ)
 
 ## mukta-m0-p39-v958
-[if](yadi) [true](satyaṃ) [of-all](samastānāṃ) [of-scriptures](śāstrāṇāṃ) [goal](gatiḥ)[self+seer](rātma+dṛk)
+[if](yadi) [true](satyaṃ) [of-all](samastānāṃ) [of-scriptures](śāstrāṇāṃ) [goal+self+seer](gatirātmadṛk)
 
 ## mukta-m0-p39-v959
-[if](yadi) [true](satyaṃ) [Rati](ratiḥ) [Kāma](kāmo) [they-conquer](vijayete)[by-you](tvayā) [world](jagat)
+[if](yadi) [true](satyaṃ) [Rati](ratiḥ) [Kāma](kāmo) [conquers+by-you](vijayetetvayā) [world](jagat)
 
 ## mukta-m0-p39-v960
-[if](yadi) [true](satyaṃ) [of-body+bearers](deha+bhājāṃ) [of-all](sarveṣāṃ) [pleasure+giver](sukhadaḥ)[Smara](smaraḥ)
+[if](yadi) [true](satyaṃ) [of-body+bearers](dehabhājāṃ) [of-all](sarveṣāṃ) [happiness+giver+Smara](sukhadaḥsmaraḥ)
 
 ## mukta-m0-p39-v961
-[if](yadi) [true](satyaṃ) [good+giving](su+dātvaṃ) [and](ca) [supreme+bliss](paramānaṃda) [giver](dāyake)
+[if](yadi) [true](satyaṃ) [good+giver-ness](sudātvaṃ) [and](ca) [supreme+bliss](paramānaṃda) [in-giver](dāyake)
 
 ## mukta-m0-p39-v962
-[if](yadi) [true](satyaṃ) [by-all+worshipped](sarva+pūjyā) [throne](siṃhāsana) [great+goddess](maheśvarī)
+[if](yadi) [true](satyaṃ) [all+worshipped](sarvapūjyā) [throne](siṃhāsana) [great+goddess](maheśvarī)
 
 ## mukta-m0-p39-v963
-[if](yadi) [true](satyaṃ) [of-guru+command](guro+rājñā) [everywhere+unfailing+arising](sarvatrā+skhalita+udayā)
+[if](yadi) [true](satyaṃ) [guru+command](gurorājñā) [everywhere+unfailing+arising](sarvatrāskhalitodayā)
 
 ## mukta-m0-p39-v964
-[thus](iti)[eight+verses+recitation](aṣṭa+kārikā+pāṭha) [immediately+after](samanaṃtaraṃ)[indeed](eva) [she](sā)
+[thus](iti) [eight+verse+recitation](aṣṭakārikāpāṭha) [immediately+after+indeed](samanaṃtarameva) [she](sā)
 
 ## mukta-m0-p39-v965
-[by-that](tena)[nectar](amṛtena) [pure](śuddhena) [cool](śītalena) [very+light](laghīyasā)
+[by-that+nectar](tenāmṛtena) [by-pure](śuddhena) [by-cool](śītalena) [by-very-light](laghīyasā)
 
 ## mukta-m0-p39-v966
-[Gaṅgā+water+form](gaṃgodaka+sva+rūpeṇa) [one-should-satisfy](tarpayet)[liṅga+fire](liṃga+pāvakam)
+[Gaṅgā+water](gaṃgodaka) [by-form](svarūpeṇa) [one-should-satisfy](tarpayet) [liṅga+fire](liṃgapāvakam)
 
 ## mukta-m0-p39-v967
-[this](idaṃ) [sacrifice+offering+limb](yajña+pradānāṃgaṃ)[this](īyaṃ) [liberation+path](kaivalya+paddhatiḥ)
+[this](idaṃ) [sacrifice](yajña) [offering+limb+this](pradānāṃgamīyaṃ) [liberation+path](kaivalyapaddhatiḥ)
 
 ## mukta-m0-p39-v968
-[self+knowledge+fruit](ātma+vidyā+phalaṃ) [and](ca)[this](etad)[self+knowledge+fruit](ātma+vidyā+phalaṃ) [indeed](tu)[this](idam)
+[self+knowledge+fruit](ātmavidyāphalaṃ) [and+this](caitad) [self+knowledge+fruit](ātmavidyāphalaṃ) [indeed+this](tvidam)
 
 ## mukta-m0-p39-v969
-[by-that](tena) [well+worshipped](saṃ+pūjitaḥ)[and](ca)[he](asau) [terribleness](bhīma+tvaṃ) [of-him](tasya) [gives](yacchati)
+[by-that](tena) [well+worshipped+and+he](saṃpūjitaścāsau) [terribleness](bhīmatvaṃ) [of-him](tasya) [gives](yacchati)
 
 ## mukta-m0-p39-v970
-[with+devotion](sa+bhaktaḥ) [supreme+space](paramā+kāśa) [form](rūpa)[by-purity+gone](nirmalatāṃ+gataḥ)
+[with+devotion](sabhaktaḥ) [supreme+ether](paramākāśa) [form+by](rūpo) [purity+attained](nirmalatāṃgataḥ)
 
 ## mukta-m0-p39-v971
-[earth+etc](bhūmy+ādi) [of-all+beings](sarva+bhūtānāṃ)[space](avakāśa) [giver](pradaḥ)[himself](svayam)
+[earth+etc](bhūmyādi) [of-all+beings](sarvabhūtānām) [space](avakāśa) [giver+self](pradasvayam)
 
 ## mukta-m0-p39-v972
-[not](na) [by-merits](puṇyaiḥ)[not](rna) [and](ca) [by-sins](pāpaiḥ)[and](ca) [not](na) [by-dharma+adharma+breakers](dharma+adharma+bhaṅgibhiḥ)
+[not](na) [by-merits+not](puṇyairnna) [and](ca) [by-sins+and](pāpaiśca) [not](na) [by-dharma+non-dharma+transgressing](dharmādharmabhaṅgibhiḥ)
 
 ## mukta-m0-p39-v973
-[not](na)[by-harm+help](apakāra+upakāraiḥ)[and](ca) [not](na) [by-poverty+powers](dāridrya+vibhūtibhiḥ)
+[not](nā) [by-harm+and+help+and](pakāropakāraiśca) [not](na) [by-poverty+and+powers](dāridryavibhūtibhiḥ)
 
 ## mukta-m0-p39-v974
-[not](na) [and](ca) [by-bondage+liberation](baṃdha+vimokṣābhyāṃ) [untouched](aspṛṣṭaḥ)[consciousness+nectar+made](cit+sudhā+mayaḥ)
+[not](na) [and](ca) [by-bondage+and+liberation](baṃdhavimokṣābhyāṃ) [untouched+consciousness+nectar+consisting](aspṛṣṭaścitsudhāmayaḥ)
 
 ## mukta-m0-p39-v975
-[gandharva+city+form](gaṃdharva+nagara+ākāraṃ)[even](api) [and](ca)[experiences](anubhavati)[therefore](ataḥ)
+[gandharva](gaṃdharva) [city+form+even](nagarākāramapi) [and](ca) [experiences+therefore](anubhavatyataḥ)
