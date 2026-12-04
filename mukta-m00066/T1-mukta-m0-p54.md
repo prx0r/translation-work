@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p54-v1326
-[then](atho) [that](sa) [indeed](eva) [clay+lump](mṛtpiṇḍaṃ) [potter+hand+turnings+by](kulālakaravarttanaiḥ)
+[then](atho) [that](sa) [indeed](eva) [clay+lump](mṛt+piṇḍaṃ) [potter+hand+turnings](kulāla+kara+varttanaiḥ)
 
 ## mukta-m0-p54-v1327
-[made-deep](gabhīrite) [middle+region+in](madhyadeśe) [there+indeed](tatraiva) [hollow+made](kuharīkṛtaḥ)
+[deepened](gabhīrite) [middle+region](madhya+deśe) [there+indeed](tatra+eva) [made-hollow](kuharī+kṛtaḥ)
 
 ## mukta-m0-p54-v1328
-[pot](kuṃbha) [thus+of-this](ityasya) [word+of](śabdasya) [denotability](vācyatām) [attains](avagāhate)
+[pot](kuṃbha) [thus+of-this](iti+asya) [of-word](śabdasya) [denotability](vācyatām) [attains](avagāhate)
 
 ## mukta-m0-p54-v1329
-[on-ground](bhūmau) [shattered+all+limbed](viśīrṇasarvāṃgaḥ) [potsherd+multitude+state](kāpālaughatvam) [desires](īhate)
+[on-ground](bhūmau) [shattered+all+limbed](viśīrṇa+sarva+aṃgaḥ) [potsherd+mass+state](kāpāla+augha+tvam) [desires](īhate)
 
 ## mukta-m0-p54-v1330
-[pounded](kuṭṭitaḥ) [being](san) [partakes](prabhajate) [dust+word+of](dhūliśabdasya) [denotability](vācyatām)
+[pounded](kuṭṭitaḥ) [being](san) [partakes](prabhajate) [dust+word+of](dhūli+śabdasya) [denotability](vācyatām)
 
 ## mukta-m0-p54-v1331
-[crushed+crushed](śīrṇaśīrṇaḥ) [again+by-force+there](punarvegāttra) [with-dust+state](sareṇutvam) [desires](icchati)
+[crushed+crushed](śīrṇa+śīrṇaḥ) [again+by-force+there](punar+vegāt+tra) [having-dust+state](sa+reṇu+tvam) [desires](icchati)
 
 ## mukta-m0-p54-v1332
-[extremely](atyaṃta) [subtle+hard-to-see](sūkṣmadurlakṣā) [whirls](ghūrṇate) [wind+circle+in](vāyumaṇḍale)
+[extremely](atyaṃta) [subtle+hard-to-see](sūkṣma+durlakṣā) [whirls](ghūrṇate) [wind+circle](vāyu+maṇḍale)
 
 ## mukta-m0-p54-v1333
-[mutually+word+indescribable+those](anyonyaśabdanirvācyāsta) [superimpositions](āropāḥ) [declared](prakīrttitāḥ)
+[mutually+word+indescribable](anyonya+śabda+nirvācyās+ta) [superimpositions](āropāḥ) [are-declared](prakīrttitāḥ) [those](te)
 
 ## mukta-m0-p54-v1334
-[there+superimposed+form-ness](tatrāropitarūpatvaṃ) [pot+etc+of](ghaṭādeḥ) [causing](kārayan) [wise-one](budhaḥ)
+[there+superimposed+form+ness](tatra+āropita+rūpa+tvam) [of-pot+etc](ghaṭa+ādeḥ) [causing](kārayan) [wise-one](budhaḥ)
 
 ## mukta-m0-p54-v1335
-[quality+other+connection](guṇāntarasamāsaṃga) [merely+from+indeed+how](mātrādevakathaṃ) [in-clay](mṛdi)
+[quality+other+connection](guṇa+antara+samāsaṃga) [merely-indeed](mātrādeva) [how](kathaṃ) [in-clay](mṛdi)
 
 ## mukta-m0-p54-v1336
-[in-vain](vṛthā) [its](tasya) [superimposition](samāropaṃ) [in-vain](vṛthā) [its](tasya) [again+dissolution](punarlayaḥ)
+[in-vain](vṛthā) [of-that](tasya) [superimposition](samāropaṃ) [in-vain](vṛthā) [of-that](tasya) [again+dissolution](punar+layaḥ)
 
 ## mukta-m0-p54-v1337
-[such](īdṛśā) [indeed](eva) [in-dispute](kalahe) [causes](hetavaḥ) [established](pratipāditāḥ)
+[such](īdṛśā) [indeed](eva) [in-dispute](kalahe) [causes](hetavaḥ) [are-declared](pratipāditāḥ)
 
 ## mukta-m0-p54-v1338
-[letter+natured+but](varṇātmakāstu) [which](ye) [words](śabdāḥ) [there](tatra) [eternality](nityatvam) [one](ekakaḥ)
+[letter+consisting+but](varṇa+ātmakās+tu) [which](ye) [words+there](śabdās+tatra) [eternality](nitya+tvam) [one](eka+kaḥ)
 
 ## mukta-m0-p54-v1339
-[therefore](ataḥ) [increased+enmity+of](pravṛddhavairāṇāṃ) [debaters+of](vādinām) [leaping-forth+of](abhivalgatām)
+[therefore](ataḥ) [increased+enmities](pravṛddha+vairāṇām) [of-disputants](vādinām) [leaping-forth](abhivalgatām)
 
 ## mukta-m0-p54-v1340
-[abundant+greater+pride+blinded](prabhūtataradarpāṃdhāḥ) [learning](pāṇḍitya) [seizure+bad-minded+of](grahadurdhiyām)
+[very-great+pride+blinded](prabhūta+tara+darpa+andhāḥ) [learning+seizure](pāṇḍitya+graha) [bad+intellects](dur+dhiyām)
 
 ## mukta-m0-p54-v1341
-[that+search+path+by](tadgaveṣaṇamārgeṇa) [that](tat) [equal](samāna) [concentration+by](samādhinā)
+[that+investigation+path](tad+gaveṣaṇa+mārgeṇa) [that](tat) [equal](samāna) [concentration](samādhinā)
 
 ## mukta-m0-p54-v1342
-[contradictory+speech+in](viruddhabhāṣaṇe) [futility](jāti) [defeat](nigraha) [point+contrivances+by](sthānakalpanaiḥ)
+[in-contradictory+speech](viruddha+bhāṣaṇe) [false-rejoinder](jāti) [defeat+point](nigraha+sthāna) [devisings](kalpanaiḥ)
 
 ## mukta-m0-p54-v1343
-[afterwards](paścāt) [anger](kope) [being](sati) [throat+drying+cause](galoccoṣakāraṇa) [declarations+by](ghoṣaṇaiḥ)
+[afterwards+anger](paścāt+kope) [being](sati) [throat-drying+cause](galoccoṣa+kāraṇa) [shoutings](ghoṣaṇaiḥ)
 
 ## mukta-m0-p54-v1344
-[again](punaḥ) [by-that](tena) [manner+by](prakāreṇa) [hair+to+hair](keśākeśi) [done](kṛte) [battle+in](raṇe)
+[again+by-that](punar+tena) [manner](prakāreṇa) [hair+by-hair](keśā+keśi) [done](kṛte) [battle](raṇe)
 
 ## mukta-m0-p54-v1345
-[from-foot](pādāt) [restrained+force+of](saṃvṛtavegānāṃ) [debaters+of](vādināṃ) [hatred+houses+in](dveṣaveśmasu)
+[from-foot](pādāt) [restrained+force](saṃvṛta+vegānām) [of-disputants](vādināṃ) [hatred+houses](dveṣa+veśmasu)
 
 ## mukta-m0-p54-v1346
-[by-established-doctrines+and](siddhāntitaiśca) [own+mind](svamanaḥ) [pure+by](śuddhaiḥ) [others+by+and](anyaiśca) [censured+by](ninditaiḥ)
+[by-established-doctrines+and](siddhāntitaiḥ+ca) [own+mind+purified](sva+manaḥ+śuddhaiḥ) [by-others+and](anyaiḥ+ca) [by-censured](ninditaiḥ)
 
 ## mukta-m0-p54-v1347
-[bewildered](vyāmūḍhān) [making+of](kurvatām) [this](eṣa) [their](teṣāṃ) [path](panthā) [unrestrained](niraṅkuśaḥ)
+[bewildered](vyāmūḍhān) [making+this](kurvatām+eṣa) [of-them](teṣām) [path+unrestrained](panthā+niraṅkuśaḥ)
 
 ## mukta-m0-p54-v1348
-[proof+blinded](pramāṇāṃdhāḥ) [sixteen](ṣoḍaśa) [which](ye) [categories+by](padārthaiḥ) [those+by](taiḥ) [great-kālī](mahākālīḥ)
+[proof+blinded](pramāṇa+andhāḥ) [in-these-sixteen](ṣoḍaśāye) [by-categories+by-those](padārthaiḥ+taiḥ) [great-fierce](mahā+kālīḥ)
 
 ## mukta-m0-p54-v1349
-[dispute](kalahaḥ) [only](kevalaṃ) [there](tatra) [hard-to-end+autumn+hundreds+by](duḥsamāpaśaracchataiḥ)
+[dispute](kalahaḥ) [merely](kevalaṃ) [there](tatra) [hard-to-conclude+hundred-autumns](duḥsamāpa+śarac+chataiḥ)
 
 ## mukta-m0-p54-v1350
-[attainment+form](saṃprāptirūpaḥ) [will-be](bhavitā) [then](tadā) [by-adverse](vāmena) [decision](nirṇayaḥ)
+[attainment+form](saṃprāpti+rūpaḥ) [will-be](bhavitā) [then](tadā) [by-wrong](vāmena) [decision](nirṇayaḥ)
