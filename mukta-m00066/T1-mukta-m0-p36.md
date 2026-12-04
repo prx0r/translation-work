@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p36-v876
-[not](na) [anything+even](kiṃcidapi) [i-know](jānāmi) [o-lord+awaken+awaken](nātha+bodhaya+bodhaya)
+[not](na) [anything+even](kiṃcidapi) [I-know](jānāmi) [O-lord+awaken+awaken](nāthabodhayabodhaya)
 
 ## mukta-m0-p36-v877
-[this](etat) [bliss+cause+for](saukhya+nidānāya) [auspicious+mark+for](svasti+liṃgāya) [to-śambhu](śaṃbhave)
+[this](etat) [happiness+cause-for](saukhyanidānāya) [auspicious+mark-to](svastiliṃgāya) [to-Śambhu](śaṃbhave)
 
 ## mukta-m0-p36-v878
-[śiva+offering+this](śiva+arpaṇam+idaṃ) [may-be](bhūyāt) [again+may-be](punar+astu) [śiva+offering](śiva+arpaṇam)
+[to-Śiva+offering+this](śivārpaṇamidaṃ) [may-be](bhūyāt) [again+may-be](punarastu) [to-Śiva+offering](śivārpaṇam)
 
 ## mukta-m0-p36-v879
-[withered](mlānā) [lotus+fiber](padma+mṛṇālī) [or](va) [garland+like+of-him](mālikā+iva+asya) [on-breast](vakṣasi)
+[withered](mlānā) [lotus+fiber](padmamṛṇālī) [like](va) [garland+like+his](mālikevāsya) [on-chest](vakṣasi)
 
 ## mukta-m0-p36-v880
-[absorbed+absorbed+letter](līna+līna+akṣaraṃ) [after+slow+slow+letter](paścāt+manda+manda+akṣaraṃ) [again](punaḥ)
+[absorbed+absorbed](līnalīna) [syllable](akṣaraṃ) [afterwards](paścān) [slow+slow+syllable](maṃdamaṃdākṣaraṃ) [again](punaḥ)
 
 ## mukta-m0-p36-v881
-[thus+etc+qualities+of-dūtī](evam+ādi+guṇa+dūtyāḥ) [six+oblation](ṣaṭ+āhuti) [great-festival](mahā+utsave)
+[thus+beginning](evamādi) [qualities](guṇā) [of-messenger](dūtyāḥ) [six+oblation](ṣaḍāhuti) [great+festival-in](mahotsave)
 
 ## mukta-m0-p36-v882
-[sixty+six+taste+endowed](ṣaṣṭhi+ṣaṭ+rasa+saṃpanna) [much+food+giving](bahu+bhojana+dāyinī)
+[sixth](ṣaṣṭhi) [six+taste+endowed](ṣaḍrasasaṃpanna) [much+food](bahubhojana) [giving](dāyinī)
 
 ## mukta-m0-p36-v883
-[six+limb+deity](ṣaṭ+aṅga+devatā) [form](rūpā) [always+by-acting+oceans](sarvadā+kriyā+ambu-dhaiḥ)
+[six+limb+deity](ṣaḍaṃgadevatā) [form](rūpā) [always](sarvadā) [should-be-done+by-wise](kriyatāṃbudhaiḥ)
 
 ## mukta-m0-p36-v884
-[of-heroine+and](nāyikāyāḥ+ca) [by-opening](vidṛtyā) [pleasure+fatigue](sukha+śrāntiḥ) [arises](pravartate)
+[of-heroine+and](nāyikāyāśca) [of-messenger](vidṛtyā) [happiness+rest](sukhaśrāṃtiḥ) [proceeds](pravartate)
 
 ## mukta-m0-p36-v885
-[sugar+candy+nectar+mixed](śarkarā+amṛta+saṃmiśram) [pure+soup+well-placed](śuddhi+yūṣa+sa-nādhitam)
+[sugar+nectar](śarkarāmṛta) [mixed](saṃmiśraṃ) [pure+broth](śuddhiyūṣa) [accompanied](sanādhitam)
 
 ## mukta-m0-p36-v886
-[himself+that+remnant](svayam+tat+avaśiṣṭam) [and](ca) [may-drink](pibet) [devotion+burden+bent](bhakti+bhara+ānataḥ)
+[by-oneself+that+remnant](svayaṃtadavaśiṣṭaṃ) [and](ca) [should-drink](pibed) [devotion](bhakti) [weight+bent](bharānataḥ)
 
 ## mukta-m0-p36-v887
-[mantra](mantram) [and+bliss+of-god](ca+ānanda+devasya) [hundredfold+or+thousandfold](śataśaḥ+vā+sahasraśaḥ)
+[mantra](maṃtraṃ) [and](cā) [food+giver+of-god](naṃdadevasya) [hundreds+or](śataśovā) [thousands](sahasraśaḥ)
 
 ## mukta-m0-p36-v888
-[improper+rite](ayukta+yantraḥ) [may-chant](prajapet) [goddess+curse+may-obtain](devatā+śāpam+āpnu-yāt)
+[improper+method](ayuktayaṃtraḥ) [should-recite](prajaped) [deity+curse](devatāśāpam) [would-obtain](āpnuyāt)
 
 ## mukta-m0-p36-v889
-[thus](evam) [when-chanted](japte) [supreme+bliss+having-form](parā+ānanda+rūpi) [liṅga+great-lord](liṅga+mahā+īśvaraḥ)
+[thus](evaṃ) [when-recited](japte) [supreme+bliss+formed](parānaṃdarūpi) [liṅga+great-lord](liṃgamaheśvaraḥ)
 
 ## mukta-m0-p36-v890
-[as-long-as+chants](yāvat+japati) [hero+this](vīraḥ+ayam) [messenger+rest](dūtī+viśrānti) [for-cause](hetave)
+[as-long-as+recites](yāvajjapati) [hero+this](vīroyaṃ) [messenger+rest](dūtiviśrāṃti) [for-cause](hetave)
 
 ## mukta-m0-p36-v891
-[thus](ittham) [by-order](krameṇa) [rest](viśrāntim) [gone-to](gatāyām) [messenger+body](dūtikā+tanau)
+[thus](iththaṃ) [in-order](krameṇa) [rest](viśrāṃtiṃ) [gone-to](gatāyāṃ) [messenger+body-in](dūtikātanau)
 
 ## mukta-m0-p36-v892
-[moon+line+meaning](candra+rekhā+arthām) [by-pill](gulinā) [raised](pronnatā) [moon+moonlight](candra+candrikā)
+[moon+line+for-sake](caṃdrarekhārthāṃ) [by-ball](gulinā) [raised](pronnatā) [moon+moonlight](caṃdracaṃdrikā)
 
 ## mukta-m0-p36-v893
-[flax](atasī) [flower+resembling](puṣpa+saṃkāśā) [triangle+shape](trikoṇa+ākāratām) [gone](gatā)
+[flax](atasī) [flower+resembling](puṣpasaṃkāśā) [triangle+shape-ness](trikoṇākāratāṃ) [gone](gatā)
 
 ## mukta-m0-p36-v894
-[long+melting+even](cira+dravā+api) [lord+one](nātha+eka) [arranged+thumb](kluptaiḥ+aṅguṣṭha) [by-kisses](cumbanaiḥ)
+[long+flowing+even](ciradravāpi) [lord+one](nāthaika) [arranged+by-thumb](kluptairaṃguṣṭha) [by-kisses](cuṃbanaiḥ)
 
 ## mukta-m0-p36-v895
-[on-navel+slap](nābhau+capeṭa) [by-falls+on-hip](patanaiḥ+nitaṃbe) [hand+pressing](hasta+mardanaiḥ)
+[on-navel](nābhau) [slap](capeṭa) [by-strikes](patanair) [on-hip](nitaṃbe) [hand+by-rubbings](hastamardanaiḥ)
 
 ## mukta-m0-p36-v896
-[own+juice](nija+rasaṃ) [flows+indeed](sravanti+eva) [heroine+moon+moonlight](nāyikā+candra+candrikā)
+[own+juice](nijaṃrasaṃ) [flowing+indeed](sravaṃtyeva) [heroine+moon](nāyikācaṃdra) [moonlight](caṃdrikā)
 
 ## mukta-m0-p36-v897
-[from-flour+liquor+fragrance](paiṣṭi+madya+samāmodam) [arrow+flower+intense+splendor](bāṇa+puṣpa+ulbaṇa+dyuti)
+[flour+liquor](paiṣṭimadya) [equal+fragrance](samāmodaṃ) [bāṇa+flower](bāṇapuṣpo) [intense+splendor](lbaṇadyuti)
 
 ## mukta-m0-p36-v898
-[attainment+perfection+procreation](prāpti+siddhi+prajananam) [all+sovereignty+named+consisting-of-speech](sarva+aiśvarya+ākhya+vāṅmayam)
+[attainment+power](prāptisiddhi) [producing](prajananaṃ) [all+sovereignty](sarvaiśvaryā) [named+consisting-of-speech](khyavāṅmayam)
 
 ## mukta-m0-p36-v899
-[all+disease+pacifying](samasta+vyādhi+śamanam) [light+cool+pure](laghu+śītala+nirmalam)
+[all+disease](samastavyādhi) [pacifying](śamanaṃ) [light+cool](laghuśītala) [pure](nirmalam)
 
 ## mukta-m0-p36-v900
-[then+chant+uttered](tadājapeditaṃ) [mantra](mantram) [and](ca) [palāmbā+adhi+deity](palāmbā+adhi+daivatam)
+[then+should-recite+uttered](tadājapeditaṃ) [mantra](maṃtraṃ) [and](ca) [Palāmbā+presiding-deity](palāṃbādhidaivatam)
