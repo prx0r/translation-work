@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p43-v1051
-[veda-part+falling-from](vedāṃśa+pātanāt) [corner](koṇam) [by-sections](marṭāśaiḥ) [then](atha) [blanket](kambalam)
+[veda-part+falling-from](vedāṃśapātanāt) [corner](koṇa) [by-parts](marṭāśair) [then](atha) [blanket](kambalam)
 
 ## mukta-m0-p43-v1052
-[third-part+entering-from](tryaṃśa+praveśanāt) [from-neck](kaṇṭhāt) [one-by-one+emergence](ekaika+nirgamaṃ) [hoof](khuram)
+[three-part+entering-from](tryaṃśapraveśanāt) [from-neck](kaṇṭhād) [one-by-one+emergence](ekaikanirgamaṃ) [hoof](khuram)
 
 ## mukta-m0-p43-v1053
-[bell](ghaṇṭāṃ) [and](ca) [girdle](mekhalāṃ) [and](ca) [indeed](eva) [one-should-make](kuryāt) [horns](śṛṅgāṇi) [from-corner](koṇataḥ)
+[bell](ghaṇṭāṃ) [and](ca) [girdle](mekhalāṃ) [and+also](caiva) [one-should-make](kuryāc) [horns](chṛṅgāṇi) [from-corner](koṇataḥ)
 
 ## mukta-m0-p43-v1054
-[hanging+attached](prālambya+āsakta) [Revanta](revantaḥ) [umbrella+holder+and-others](chatra+dhāra+ādibhiḥ) [endowed-with](yutaḥ)
+[hanging+attached](prālambyāsakta) [Revanta](revantaś) [umbrella+bearer+and-others](chatradhārādibhir) [accompanied](yutaḥ)
 
 ## mukta-m0-p43-v1055
-[various+jewel](nānā+ratna) [fine-attire+rich](suveśa+āḍhyāḥ) [fierce+splendor](caṇḍa+tejāḥ) [own-nature+born](svabhāva+jāḥ)
+[various+jewel+fine+attire+endowed](nānāratnasuveśāḍhyāś) [fierce+splendor](caṇḍatejāḥ) [own+nature+born](svabhāvajāḥ)
 
 ## mukta-m0-p43-v1056
-[Soma](somaṃ) [gentle](saumyaṃ) [likewise](tathā) [white](śvetaṃ) [water-pot+rosary+garlanded](kuṇḍikā+jāpya+mālinam)
+[Soma](somaṃ) [gentle](saumyaṃ) [likewise](tathā) [white](śvetaṃ) [water-pot+rosary+garlanded](kuṇḍikājāpyamālinam)
 
 ## mukta-m0-p43-v1057
-[Budha](budhaṃ) [dark](śyāmaṃ) [youthful](yuvānaṃ) [and](ca) [beautiful](rūpiṇaṃ) [bow+in-hand](cāpa+pāṇinam)
+[Budha](budhaṃ) [dark](śyāmaṃ) [youthful](yuvānaṃ) [and](ca) [beautiful](rūpiṇaṃ) [bow+in-hand](cāpapāṇinam)
 
 ## mukta-m0-p43-v1058
-[in-south](yāmye) [dark](kākṣaṃ) [white](sitaṃ) [Śukra](śukraṃ) [water-pot+mantra+garlanded](kuṇḍikā+mantra+mālikam)
+[Yama+one+eyed](yāmyekākṣaṃ) [white](sitaṃ) [Shukra](śukraṃ) [water-pot+mantra+rosary](kuṇḍikāmantramālikam)
 
 ## mukta-m0-p43-v1059
-[turned-away+face](vyāvṛtta+āsyaṃ) [with+smile](sa+hāsyaṃ) [and](ca) [tawny+brow+beard+eye](piṅga+bhrū+śmaśru+locanam)
+[turned+face](vyāvṛttāsyaṃ) [with+smile](sahāsyaṃ) [and](ca) [tawny+brow+beard+eye](piṅgabhrūśmaśrulocanam)
 
 ## mukta-m0-p43-v1060
-[three+hooded](tri+phaṇaṃ) [smoke+color+resembling](dhūmra+varṇa+ābhaṃ) [human+serpent](nara+nāga) [half+formed](ardha+rūpiṇam)
+[three+hooded](triphaṇaṃ) [smoke+color+resembling](dhūmravarṇābhaṃ) [man+serpent+half+formed](naranāgārdharūpiṇam)
 
 ## mukta-m0-p43-v1061
-[these](etān) [but](tu) [two+armed](dvi+bhujān) [all](sarvān) [ornament+garment+endowed](bhūṣaṇa+ambara+saṃyutān)
+[these](etāṃs) [indeed](tu) [two+armed](dvibhujān) [all](sarvān) [ornament+garment+endowed](bhūṣaṇāmbarasaṃyutān)
 
 ## mukta-m0-p43-v1062
 [cart](śakaṭaṃ) [ram](medham) [of-these](eteṣām) [below](adho) [vehicle](yānaṃ) [in-order](kramāt) [always](sadā)
 
 ## mukta-m0-p43-v1063
-[white](sitaḥ) [thousand+hooded](sahasra+bhogaḥ) [Hīśvara](hīśvaraḥ) [blue-lotus+endowed](kuvalaya+anvitaḥ)
+[white](sitaḥ) [thousand+hooded](sahasrabhogo) [serpent+lord](hīśvaraḥ) [blue-lotus+endowed](kuvalayānvitaḥ)
 
 ## mukta-m0-p43-v1064
-[black](kṛṣṇaḥ) [Karkoṭaka](karkoṭakaḥ) [on-neck](kaṇṭhe) [white+line+triad+endowed](śulka+rekhā+traya+anvitaḥ)
+[black](kṛṣṇaḥ) [Karkotaka](karkoṭakaḥ) [on-neck](kaṇṭhe) [white+line+triad+endowed](śulkarekhātrayānvitaḥ)
 
 ## mukta-m0-p43-v1065
-[conch+colored](śaṅkha+varṇaḥ) [Mahāpadma](mahāpadmaḥ) [on-head](mastake) [black+trident+holding](kṛṣṇa+śūla+dhṛk)
+[conch+colored](śaṅkhavarṇo) [Mahapadma](mahāpadmo) [on-head](mastake) [black+trident+holder](kṛṣṇaśūladhṛk)
 
 ## mukta-m0-p43-v1066
-[Kulika](kulikaḥ) [red+bodied](rakta+dehaḥ) [but](tu) [moon+half+made+head](candra+ardha+kṛta+mastakaḥ)
+[Kulika](kuliko) [red+bodied](raktadehas) [indeed](tu) [crescent+moon+made+head](candrārdha) [made+head](kṛtamastakaḥ)
 
 ## mukta-m0-p43-v1067
-[rosary+thread+holding](akṣa+sūtra+dharāḥ) [all](sarve) [water-pot+tail](kuṇḍikā+puccha) [endowed-with](saṃyutāḥ)
+[rosary+holders](akṣasūtradharāḥ) [all](sarve) [water-pot+tail+endowed](kuṇḍikāpucchasaṃyutāḥ)
 
 ## mukta-m0-p43-v1068
-[attendants](bhṛtyāḥ) [and](ca) [one+hooded](eka+phaṇāḥ) [to-be-made](kāryāḥ) [that+formed](tad+rūpāḥ) [jewel+devoid](maṇi+varjitāḥ)
+[servants](bhṛtyāś) [and](ca) [one+hooded](ekaphaṇāḥ) [to-be-made](kāryās) [that+formed](tadrūpā) [jewel+devoid](maṇivarjitāḥ)
 
 ## mukta-m0-p43-v1069
-[necklace+earring+armlets](hāra+kuṇḍala+keyūraiḥ) [always](sadā) [ornament+adorned](ābharaṇa+bhūṣitā)
+[garland+earring+armlet](hārakuṇḍalakeyūraiḥ) [always+ornament+adorned](sadābharaṇabhūṣitā)
 
 ## mukta-m0-p43-v1070
-[such](īdṛśī) [by-mind](manasā) [to-be-made](kāryā) [Śrīkaṇṭha+mind+born](śrīkaṇṭha+mana+sambhavā)
+[such](īdṛśī) [by-mind](manasā) [to-be-made](kāryā) [Shrikantha+mind+born](śrīkaṇṭhamanasambhavā)
 
 ## mukta-m0-p43-v1071
-[yoga+band+encircled](yoga+paṭṭa+āvṛtaḥ) [lotus+seated](abja+sthaḥ) [water-pot](kuṇḍikā) [and](ca) [rosary+thread+holding](akṣa+sūtra+bhṛt)
+[yoga-band+wrapped](yogapaṭṭāvṛto) [lotus+seated]('bjasthaḥ) [water-pot](kuṇḍikā) [and](cā) [rosary+holder](kṣasūtrabhṛt)
 
 ## mukta-m0-p43-v1072
-[various+ornament+endowed](nānā+alaṅkāra+saṃyuktau) [blue-lotus](utpala) [jewel+holding+hands](maṇi+bhṛt+karau)
+[various+ornament+endowed](nānālaṅkārasaṃyuktāv) [blue-lotus+jewel+holding+hands](utpalamaṇi) [holding+hands](bhṛtkarau)
 
 ## mukta-m0-p43-v1073
-[beautiful+looking](su+dṛṣṭā) [speaking](jalpamānā) [and](ca) [own+lap](sva+utsaṅge) [son+holding](putra+dhāriṇī)
+[beautiful+looking](sudṛṣṭā) [speaking](jalpamānā) [and](ca) [own+lap](svotsaṅge) [son+holding](putradhāriṇī)
 
 ## mukta-m0-p43-v1074
-[Padmā](padmā) [Nandana+lotus+seated](nandana+padma+stha) [Svāṅgā+goddess](svāṅgā+devī) [proclaimed](prakīrtitā)
+[Padma](padmā) [Nandana+lotus+seated](nandanapadmastha) [own-limb+goddess](svāṅgādevī) [proclaimed](prakīrtitā)
 
 ## mukta-m0-p43-v1075
-[basu+koka+kapi+dvikṣa](basu+koka+kapi+dvikṣa) [tiger+tiger-faced](vyāghra+vyāghra+āsyakaṃ) [in-order](kramāt)
+[Basu+Koka+Kapi+Dviksha](basukokakapidvikṣa) [tiger+tiger+faced](vyāghravyāghrāsyakaṃ) [in-order](kramāt)
