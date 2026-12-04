@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "mahāratnaṃ",
-"quick_gloss": "great+jewel"
+"quick_gloss": "great+gem"
 },
 {
 "surface": "mahāmūlyaṃ",
@@ -40,24 +40,24 @@
 "quick_gloss": "great-splendor"
 },
 {
-"surface": "yaśaś",
-"quick_gloss": "fame"
+"surface": "yaśaścā",
+"quick_gloss": "fame+and"
 },
 {
-"surface": "cāyur",
-"quick_gloss": "and+life"
+"surface": "yur",
+"quick_gloss": "life"
 },
 {
 "surface": "bhaveyur",
-"quick_gloss": "may-they-be"
+"quick_gloss": "may-be"
 },
 {
 "surface": "nṛpateś",
-"quick_gloss": "of-the-king"
+"quick_gloss": "of-king"
 },
 {
 "surface": "ciram",
-"quick_gloss": "for-long"
+"quick_gloss": "long-time"
 }
 ]
 },
@@ -90,7 +90,7 @@
 },
 {
 "surface": "ratnamanirmitam",
-"quick_gloss": "jewel+made"
+"quick_gloss": "gem+not-made"
 }
 ]
 },
@@ -102,32 +102,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "śaṅkha",
-"quick_gloss": "conch"
-},
-{
-"surface": "sphaṭika",
-"quick_gloss": "crystal"
+"surface": "śaṅkhasphaṭika",
+"quick_gloss": "conch+crystal"
 },
 {
 "surface": "saṃkāśaṃ",
-"quick_gloss": "resembling"
+"quick_gloss": "+resembling"
 },
 {
-"surface": "javā",
-"quick_gloss": "china-rose"
+"surface": "javārambhā",
+"quick_gloss": "hibiscus+plantain"
 },
 {
-"surface": "rambhā",
-"quick_gloss": "plantain"
-},
-{
-"surface": "dala",
-"quick_gloss": "petal"
-},
-{
-"surface": "dyuti",
-"quick_gloss": "splendor"
+"surface": "daladyuti",
+"quick_gloss": "+petal+luster"
 }
 ]
 },
@@ -140,7 +128,7 @@
 "tokens": [
 {
 "surface": "dhautāsyābho",
-"quick_gloss": "washed+mouth+appearance"
+"quick_gloss": "polished+face+luster"
 },
 {
 "surface": "dvijātīnāṃ",
@@ -148,11 +136,11 @@
 },
 {
 "surface": "nṛpārhau",
-"quick_gloss": "for-kings+suitable"
+"quick_gloss": "for-kings+fit"
 },
 {
 "surface": "pītaraktakau",
-"quick_gloss": "yellow+red"
+"quick_gloss": "yellow+red-two"
 }
 ]
 },
@@ -190,11 +178,11 @@
 "tokens": [
 {
 "surface": "śakrāgni(gnī",
-"quick_gloss": "indra+fire"
+"quick_gloss": "śakra+agni"
 },
 {
 "surface": "casamitroye",
-"quick_gloss": "casa+mitra+born"
+"quick_gloss": "casamitroye"
 },
 {
 "surface": "caturdhā",
@@ -205,12 +193,8 @@
 "quick_gloss": "that"
 },
 {
-"surface": "kvacin",
-"quick_gloss": "somewhere"
-},
-{
-"surface": "matam",
-"quick_gloss": "considered"
+"surface": "kvacinmatam",
+"quick_gloss": "+somewhere+opinion"
 }
 ]
 },
@@ -256,15 +240,19 @@
 "tokens": [
 {
 "surface": "sagarbha",
-"quick_gloss": "with-inclusion"
+"quick_gloss": "with+embryo"
 },
 {
 "surface": "mūrmisaṃyuktaṃ",
-"quick_gloss": "wave+endowed"
+"quick_gloss": "+wave+endowed"
 },
 {
-"surface": "jyotirmuktaghanaṃ",
-"quick_gloss": "light+pearl+dense"
+"surface": "jyotirmukta",
+"quick_gloss": "light+devoid"
+},
+{
+"surface": "ghanaṃ",
+"quick_gloss": "+dense"
 },
 {
 "surface": "tyajet",
@@ -289,7 +277,7 @@
 },
 {
 "surface": "kuśaṃ",
-"quick_gloss": "defective"
+"quick_gloss": "bad"
 },
 {
 "surface": "hrasvaṃ",
@@ -297,7 +285,7 @@
 },
 {
 "surface": "madhyādyanteṣu",
-"quick_gloss": "in-middle+and+ends"
+"quick_gloss": "in-middle+etc+in-ends"
 },
 {
 "surface": "vā",
@@ -330,7 +318,7 @@
 },
 {
 "surface": "bhītikaraṃ",
-"quick_gloss": "fear-causing"
+"quick_gloss": "fear+causing"
 },
 {
 "surface": "tyajet",
@@ -358,8 +346,12 @@
 "quick_gloss": "desired+object"
 },
 {
-"surface": "mṛtyujitkāmadaṃ",
-"quick_gloss": "death+conquering+desire+giving"
+"surface": "mṛtyujit",
+"quick_gloss": "death+conquering"
+},
+{
+"surface": "kāmadaṃ",
+"quick_gloss": "+desire+giving"
 },
 {
 "surface": "yajet",
@@ -380,7 +372,7 @@
 },
 {
 "surface": "sadāgnihotrābhaṃ",
-"quick_gloss": "always+agnihotra+resembling"
+"quick_gloss": "always+fire-offering+resembling"
 },
 {
 "surface": "pūjya",
@@ -388,7 +380,7 @@
 },
 {
 "surface": "no",
-"quick_gloss": "not"
+"quick_gloss": "for-us"
 },
 {
 "surface": "doṣakṛn",
@@ -428,8 +420,12 @@
 "quick_gloss": "in-high"
 },
 {
-"surface": "tūccā",
-"quick_gloss": "but+high"
+"surface": "tū",
+"quick_gloss": "but"
+},
+{
+"surface": "ccā",
+"quick_gloss": "+high"
 },
 {
 "surface": "same",
@@ -450,7 +446,7 @@
 "tokens": [
 {
 "surface": "ratnaliṅgaṃ",
-"quick_gloss": "jewel+liṅga"
+"quick_gloss": "gem+liṅga"
 },
 {
 "surface": "dvidhākhyātaṃ",
@@ -483,7 +479,7 @@
 },
 {
 "surface": "dhāturatnamayaṃ",
-"quick_gloss": "metal+jewel+made"
+"quick_gloss": "metal+gem+made"
 },
 {
 "surface": "śubham",
@@ -500,11 +496,11 @@
 "tokens": [
 {
 "surface": "kṣudraratnottham",
-"quick_gloss": "small+jewel+arisen"
+"quick_gloss": "small+gem+arisen"
 },
 {
 "surface": "apyevaṃ",
-"quick_gloss": "also+thus"
+"quick_gloss": "+also+thus"
 },
 {
 "surface": "svamānā",
@@ -512,7 +508,7 @@
 },
 {
 "surface": "dvararatnajam",
-"quick_gloss": "two+vara+jewel+born"
+"quick_gloss": "door+gem+born"
 }
 ]
 },
@@ -529,7 +525,7 @@
 },
 {
 "surface": "manmathāntaṃ",
-"quick_gloss": "manmatha+limit"
+"quick_gloss": "manmatha+ending"
 },
 {
 "surface": "syāc",
@@ -583,15 +579,15 @@
 },
 {
 "surface": "khadrūbhasthāyi",
-"quick_gloss": "sky+tree+born+abiding"
+"quick_gloss": "sky+tree+star+abiding"
 },
 {
 "surface": "karād",
-"quick_gloss": "from-hasta"
+"quick_gloss": "from-hand"
 },
 {
 "surface": "anavasāmakam",
-"quick_gloss": "nine+equal"
+"quick_gloss": "up-to-nine+equal"
 }
 ]
 },
@@ -604,7 +600,7 @@
 "tokens": [
 {
 "surface": "saḍḍhataṃ",
-"quick_gloss": "six+cubits"
+"quick_gloss": "six+struck"
 },
 {
 "surface": "miśrakaṃ",
@@ -615,8 +611,12 @@
 "quick_gloss": "liṅga"
 },
 {
-"surface": "nordhvaṃ",
-"quick_gloss": "not+above"
+"surface": "no",
+"quick_gloss": "not"
+},
+{
+"surface": "rdhvaṃ",
+"quick_gloss": "+above"
 },
 {
 "surface": "ca",
@@ -641,11 +641,11 @@
 "tokens": [
 {
 "surface": "ṣaḍḍhastān",
-"quick_gloss": "six+cubits+than"
+"quick_gloss": "six+cubit+from"
 },
 {
 "surface": "nādhikaṃ",
-"quick_gloss": "not+higher"
+"quick_gloss": "not+more"
 },
 {
 "surface": "vārkṣaṃ",
@@ -673,12 +673,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "yakṣa",
-"quick_gloss": "yakṣa"
+"surface": "yakṣarakṣo'",
+"quick_gloss": "yakṣa+rākṣasa"
 },
 {
-"surface": "rakṣo'suravyāla",
-"quick_gloss": "rakṣas+asura+serpent"
+"surface": "suravyāla",
+"quick_gloss": "+asura+serpent"
 },
 {
 "surface": "gandharvāpsarasāṃ",
