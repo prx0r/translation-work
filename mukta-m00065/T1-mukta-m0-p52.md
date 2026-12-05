@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p52-v1276
-[thread-middle-in](sūtramadhye) [half-thread-by](ardhasūtreṇa) [fish-marks](matsyān) [corners-in](koṇeṣu) [all-around](sarvataḥ)
+[thread+middle](sūtra+madhye) [half+thread](ardha+sūtreṇa) [fish-shapes](matsyān) [in-corners](koṇeṣu) [on-all-sides](sarvataḥ)
 
 ## mukta-m0-p52-v1277
-[four-cornered](vedāsraṃ) [pedestal-field](piṇḍikākṣetraṃ) [fire-pits-of](kuṇḍānām) [also](api) [always](sarvadā)
+[four-cornered](vedāsraṃ) [pedestal+field](piṇḍikā+kṣetraṃ) [of-fire-pits](kuṇḍānām) [also](api) [always](sarvadā)
 
 ## mukta-m0-p52-v1278
-[from-middle](madhyān) [middle-gone](madhyagataṃ) [thread](sūtraṃ) [corner](koṇaṃ) [having-encircled](saṃveṣdya) [and](ca) [other](aparam)
+[from-middle](madhyāt) [middle+gone](madhya+gataṃ) [thread](sūtraṃ) [corner](koṇaṃ) [having-encompassed](saṃveṣdya) [and](ca) [other](aparam)
 
 ## mukta-m0-p52-v1279
-[that-thread-two-junction-from](tatsūtradvayasaṃyogāt) [one-should-construct](sādhayed) [or](vā) [three-leaf-shape](triparṇikām)
+[that+thread+two+junction](tat+sūtra+dvaya+saṃyogāt) [one-should-form](sādhayet) [or](vā) [three-leaf-shape](tri+parṇikām)
 
 ## mukta-m0-p52-v1280
-[having-rotated](saṃbhrāmya) [from-middle](madhyataḥ) [thread](sūtraṃ) [one-should-construct](sādhayed) [half-moon](ardhacandrikām)
+[having-rotated](saṃbhrāmya) [from-middle](madhyataḥ) [thread](sūtraṃ) [one-should-form](sādhayet) [half+moon-shape](ardha+candrikām)
 
 ## mukta-m0-p52-v1281
-[demon-fire-north-directions-in](rakṣo'gnisaumyakāṣṭhāsu) [then](ta) [three-threads-by](trisūtrya) [triangle](trikoṇikām)
+[demon+fire+moon+directions](rakṣo+agni+saumya+kāṣṭhāsu) [that](ta) [three+thread](tri+sūtrya) [triangle-shape](tri+koṇikām)
 
 ## mukta-m0-p52-v1282
-[middle-below-thread-rotations-by](madhyādhasūtrasaṃbhrāntaiḥ) [pedestal](piṇḍikā) [circular](vartulā) [should-be](bhavet)
+[middle+lower+thread+rotated](madhya+adha+sūtra+saṃbhrāntaiḥ) [pedestal](piṇḍikā) [circular](vartulā) [should-be](bhavet)
 
 ## mukta-m0-p52-v1283
-[square-circle-of-two](turyāsravṛttayor) [middle-in](madhye) [yama-moon-points-at](yamandvoḥ) [thread-laying](sūtrapātanam)
+[four+corner+circle](turya+asra+vṛttayoḥ) [in-middle](madhye) [yama+moon](yama+indvoḥ) [thread+placing](sūtra+pātanam)
 
 ## mukta-m0-p52-v1284
-[should-be](bhavet) [six-cornered](ṣaḍasrikā) [pedestal](piṇḍī) [remaining-line-erasure-by](śeṣarekhāvithopanāt)
+[should-be](bhavet) [six+cornered](ṣaḍ+asrikā) [pedestal](piṇḍī) [remaining+line+removal](śeṣa+rekhā+vilopanāt)
 
 ## mukta-m0-p52-v1285
-[thread-middle-half-rotated-from](sūtramadhyārdhasabṛttād) [lotus-shaped](abjā) [should-be](syāt) [previously-prescribed](pūrvacoditā)
+[thread+middle+half+drawn-circle](sūtra+madhya+ardha+saṃvṛttāt) [lotus](abjā) [should-be](syāt) [previously+taught](pūrva+coditā)
 
 ## mukta-m0-p52-v1286
-[middle-thread-half-portion-by](madhyasūtrārdhabhāgena) [corners](koṇāni) [one-should-reduce](hrāsayed) [then](atha)
+[middle+thread+half+portion](madhya+sūtra+ardha+bhāgena) [corners](koṇāni) [one-should-reduce](hrāsayet) [then](atha)
 
 ## mukta-m0-p52-v1287
-[corners-by](koṇaiḥ) [thread-delimited-by](sūtraparicchinnaiḥ) [one-should-make](kuryād) [eight-cornered](aṣṭāsrikāṃ) [always](sadā)
+[by-corners](koṇaiḥ) [thread+delimited](sūtra+paricchinnaiḥ) [one-should-make](kuryāt) [eight+cornered](aṣṭa+asrikāṃ) [always](sadā)
 
 ## mukta-m0-p52-v1288
-[having-cut](saṃchidyā) [corners](srīṃś) [and](ca) [having-cut](saṃchidya) [having-made](kṛtvā) [but](tu) [ten-cornered](daśamāstrikam)
+[having-cut](saṃchidya) [corners](asrīṃś) [and](ca) [having-cut](saṃchidya) [having-made](kṛtvā) [but](tu) [ten+cornered](daśama+astrikam)
 
 ## mukta-m0-p52-v1289
-[to-be-made](kartavyā) [sixteen-parts-by](ṣoḍakāṃśais) [but](tu) [pedestal](piṇḍikā) [Keśava-devoted](keśavāśrayā)
+[to-be-made](kartavyā) [sixteen+parts](ṣoḍaka+aṃśaiḥ) [but](tu) [pedestal](piṇḍikā) [Vishnu+resorted](keśava+āśrayā)
 
 ## mukta-m0-p52-v1290
-[as-before](pūrvavat) [sixteen-parts-by](yoḍaśaṃśais) [but](tu) [one-should-make](kuryād) [thirty-two-cornered](dvātriṃśadasrikām)
+[as-before](pūrva+vat) [sixteen+parts](ṣoḍaśa+aṃśaiḥ) [but](tu) [one-should-make](kuryāt) [thirty-two+cornered](dvātriṃśat+asrikām)
 
 ## mukta-m0-p52-v1291
-[fire-directional](āgneyī) [bodhi-leaf-resembling](bodhipatrābhā) [bile-disease-fire-burning-causing](pintarogāgnidāhakṛt)
+[fiery](āgneyī) [bodhi+leaf+resembling](bodhi+patra+ābhā) [bile+disease+fire+burning+causing](pitta+roga+agni+dāha+kṛt)
 
 ## mukta-m0-p52-v1292
-[triangle](trikoṇā) [demonic](rākṣasājāṃ) [but](tu) [region-uprooting-causing](deśocchadakarī) [always](sadā)
+[triangular](tri+koṇā) [demoness](rākṣasā) [known](jāṃ) [but](tu) [region+covering](deśo+cchada+karī) [always](sadā)
 
 ## mukta-m0-p52-v1293
-[wind-directional](vāyavyā) [and](ca) [six-cornered-called](ṣaḍasroktā) [enemy-expulsion-causing](śatrūccāṭanakārikā)
+[of-wind](vāyavyā) [and](ca) [six+cornered+called](ṣaḍ+asra+uktā) [enemy+expulsion+causing](śatru+uccāṭana+kārikā)
 
 ## mukta-m0-p52-v1294
-[Rudra-directional](raudrī) [but](tv) [eight-cornered](aṣṭāsrikā) [to-be-known](jñeyā) [liberation-giving](muktidā) [enemy-destroying](sārināśinī)
+[of-Rudra](raudrī) [but](tu) [eight+cornered](aṣṭa+asrikā) [to-be-known](jñeyā) [liberation+giving](mukti+dā) [enemy+destroying](sāri+nāśinī)
 
 ## mukta-m0-p52-v1295
-[thirty-two-cornered](dvātriṃśadasrikā) [fire-related](vāhnī) [heaven-named-fruit-giving](svargākhyāphaladāyinī)
+[thirty-two+cornered](dvātriṃśat+asrikā) [fiery](vāhnī) [heaven+named+fruit+giving](svarga+ākhyā+phala+dāyinī)
 
 ## mukta-m0-p52-v1296
-[half-moon-resembling](ardhacandropamā) [blue](nīlaṃ) [rest](śeṣaḥ) [bow-like](kodaṇḍavad) [should-be](bhavet)
+[half+moon+resembling](ardha+candra+upamā) [blue](nīlaṃ) [rest](śeṣaḥ) [bow+like](kodaṇḍa+vat) [should-be](bhavet)
 
 ## mukta-m0-p52-v1297
-[pedestal-head-etc-of](piṇḍīmāmastakādīnāṃ) [produces](karoty) [such-kind](evaṃvidhaṃ) [fruit](phalam)
+[pedestal+head+and-others](piṇḍī+mastaka+ādīnām) [makes](karoti) [of-such+kind](evaṃ+vidhaṃ) [fruit](phalam)
 
 ## mukta-m0-p52-v1298
-[vulva-linga-marked](bhagaliṅgāṅkita) [all](sarvaṃ) [three-world](trailokyaṃ) [with-moving-unmoving](sacarācaram)
+[vulva+linga+marked](bhaga+liṅga+aṅkita) [all](sarvaṃ) [three+world](trai+lokyaṃ) [with+moving+unmoving](sa+cara+acaram)
 
 ## mukta-m0-p52-v1299
-[Śiva-linga](śivaliṅgaṃ) [supreme](paraṃ) [that](tac) [and](caṃ) [of-those-two](tayor) [union-from](yogān) [great-fruit](mahatphalam)
+[Shiva+linga](śiva+liṅgaṃ) [supreme](paraṃ) [that](tat) [and](ca) [of-those-two](tayoḥ) [from-union](yogāt) [great+fruit](mahat+phalam)
 
 ## mukta-m0-p52-v1300
-[petal-foot-pit](dalāṅghrigartikā) [tortoise](kūrmoṃ) [four-cornered](vedāsrā) [liṅga-pain-removing](valiṅgartinī)
+[petal+foot+pit](dala+aṅghri+gartikā) [tortoise](kūrmoṃ) [four+cornered](veda+asrā) [va+linga+afflicted](va+liṅga+artinī)
