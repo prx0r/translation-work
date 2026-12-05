@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p05-v101
-[thus](iti)+[of-these](eteṣām)+[in-absence](abhāve) [but](tu) [mercury](rasendraṃ) [diamond](vajra)+[joined-with](saṃyutam)
+[thus+of-these+in-absence](ityeteṣāmabhāve) [but](tu) [mercury](rasendraṃ) [diamond+combined](vajrasaṃyutam)
 
 ## mukta-m0-p05-v102
-[cow-product](gavya)+[sarja-resin](sarja)+[mixed-with](yutaiḥ)+[and](ca)+[indeed](eva) [to-be-smeared](lepyaṃ) [color](varṇaka)+[for-nourishment](puṣṭaye)
+[with-cow-products+resin+mixed+and+indeed](gavyasarjayutaiścaiva) [to-be-smeared](lepyaṃ) [for-color+strengthening](varṇakapuṣṭaye)
 
 ## mukta-m0-p05-v103
-[good](sad)+[weekday](vāra)+[lunar-mansion](rkṣa)+[season](rtu)+[endowed-with](yuktena)+[indeed](hi) [beautiful](cāru)+[ascendant](lagna)+[accompanied-by](samanvite)
+[with-good+day+constellation+season+endowed+indeed](sadvārarkṣartuyuktenhi) [with-beautiful+ascendant+accompanied](cārulagnasamanvite)
 
 ## mukta-m0-p05-v104
-[celestial](divya)+[atmospheric](āntarikṣa)+[terrestrial](bhaumāni) [auspicious](śubha)+[inauspicious](aśubha)+[fruit](phala)+[for-obtaining](āptaye)
+[divine+atmospheric+terrestrial](divyāntarikṣabhaumāni) [for-auspicious+inauspicious+fruit+obtaining](śubhāśubhaphalāptaye)
 
 ## mukta-m0-p05-v105
-[thus](iti)+[and-so-forth](ādi) [auspicious](śubha)+[making](kṛd)+[divine](divyam)+[therefore](ato')+[inauspicious](aśubha)+[making](karaṃ) [but](tu)+[this](idam)
+[thus+beginning](ityādi) [auspicious+making+divine](śubhakṛddivyamato'śubhakaraṃ) [but+this](tvidam)
 
 ## mukta-m0-p05-v106
-[direction](dig)+[burning](dāhaḥ)+[fierce](tīvra)+[wind](vātaḥ)+[and](ca) [moon](candra)+[sun](sūrya)+[eclipse](upamardanam)
+[direction+burning+fierce+wind+and](digdāhastīvravātaśca) [moon+sun+eclipse](candrasūryopamardanam)
 
 ## mukta-m0-p05-v107
-[dwelling](vāsa)+[tree](vṛkṣa)+[top](āgra)+[resting-on](saṃsthāyī) [offering](bali)+[eating](bhuṅ)+[sweet](madhura)+[cry](ārutiḥ)
+[dwelling+tree+top+perched](vāsavṛkṣāgrasaṃsthāyi) [offering+eater+sweet+cry](balibhuṅmadhurārutiḥ)
 
 ## mukta-m0-p05-v108
-[dust](pāṃs)+[blood](vasṛg)+[rain](varṣaṇaṃ) [terrible](ghoram)+[atmospheric](āntarikṣam)+[inauspicious](aśobhanam)
+[dust+blood+rain](pāṃśvasṛgvarṣaṇaṃ) [terrible](ghoramāntarikṣamaśobhanam) [atmospheric+inauspicious](āntarikṣamaśobhanam)
 
 ## mukta-m0-p05-v109
-[curd](dadhy)+[unbroken-rice](akṣata)+[barley](yavā) [dūrvā-grass](dūrvā) [lamp](dīpo) [cow](go)+[yellow-pigment](rocanā) [banner](dhvajaḥ)
+[curd+unbroken-rice+barley](dadhyakṣatayavā) [dūrvā-grass](dūrvā) [lamp](dīpo) [cow+yellow-pigment](gorocanā) [banner](dhvajaḥ)
 
 ## mukta-m0-p05-v110
-[cow](go)+[bull](vṛṣaḥ)+[and](ca) [donkey](kharo) [horse](vājī) [ash](bhasm)+[eyed](ākṣo) [king](bhūpatir)+[elephant](dvipaḥ)
+[cow+bull+and](govṛṣaśca) [donkey](kharo) [horse](vājī) [ash+eyed](bhasmākṣo) [earth+lord](bhūpatirdvipaḥ) [elephant](dvipaḥ)
 
 ## mukta-m0-p05-v111
-[Śiva](śivaḥ) [Śiva](śiva)+[water](uda)+[pot](kuṃbha)+[standing](sthaḥ) [owl](kauśiko) [left](vāma)+[side](taḥ) [auspicious](śubhaḥ)
+[auspicious-one](śivaḥ) [śiva+water+pot+standing](śivodakuṃbhasthaḥ) [owl](kauśiko) [on-left](vāmataḥ) [auspicious](śubhaḥ)
 
 ## mukta-m0-p05-v112
-[loosened](mukta)+[hair](keśaḥ) [rejection](parākṣepaḥ) [alkali](kṣāro')+[charcoal](ṅgāraś)+[and](ca) [wood](dāru) [and](ca)
+[loosened+hair](muktakeśaḥ) [rejection](parākṣepaḥ) [alkali+charcoal+and](kṣāro'ṅgāraśca) [wood](dāru) [and](ca)
 
 ## mukta-m0-p05-v113
-[severed](chinn)+[limb](āṅgo')+[sightless](locano) [sick](rogī) [skull-bearer](kapālī) [earth](bhū)+[trembling](prakampanaḥ)
+[cut+limbed+sightless](chinnāṅgo'locano) [sick](rogī) [skull-bearer](kapālī) [earth+quake](bhūprakampanaḥ)
 
 ## mukta-m0-p05-v114
-[hunger](kṣut)+[emaciated](kṣāma)+[mad-pair](unmattakau) [thread](tantuś)+[and](c)+[herb-lord](auṣadhīṣa)+[collection](ṇasañcayaḥ)
+[hunger+emaciated+mad](kṣutkṣāmonmattakau) [thread+and](tantuścauṣadhīṣaṇasañcayaḥ) [herb+lord+non+collection](auṣadhīṣaṇasañcayaḥ)
 
 ## mukta-m0-p05-v115
-[fortnight](pakṣa)+[half](ārdha)+[half](ārdhaṃ) [but](tu) [having-abandoned](saṃtyajya) [departure](prasthānaṃ) [is-made](kriyate) [in-auspicious-time](śubhe)
+[fortnight+half+half](pakṣārdhārdhaṃ) [but](tu) [having-abandoned](saṃtyajya) [departure](prasthānaṃ) [is-made](kriyate) [in-auspicious](śubhe)
 
 ## mukta-m0-p05-v116
-[for-Vedhas](vedase) [should-be](syād)+[gone](vite) [having-gone](yātā) [but](tv)+[fire](agni)+[staff](daṇḍa)+[by-non-transgression](ānatikramāt)
+[for-veda](vedase) [should-be+gone](syādvite) [gone](yātā) [but+fire+staff+non-transgression](tvagnidaṇḍānatikramāt)
 
 ## mukta-m0-p05-v117
-[desired](iṣṭ)+[beginning](ādau) [Śaṅkara](śaṅkaraṃ) [commended](śastaṃ) [east](prāg)+[Īśa](īśa)+[Indu](indu)+[forest](vanaṃ) [one-should-go](vrajet)
+[desired+beginning](iṣṭādau) [śaṅkara](śaṅkaraṃ) [praised](śastaṃ) [east+lord+moon+forest](prāgīśenduvanaṃ) [should-go](vrajet)
 
 ## mukta-m0-p05-v118
-[Mercury](budh)+[Sun](ārk)+[Moon](endu)+[Venus](site) [Jupiter](jīve) [or](vā)+[lunar-mansion](rkṣe) [east](prāg)+[north](uttara)+[situated](sthite)
+[mercury+sun+moon+venus](budhārkendusite) [jupiter](jīve) [or+constellation](vārkṣe) [east+north+situated](prāguttarasthite)
 
 ## mukta-m0-p05-v119
-[one](ek)+[interval](āntarāsu) [in-stars](tārāsu) [in-the-rest](śeṣe) [and](c)+[inauspicious](āniṣṭa)+[action](karmaṇi)
+[one+interval](ekāntarāsu) [in-stars](tārāsu) [in-remaining](śeṣe) [and+inauspicious+action](cāniṣṭakarmaṇi)
 
 ## mukta-m0-p05-v120
-[Niṣadha](niṣadho) [Nīla](nīla)+[Gandha](gandh)+[named](ākhyaḥ) [Śaṅgī](śaṅgī)+[Ketu](ketur)+[mountain](naga)+[lords](ādhipāḥ)
+[niṣadha](niṣadho) [blue+fragrance+named](nīlagandhākhyaḥ) [śaṅgī+ketu+mountain+lords](śaṅgīketurnagādhipāḥ)
 
 ## mukta-m0-p05-v121
-[Nanda](nand)+[named](ākhyo) [Malaya](malayo) [Vindhya](vindhya) [Ujjayanta](ujjayanto')+[then](tha) [Ṛkṣaka](ṛkṣakaḥ)
+[nanda+named](nandākhyo) [malaya](malayo) [vindhya](vindhya) [ujjayanta+then](ujjayanto'tha) [ṛkṣaka](ṛkṣakaḥ)
 
 ## mukta-m0-p05-v122
-[yojanas](yojanāni) [ten](daśa)+[of-these](iteṣāṃ) [of-mountains](girīṇāṃ) [near](nikaṭe) [forest](vanam)
+[yojanas](yojanāni) [ten+of-these](daśaiteṣāṃ) [of-mountains](girīṇāṃ) [near](nikaṭe) [forest](vanam)
 
 ## mukta-m0-p05-v123
-[this](etat)+[region](kṣetra)+[arisen](utthitā) [which](ye) [but](tu) [stones](pāṣāṇās)+[trees](taravaḥ) [auspicious](śubhāḥ)
+[this+field+arisen](etatkṣetrotthitā) [which](ye) [but](tu) [stones+trees](pāṣāṇāstaravaḥ) [auspicious](śubhāḥ)
 
 ## mukta-m0-p05-v124
-[with](s)+[teacher](ācāryaḥ) [practitioner](sādhakaḥ) [artisan](śilpi)+[people](janaiḥ) [surrounded](parivataḥ) [by-auspicious](śubhaiḥ)
+[with+teacher](sācāryaḥ) [practitioner](sādhakaḥ) [with-craftsman+people](śilpijanaiḥ) [surrounded](parivataḥ) [auspicious](śubhaiḥ)
 
 ## mukta-m0-p05-v125
-[having-meditated](dhyātvā)+[below](adhaḥ) [material](prākṛtaṃ) [principle](tattvaṃ) [Śiva](śiva)+[principle](tattva)+[consisting-of](mayīṃ) [earth](mahīm)
+[having-meditated+below](dhyātvādhaḥ) [material](prākṛtaṃ) [principle](tattvaṃ) [śiva+principle+consisting-of](śivatattvamayīṃ) [earth](mahīm)
