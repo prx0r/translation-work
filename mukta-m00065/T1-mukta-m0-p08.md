@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p08-v176
-[this+established](etatsiddhaṃ) [always](sadā) [śaiva](śaivaṃ) [guru+form](gururūpam) [unborn](ajanmakam)
+[this+established](etatsiddhaṃ) [always](sadā) [śaiva](śaivaṃ) [guru+form+unborn](gururūpamajanmakam)
 
 ## mukta-m0-p08-v177
-[śiva+ending+named](śivāntanāmakāḥ) [all](sarve) [ash+limbed](bhasmāṅgā) [celibate-students](brahmacāriṇaḥ)
+[śiva+ending+named](śivāntanāmakāḥ) [all](sarve) [ash+limbed](bhasmāṅgā) [brahman+student](brahmacāriṇaḥ)
 
 ## mukta-m0-p08-v178
-[by-distinction](viśeṣayātu) [common](sāmānyā) [guru+also](gururapyeva) [thus+indeed](meva) [but](tu)
+[should-distinguish](viśeṣayātu) [common](sāmānyā) [guru+also+thus+indeed](gururapyevameva) [but](tu)
 
 ## mukta-m0-p08-v179
-[lotus](ambhojaṃ) [mud-born-lotus](paṅkajaṃ) [as](yadvat) [so](tadvac) [śaivas](chaivā) [not](na) [and+others](cetare)
+[lotus](ambhojaṃ) [lotus](paṅkajaṃ) [as+so+śaivas](yadvattadvacchaivā) [not](na) [and+others](cetare)
 
 ## mukta-m0-p08-v180
-[thus+indeed](tathaiva) [of-śiva+liṅgas](śivaliṅgānāṃ) [śaivas](śaivāḥ) [pāśupata+and-others](pāśupatādayaḥ)
+[thus+indeed](tathaiva) [śiva+liṅgas+of](śivaliṅgānāṃ) [śaivas](śaivāḥ) [pāśupata+and-others](pāśupatādayaḥ)
 
 ## mukta-m0-p08-v181
-[liṅga+difference+results](liṅgabhedaphalair) [endowed-with](yukto) [goes+he](yātyasau) [to-raurava](rauravaṃ) [certainly](dhruvam)
+[liṅga+difference+fruits+endowed-with](liṅgabhedaphalairyukto) [goes+he](yātyasau) [raurava-hell](rauravaṃ) [certainly](dhruvam)
 
 ## mukta-m0-p08-v182
-[otherwise](anyathā) [sin+doer](pāpakārī) [would-be](syād) [thus+command](ityājñā) [of-supreme-lord](pārameśvarī)
+[otherwise](anyathā) [sin+doer](pāpakārī) [would-be+thus+command](syādityājñā) [supreme+lord's](pārameśvarī)
 
 ## mukta-m0-p08-v183
-[celibate+householder+state+difference](brahmacārīgṛhasthatvabheda) [divided](bhinnaṃ) [twofold](dvidhā) [established](sthitam)
+[brahman+student+householder+state+difference+divided](brahmacārīgṛhasthatvabhedabhinnaṃ) [twofold](dvidhā) [established](sthitam)
 
 ## mukta-m0-p08-v184
-[optional+desire+rite](kāmyakāmikriyāṃ) [I-say](vacmi) [now](sāmprataṃ) [by-proper+distinction](saṃprabhedataḥ)
+[desire-based+desireless+rite](kāmyakāmikriyāṃ) [i-say](vacmi) [now](sāmprataṃ) [proper+distinction+by](saṃprabhedataḥ)
 
 ## mukta-m0-p08-v185
-[enjoyment+liberation+desiring](bhuktimuktīcchukaḥ) [desirous-one](kāmī) [should-do](kuryād) [initiation+and-so-on](dīkṣādim) [by-command](ājñayā)
+[enjoyment+liberation+desiring](bhuktimuktīcchukaḥ) [desirous](kāmī) [should-do+initiation+beginning+by-command](kuryāddīkṣādimājñayā)
 
 ## mukta-m0-p08-v186
-[consecration+and-other+rites](pratiṣṭhādikriyā) [all](śeṣā) [by-him+done](tatkṛtā) [is-highly-praised](saṃpraśasyate)
+[consecration+beginning+rite+all](pratiṣṭhādikriyāśeṣā) [by-him+done](tatkṛtā) [highly-praised](saṃpraśasyate)
 
 ## mukta-m0-p08-v187
-[śiva+authority+function](śivādhikāravṛttir) [who](yaḥ) [he](sa) [sāntānika](sāntānika) [is-called](ucyate)
+[śiva+authority+conduct+who](śivādhikāravṛttiryaḥ) [he](sa) [sāntānika](sāntānika) [is-called](ucyate)
 
 ## mukta-m0-p08-v188
-[afterwards](paścāt) [should-perform](kuryād) [marriage](vivāhaṃ) [and](ca) [householder](gṛhasthaḥ) [he](sa) [vow+dedicated](vatārpakaḥ)
+[afterwards+should-do+marriage](paścātkuryādvivāhaṃ) [and](ca) [householder](gṛhasthaḥ) [he](sa) [vow+dedicated](vatārpakaḥ)
 
 ## mukta-m0-p08-v189
 [alms+eating](bhaikṣyāśī) [restrained+self](saṃyatātmā) [and](ca) [vow-observer](vratī) [he](sa) [is-declared](parikīrtitaḥ)
 
 ## mukta-m0-p08-v190
-[flower+falling+named](puṣpapātābhidhānaṃ) [but](tu) [maṭhī](maṭhī) [by-seals](mudrābhir) [is-desired](iṣyate)
+[flower+falling+named](puṣpapātābhidhānaṃ) [but](tu) [monastery-dweller](maṭhī) [by-seals+is-desired](mudrābhiriṣyate)
 
 ## mukta-m0-p08-v191
 [good+garment+ointment](sadvastramañjanaṃ) [oil](tailaṃ) [leads](nayate) [delights](ramate) [indeed](hi) [him](tam)
 
 ## mukta-m0-p08-v192
-[for-mākṣā](mākṣāya) [vow-observer](vratinaṃ) [and+indeed](caiva) [should-choose](varayen) [wise+man](matimānnaraḥ)
+[for-mākṣā](mākṣāya) [vow-observer](vratinaṃ) [and+indeed](caiva) [should-choose+wise+man](varayenmatimānnaraḥ)
 
 ## mukta-m0-p08-v193
-[worldly](laukiko) [wealth+sharer](dravyabhāgī) [should-be](syād) [knowledge+sharer](vidyābhāk) [otherworldly](pāralaukikaḥ)
+[worldly](laukiko) [wealth+sharer](dravyabhāgī) [should-be+knowledge+sharer](syādvidyābhāk) [otherworldly](pāralaukikaḥ)
 
 ## mukta-m0-p08-v194
-[of-brothers](bhrātṛṇaṃ) [guru+absence](gurvabhāve) [should-be](syād) [of-householders](gṛhasthānāṃ) [own+son](svaputrakam)
+[of-brothers](bhrātṛṇaṃ) [guru+absence+in](gurvabhāve) [should-be+of-householders](syādgṛhasthānāṃ) [own+son](svaputrakam)
 
 ## mukta-m0-p08-v195
-[unfit-ones](ayogyāḥ) [in-śiva+works](śivakāryeṣu) [bell+connected](ghaṇṭāsambandhino) [should-remove](haret)
+[unfit](ayogyāḥ) [śiva+duties+in](śivakāryeṣu) [bell+connected](ghaṇṭāsambandhino) [should-remove](haret)
 
 ## mukta-m0-p08-v196
 [in-debt](ṛṇe) [in-wealth](dravye) [and](ca) [in-offering](piṇḍe) [and](ca) [he](sa) [alone+one](evaikaḥ) [is-praised](praśasyate)
 
 ## mukta-m0-p08-v197
-[four+domain+midst](caturgocaramadhye) [and](ca) [śaiva](śaivo) [is-eldest](jyeṣṭhāyate) [supremely](param)
+[four+domain+middle+in](caturgocaramadhye) [and](ca) [śaiva](śaivo) [is-eldest](jyeṣṭhāyate) [supremely](param)
 
 ## mukta-m0-p08-v198
-[śaiva+teacher](śaivācāryas) [then](tataḥ) [best](śreṣṭhaḥ) [should-install](sthāpayet) [all+deities](sarvadevatāḥ)
+[śaiva+teacher+then](śaivācāryastataḥ) [best](śreṣṭhaḥ) [should-install+all+deities](sthāpayetsarvadevatāḥ)
 
 ## mukta-m0-p08-v199
-[enjoyment+liberation+giver](bhuktimuktipradātā) [and](ca) [not+other](nānyo) [indeed](vai) [world+making+guru](viśvakṛdguruḥ)
+[enjoyment+liberation+giver](bhuktimuktipradātā) [and](ca) [not+other](nānyo) [indeed](vai) [universe+making+guru](viśvakṛdguruḥ)
 
 ## mukta-m0-p08-v200
-[that+absence](tadabhāve) [but](tu) [to-be-done](kartavyāḥ) [own+deity+vow+practitioners](svadevavratacāriṇaḥ)
+[that+absence+in](tadabhāve) [but](tu) [to-be-done](kartavyāḥ) [own+deity+vow+practitioners](svadevavratacāriṇaḥ)
