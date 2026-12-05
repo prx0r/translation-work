@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p10-v226
-[hundred-thousand](lakṣa) [+measure](mātraṃ) [should-recite](japen) [+mantra](mantraṃ) [then](tataḥ) [accomplished](siddho) [becomes](bhaven) [+man](naraḥ)
+[hundred-thousand+measure](lakṣamātraṃ) [should-recite+mantra](japenmantraṃ) [then](tataḥ) [accomplished](siddho) [becomes+man](bhavennaraḥ)
 
 ## mukta-m0-p10-v227
-[its](tad) [+tenth-part](daśāṃśaṃ) [and](ca) [musk](kastūrī) [+camphor](karpūrābhyāṃ) [well](su) [+perfumed-with](vāsitaiḥ)
+[its+tenth-part](taddaśāṃśaṃ) [and](ca) [musk](kastūrī) [with+camphor](karpūrābhyāṃ) [well+perfumed](suvāsitaiḥ)
 
 ## mukta-m0-p10-v228
-[its](tad) [+tenth-part](daśāṃśaṃ) [great](mahā) [+goddess](devi) [brahmins](brāhmaṇān) [should-feed](bhojayet) [beloved](priye)
+[its+tenth-part](taddaśāṃśaṃ) [great+goddess](mahādevi) [brahmins](brāhmaṇān) [one-should-feed](bhojayet) [beloved](priye)
 
 ## mukta-m0-p10-v229
-[pleasing-with](hṛdyaiḥ) [milk-rice](pāyasa) [+cake](pūpa) [+etc-with](ādyaiḥ) [juices](rasaiś) [+and](ca) [+indeed](eva) [elixirs-with](rasāyanaiḥ)
+[with-pleasing](hṛdyaiḥ) [milk-rice](pāyasa) [cake+and-others](pūpādyaiḥ) [with-juices+and+indeed](rasaiścaiva) [with-elixirs](rasāyanaiḥ)
 
 ## mukta-m0-p10-v230
-[liquors](madyair) [+meats](māṃsaiś) [+and](ca) [fish](matsyaiś) [+and](ca) [various](nānā) [+substances](vastū) [+augmented-with](pabṛṃhitaiḥ)
+[with-liquors+with-meats+and](madyairmāṃsaiśca) [with-fish+and](matsyaiśca) [with-various+substance+augmented](nānāvastūpabṛṃhitaiḥ)
 
 ## mukta-m0-p10-v231
-[should-worship](arcayed) [yoginis](yoginī) [+heroes](vīrān) [tenth-part](daśāṃśaṃ) [mantra](maṃtra) [+practitioner](sādhakaḥ)
+[one-should-worship](arcayed) [yoginis+heroes](yoginī) (vīrān) [tenth-part](daśāṃśaṃ) [mantra+practitioner](maṃtrasādhakaḥ)
 
 ## mukta-m0-p10-v232
-[bliss](ānaṃda) [+enjoyments](bhogān) [enjoying](bhugjānaḥ) [on-earth](kṣoṇyāṃ) [sports](khelati) [body](kāya) [+like](vat)
+[bliss+enjoyments](ānaṃdabhogān) [enjoying](bhugjānaḥ) [on-earth](kṣoṇyāṃ) [sports](khelati) [body+like](kāyavat)
 
 ## mukta-m0-p10-v233
-[very](ati) [+secret](guhyā) [+because](tva) [which](yā) [to-be-protected](rakṣyā) [not](na) [to-be-given](deyā) [to-anyone](yasyakasyacit)
+[extreme+secrecy](atiguhyātva) [which](yā) [to-be-protected](rakṣyā) [not](na) [to-be-given](deyā) [to-anyone+whosoever](yasyakasyacit)
 
 ## mukta-m0-p10-v234
-[not](a) [+false-reasoning](kutarka) [+skilled-to](pravīṇāya) [principle](tattva) [+devoted-to](niṣṭhāya) [+wise-to](dhīmate)
+[not+speculation](akutarka) [to-skilled-one](pravīṇāya) [to-reality+devoted](tattvaniṣṭhāya) [+to-wise-one](dhīmate)
 
 ## mukta-m0-p10-v235
-[this](eṣā) [knowledge](vidyā) [to-be-given](pradātavyā) [truth](satyaṃ) [truth](satyaṃ) [say](vadāmy) [+I](aham)
+[this](eṣā) [knowledge](vidyā) [to-be-given](pradātavyā) [truth](satyaṃ) [truth](satyaṃ) [I-say+I](vadāmyaham)
 
 ## mukta-m0-p10-v236
-[this](etad) [knowledge](vidyā) [+equal](samaṃ) [not](na) [+is](asti) [not](na) [been](bhūtaṃ) [not](na) [will-be](bhaviṣyati)
+[this](etad) [knowledge+equal](vidyāsamaṃ) [not+exists](nāsti) [not](na) [been](bhūtaṃ) [not](na) [will-be](bhaviṣyati)
 
 ## mukta-m0-p10-v237
-[this](imām) [+practicing-of](abhyasyataḥ) [man-of](puṃso) [liberation](mokṣa) [+path](mārgaḥ) [hand](kara) [+situated](sthitaḥ)
+[this+practicing](imāmabhyasyataḥ) [of-man](puṃso) [liberation+path](mokṣamārgaḥ) [hand+situated](karasthitaḥ)
 
 ## mukta-m0-p10-v238
-[thus](ity) [+ananda](ānaṃda) [+tantra-in](taṃtre) [fifth](paṃcamaḥ) [chapter](paṭalaḥ)
+[thus](ity) [+bliss+tantra](ānaṃdataṃtre) [fifth](paṃcamaḥ) [chapter](paṭalaḥ)
 
 ## mukta-m0-p10-v239
-[worship](yāga) [+king](rāja) [+procedure](kramaḥ) [all](sarva) [+human](puruṣā) [+goals](rthaṃ) [great](mahā) [+fruit](phalam)
+[worship+king+procedure](yāgarājakramaḥ) [all+human+goals](sarvapuruṣārthaṃ) [great+fruit](mahāphalam)
 
 ## mukta-m0-p10-v240
-[boon](vara) [+fearlessness](abhaya) [+endowed-with](yutaṃ) [peaceful](śāṃtaṃ) [shakti](śaktyā) [+embraced-by](śliṣṭaṃ) [mind](mano) [+captivating](haram)
+[boon+fearlessness+endowed](varābhayayutaṃ) [peaceful](śāṃtaṃ) [by-śakti+embraced](śaktyāśliṣṭaṃ) [mind+captivating](manoharam)
 
 ## mukta-m0-p10-v241
-[flooded](āplāvita) [+body](śarīraḥ) [being](sann) [+within](aṃtar) [+should-meditate](dhyāyen) [great](mah) [+goddess](eśvarīm)
+[immersed](āplāvita) [body](śarīraḥ) [being](sann) [+inwardly+one-should-meditate](aṃtardhyāyen) [great+goddess](maheśvarīm)
 
 ## mukta-m0-p10-v242
-[pierced](vibhinna) [+six](ṣaṭ) [+lotus](saroja) [+born](janma) [+light](prakāśa) [+own](nija) [+form](vigrahām)
+[opened](vibhinna) [six+lotus+born](ṣaṭsarojanma) [radiance](prakāśa) [own+form](nijavigrahām)
 
 ## mukta-m0-p10-v243
-[three](tri) [+city](pura) [+beautiful](suṃ) [+goddess](darīm)
+[three](tri) [+city](pura) [+beautiful](suṃda) [+goddess](rīm)
 
 ## mukta-m0-p10-v244
-[having-gone-out](nirgamya) [and](ca) [outside](bahir) [+village-from](grāmān) [+released](mukta) [+urine](mūtra) [+impurity](mala) [+discomfort](vyathaḥ)
+[having-gone-out](nirgamya) [and](ca) [outside+village](bahirgrāmān) [+freed+urine+feces+distress](muktamūtramalavyathaḥ)
 
 ## mukta-m0-p10-v245
-[good](su) [+smell](gaṃdha) [+oil](taila) [+anointed-of](liptasya) [paste](piṣṭiko) [+rubbed-of](dvarti) [that-of](tasya) [and](ca)
+[fragrant+oil+anointed](sugaṃdhatailaliptasya) [paste+rubbed](piṣṭikodvarti) [of-him](tasya) [and](ca)
 
 ## mukta-m0-p10-v246
-[ever](kadā) [+even](pi) [kaula-practitioner](kauliko) [delusion-from](mohān) [+not](na) [dry](rūkṣa) [+bath](snānam) [+should-perform](ācaret)
+[ever](kadāpi) [kaula-practitioner](kauliko) [from-delusion+not](mohānna) [dry+bath+should-perform](rūkṣasnānamācaret)
 
 ## mukta-m0-p10-v247
-[on-head](mūrdhni) [+having-placed](tvā) [root](mūla) [+mantra](maṃtra) [+recitation-with](jāpenāṃ) [water](bhoṃ) [+handful](jali) [+three](trayam)
+[on-head+indeed](mūrdhnitvā) [root+mantra](mūlamaṃtra) [by-recitation+water](jāpenāṃ) [+handful+three](bhoṃjalitrayam)
 
 ## mukta-m0-p10-v248
-[with](sa) [+kusha-grass](kuśe) [with](saha) [+flower](puṣpe) [and](ca) [with](sa) [+fragrance](gaṃdhe) [copper](tāmra) [+vessel-in](bhājane)
+[with+kuśa-grass](sakuśe) [with+flowers](sahapuṣpe) [and](ca) [with+fragrance](sagaṃdhe) [copper+vessel](tāmrabhājane)
 
 ## mukta-m0-p10-v249
-[copper](tāmra) [+silver](rūpya) [+gold](suvarṇais) [+but](tu) [made](racitaṃ) [that](tat) [+is-praised](praśasyate)
+[copper+silver](tāmrarūpya) [with-gold+and](suvarṇaistu) [fashioned](racitaṃ) [that+is-praised](tatpraśasyate)
 
 ## mukta-m0-p10-v250
-[according-to](yathā) [+ability](śakti) [and](ca) [having-satisfied](saṃtarpya) [should-enter](praviśed) [+worship](yāga) [+temple](maṃdiram)
+[according-to+ability](yathā) (śakti) [and](ca) [having-satisfied](saṃtarpya) [should-enter+worship+hall](praviśedyāgamaṃdiram)
