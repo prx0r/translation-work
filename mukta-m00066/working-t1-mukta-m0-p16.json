@@ -8,7 +8,7 @@
 "tokens": [
 {
 "surface": "akliṣṭatā",
-"quick_gloss": "untroubledness"
+"quick_gloss": "unafflictedness"
 },
 {
 "surface": "puṣṭatā",
@@ -24,11 +24,11 @@
 },
 {
 "surface": "nemi",
-"quick_gloss": "rim"
+"quick_gloss": "wheel"
 },
 {
 "surface": "samānatā",
-"quick_gloss": "likeness"
+"quick_gloss": "sameness"
 }
 ]
 },
@@ -57,11 +57,15 @@
 },
 {
 "surface": "dravatā",
-"quick_gloss": "fluidity"
+"quick_gloss": "liquidity"
 },
 {
 "surface": "tathā",
 "quick_gloss": "likewise"
+},
+{
+"surface": "ca",
+"quick_gloss": "and"
 }
 ]
 },
@@ -78,7 +82,7 @@
 },
 {
 "surface": "lakṣaṇa",
-"quick_gloss": "marks"
+"quick_gloss": "characteristics"
 },
 {
 "surface": "yuktatvaṃ",
@@ -90,11 +94,11 @@
 },
 {
 "surface": "lakṣaṇa",
-"quick_gloss": "marks"
+"quick_gloss": "characteristics"
 },
 {
 "surface": "vihīnatā",
-"quick_gloss": "devoidness"
+"quick_gloss": "absence"
 }
 ]
 },
@@ -110,7 +114,7 @@
 "quick_gloss": "of-consecration"
 },
 {
-"surface": "mahimnā",
+"surface": "mahimn",
 "quick_gloss": "by-greatness"
 },
 {
@@ -193,7 +197,7 @@
 },
 {
 "surface": "siddhi",
-"quick_gloss": "powers"
+"quick_gloss": "accomplishments"
 },
 {
 "surface": "mahā",
@@ -213,12 +217,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "ānaṃda",
-"quick_gloss": "bliss"
-},
-{
-"surface": "bhairavasya",
-"quick_gloss": "of-Bhairava"
+"surface": "ānaṃda bhairavasya",
+"quick_gloss": "of-Ānanda-Bhairava"
 },
 {
 "surface": "arcā",
@@ -234,7 +234,7 @@
 },
 {
 "surface": "mohanam",
-"quick_gloss": "deluding"
+"quick_gloss": "enchanting"
 }
 ]
 },
@@ -246,12 +246,8 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "su",
-"quick_gloss": "good"
-},
-{
-"surface": "śobha",
-"quick_gloss": "splendor"
+"surface": "suśobha",
+"quick_gloss": "good-luster"
 },
 {
 "surface": "da",
@@ -259,7 +255,7 @@
 },
 {
 "surface": "krama",
-"quick_gloss": "sequence"
+"quick_gloss": "in-sequence"
 },
 {
 "surface": "grāsī",
@@ -288,7 +284,7 @@
 "tokens": [
 {
 "surface": "veśma",
-"quick_gloss": "dwelling"
+"quick_gloss": "house"
 },
 {
 "surface": "caṃdra",
@@ -296,7 +292,7 @@
 },
 {
 "surface": "kalānāṃ",
-"quick_gloss": "of-digits"
+"quick_gloss": "digits"
 },
 {
 "surface": "ca",
@@ -304,7 +300,7 @@
 },
 {
 "surface": "sadma",
-"quick_gloss": "house"
+"quick_gloss": "abode"
 },
 {
 "surface": "saubhāgya",
@@ -312,7 +308,7 @@
 },
 {
 "surface": "saṃpadām",
-"quick_gloss": "of-riches"
+"quick_gloss": "prosperities"
 }
 ]
 },
@@ -329,7 +325,7 @@
 },
 {
 "surface": "roga",
-"quick_gloss": "disease"
+"quick_gloss": "diseases"
 },
 {
 "surface": "janakaṃ",
@@ -341,7 +337,7 @@
 },
 {
 "surface": "pravartakam",
-"quick_gloss": "promoter"
+"quick_gloss": "instigator"
 }
 ]
 },
@@ -374,7 +370,7 @@
 },
 {
 "surface": "dāyakam",
-"quick_gloss": "giving"
+"quick_gloss": "bestowing"
 }
 ]
 },
@@ -403,7 +399,7 @@
 },
 {
 "surface": "vicarcitam",
-"quick_gloss": "examined"
+"quick_gloss": "smeared"
 }
 ]
 },
@@ -416,19 +412,15 @@
 "tokens": [
 {
 "surface": "aṃtaḥ",
-"quick_gloss": "within"
+"quick_gloss": "inside"
 },
 {
 "surface": "karkkaśa",
-"quick_gloss": "hard"
+"quick_gloss": "rough"
 },
 {
-"surface": "carma",
-"quick_gloss": "skin"
-},
-{
-"surface": "āḍhyam",
-"quick_gloss": "abounding"
+"surface": "carmāḍhyam",
+"quick_gloss": "skin-abounding"
 },
 {
 "surface": "aṃtar",
@@ -443,8 +435,8 @@
 "quick_gloss": "tongue"
 },
 {
-"surface": "anvitam",
-"quick_gloss": "endowed"
+"surface": "nvitam",
+"quick_gloss": "endowed-with"
 }
 ]
 },
@@ -477,7 +469,7 @@
 },
 {
 "surface": "dravam",
-"quick_gloss": "fluid"
+"quick_gloss": "liquid"
 }
 ]
 },
@@ -490,15 +482,19 @@
 "tokens": [
 {
 "surface": "svakīya",
-"quick_gloss": "own"
+"quick_gloss": "one's-own"
 },
 {
-"surface": "vapure",
+"surface": "vapur",
 "quick_gloss": "body"
 },
 {
-"surface": "vai",
+"surface": "e",
 "quick_gloss": "indeed"
+},
+{
+"surface": "vai",
+"quick_gloss": "verily"
 },
 {
 "surface": "tat",
@@ -534,15 +530,15 @@
 "quick_gloss": "supreme"
 },
 {
-"surface": "sākṣāt",
+"surface": "sākṣād",
 "quick_gloss": "directly"
 },
 {
-"surface": "ānaṃda",
+"surface": "ānaṃdā",
 "quick_gloss": "bliss"
 },
 {
-"surface": "advaita",
+"surface": "dvaita",
 "quick_gloss": "non-dual"
 },
 {
@@ -564,7 +560,7 @@
 "tokens": [
 {
 "surface": "dūtī",
-"quick_gloss": "messenger"
+"quick_gloss": "messenger-woman"
 },
 {
 "surface": "mukhasya",
@@ -597,7 +593,7 @@
 "tokens": [
 {
 "surface": "uttejanaṃ",
-"quick_gloss": "stimulating"
+"quick_gloss": "stimulation"
 },
 {
 "surface": "ca",
@@ -634,10 +630,10 @@
 },
 {
 "surface": "gaṇḍuṣaṇāt",
-"quick_gloss": "by-rinsing"
+"quick_gloss": "gargling"
 },
 {
-"surface": "kāṃtiḥ",
+"surface": "kāṃtir",
 "quick_gloss": "radiance"
 },
 {
@@ -675,7 +671,7 @@
 },
 {
 "surface": "māṃsi",
-"quick_gloss": "pulp"
+"quick_gloss": "fleshes"
 },
 {
 "surface": "guḍa",
@@ -707,8 +703,8 @@
 "quick_gloss": "having-made"
 },
 {
-"surface": "akṣa",
-"quick_gloss": "rosary-bead"
+"surface": "kṣa",
+"quick_gloss": "berry"
 },
 {
 "surface": "sadṛśān",
@@ -728,7 +724,7 @@
 },
 {
 "surface": "dūtikā",
-"quick_gloss": "female-messenger"
+"quick_gloss": "messenger-woman"
 },
 {
 "surface": "gilet",
@@ -748,12 +744,8 @@
 "quick_gloss": "by-impurity"
 },
 {
-"surface": "eva",
+"surface": "ivāpa",
 "quick_gloss": "indeed"
-},
-{
-"surface": "apa",
-"quick_gloss": "away"
 },
 {
 "surface": "sṛṣṭānāṃ",
@@ -782,7 +774,7 @@
 "tokens": [
 {
 "surface": "mardaniyaṃ",
-"quick_gloss": "should-be-rubbed"
+"quick_gloss": "should-be-kneaded"
 },
 {
 "surface": "prayatnena",
@@ -810,24 +802,20 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pūti",
+"surface": "pūtikā",
 "quick_gloss": "foul"
 },
 {
-"surface": "kāma",
-"quick_gloss": "desire"
-},
-{
-"surface": "ati",
-"quick_gloss": "very"
+"surface": "mati",
+"quick_gloss": "dullness"
 },
 {
 "surface": "saurabhya",
-"quick_gloss": "fragrant"
+"quick_gloss": "fragrance"
 },
 {
 "surface": "śāli",
-"quick_gloss": "possessing"
+"quick_gloss": "rice-like"
 },
 {
 "surface": "vaktraṃ",
@@ -863,7 +851,7 @@
 "quick_gloss": "external"
 },
 {
-"surface": "ābhyaṃtaraḥ",
+"surface": "ābhyaṃtara",
 "quick_gloss": "internal"
 },
 {
