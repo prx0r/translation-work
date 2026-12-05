@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p11-v251
-[skull](karoṭaṃ) [skull+garland](muṇḍa+mālaṃ) [and](ca) [kaṅkoṭa](kaṅkoṭaṃ) [sword+roaring](khaḍga+rāvaṇam)
+[skull-cup](karoṭaṃ) [skull](muṇḍa)+[garland](mālaṃ) [and](ca) [kaṅkoṭa](kaṅkoṭaṃ) [sword](khaḍga)+[rāvaṇa](rāvaṇam)
 
 ## mukta-m0-p11-v252
-[terrible+loud-laughter+leavings](ghora+aṭṭa+hāsa+mucchiṣṭaṃ) [ghurghura](ghurghuraṃ) [evil+terrifier](duṣṭa+trāsakam)
+[terrible](ghora)+[loud-laughter](āṭṭahāsa)+[ucchiṣṭa](mucchiṣṭaṃ) [ghurghura](ghurghuraṃ) [wicked](duṣṭa)+[terrifier](trāsakam)
 
 ## mukta-m0-p11-v253
-[yama+bell](yama+ghaṇṭaṃ) [and](ca) [bhūta+named](bhūta+āhvaṃ) [poison+piercing](viṣa+bhedam) [unborn+born](ajāta+jam)
+[yama](yama)+[bell](ghaṇṭaṃ) [and](ca) [spirit](bhūta)+[named](āhvaṃ) [poison](viṣa)+[piercing](bhedam)+[unborn](ajāta)+[born](jam)
 
 ## mukta-m0-p11-v254
-[again+hundred-thousand+piercing](punar+lakṣa+vibhedana) [grabhinna](grabhinnaḥ) [scripture+compendium](śāstra+saṅgrahaḥ)
+[again](punar)+[hundred-thousand](lakṣa)+[division](vibhedana) [grabhinna](grabhinnaḥ) [scripture](śāstra)+[compendium](saṅgrahaḥ) [thus](iti)
 
 ## mukta-m0-p11-v255
-[from-sages](ṛṣibhyaḥ) [human](mānuṣāḥ) [disciples](śiṣyāḥ) [all+scriptures+transmitters](sarva+śāstra+avatārakāḥ)
+[from-sages](ṛṣibhyo) [human](mānuṣāḥ) [disciples](śiṣyāḥ) [all](sarva)+[scriptures](śāstra)+[transmitters](avatārakāḥ)
 
 ## mukta-m0-p11-v256
-[thus](iti) [relating-to-observances](sāmayikaṃ) [declared](proktaṃ) [śambhu+āgama+pentad](śambhu+āgama+pañcakam)
+[thus](iti) [conventional](sāmayikaṃ) [declared](proktaṃ) [śambhu](śambhu)+[āgama](nāgama)+[fivefold](pañcakam)
 
 ## mukta-m0-p11-v257
-[in-one-place+eating](ekatra+bhojanaṃ) [in-ghora](ghore) [in-vāma](vāme) [vāma+nectar](vāma+amṛtaṃ) [likewise](tathā)
+[together](ekatra)+[eating](bhojanaṃ) [in-ghora](ghore) [in-vāma](vāme) [vāma](vāma)+[nectar](amṛtaṃ) [likewise](tathā)
 
 ## mukta-m0-p11-v258
-[should-practice](ācaret) [observances](samayān) [five](pañca) [who](yaḥ) [he](saḥ) [teacher](ācāryaḥ) [is-called](ucyate)
+[should-practice](ācaret) [observances](samayān) [five](pañca) [who](yaḥ) [he](sa) [teacher](ācārya) [is-called](ucyate)
 
 ## mukta-m0-p11-v259
-[that+certainly](tad+avaśyaṃ) [indeed](hi) [to-be-done](kartavyam) [otherwise](anyathā) [fall](patanaṃ) [would-be](bhavet)
+[that](tad)+[necessarily](avaśyaṃ) [indeed](hi) [to-be-done](kartavyam)+[otherwise](anyathā) [fall](patanaṃ) [would-be](bhavet)
 
 ## mukta-m0-p11-v260
-[six+rites](ṣaṭ+karmāṇi) [but](tu) [to-be-performed](kāryāṇi) [by-śiva-teacher](śiva+ācāryeṇa) [not](no) [by-others](paraiḥ)
+[six](ṣaṭ)+[rites](karmāṇi) [but](tu) [to-be-performed](kāryāṇi) [by-śiva-teacher](śivācāryeṇa) [not](no) [by-others](paraiḥ)
 
 ## mukta-m0-p11-v261
-[initiation](dīkṣāṃ) [and](ca) [installation](sthāpanaṃ) [and+thus](ca+iti) [six+rites](ṣaṭ+karmāṇi) [always](sadā) [of-guru](guroḥ)
+[initiation](dīkṣāṃ) [and](ca) [consecration](sthāpanaṃ) [and](ca)+[thus](iti) [six](ṣaṭ)+[rites](karmāṇi) [always](sadā) [of-guru](guroḥ)
 
 ## mukta-m0-p11-v262
-[krośas](krośān) [five](pañca) [having-abandoned](parityajya) [from-guru+command](guru+ādeśāt) [then+should-practice](tadā+ācaret)
+[krośas](krośān) [five](pañca) [having-left](parityajya) [by-guru](guru)+[command](ādeśāt)+[then](tadā)+[should-act](caret)
 
 ## mukta-m0-p11-v263
-[practitioner](sādhakaḥ) [should-accomplish+success](sādhayet+siddhir) [teacher](ācāryo) [should-initiate+bound-souls](dīkṣayet+paśūn)
+[practitioner](sādhakaḥ) [should-accomplish](sādhayet)+[siddhi](siddhi)+[teacher](rācāryo) [should-initiate](dīkṣayet)+[bound-souls](paśūn)
 
 ## mukta-m0-p11-v264
-[installation+etc+rite](pratiṣṭhā+ādi+kriyā) [of-him](tasya) [not](na) [from-recitation+highest](pāṭhād+agra) [birth](janmanaḥ)
+[consecration](pratiṣṭhā)+[etc.](ādi)+[rite](kriyā) [his](tasya) [not](na) [from-study](pāṭhād)+[prior](agra) [birth](janmanaḥ)
 
 ## mukta-m0-p11-v265
-[reasoning](yuktiḥ) [is-indicated](saṃsūcyate) [some](kācid) [which](yā) [and+stated](ca+uktā) [in-pārameśvara](pārameśvare)
+[reasoning](yuktiḥ) [is-indicated](saṃsūcyate) [some](kācid)+[which](yā) [and](c)+[stated](oktā) [in-pārameśvara](pārameśvare)
 
 ## mukta-m0-p11-v266
-[not+in-stone+etc](nā+aśma+ādau) [śiva-ness](śivatā) [there](tatra) [for](hi) [to-the-part](āṃśave) [from-afar](dūrataḥ) [śiva](śivaḥ)
+[not](nā)+[in-stone](śmā)+[etc.](dau) [śiva-ness](śivatā) [there](tatra) [indeed](hy)+[in-part](āṃśave) [from-afar](dūrataḥ) [śiva](śivaḥ)
 
 ## mukta-m0-p11-v267
-[outcaste](cāṇḍālaḥ) [this](asau) [uneatable+food](abhojya+annaḥ) [sinner](pātakī) [not+here](na+atra) [doubt](saṃśayaḥ)
+[outcaste](cāṇḍālo)+[he](asāv)+[uneatable](abhojyā)+[food](nnaḥ) [sinner](pātakī) [not](nā)+[here](tra) [doubt](saṃśayaḥ)
 
 ## mukta-m0-p11-v268
-[in-other+lineage](anya+gotre) [kuśa](kuśā) [fallen+hell-bound](pātān+nārakī) [would-be](syād) [twice-born+lowest](dvija+adhamaḥ)
+[other](anya)+[lineage](gotre) [kuśā](kuśā) [fallen](pātā)+[hell-bound](nnārakī) [would-be](syād) [twice-born](dvija)+[lowest](adhamaḥ)
 
 ## mukta-m0-p11-v269
-[liṅga+etc+installers](liṅga+ādi+sthāpakāḥ) [who](ye) [and](ca) [they](te) [outcaste+equal](cāṇḍāla+samāḥ) [twice-born](dvijāḥ)
+[liṅga](liṅgā)+[etc.](di)+[installers](sthāpakā) [who](ye) [and](ca) [they](te) [outcaste](cāṇḍāla)+[equal](samā) [twice-born](dvijāḥ)
 
 ## mukta-m0-p11-v270
-[to-be-regarded](mantavyaḥ) [like-brahmin+śūdra](vipra+vat+śūdraḥ) [than-śūdra+more-sinful](śūdrāt+pāpa+taras) [but](tu) [he](saḥ)
+[to-be-regarded](mantavyo) [like-brahmin](viprava)+[śūdra](cchūdraḥ) [than-śūdra](śūdrāt)+[more-sinful](pāpataras)+[but](tu) [he](saḥ)
 
 ## mukta-m0-p11-v271
-[from-conduct](vṛttāt) [accomplished](siddhāḥ) [vasiṣṭha+etc](vasiṣṭha+ādyāḥ) [by-vyāsa+said](vyāsena+uktaṃ) [and](ca) [in-bhārata](bhārate)
+[from-conduct](vṛttāt)+[accomplished](siddhā) [vasiṣṭha](vasiṣṭhā)+[etc.](dyā) [by-vyāsa](vyāseno)+[stated](ktaṃ) [and](ca) [in-bhārata](bhārate)
 
 ## mukta-m0-p11-v272
-[in-hell](narake) [falls](patati) [quickly](kṣipraṃ) [doer](kartā) [with-own+fathers](sva+pitṛbhiḥ) [with](saha)
+[in-hell](narake) [falls](patati) [quickly](kṣipraṃ) [doer](kartā) [with-own](sva)+[ancestors](pitṛbhiḥ) [together](saha)
 
 ## mukta-m0-p11-v273
-[own+brahminhood](sva+brāhmaṇyaṃ) [gone](gataṃ) [of-them](teṣāṃ) [brahmin-murder](brahma+hatyāṃ) [and](ca) [incurred](saṃsthitam)
+[own](sva)+[brahminhood](brāhmaṇyaṃ) [gone](gataṃ) [of-them](teṣāṃ) [brahmin](brahma)+[murder](hatyāṃ) [and](ca) [established](saṃsthitam)
 
 ## mukta-m0-p11-v274
-[they](te) [cruel](krūrāḥ) [destroyers](dhvaṃsakāḥ) [to-be-known](jñeyāḥ) [patron+destruction+bringing](yajamāna+kṣaya+āvahāḥ)
+[they](te) [cruel](krūrā) [destroyers](dhvaṃsakā) [to-be-known](jñeyā) [sacrificer](yajamāna)+[destruction](kṣayā)+[bringing](vahāḥ)
 
 ## mukta-m0-p11-v275
-[gift+worship+etc+unfit](dāna+arcana+ādi+anarhaḥ) [would-be+ruined](syād+vinaṣṭā) [brahmin-woman](brāhmaṇī) [as](yathā)
+[gift](dānā)+[worship](rcanā)+[etc.](dy)+[unworthy](anarhaḥ) [would-be](syād)+[ruined](vinaṣṭā) [brahmin-woman](brāhmaṇī) [as](yathā)
