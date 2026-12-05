@@ -19,8 +19,12 @@
 "quick_gloss": "śaiva"
 },
 {
-"surface": "gururūpamajanmakam",
-"quick_gloss": "guru+form+unborn"
+"surface": "gururūpam",
+"quick_gloss": "guru+form"
+},
+{
+"surface": "ajanmakam",
+"quick_gloss": "unborn"
 }
 ]
 },
@@ -45,7 +49,7 @@
 },
 {
 "surface": "brahmacāriṇaḥ",
-"quick_gloss": "brahman+student"
+"quick_gloss": "celibate-students"
 }
 ]
 },
@@ -57,20 +61,24 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "viśeṣayātu",
-"quick_gloss": "should-distinguish"
-},
-{
-"surface": "sāmānyā",
-"quick_gloss": "common"
-},
-{
-"surface": "gururapyevameva",
-"quick_gloss": "guru+also+thus+indeed"
+"surface": "viśeṣayā",
+"quick_gloss": "by-distinction"
 },
 {
 "surface": "tu",
-"quick_gloss": "but"
+"quick_gloss": "indeed"
+},
+{
+"surface": "sāmānyā",
+"quick_gloss": "general"
+},
+{
+"surface": "gururapyevameva",
+"quick_gloss": "guru+also+just+so"
+},
+{
+"surface": "tu",
+"quick_gloss": "indeed"
 }
 ]
 },
@@ -83,11 +91,11 @@
 "tokens": [
 {
 "surface": "ambhojaṃ",
-"quick_gloss": "lotus"
+"quick_gloss": "water-born"
 },
 {
 "surface": "paṅkajaṃ",
-"quick_gloss": "lotus"
+"quick_gloss": "mud-born"
 },
 {
 "surface": "yadvattadvacchaivā",
@@ -137,7 +145,7 @@
 "tokens": [
 {
 "surface": "liṅgabhedaphalairyukto",
-"quick_gloss": "liṅga+difference+fruits+endowed-with"
+"quick_gloss": "liṅga+difference+results+endowed"
 },
 {
 "surface": "yātyasau",
@@ -145,7 +153,7 @@
 },
 {
 "surface": "rauravaṃ",
-"quick_gloss": "raurava-hell"
+"quick_gloss": "to-raurava"
 },
 {
 "surface": "dhruvam",
@@ -174,7 +182,7 @@
 },
 {
 "surface": "pārameśvarī",
-"quick_gloss": "supreme+lord's"
+"quick_gloss": "of-the-supreme-lord"
 }
 ]
 },
@@ -186,8 +194,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "brahmacārīgṛhasthatvabhedabhinnaṃ",
-"quick_gloss": "brahman+student+householder+state+difference+divided"
+"surface": "brahmacārīgṛhasthatva",
+"quick_gloss": "celibate+householder+state"
+},
+{
+"surface": "bhedabhinnaṃ",
+"quick_gloss": "difference+divided"
 },
 {
 "surface": "dvidhā",
@@ -208,11 +220,11 @@
 "tokens": [
 {
 "surface": "kāmyakāmikriyāṃ",
-"quick_gloss": "desire-based+desireless+rite"
+"quick_gloss": "desired+desirer+rite"
 },
 {
 "surface": "vacmi",
-"quick_gloss": "i-say"
+"quick_gloss": "I-speak"
 },
 {
 "surface": "sāmprataṃ",
@@ -220,7 +232,7 @@
 },
 {
 "surface": "saṃprabhedataḥ",
-"quick_gloss": "proper+distinction+by"
+"quick_gloss": "by-proper+distinction"
 }
 ]
 },
@@ -237,11 +249,15 @@
 },
 {
 "surface": "kāmī",
-"quick_gloss": "desirous"
+"quick_gloss": "desirer"
 },
 {
-"surface": "kuryāddīkṣādimājñayā",
-"quick_gloss": "should-do+initiation+beginning+by-command"
+"surface": "kuryāddīkṣādim",
+"quick_gloss": "should-do+initiation+etc."
+},
+{
+"surface": "ājñayā",
+"quick_gloss": "by-command"
 }
 ]
 },
@@ -253,8 +269,12 @@
 "quick_english_source": "t1parse",
 "tokens": [
 {
-"surface": "pratiṣṭhādikriyāśeṣā",
-"quick_gloss": "consecration+beginning+rite+all"
+"surface": "pratiṣṭhādi",
+"quick_gloss": "consecration+etc."
+},
+{
+"surface": "kriyāśeṣā",
+"quick_gloss": "rites+all"
 },
 {
 "surface": "tatkṛtā",
@@ -262,7 +282,7 @@
 },
 {
 "surface": "saṃpraśasyate",
-"quick_gloss": "highly-praised"
+"quick_gloss": "is-highly-praised"
 }
 ]
 },
@@ -316,7 +336,7 @@
 },
 {
 "surface": "vatārpakaḥ",
-"quick_gloss": "vow+dedicated"
+"quick_gloss": "vow+dedicator"
 }
 ]
 },
@@ -341,7 +361,7 @@
 },
 {
 "surface": "vratī",
-"quick_gloss": "vow-observer"
+"quick_gloss": "vow-holder"
 },
 {
 "surface": "sa",
@@ -387,7 +407,7 @@
 "tokens": [
 {
 "surface": "sadvastramañjanaṃ",
-"quick_gloss": "good+garment+ointment"
+"quick_gloss": "good+garment+unguent"
 },
 {
 "surface": "tailaṃ",
@@ -420,11 +440,11 @@
 "tokens": [
 {
 "surface": "mākṣāya",
-"quick_gloss": "for-mākṣā"
+"quick_gloss": "for-protection"
 },
 {
 "surface": "vratinaṃ",
-"quick_gloss": "vow-observer"
+"quick_gloss": "vow-holder"
 },
 {
 "surface": "caiva",
@@ -474,7 +494,7 @@
 },
 {
 "surface": "gurvabhāve",
-"quick_gloss": "guru+absence+in"
+"quick_gloss": "guru+absence-in"
 },
 {
 "surface": "syādgṛhasthānāṃ",
@@ -499,7 +519,7 @@
 },
 {
 "surface": "śivakāryeṣu",
-"quick_gloss": "śiva+duties+in"
+"quick_gloss": "śiva+duties-in"
 },
 {
 "surface": "ghaṇṭāsambandhino",
@@ -561,7 +581,7 @@
 "tokens": [
 {
 "surface": "caturgocaramadhye",
-"quick_gloss": "four+domain+middle+in"
+"quick_gloss": "four+domain+midst-in"
 },
 {
 "surface": "ca",
@@ -597,8 +617,12 @@
 "quick_gloss": "best"
 },
 {
-"surface": "sthāpayetsarvadevatāḥ",
-"quick_gloss": "should-install+all+deities"
+"surface": "sthāpayet",
+"quick_gloss": "should-install"
+},
+{
+"surface": "sarvadevatāḥ",
+"quick_gloss": "all+deities"
 }
 ]
 },
@@ -627,7 +651,7 @@
 },
 {
 "surface": "viśvakṛdguruḥ",
-"quick_gloss": "universe+making+guru"
+"quick_gloss": "world+making+guru"
 }
 ]
 },
@@ -640,7 +664,7 @@
 "tokens": [
 {
 "surface": "tadabhāve",
-"quick_gloss": "that+absence+in"
+"quick_gloss": "in-his+absence"
 },
 {
 "surface": "tu",
@@ -648,11 +672,11 @@
 },
 {
 "surface": "kartavyāḥ",
-"quick_gloss": "to-be-done"
+"quick_gloss": "to-be-appointed"
 },
 {
 "surface": "svadevavratacāriṇaḥ",
-"quick_gloss": "own+deity+vow+practitioners"
+"quick_gloss": "own+god+vow+practitioners"
 }
 ]
 }
