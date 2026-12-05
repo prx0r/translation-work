@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p44-v1076
-[demon](rakṣa)+[two](dvitaya)+[crocodile](kumbhīra) [serpent](sarpa)+[wheel](cakra)+[mouthed](āsyakaṃ) [and](ca) [bha](bham)
+[demon+two+crocodile](rakṣo+dvitaya+kumbhīra) [serpent+wheel+mouthed](sarpacakrāsyakaṃ) [and](ca) [star](bham)
 
 ## mukta-m0-p44-v1077
-[two-aśvins](aśvinau) [and](ca) [yama](yamo) [fire](vahniḥ) [prajā](prajā)+[indra](indra)+[moon](indu)+[hara](haraḥ)+[aditi](aditiḥ)
+[aśvins](aśvinau) [and](ca) [yama](yamo) [fire](vahniḥ) [prajāpati+indra+moon+śiva+aditi](prajendrenduharo'ditiḥ)
 
 ## mukta-m0-p44-v1078
-[tvaṣṭṛ](tvaṣṭā) [wind](vāyuḥ) [god](sura)+[indra](indraḥ)+[fire](agniḥ) [mitra](mitra)+[indra](indrau) [demon](yāvat)+[lord](pāmpatiḥ)
+[tvaṣṭṛ](tvaṣṭā) [wind](vāyuḥ) [indra+fire](surendro'gnir) [mitra+indra](mitrendrau) [demon-lord](yāvatpāmpatiḥ)
 
 ## mukta-m0-p44-v1079
-[viṣṇu](viṣṇuḥ)+[vasu](vasuḥ)+[raja](raja)+[one](eka)+[etc.](ādi)+[pāda](pāda)+[ahirbudhna](ahirbudhna) [pūṣan](pūṣakāḥ)
+[viṣṇu](viṣṇur) [vasu](vasur) [aja-one-foot](ajaikādipād) [ahirbudhna](ahirbudhna) [pūṣans](pūṣakāḥ)
 
 ## mukta-m0-p44-v1080
-[male](pumān) [mace-bearer](gadī) [with](sa)+[lute](vīṇā) [and](ca) [female](yoṣitta) [pair](nmithunaṃ) [bow](dhanuḥ)
+[male](pumān) [mace-bearer](gadī) [with-lute](savīṇā) [and](ca) [woman](yoṣitta) [pair](nmithunaṃ) [bow](dhanuḥ)
 
 ## mukta-m0-p44-v1081
-[woman](strī) [boat](nauḥ)+[standing](stha)+[torch](ulkā)+[sword](asi)+[bearing](bhṛt)+[maiden](kanyā) [scale](tulā)+[holder](dhāro) [man](naraḥ)+[scales](tulā)
+[woman](strī) [boat](naus) [plough+torch+sword-bearer+maiden](tholkāsibhṛtkanyā) [scale-bearer](tulādhāro) [man](naras) [scale](tulā)
 
 ## mukta-m0-p44-v1082
-[aries](meṣa)+[etc.](ādyāḥ) [five](pañca) [and](ca)+[indeed](eva)+[others](ānye) [own](sva)+[name](nāma)+[equal](tulya)+[formed](rūpakāḥ)
+[aries-etc](meṣādyāḥ) [five](pañca) [and](ca) [also+others](evānye) [own-name+equal+formed](svanāmatulyarūpakāḥ)
 
 ## mukta-m0-p44-v1083
-[golden](hema)+[colored](ābhaḥ) [with](sa)+[crown](kirīṭaḥ)+[and](ca) [god](deva)+[king](rājaḥ) [gods](sura)+[surrounded](āvṛtaḥ)
+[golden-hued](hemābhaḥ) [with-crown](sakirīṭaś) [and](ca) [god-king](devarājaḥ) [god-surrounded](surāvṛtaḥ)
 
 ## mukta-m0-p44-v1084
-[goat](chāga)+[standing](sthaḥ) [with](sa)+[rosary](akṣa)+[thread](sūtra)+[fierce](ugraḥ) [seven](sapta)+[flamed](arciḥ) [spear](śakti)+[holder](dhārakaḥ)
+[goat-seated](chāgasthaḥ) [with-rosary+fierce](sākṣasūtrograḥ) [seven-flamed](saptārciḥ) [spear-holder](śaktidhārakaḥ)
 
 ## mukta-m0-p44-v1085
-[red](rakta)+[heart](hṛt)+[noose](pāśa)+[bearing](bhṛt)+[dark](kṛṣṇaḥ) [buffalo](mahiṣa)+[standing](stha)+[fierce](ugra)+[messenger](dūtavān)
+[red+heart](raktahṛk) [noose-bearer](pāśabhṛt) [dark](kṛṣṇo) [buffalo-seated+fierce+messenger-possessing](mahiṣasthogradūtavān)
 
 ## mukta-m0-p44-v1086
-[man](puṃ)+[standing](sthita) [sword](khaḍga)+[handed](hastaḥ)+[and](ca) [blue](nīla)+[colored](ābhaḥ) [demons](rākṣasa)+[surrounded](āvṛtaḥ)
+[man-standing](puṃsthita) [sword-hand](khaḍgahastaś) [and](ca) [blue-hued](nīlābho) [demon-surrounded](rākṣasāvṛtaḥ)
 
 ## mukta-m0-p44-v1087
-[all](sarva)+[ornaments](ābharaṇa)+[adorned](saṃyukto) [varuṇa](varūṇaḥ) [yellow](pīta)+[garment](vastra)+[bearing](bhṛt)
+[all](sarva) [ornament+endowed](ābharaṇasaṃyukto) [varuṇa](varūṇaḥ) [yellow+garment+bearing](pītavastrabhṛt)
 
 ## mukta-m0-p44-v1088
-[red](rakta)+[eyed](akṣo) [red](rakta)+[clad](vāsaḥ)+[and](ca) [deer](mṛga)+[standing](sthaḥ)+[and](ca)+[goad-bearer](aṅkuśī) [banner-bearer](dhvajī)
+[red-eyed](raktakṣo) [red-garment](raktavāsaś) [and](ca) [deer-seated](mṛgasthaś) [goad-bearer](caṅkuśī) [banner-bearer](dhvajī)
 
 ## mukta-m0-p44-v1089
-[wealth](dhana)+[lord](īśo) [boon](vara)+[giver](daḥ) [to-be-made](kāryo) [various](nānā)+[ornaments](ābharaṇa)+[adorned](maṇḍitaḥ)
+[wealth-lord](dhaneśo) [boon-giver](varadaḥ) [to-be-made](kāryo) [various+ornament+adorned](nānābharaṇamaṇḍitaḥ)
 
 ## mukta-m0-p44-v1090
-[īśāna](īśānaḥ)+[snake](ahi)+[moon](indu)+[bearing](bhṛt)+[and](ca)+[these](ete) [world](loka)+[guardians](pālā) [two](dvi)+[armed](bāhavaḥ)
+[īśāna](īśāno') [snake+moon-bearer](hīndubhṛc) [and+these](caite) [world-guardians](lokapālā) [two-armed](dvibāhavaḥ)
 
 ## mukta-m0-p44-v1091
-[viśvakarman](viśvakarmā) [always](sadā) [white](gauro) [knowledge](jñāna)+[gesture](mudrā)+[rosary](akṣa)+[thread](sūtra)+[bearing](bhṛt)
+[viśvakarman](viśvakarmā) [always](sadā) [white](gauro) [knowledge-seal+rosary-bearer](jñānamudrākṣasūtrabhṛt)
 
 ## mukta-m0-p44-v1092
-[ālīḍha](ālīḍha)+[posture](karaṇa)+[engaged](āsaktaṃ) [great](mahā)+[bodied](kāyaṃ) [very](su)+[terrifying](bhīṣaṇam)
+[ālīḍha+posture](ālīḍhakaraṇā) [engaged](saktaṃ) [great-body](mahākāyaṃ) [very-terrible](subhīṣaṇam)
 
 ## mukta-m0-p44-v1093
-[yellow](pīta)+[banner](dhvaja)+[holding](dharaṃ) [in-left](vāme) [forefinger](tarjanīṃ) [or](vā) [heart](hṛd)+[front](agrataḥ)
+[yellow+banner-holding](pītadhvajadharaṃ) [in-left](vāme) [forefinger](tarjanīṃ) [or](vā) [heart-front](hṛdagrataḥ)
 
 ## mukta-m0-p44-v1094
-[having-pressed](saṃpīḍya) [demons](rākasān) [with-feet](padbhyāṃ) [releasing](muñcan)+[sound](nādaṃ) [wind](marut)+[son](sutam)
+[pressing-down](saṃpīḍya) [demons](rākasān) [with-feet](padbhyāṃ) [releasing+sound](muñcannādaṃ) [wind-son](marutsutam)
 
 ## mukta-m0-p44-v1095
-[skanda](skandha)+[yakṣa](yakṣa)+[accompanied](anvitā) [always](nityaṃ) [to-be-made](kartavyā) [woman](yoṣid)+[accompanied](anvitāḥ)
+[skanda+yakṣa+accompanied](skandhayakṣānvitā) [always](nityaṃ) [to-be-made](kartavyā) [woman+accompanied](yoṣidanvitāḥ)
 
 ## mukta-m0-p44-v1096
-[garland](mālā)+[bearing](bhṛtaḥ)+[or](atha)+[else](vā) [joyful](hṛṣṭāḥ) [sky](kha)+[standing](sthā) [vidyādhara](vidyā)+[holders](dharāḥ) [always](sadā)
+[garland-bearing](mālābhṛto') [or](thavā) [joyful](hṛṣṭāḥ) [sky-standing](khasthā) [vidyādharas](vidyādharāḥ) [always](sadā)
 
 ## mukta-m0-p44-v1097
-[tawny](piṅga)+[curly](varvara)+[haired](keśāḥ)+[and](ca) [vetālas](vetālā) [distorted](vikṛta)+[faced](ānanāḥ)
+[tawny+curly+hair](piṅgavarvarakeśāś) [and](va) [vetālas](vetālā) [deformed-face](vikṛtānanāḥ)
 
 ## mukta-m0-p44-v1098
-[skull](kapāla)+[garlanded](mālinaḥ) [trident](śūla)+[bearing](dhārīṇaḥ) [field](kṣetra)+[guardians](pālakāḥ)
+[skull+garlanded](kapālamālinaḥ) [trident](śūla) [holding](dhārīṇaḥ) [field-guardians](kṣetrapālakāḥ)
 
 ## mukta-m0-p44-v1099
-[emaciated](kṛśā) [great](mahā)+[bellied](udarāḥ) [pretas](pretā) [bald](khalva)+[cheeked](gallāḥ)+[and](ca) [hairy](lomaśāḥ)
+[emaciated](kṛśā) [big-bellied](mahodarāḥ) [ghosts](pretā) [bald+cheeked](khalvagallāś) [and](ca) [hairy](lomaśāḥ)
 
 ## mukta-m0-p44-v1100
-[own](sva)+[body](aṅga)+[color](varṇa)+[bearing](dharāḥ) [all](sarvā) [as](yathā)+[stated](uktaṃ) [brahma](brahma)+[yāmala](yāmale)
+[own-body+color-bearing](svāṅgavarṇadharāḥ) [all](sarvā) [as-stated](yathoktaṃ) [in-brahmayāmala](brahmayāmale)
