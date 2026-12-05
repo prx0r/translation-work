@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p46-v1126
-[of-worlds](lokānāṃ) [auspicious+growth+giving](śubhavṛddhidāyakam) [this](idam) [vessel](pātraṃ) [second](dvitīyaṃ) [obeisance](namaḥ)
+[of-worlds](lokānāṃ) [auspicious+growth+giving+this](śubha+vṛddhi+dāyakam+idaṃ) [vessel](pātraṃ) [second](dvitīyaṃ) [obeisance](namaḥ)
 
 ## mukta-m0-p46-v1127
-[may-protect](pāyāt) [fifth+syllable+principle+endowed-with](pañcamakāratattvasahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [obeisance](namaḥ)
+[may-protect](pāyāt) [fifth+syllable+principle+endowed](pañcama+kāra+tattva+sahitaṃ) [vessel](pātraṃ) [third](tṛtīyaṃ) [obeisance](namaḥ)
 
 ## mukta-m0-p46-v1128
-[that](tat) [vessel](pātrañ) [and](ca) [all+merit+happiness+giving](samastapuṇyasukhadaṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [obeisance](namaḥ)
+[that+vessel+and](tat+pātrañ+ca) [all+merit+happiness+giving](samasta+puṇya+sukha+daṃ) [vessel](pātraṃ) [fourth](caturthaṃ) [obeisance](namaḥ)
 
 ## mukta-m0-p46-v1129
-[drunk+brahman+essence](pītabrahmarasaṃ) [always+ready+making](sadodyatakaraṃ) [vessel](pātraṃ) [I-worship](bhaje) [fifth](pañcakam)
+[drunk+brahma+essence](pīta+brahma+rasaṃ) [ever+ready+hand](sadodyata+karaṃ) [vessel](pātraṃ) [I-worship](bhaje) [fifth](pañcakam)
 
 ## mukta-m0-p46-v1130
-[glorious](śrīmat) [beautiful-goddess](sundarī) [satiation](tarpaṇaṃ) [liquid+essence](dravarasaṃ) [vessel](pātrañ) [and](ca) [sixth](ṣaṣṭhaṃ) [I-worship](bhaje)
+[glorious](śrīmat) [beautiful-goddess](sundarī) [satisfaction](tarpaṇaṃ) [liquid+essence](drava+rasaṃ) [vessel+and](pātrañ+ca) [sixth](ṣaṣṭhaṃ) [I-worship](bhaje)
 
 ## mukta-m0-p46-v1131
-[vessel](pātraṃ) [seventh+filling](saptamapūraṇe) [worldly+fear+bliss](bhavabhayānando) [greater]('dhikaḥ) [may-protect](pātu) [me](mām)
+[vessel](pātraṃ) [seventh+filling](saptama+pūraṇe) [existence+fear](bhava+bhaya) [bliss+surpassing](ānando+'dhikaḥ) [may-protect](pātu) [me](mām)
 
 ## mukta-m0-p46-v1132
-[vessel](pātrañ) [and](cā) [eighth](ṣṭamam) [eight+siddhi+causing](aṣṭasiddhikaraṇaṃ) [mighty](prauḍha) [serene](prasannaṃ) [always](sadā)
+[vessel+and+eighth](pātrañ+cāṣṭamam) [eight+siddhi+causing](aṣṭa+siddhi+karaṇaṃ) [mighty](prauḍha) [clear](prasannaṃ) [always](sadā)
 
 ## mukta-m0-p46-v1133
-[vessel](pātraṃ) [which](yan) [nine+nātha+power+endowed-with](navanāthaśaktisahitaṃ) [all+purpose+accomplishment+giving](sarvārthasiddhipradam)
+[vessel](pātraṃ) [which+nine+nātha+śakti+endowed](yan+nava+nātha+śakti+sahitaṃ) [all+purpose+accomplishment+giving](sarva+artha+siddhi+pradam)
 
 ## mukta-m0-p46-v1134
-[thus](iti) [śrī+Sarvānanda+nātha+composed](śrīsarvānandanāthaviracite) [in-all+chapters](sarvvollāse) [thirty-fifth+chapter](pañcatriṃśadullāsaḥ)
+[thus](iti) [śrī+Sarvānanda+nātha+composed](śrī+sarvānanda+nātha+viracite) [in-Sarvollāsa+thirty-fifth+chapter](sarvvollāse+pañcatriṃśad+ullāsaḥ)
 
 ## mukta-m0-p46-v1135
-[doubt](vikalpo) [not](nā) [here](tra) [to-be-done](kartavyaḥ) [if-done](kṛte) [and](ca) [death](maraṇaṃ) [would-be](bhavet)
+[doubt](vikalpo) [not+here](nā+tra) [to-be-done](kartavyaḥ) [if-done](kṛte) [and](ca) [death](maraṇaṃ) [would-be](bhavet)
 
 ## mukta-m0-p46-v1136
-[being-given](dīyamānaṃ) [great+mantra](mahāmantraṃ) [I-tell](kathayāmi) [listen](śṛṇu) [beloved](priye)
+[being-given](dīyamānaṃ) [great+mantra](mahā+mantraṃ) [I-tell](kathayāmi) [listen](śṛṇu) [beloved](priye)
 
 ## mukta-m0-p46-v1137
-[having-accepted](svīkṛtya) [O-fair-fortuned-one](subhage) [O-goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
+[having-accepted](svīkṛtya) [O-fortunate-one](subhage) [O-goddess](devi) [victory](jayaṃ) [give](dehi) [again](punaḥ) [again](punaḥ)
 
 ## mukta-m0-p46-v1138
-[own+cup](svapātre) [in-cause-substance](kāraṇe) [mixed](miśraṃ) [one-should-drink](pived) [bliss+for-the-sake-of](ānandahetave)
+[own+vessel](sva+pātre) [in-causal-substance](kāraṇe) [mixed](miśraṃ) [should-drink+bliss+for-sake](pived+ānanda+hetave)
 
 ## mukta-m0-p46-v1139
-[power+form](śaktirūpā) [great+goddess](mahādevī) [pure+bliss+increasing](kevalānandavarddhinī)
+[śakti+form](śakti+rūpā) [great+goddess](mahā+devī) [pure+bliss+increasing](kevalā+nanda+varddhinī)
 
 ## mukta-m0-p46-v1140
-[of-the-practitioner](sādhakasya) [in-ritual+bliss](kriyānande) [fiery](tejīyo) [form+assuming](rūpadhāriṇī)
+[of-practitioner](sādhakasya) [in-action+bliss](kriyā+nande) [energy](tejīyo) [form+holding](rūpa+dhāriṇī)
 
 ## mukta-m0-p46-v1141
-[thus](tathā) [woman](nārī) [of-man](narasyā) [also](pi) [all+tasks+illuminating](sarvakāryaprakāśikā)
+[likewise](tathā) [woman](nārī) [of-man+also](narasyā+pi) [all+task+illuminating](sarva+kārya+prakāśikā)
 
 ## mukta-m0-p46-v1142
-[having-accepted](svīkṛtya) [cause-substance](kāraṇaṃ) [O-goddess](devi) [afterward](paścāt) [tasks](kāryāṇi) [one-should-accomplish](sādhayet)
+[having-accepted](svīkṛtya) [causal-substance](kāraṇaṃ) [O-goddess](devi) [afterward](paścāt) [tasks](kāryāṇi) [one-should-accomplish](sādhayet)
 
 ## mukta-m0-p46-v1143
-[breath+control](prāṇāyāmaṃ) [in-third](gṛtīye) [and](ca) [in-fourth](caturthe) [japa](japam) [one-should-perform](āharet)
+[breath-control](prāṇāyāmaṃ) [in-third](gṛtīye) [and](ca) [in-fourth](caturthe) [japa+should-perform](japam+āharet)
 
 ## mukta-m0-p46-v1144
-[fifth](pañcamaṃ) [cup+accompanied](pātrasahitaṃ) [of-circle](cakrasya) [characteristic](lakṣaṇaṃ) [O-Śiva](śive)
+[fifth](pañcamaṃ) [vessel+accompanied](pātra+sahitaṃ) [of-circle](cakrasya) [characteristic](lakṣaṇaṃ) [O-Śiva](śive)
 
 ## mukta-m0-p46-v1145
-[sexual-union](maithunaṃ) [O-supreme+goddess](parameśāni) [tenth+bliss](daśamānandam) [one-should-perform](ācaret)
+[union](maithunaṃ) [O-supreme-goddess](parameśāni) [tenth+bliss](daśama+ānandam) [should-practice](ācaret)
 
 ## mukta-m0-p46-v1146
-[sound+point+consisting-of](nādabindumayaṃ) [seat](pīṭhaṃ) [swan+pair](haṃsayugmaṃ) [manifested](prakāśitam)
+[nāda+bindu+consisting](nāda+bindu+mayaṃ) [seat](pīṭhaṃ) [haṃsa+pair](haṃsa+yugmaṃ) [manifested](prakāśitam)
 
 ## mukta-m0-p46-v1147
-[in-heart](hṛdaye) [one-should-meditate](cintayed) [god](devaṃ) [two+armed](dvibhujaṃ) [power+united-with](śaktisaṃyutam)
+[in-heart](hṛdaye) [should-meditate+god](cintayed+devaṃ) [two+armed](dvi+bhujaṃ) [śakti+united](śakti+saṃyutam)
 
 ## mukta-m0-p46-v1148
-[being+consciousness](saccit) [bliss+desired+boon+bestowing](sukhābhīṣṭavarāpradānam)
+[being](sac) [consciousness](cit) [happiness+desired](sukhā+bhīṣṭa) [boon+giving](vara+pradānam)
 
 ## mukta-m0-p46-v1149
-[gentle+smile](mandasmitaṃ) [full+compassion+treasure](pūrṇakṛpānidhānam)
+[gentle](manda) [smile](smitaṃ) [full](pūrṇa) [compassion+treasure](kṛpā+nidhānam)
 
 ## mukta-m0-p46-v1150
-[glorious+guru](śrīdguruṃ) [always](nityam) [I](aham) [bow](namāmi)
+[śrī](śrīd) [guru](guruṃ) [eternally](nityam) [I](ahaṃ) [bow](namāmi)
