@@ -1,4 +1,4 @@
 # mukta-m00402 mukta-m0-p18
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
-Please provide the verse text (Sanskrit/IAST) for mukta-m00402 mukta-m0-p18 so I can draft the T1 pada-glosses in the requested format.
+Please provide the verse text (labeled verses) for mukta-m00402 mukta-m0-p18 so I can draft the T1 pada-glosses in the requested format.
