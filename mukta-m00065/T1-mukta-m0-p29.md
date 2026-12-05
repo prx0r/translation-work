@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p29-v701
-[to-be-made](kartavyā) [by-that+division](taddvibhāgena) [image](pratimā) [best](sottamā) [considered](matā)
+[should-be-made](kartavyā) [by-that+division](taddvibhāgena) [image](pratimā) [that-best](sottamā) [considered](matā)
 
 ## mukta-m0-p29-v702
-[up-to-nine](navāntaṃ) [in-three+triad+ends](tritrikānteṣu) [smallest+beginning-with](kanyasādyāḥ) [declared](prakīrtitāḥ)
+[up-to-nine](navāntaṃ) [in-three+triad+ends](tritrikānteṣu) [smallest+and-so-on](kanyasādyāḥ) [declared](prakīrtitāḥ)
 
 ## mukta-m0-p29-v703
-[pedestal](pīṭha) [door+width](dvārapravistāraṃ) [Maya+made](mayaścakre) [in-own](svake) [opinion](mate)
+[pedestal](pīṭha) [door+width](dvārapravistāraṃ) [Maya](mayaḥ) [made](cakre) [in-own](svake) [opinion](mate)
 
 ## mukta-m0-p29-v704
-[fifteen+month+ninety+half](tithimāsanavatyardhai) [diminished](hīna) [middle+best](madhyottamās) [threefold](tridhā)
+[lunar-day+seat+ninety+half+less+middle+best](tithimāsanavatyardhaihīnamadhyottamāḥ) [threefold](tridhā)
 
 ## mukta-m0-p29-v705
-[dwarf+formed+and](paṅgurūpāśca) [pumpkin-demons](kūṣmāṇḍāḥ) [in-seven-ways+image+and](saptadhārcāśca) [one-should-fashion](vartayet)
+[lame+formed](paṅgurūpāḥ) [and](ca) [dwarf-figures](kūṣmāṇḍāḥ) [sevenfold](saptadhā) [image](arcāḥ) [and](ca) [one-should-fashion](vartayet)
 
 ## mukta-m0-p29-v706
-[having-divided](vibhajya) [by-power+line](śaktisūtreṇa) [from-lunar-mansion+etc](ṛkṣādibhyaḥ) [on-auspicious](śubhe) [day](dine)
+[having-divided](vibhajya) [by-power+line](śaktisūtreṇa) [from-lunar-mansion+and-so-on](ṛkṣādibhyaḥ) [on-auspicious](śubhe) [day](dine)
 
 ## mukta-m0-p29-v707
-[pedestal+self+support](pīṭhātmāśraya) [lives+and](jīvāṃśca) [radiance+etc+and](prabhādīṃśca) [one-should-arrange](prakalpayet)
+[pedestal+self+support+life-measures](pīṭhātmāśrayajīvāṃśca) [radiance+and-so-on](prabhādīṃśca) [one-should-construct](prakalpayet)
 
 ## mukta-m0-p29-v708
-[having-made+below+part+gone](kṛtvādhoṃśagataḥ) [pedestal](pīṭhaṃ) [in-three+parts](tribhāge) [life+arrangement](jīvakalpanā)
+[having-made](kṛtvā) [gone-to-lower+part](adhoṃśagataḥ) [pedestal](pīṭhaṃ) [in-three+parts](tribhāge) [life-measure+construction](jīvakalpanā)
 
 ## mukta-m0-p29-v709
-[with+self+support](sātmāśrayāṃ) [with-messenger](sadūtīṃ) [and](ca) [image](pratimāṃ) [one-should-fashion+then](vartayettataḥ)
+[with-self+support](sātmāśrayāṃ) [with-channel](sadūtīṃ) [and](ca) [image](pratimāṃ) [one-should-fashion](vartayet) [then](tataḥ)
 
 ## mukta-m0-p29-v710
-[part+one+finger](bhāgaikamaṅgula) [having-made](kṛtvā) [great+image](mahārcāṃ) [one-should-fashion+wise](vatayedbudhaḥ)
+[part+one](bhāgaikam) [digit](aṅgulaṃ) [having-made](kṛtvā) [great+image](mahārcāṃ) [one-should-fashion](vartayet) [wise-one](budhaḥ)
 
 ## mukta-m0-p29-v711
-[one](eka) [in-part+finger](bhāge'ṅgulaṃ) [of-that](tasyā) [by-that+limb](stenāṅgaṃ) [one-should-design](parikalpayet)
+[one](eka) [in-part](bhāge) [digit](aṅgulaṃ) [of-that](tasyā) [by-that](tena) [limb](aṅgaṃ) [one-should-determine](parikalpayet)
 
 ## mukta-m0-p29-v712
-[in-Maya-system](maye) [thread](sūtraṃ) [even](samaṃ) [having-placed](nyasya) [straight+image](ṛjvarcāṃ) [one-should-make+auspicious](kārayecchubhām)
+[in-Maya-system](maye) [line](sūtraṃ) [even](samaṃ) [having-placed](nyasya) [straight+image](ṛjvarcāṃ) [one-should-make](kārayet) [auspicious](śubhām)
 
 ## mukta-m0-p29-v713
-[of-life](jīvasyād) [by-length+measure](dairghyamānena) [minor-limbs](pratyaṅgāny) [now](adhunā) [I-declare](vruve)
+[of-life-measure](jīvasya) [by-length+measure](dairghyamānena) [minor-limbs](pratyaṅgāni) [now](adhunā) [I-speak](vruve)
 
 ## mukta-m0-p29-v714
-[by-units+fifteen+number](mātrābhistithisaṃkhyābhir) [crown](mukuṭa) [circumference](veṣṭanaṃ) [should-be](bhavet)
+[by-modules](mātrābhiḥ) [by-lunar-day+number](tithisaṃkhyābhiḥ) [crown+circumference](mukuṭaveṣṭanaṃ) [should-be](bhavet)
 
 ## mukta-m0-p29-v715
-[palm+measure](tālamānaṃ) [should-be+face](bhavedvakraṃ) [neck](grīvā) [and](ca) [four+finger](caturaṅgulā)
+[palm+measure](tālamānaṃ) [should-be](bhavet) [face](vakraṃ) [neck](grīvā) [and](ca) [four+digit](caturaṅgulā)
 
 ## mukta-m0-p29-v716
-[palm+one+one+measure](tālaikaikapramāṇaṃ) [should-be](syād) [thighs](ūrū) [palm+projecting](tālavinirgamau)
+[palm+one+one+measure](tālaikaikapramāṇaṃ) [should-be](syāt) [thighs](ūrū) [palm+projecting](tālavinirgamau)
 
 ## mukta-m0-p29-v717
-[to-be-known](jñeyau) [ankles](gulphau) [two+eyes](dvinetrau) [and](ca) [heels+two-finger-measure](pārṣṇīdvyaṅgulake) [in-opinion](mate)
+[to-be-known](jñeyau) [ankles](gulphau) [two+eyes](dvinetrau) [and](ca) [heels](pārṣṇī) [in-two+digit-measure](dvyaṅgulake) [in-opinion](mate)
 
 ## mukta-m0-p29-v718
-[in-middle](madhye) [digit+two+height](kalādvayocchrāyo) [at-tip+with-half+half](vagresārdhārdha) [unit-measures](mātrakau)
+[in-middle](madhye) [digit+two+height](kalādvayocchrāyaḥ) [at-tip](agre) [with-half+half+measure](sārdhārdhamātrakau)
 
 ## mukta-m0-p29-v719
-[five+fingers](pañcāṅgulau) [by-circumference](veṣṭanena) [with-half+finger](sārdhāṅgala) [two-jointed](dviparvaṇī)
+[five+digits](pañcāṅgulau) [by-circumference](veṣṭanena) [with-half+digit+two+joints](sārdhāṅguladviparvaṇī)
 
 ## mukta-m0-p29-v720
-[three+finger](tryaṅgulā) [by-girth](pariṇāhena) [are-stated](kathyante) [but+now+others](tvadhunāparāḥ)
+[three+digit](tryaṅgulā) [by-girth](pariṇāhena) [are-stated](kathyante) [but](tu) [now](adhunā) [others](aparāḥ)
 
 ## mukta-m0-p29-v721
-[foot+toes](pādāṅgulyas) [three-jointed](triparvāṇaḥ) [joint+half+nail](parvārdhanakha) [adorned](śobhitāḥ)
+[foot+fingers](pādāṅgulyaḥ) [three+joints](triparvāṇaḥ) [joint+half+nail+adorned](parvārdhanakhaśobhitāḥ)
 
 ## mukta-m0-p29-v722
-[make+foot](kārāṅghri) [sole](talakaṃ) [red](raktaṃ) [nails](nakhāḥ) [with+raised+reddish](savonnatāruṇāḥ)
+[make+foot+sole](kārāṅghritalakaṃ) [red](raktaṃ) [nails](nakhāḥ) [with+elevated+red](savonnatāruṇāḥ)
 
 ## mukta-m0-p29-v723
-[forearms](upabāhū) [ten+eight+parts](daśāṣṭāṃśau) [sixteen+finger-measure](ṣoḍaśāṅgulakau) [arms](bhujau)
+[upper-arms](upabāhū) [ten+eight+parts](daśāṣṭāṃśau) [sixteen+digit](ṣoḍaśāṅgulakau) [arms](bhujau)
 
 ## mukta-m0-p29-v724
-[five+finger](bhūtāṅgulā) [should-be+middle](bhavenmadhyā) [half+less](ardhahīnā) [but+ring-finger](tvanāmikā)
+[five+digit](bhūtāṅgulā) [should-be](bhavet) [middle-finger](madhyā) [half+less](ardhahīnā) [but](tu) [ring-finger](anāmikā)
 
 ## mukta-m0-p29-v725
-[middle+beginning-with](madhyamādyās) [three-jointed](triparvāṇo) [two-jointed+thumb](dviparvāṅguṣṭhako) [considered](mataḥ)
+[middle+and-so-on](madhyamādyāḥ) [three+joints](triparvāṇaḥ) [two+joint+thumb](dviparvāṅguṣṭhako) [considered](mataḥ)
