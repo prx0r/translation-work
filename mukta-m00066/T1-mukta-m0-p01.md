@@ -2,76 +2,76 @@
 *Source: Muktabodha (IAST, CC BY-NC 4.0). Machine-proposed (auto_burn).*
 
 ## mukta-m0-p01-v1
-[bliss+deity+abode](ānaṃdadevatāsthānam) [in-this](asmin) [in-liṅga](liṃge) [o-great-goddess](maheśvari)
+[bliss+deity+abode](ānaṃdadevatāsthānam) [in-this](asmin) [liṅga](liṃge) [O-great-goddess](maheśvari)
 
 ## mukta-m0-p01-v2
 [when](yadā) [by-own+power+descent](svaśaktipātena) [awakened](prabuddhaḥ) [he](sa) [endowed-with-reflective-awareness](vimarśavān)
 
 ## mukta-m0-p01-v3
-[then](tadā) [that](sa) [teacher](deśikaḥ) [by-śaiva](śaivyā) [by-gaze](dṛṣṭyā) [of-that](tasya) [of-ninefold+self](navātmanaḥ)
+[then](tadā) [he](sa) [teacher](deśikaḥ) [by-śaiva](śaivyā) [by-gaze](dṛṣṭyā) [of-him](tasya) [of-ninefold-self](navātmanaḥ)
 
 ## mukta-m0-p01-v4
-[otherwise+indeed](anyadeva) [again+may-be](punarbhūyāt) [of-the-kaulika](kaulikasya) [of-the-great+soul](mahātmanaḥ)
+[other+indeed](anyadeva) [again+may-be](punarbhūyāt) [of-the-kaulika](kaulikasya) [of-the-great-souled](mahātmanaḥ)
 
 ## mukta-m0-p01-v5
-[family](kulaṃ) [birth+and](jātiśca) [conduct](śīlaṃ) [and+also+eight](cāpyaṣṭau) [bonds](pāśāḥ) [are-declared](prakīrtitāḥ)
+[family](kulaṃ) [birth+and](jātiśca) [conduct](śīlaṃ) [and+also+eight](cāpyaṣṭau) [bonds](pāśāḥ) [proclaimed](prakīrtitāḥ)
 
 ## mukta-m0-p01-v6
-[of-that](tasya) [devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good+field+is-called](sukṣetramucyate)
+[of-him](tasya) [of-the-devotee](bhaktasya) [whole](sakalaṃ) [body](vapuḥ) [good+field+is-called](sukṣetramucyate)
 
 ## mukta-m0-p01-v7
-[śākta-initiation](śāktiḥ) [by-power+unfolding](śaktyunmīlanena) [mantric-initiation](māṃtrī) [from-mantra+instruction](maṃtropadeśataḥ)
+[śākta-initiation](śāktiḥ) [by-power+unfolding](śaktyunmīlanena) [māntrī-initiation](māṃtrī) [by-mantra+instruction](maṃtropadeśataḥ)
 
 ## mukta-m0-p01-v8
-[by-these](etābhiḥ) [by-three+and+indeed](tisṛbhiścaiva) [by-initiations+initiated](dīkṣābhirdīkṣito) [person](naraḥ)
+[by-these](etābhiḥ) [by-three+and+indeed](tisṛbhiścaiva) [by-initiations+initiated](dīkṣābhirdīkṣito) [man](naraḥ)
 
 ## mukta-m0-p01-v9
-[awakening+liṅga+nature](bodhaliṃgasvarūpo) [this-one]('sau) [is-born](jāyate) [from-latent-impression+destruction](vāsanākṣayāt)
+[awakening+liṅga+nature+he](bodhaliṃgasvarūpo'sau) [is-born](jāyate) [from-latent-impression+destruction](vāsanākṣayāt)
 
 ## mukta-m0-p01-v10
-[woman+hated](stridviṣṭaṃ) [world+hated](lokavidviṣṭam) [laziness](ālasyaṃ) [and+indeed](caiva) [and-fickleness](cāpalam)
+[woman+hating](stridviṣṭaṃ) [world+hated+and+laziness](lokavidviṣṭamālasyaṃ) [and+indeed](caiva) [fickleness](cāpalam)
 
 ## mukta-m0-p01-v11
-[other+wife+touching](paradārāvamarśaṃ) [and](ca) [of-other+harm](paradrohasya) [contemplation](ciṃtanam)
+[other+wife+touching](paradārāvamarśaṃ) [and](ca) [of-other+harm](paradrohasya) [thinking](ciṃtanam)
 
 ## mukta-m0-p01-v12
-[excessive+harsh+character-ness](atiniṣṭuraśīlatvam) [excessive](ati) [meanness](dainyam) [excessive+seizing](atigrahaḥ)
+[excessive+harsh+character+and+excessive+misery+and+excessive+grasping](atiniṣṭuraśīlatvamatidainyamatigrahaḥ)
 
 ## mukta-m0-p01-v13
-[thus+beginning](ityādayo) [great+faults](mahādoṣāḥ) [of-teacher+alone](deśikasyaiva) [from-gaze](vīkṣaṇāt)
+[thus+beginning](ityādayo) [great+faults](mahādoṣāḥ) [of-the-teacher+indeed](deśikasyaiva) [from-gaze](vīkṣaṇāt)
 
 ## mukta-m0-p01-v14
-[kalā](kalā) [vidyā](vidyā) [and](ca) [and-rāga](rāgaśca) [niyati](niyatiḥ) [time](kāla) [indeed](eva) [and](ca)
+[kalā](kalā) [knowledge](vidyā) [and](ca) [passion+and](rāgaśca) [necessity](niyatiḥ) [time](kāla) [indeed](eva) [and](ca)
 
 ## mukta-m0-p01-v15
-[by-these+indeed](etābhireva) [by-fierce](tīvrābhiḥ) [by-powers](śaktibhiḥ) [sheath+group](kañcukāṭamabhiḥ)
+[by-these+indeed](etābhireva) [by-intense](tīvrābhiḥ) [by-powers](śaktibhiḥ) [by-sheath-natured](kañcukāṭamabhiḥ)
 
 ## mukta-m0-p01-v16
-[by-them](tābhir) [individuality+attained](jjivatvamāpannaḥ) [like-worldly-being](saṃsārīva) [moves-about](viceṣṭate)
+[by-them+living-state+attained](tābhirjjivatvamāpannaḥ) [worldly-being+like](saṃsārīva) [acts](viceṣṭate)
 
 ## mukta-m0-p01-v17
-[here-and-there](itastato) [taken](hṛtaṃ) [soul](jīvaḥ) [by-self+indeed](svayameva) [self+touching](svamāmṛśan)
+[here+there](itastato) [seized](hṛtaṃ) [soul](jīvaḥ) [self+indeed](svayameva) [self+perceiving](svamāmṛśan)
 
 ## mukta-m0-p01-v18
-[reflection](pratibimba) [not](na) [from-capacity](sāmarthyān) [in-dirty](maline) [in-mirror](darpaṇe) [as](yathā)
+[reflection](pratibimba) [not](na) [by-capacity](sāmarthyān) [in-dirty](maline) [mirror](darpaṇe) [as](yathā)
 
 ## mukta-m0-p01-v19
-[therefore](tasmān) [by-impurity+destruction](malapraṇāśena) [śiva-ness+attainment](śivatāpatti) [cause](kāraṇā)
+[therefore+impurity+destruction](tasmānmalapraṇāśena) [śiva-hood+attainment+cause](śivatāpattikāraṇā)
 
 ## mukta-m0-p01-v20
-[beginningless+ignorance+by-force](anādyavidyāvaśato) [impurity+heap](malarāśir) [great](mahān) [if](yadi)
+[beginningless+ignorance+by-force](anādyavidyāvaśato) [impurity+heap+great](malarāśirmahān) [if](yadi)
 
 ## mukta-m0-p01-v21
-[kāla-fire+crore+like](kālāgnikoṭivad) [blazing](dīptāṃ) [burning](dahaṃtīṃ) [bond+bright](pāśamujvalām)
+[time+fire+crore+like+blazing](kālāgnikoṭivaddīptāṃ) [burning](dahaṃtīṃ) [bond+bright](pāśamujvalām)
 
 ## mukta-m0-p01-v22
-[own](nijāṃ) [power+mantra](śaktimanuṃ) [should-meditate](dhyāyed) [guru+gaze+purified](guruvīkṣaṇanirmalām)
+[own](nijāṃ) [power+subtle](śaktimanuṃ) [should-meditate](dhyāyed) [guru+gaze+purified](guruvīkṣaṇanirmalām)
 
 ## mukta-m0-p01-v23
-[so-long](tāvad) [meditation+this](dhyānamidaṃ) [to-be-done](kāryaṃ) [all+bad+impurity+cutting](sarvadurmalakartanam)
+[so-long](tāvad) [meditation+this](dhyānamidaṃ) [to-be-done](kāryaṃ) [all+bad-impurity+cutting](sarvadurmalakartanam)
 
 ## mukta-m0-p01-v24
-[by-self+indeed](svayameva) [would-shine](prakāśeta) [own+self](svātmā) [good-fortune+receptacle](saubhāgyabhājanam)
+[self+indeed](svayameva) [shines-forth](prakāśeta) [own+self](svātmā) [good-fortune+receptacle](saubhāgyabhājanam)
 
 ## mukta-m0-p01-v25
-[shines-forth](bhāsate)
+[shines](bhāsate)
